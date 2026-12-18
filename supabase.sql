@@ -57,8 +57,11 @@ create table if not exists public.lixi (
   chosen_at timestamptz not null default now()
 );
 alter table public.lixi enable row level security;
+drop policy if exists "anyone can record a choice once" on public.lixi;
 create policy "anyone can record a choice once" on public.lixi for insert to anon with check (true);
+drop policy if exists "anyone can read a choice by id" on public.lixi;
 create policy "anyone can read a choice by id" on public.lixi for select to anon using (true);
+drop policy if exists "admin can delete" on public.lixi;
 create policy "admin can delete" on public.lixi for delete to authenticated using (auth.jwt()->>'email' = 'YOUR_ADMIN_EMAIL');
 
 -- ============ Thiệp Tết: optional email when the recipient chooses ============
@@ -73,5 +76,13 @@ create table if not exists public.lixi_notify (
   created_at timestamptz not null default now()
 );
 alter table public.lixi_notify enable row level security;
+drop policy if exists "anyone can ask to be emailed" on public.lixi_notify;
 create policy "anyone can ask to be emailed" on public.lixi_notify for insert to anon with check (true);
 -- no select/update/delete policy for anon: emails stay private
+
+-- ============ Access for the website (safe to run again) ============
+grant usage on schema public to anon, authenticated;
+grant select, insert on public.checkins, public.letters, public.lixi to anon, authenticated;
+grant insert on public.lixi_notify to anon, authenticated;
+grant update, delete on public.letters to authenticated;
+grant delete on public.checkins, public.lixi to authenticated;
