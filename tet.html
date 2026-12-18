@@ -12,6 +12,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#a8201a">
 <link rel="stylesheet" href="fonts.css">
+<script src="config.js"></script>
 <script>try{const m=localStorage.getItem("tv-theme");if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141212);--ink:light-dark(#171313,#efe9df);--soft:light-dark(#5d5650,#aaa298);--line:light-dark(#17131326,#efe9df26);--panel:light-dark(#ebe5da,#1d1a19);--red:#a8201a;--red2:light-dark(#a8201a,#e0604c);--gold:#e2a33c;--serif:"Playfair Display",Georgia,serif}
@@ -95,6 +96,28 @@ textarea{min-height:96px;resize:vertical}
 .pick b{display:block;font-family:var(--serif);font-size:17px}
 .pick span{font-size:13px;color:var(--soft)}
 .off{position:fixed;left:-99999px;top:0}
+.amts button{font-weight:600;font-size:14px;padding:8px 14px}
+.shr{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:10px 0}
+.shr button,.shr a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 6px;border:1.5px solid var(--line);background:none;cursor:pointer;font-size:13px;font-weight:600;text-decoration:none;color:var(--ink)}
+.shr button:hover,.shr a:hover{border-color:var(--ink)}
+.shr i{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:#fff;font:700 15px/1 "Be Vietnam Pro";font-style:normal}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:12px 18px;font-size:14px;font-weight:600;max-width:min(92vw,440px);text-align:center;opacity:0;pointer-events:none;transition:.3s;z-index:50}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+#send{max-width:640px;margin:0 auto;padding:28px 16px 64px}
+#send h1{font-size:clamp(30px,6vw,46px)}
+.bank{border:1.5px solid var(--ink);padding:18px;margin:18px 0;display:grid;grid-template-columns:minmax(0,1fr) 190px;gap:16px;align-items:start}
+.bank .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.bank .n{font:700 26px/1.2 ui-monospace,Menlo,monospace;letter-spacing:.02em;margin:2px 0 4px}
+.bank img{width:190px;height:auto;background:#fff;padding:6px;border:1px solid var(--line)}
+.bank .row{margin:8px 0 0}
+.bank input{max-width:220px}
+.chosen{background:var(--panel);padding:16px;margin:16px 0}
+.chosen b{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
+.pick button{display:block;width:100%;text-align:left;border:1.5px solid var(--line);padding:12px 14px;background:none;cursor:pointer;font:inherit;color:var(--ink)}
+.pick button:hover,.pick button[aria-pressed=true]{border-color:var(--red2)}
+.pick button b{display:block;font-family:var(--serif);font-size:17px}.pick button span{font-size:13px;color:var(--soft)}
+.done img{width:100%;max-width:360px;display:block;margin:12px auto;box-shadow:0 14px 30px #0003}
+@media (max-width:560px){.bank{grid-template-columns:1fr}.bank img{margin:0 auto}.shr{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.grid{grid-template-columns:1fr;gap:24px}.pv{position:static;max-width:360px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}.top a.nl{display:none}}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
 </style>
@@ -121,6 +144,10 @@ textarea{min-height:96px;resize:vertical}
 <label for="ws" data-t="wsl">Lời chúc</label>
 <select id="ws"></select>
 <textarea id="m" maxlength="160" style="margin-top:8px"></textarea>
+<label for="amt"><span data-t="amt">Số tiền lì xì bạn sẽ gửi</span> <span class="hint" data-t="amth"></span></label>
+<div class="chips amts" id="amts"><button type="button" data-a="100000">100.000đ</button><button type="button" data-a="200000">200.000đ</button><button type="button" data-a="500000">500.000đ</button><button type="button" data-a="1000000">1.000.000đ</button></div>
+<input type="text" id="amt" inputmode="numeric" autocomplete="off" placeholder="200.000" style="margin-top:8px">
+<label class="ok"><input type="checkbox" id="sha"> <span data-t="sha">Ghi số tiền trên thiệp</span></label>
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
 <input type="text" id="city" maxlength="24" autocomplete="off">
 </fieldset>
@@ -146,6 +173,7 @@ textarea{min-height:96px;resize:vertical}
 <div class="row"><button type="button" class="btn line" id="cpc" data-t="cpc">Chép chú thích</button></div>
 <p class="note" data-t="tip"></p>
 </fieldset>
+<fieldset id="mine" hidden><legend><span data-t="mine">Lì xì bạn đã gửi</span></legend><p class="note" data-t="mined"></p><button type="button" class="btn line" id="notif" hidden data-t="notif">Báo cho tôi khi có người chọn</button><div class="pick" id="minel"></div></fieldset>
 <p class="fine" data-t="fine"></p>
 </form>
 <div class="pv"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><p data-t="pvn"></p></div>
@@ -158,6 +186,8 @@ textarea{min-height:96px;resize:vertical}
 <div class="after" id="aft"></div>
 </main>
 
+<main id="send" hidden></main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
 <canvas id="rc" class="off" width="1080" height="1920"></canvas>
 
 <script src="tet-stories.js"></script>
@@ -187,7 +217,7 @@ fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên
 sh:"Chia sẻ",fb:"Facebook",ms:"Messenger",shf:"Gửi video",
 e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã tự chuyển giúp qua kênh chính thức.",
 dto:"bạn",dfr:"Một người thương bạn",
-c_top:"LÌ XÌ MỘT ĐIỀU TỐT",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_chw:"hãy chọn một mái nhà đang chờ để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
+c_top:"LÌ XÌ MỘT ĐIỀU TỐT",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a}, để bạn gửi về:`,c_chw:"hãy chọn một mái nhà đang chờ để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
 og1:"Một lì xì thương gửi bạn",og2:w=>`Ai đó đã giúp ${w} thay cho bạn. Mở thiệp để đọc lời chúc.`,og3:"Mở thiệp để chọn một mái nhà đang chờ và đọc lời chúc.",
 tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Hãy chọn một mái nhà để gửi thương về",v_chd:"Mỗi câu chuyện có số tài khoản hoặc kênh chính thức để giúp thẳng đến gia đình.",
 v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
@@ -204,18 +234,50 @@ fine:"Thương Về never receives money and doesn't check transfers. Names and 
 sh:"Share",fb:"Facebook",ms:"Messenger",shf:"Send video",
 e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself through the official channel.",
 dto:"you",dfr:"Someone who loves you",
-c_top:"A GOOD DEED AS LÌ XÌ",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_chw:"choose a home that is waiting and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
+c_top:"A GOOD DEED AS LÌ XÌ",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"choose a home that is waiting and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
 og1:"A lì xì of love, for you",og2:w=>`Someone helped ${w} in your name. Open the card to read their wish.`,og3:"Open the card to choose a home that is waiting, and read the wish.",
 tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Choose a home to send love to",v_chd:"Every story has an account number or official channel, so help goes straight to the family.",
 v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} people. Send a good deed on to someone you love.`:"Send a good deed on to someone you love.",v_save:"Save the card",v_own:"Make my own card",v_note:"The sender confirmed they helped. Thương Về never receives money and doesn't check transfers.",
 cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose a home that is waiting and help the family directly.",shT:"A lì xì of love, for you 🧧"}};
 const t=()=>T[lang];
+const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
+mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một mái nhà, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
+z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"Khác",cpz:"Đã chép liên kết. Hãy dán vào khung chat Zalo.",cpm:"Đã chép liên kết. Hãy dán vào Messenger.",cpi:"Đã lưu ảnh story và chép liên kết. Đăng ảnh lên story Instagram, rồi thêm sticker liên kết.",
+pick:"Chọn mái nhà này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Mỗi gia đình dưới đây có số tài khoản chính thức. Khi bạn chọn, người gửi sẽ chuyển thẳng đến gia đình đó.",
+chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
+rmsg:(w,u)=>`Mình chọn ${w} 🧧 Mở để gửi lì xì nhé: ${u}`,
+s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuyển thẳng cho gia đình qua số tài khoản chính thức bên dưới.",s_acc:"Số tài khoản",s_amt:"Số tiền",s_memo:"Nội dung chuyển khoản",s_qr:"Quét bằng app ngân hàng: số tài khoản và số tiền đã điền sẵn.",s_chk:"Hãy kiểm tra tên chủ tài khoản trên app ngân hàng trước khi chuyển.",s_read:"Đọc câu chuyện",s_did:"Tôi đã chuyển xong",s_noacc:"Câu chuyện này không có số tài khoản riêng.",
+d_h:"Lì xì đã về đến nhà",d_d:"Đây là tấm ảnh để bạn đăng story. Số tiền được che đi.",d_share:"Đăng lên story",d_save:"Lưu ảnh",d_cap:(w)=>`Tết này nhà mình lì xì cho ${w} 🧧 Bạn cũng có thể chọn một mái nhà: `,
+k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,k_to:"lì xì Tết cho",k_hide:"số tiền được giữ kín",k_note:"người gửi tự xác nhận · không phải biên lai ngân hàng"},
+en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
+mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
+z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
+pick:"Choose this home",pickh:"Where should this lì xì go?",pickd:"Every family below has an official account number. When you choose, the sender transfers straight to that family.",
+chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
+rmsg:(w,u)=>`I chose ${w} 🧧 Open this to send the lì xì: ${u}`,
+s_h:to=>`${to} chose`,s_d:"Your lì xì goes here. Send it straight to the family using the official account below.",s_acc:"Account number",s_amt:"Amount",s_memo:"Transfer note",s_qr:"Scan with your banking app: the account and amount are filled in.",s_chk:"Check the account holder's name in your banking app before sending.",s_read:"Read the story",s_did:"I've sent it",s_noacc:"This story has no account of its own.",
+d_h:"The lì xì has arrived home",d_d:"Here's an image for your story. The amount is hidden.",d_share:"Post to story",d_save:"Save image",d_cap:(w)=>`This Tết our family's lì xì went to ${w} 🧧 You can choose a home too: `,
+k_top:"THE LÌ XÌ HAS ARRIVED HOME",k_by:(to,fr)=>`${to} chose, ${fr} sent`,k_to:"a Tết lì xì for",k_hide:"amount kept private",k_note:"confirmed by the sender · not a bank receipt"}};
+const x2=()=>X2[lang];
+const mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+const vnd=n=>n?Number(n).toLocaleString("vi-VN")+"đ":"";
+const num=v=>Math.min(500000000,parseInt(String(v).replace(/\D/g,""))||0);
+const un=x=>String(x).normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").replace(/Đ/g,"D");
+const rid=()=>Array.from(crypto.getRandomValues(new Uint8Array(9)),b=>"abcdefghijkmnpqrstuvwxyz23456789"[b%32]).join("");
+const SBC=window.TV_SB||{},SBON=!!(SBC.url&&SBC.key),sbh={apikey:SBC.key,Authorization:"Bearer "+SBC.key,"Content-Type":"application/json"};
+const MINE=()=>{try{return JSON.parse(localStorage.getItem("tv-lixi")||"[]")}catch(e){return[]}};
+const saveMine=a=>{try{localStorage.setItem("tv-lixi",JSON.stringify(a.slice(-40)))}catch(e){}};
+const upMine=(id,f)=>{const a=MINE(),x=a.find(y=>y.id===id);if(x){Object.assign(x,f);saveMine(a)}return x};
+const toast=m=>{const e=$("toast");e.textContent=m;e.classList.add("on");clearTimeout(toast.t);toast.t=setTimeout(()=>e.classList.remove("on"),3600)};
+const ACS=SS.filter(s=>s.ac);
+/* VietQR image with the amount filled in */
+const qr=(s,a,memo)=>`https://img.vietqr.io/image/${s.ac.bin}-${s.ac.n}-compact2.png?accountName=${encodeURIComponent(un(s.ac.h).toUpperCase())}${a?"&amount="+a:""}${memo?"&addInfo="+encodeURIComponent(memo):""}`;
 
 /* payload in the link: never sent to any server (the part after # stays in the browser) */
 const enc=o=>{const b=new TextEncoder().encode(JSON.stringify(o));let s="";b.forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
 const dec=s=>{try{s=s.replace(/-/g,"+").replace(/_/g,"/");const b=atob(s);return JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0))))}catch(e){return null}};
 const clean=(s,n)=>String(s||"").replace(/[\u0000-\u001f<>]/g," ").replace(/\s+/g," ").trim().slice(0,n);
-const norm=p=>p&&{v:1,s:byK[p.s]?p.s:"",l:p.l==="en"?"en":"vi",to:clean(p.to,28),fr:clean(p.fr,28),w:Math.min(W.length-1,Math.max(0,p.w|0)),m:clean(p.m,160),d:Math.min(D.length-1,Math.max(0,p.d|0)),c:Math.min(9999,Math.max(1,p.c|0||1)),r:(Array.isArray(p.r)?p.r:[]).map(x=>clean(x,24)).filter(Boolean).slice(-6)};
+const norm=p=>p&&{v:1,s:byK[p.s]?p.s:"",l:p.l==="en"?"en":"vi",to:clean(p.to,28),fr:clean(p.fr,28),w:Math.min(W.length-1,Math.max(0,p.w|0)),m:clean(p.m,160),d:Math.min(D.length-1,Math.max(0,p.d|0)),c:Math.min(9999,Math.max(1,p.c|0||1)),id:String(p.id||"").replace(/[^a-z0-9]/g,"").slice(0,12),a:num(p.a||0),r:(Array.isArray(p.r)?p.r:[]).map(x=>clean(x,24)).filter(Boolean).slice(-6)};
 
 /* ---------- drawing ---------- */
 const rng=seed=>()=>(seed=(seed*16807)%2147483647)/2147483647;
@@ -263,7 +325,7 @@ const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*u*30);
   c.fillStyle=d.ink;font(c,`400 ${u*(story?44:40)}px "Be Vietnam Pro"`);const lh=u*(story?66:58);wrap(c,p.m,u*840).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
   const gy=Y.gift;c.strokeStyle=d.gold;c.lineWidth=u*2;c.beginPath();c.moveTo(cx-u*60,gy-u*76);c.lineTo(cx+u*60,gy-u*76);c.stroke();
-  c.fillStyle=d.soft;font(c,`400 ${u*36}px "Be Vietnam Pro"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):tt.c_ch(p.fr||tt.dfr),cx,gy);
+  c.fillStyle=d.soft;font(c,`400 ${u*36}px "Be Vietnam Pro"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),cx,gy);
   c.fillStyle=d.ink;font(c,`700 ${u*(story?50:44)}px "Playfair Display"`);(s?wrap(c,s.w[p.l==="en"?1:0]+".",u*860):wrap(c,tt.c_chw,u*860)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*70+i*u*(story?62:56)));
   c.restore()}
  if(st.foot>0){c.globalAlpha=ease(st.foot);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);
@@ -294,8 +356,8 @@ const record=async(p,onp)=>{const cv=$("rc");cv.width=1080;cv.height=1920;const 
  rec.stop();await done;stream.getTracks().forEach(x=>x.stop());return{b:new Blob(parts,{type:mt.split(";")[0]}),ext:mt.includes("mp4")?"mp4":"webm"}};
 
 /* ---------- maker ---------- */
-let P0={c:1,r:[]},word=0,des=0,cur=null,link="";
-const val=()=>norm({s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
+let CID=rid(),P0={c:1,r:[]},word=0,des=0,cur=null,link="";
+const val=()=>norm({id:CID,a:$("sha").checked?num($("amt").value):0,s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
 const pcx=$("pc").getContext("2d");
 let raf=0;const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p)})};
 const fillMaker=()=>{const tt=t();
@@ -304,13 +366,18 @@ const fillMaker=()=>{const tt=t();
  const ws=$("ws"),wi=ws.selectedIndex>0?ws.selectedIndex:0;ws.innerHTML=WISH[lang].map((x,i)=>`<option value="${i}">${esc(x.length>60?x.slice(0,58)+"…":x)}</option>`).join("");ws.selectedIndex=wi;
  if(!$("m").dataset.own)$("m").value=wi<4?WISH[lang][wi]:"";
  $("to").placeholder=lang==="vi"?"Mẹ":"Mom";$("fr").placeholder=lang==="vi"?"Lan":"Lan";$("city").placeholder=lang==="vi"?"Seattle, Hà Nội…":"Seattle, Hanoi…"};
-const text=()=>{const tt=t();document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>{const v=tt[e.dataset.t];if(typeof v==="string")e.textContent=v});$("lang").textContent=tt.lang};
+const text=()=>{const tt=t();document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>{const v=tt[e.dataset.t]??X2[lang][e.dataset.t];if(typeof v==="string")e.textContent=v});$("lang").textContent=tt.lang};
 const caption=p=>{const tt=T[p.l],s=byK[p.s];return tt.cap(s?tt.capd(s.w[p.l==="en"?1:0]):tt.capc,link)};
-const shareRow=p=>{const tt=t(),u=encodeURIComponent(link),mob=/Android|iPhone|iPad/i.test(navigator.userAgent);
- $("shr").innerHTML=(navigator.share?`<button type="button" class="btn red" id="nsh">${tt.sh}</button>`:"")+`<a class="btn line" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">${tt.fb}</a>`+(mob?`<a class="btn line" href="fb-messenger://share/?link=${u}">${tt.ms}</a>`:"");
- $("nsh")?.addEventListener("click",()=>navigator.share({title:T[p.l].shT,text:caption(p),url:link}).catch(()=>{}))};
+const shareRow=p=>{const tt=t(),z=x2(),u=encodeURIComponent(link);
+ const ic=(c,l)=>`<i style="background:${c}">${l}</i>`;
+ $("shr").innerHTML=`<button type="button" data-sh="z">${ic("#0068ff","Z")}${z.z}</button><button type="button" data-sh="m">${ic("linear-gradient(135deg,#0099ff,#a033ff,#ff5280)","M")}${z.me}</button><button type="button" data-sh="i">${ic("linear-gradient(45deg,#f9a825,#e91e63,#7b1fa2)","IG")}${z.ig}</button><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">${ic("#1877f2","f")}${z.fb}</a>`;
+ $("shr").onclick=async e=>{const b=e.target.closest("[data-sh]");if(!b)return;const k=b.dataset.sh,text=caption(p);
+  if(k==="z"){if(mob&&navigator.share){navigator.share({text,url:link}).catch(()=>{});return}await copyQ(link);toast(z.cpz);window.open("https://chat.zalo.me/","_blank","noopener")}
+  if(k==="m"){if(mob){location.href="fb-messenger://share/?link="+u;setTimeout(()=>{if(!document.hidden&&navigator.share)navigator.share({text,url:link}).catch(()=>{})},1400);return}await copyQ(link);toast(z.cpm);window.open("https://www.messenger.com/","_blank","noopener")}
+  if(k==="i"){await copyQ(link);const bl=await still(1920);const f=new File([bl],"thiep-tet-thuong-ve-story.png",{type:"image/png"});if(mob&&navigator.canShare&&navigator.canShare({files:[f]})){toast(z.cpi);navigator.share({files:[f]}).catch(()=>{})}else{save(bl,f.name);toast(z.cpi)}}}};
+const copyQ=async v=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}};
 const make=e=>{e.preventDefault();const tt=t(),p=val();$("err").textContent="";
- cur=p;link=new URL("t/chon.html",location.href).href+"#c="+enc(p);
+ cur=p;link=new URL("t/chon.html",location.href).href+"#c="+enc(p);{const a=MINE().filter(x=>x.id!==p.id);a.push({id:p.id,to:p.to,fr:p.fr,amt:num($("amt").value),w:p.w,d:p.d,made:Date.now()});saveMine(a);mineList()}
  $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;$("vn").textContent=tt.vtip;$("out").scrollIntoView({behavior:"smooth",block:"start"})};
 const copy=async(v,b)=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}const o=b.textContent;b.textContent=t().cpd;setTimeout(()=>b.textContent=o,1400)};
 const still=async(h)=>{const cv=$("rc");cv.width=1080;cv.height=h;drawCard(cv.getContext("2d"),1080,h,cur);return blob(cv)};
@@ -324,6 +391,10 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
  $("wd").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;word=+b.dataset.w;$("wd").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
  $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;des=+b.dataset.d;$("sw").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
  $("f").addEventListener("submit",make);
+ $("amts").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;$("amt").value=(+b.dataset.a).toLocaleString("vi-VN");$("amts").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
+ $("amt").addEventListener("input",e=>{const v=num(e.target.value);e.target.value=v?v.toLocaleString("vi-VN"):"";$("amts").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",+x.dataset.a===v))});
+ if(SBON&&"Notification"in window&&Notification.permission==="default"){$("notif").hidden=false;$("notif").onclick=()=>Notification.requestPermission().then(()=>$("notif").hidden=true)}
+ mineList();if(SBON)setInterval(()=>{if(!document.hidden)mineList()},30000);
  $("cpl").addEventListener("click",e=>copy(link,e.currentTarget));$("cpc").addEventListener("click",e=>copy($("cap").value,e.currentTarget));
  $("di").addEventListener("click",async()=>fileShare(await still(1920),"thiep-tet-thuong-ve-story.png"));
  $("df").addEventListener("click",async()=>fileShare(await still(1350),"thiep-tet-thuong-ve.png"));
@@ -333,15 +404,81 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
  $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}fillMaker();text();preview();if(cur){cur=val();make(new Event("submit"))}});
  preview()};
 
+
+/* ---------- recipient chooses a home ---------- */
+const chosenKey=id=>"tv-pick-"+id;
+const replyLink=(p,k)=>new URL("tet.html",location.href).href+"#r="+enc({id:p.id,s:k,to:p.to,fr:p.fr,w:p.w,d:p.d,l:p.l,a:p.a});
+const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localStorage.getItem(chosenKey(p.id))||""}catch(e){}
+ if(k&&byK[k])return chosenUI(p,k);
+ box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="pick">${ACS.map(x=>`<button type="button" data-k="${esc(x.k)}"><b>${esc(x.t[L()])}</b><span>${esc(x.w[L()].replace(/^./,y=>y.toUpperCase()))}</span></button>`).join("")}</div>`;
+ box.onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;try{localStorage.setItem(chosenKey(p.id),k)}catch(e){}
+  if(SBON&&p.id)fetch(SBC.url+"/rest/v1/lixi",{method:"POST",headers:{...sbh,Prefer:"return=minimal,resolution=ignore-duplicates"},body:JSON.stringify({id:p.id,story:k})}).then(r=>{if(r.ok)$("autok")?.removeAttribute("hidden")}).catch(()=>{});
+  chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"})}};
+const chosenUI=(p,k)=>{const z=x2(),s=byK[k],box=$("chz"),fr=p.fr||t().dfr,rl=replyLink(p,k),msg=z.rmsg(s.w[L()],rl);
+ box.innerHTML=`<div class="chosen"><span class="meta">${esc(z.chosen)}</span><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}">${esc(t().v_read)} ↗</a></div>
+<h2>${esc(z.tell(fr))}</h2><p class="meta">${esc(z.telld(fr))}</p><p class="note" id="autok" hidden>✓ ${esc(z.auto(fr))}</p>
+<div class="shr" id="rsh"><button type="button" data-sh="z"><i style="background:#0068ff">Z</i>${z.z}</button><button type="button" data-sh="m"><i style="background:linear-gradient(135deg,#0099ff,#a033ff,#ff5280)">M</i>${z.me}</button><button type="button" data-sh="c"><i style="background:#555">⧉</i>${t().cp}</button>${navigator.share?`<button type="button" data-sh="n"><i style="background:#999">…</i>${z.more}</button>`:""}</div>
+<button type="button" class="btn line" id="rechoose">${esc(z.change)}</button>`;
+ $("rsh").onclick=async e=>{const b=e.target.closest("[data-sh]");if(!b)return;const k2=b.dataset.sh;
+  if(k2==="n"||(k2==="z"&&mob&&navigator.share)){navigator.share({text:msg}).catch(()=>{});return}
+  if(k2==="m"&&mob){location.href="fb-messenger://share/?link="+encodeURIComponent(rl);return}
+  await copyQ(k2==="c"?rl:msg);toast(k2==="z"?z.cpz:k2==="m"?z.cpm:t().cpd);if(k2==="z")window.open("https://chat.zalo.me/","_blank","noopener");if(k2==="m")window.open("https://www.messenger.com/","_blank","noopener")};
+ $("rechoose").onclick=()=>{try{localStorage.removeItem(chosenKey(p.id))}catch(e){}choose(p)}};
+
+/* ---------- the sender sees the choice and sends ---------- */
+const memoOf=(s,p)=>s.ac.memo?s.ac.memo[0]:("Li xi Tet "+un(p.to||"")+" ung ho "+un(s.ac.h)).replace(/\s+/g," ").trim().slice(0,50);
+const initSend=r=>{$("maker").hidden=true;$("view").hidden=true;$("send").hidden=false;lang=r.l==="en"?"en":"vi";text();
+ const z=x2(),s=byK[r.s];if(!s){initMaker();return}const me=upMine(r.id,{s:r.s,picked:Date.now()})||{};
+ const amt0=me.amt||r.a||0,to=r.to||t().dto,fr=r.fr||t().dfr;document.title=z.s_h(to)+" · Thương Về";
+ $("send").innerHTML=`<p class="kick">🧧 ${esc(t().kick)}</p><h1>${esc(z.s_h(to))}</h1><p class="lead">${esc(z.s_d)}</p>
+<div class="chosen"><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(z.s_read)} ↗</a></div>
+${s.ac?`<div class="bank"><div><span class="k">${esc(z.s_acc)} · ${esc(s.ac.b)}</span><div class="n" translate="no">${esc(s.ac.n)}</div><div>${esc(s.ac.h)}${s.ac.r?` <i class="note">(${esc(s.ac.r[L()])})</i>`:""}</div>
+<div class="row"><button type="button" class="btn line" data-cp="${esc(s.ac.n)}">${esc(t().cp)}</button></div>
+<label for="samt">${esc(z.s_amt)}</label><input type="text" id="samt" inputmode="numeric" value="${amt0?Number(amt0).toLocaleString("vi-VN"):""}" placeholder="200.000">
+<label>${esc(z.s_memo)}</label><div class="note" translate="no" id="smemo">${esc(memoOf(s,r))}</div><div class="row"><button type="button" class="btn line" data-cp="${esc(memoOf(s,r))}">${esc(t().cp)}</button></div></div>
+<div>${s.ac.bin?`<img id="sqr" alt="VietQR" width="190" height="230" src="${esc(qr(s,amt0,memoOf(s,r)))}"><p class="note">${esc(z.s_qr)}</p>`:""}</div></div><p class="note">⚠ ${esc(z.s_chk)}</p>`
+ :`<p class="sum">${esc(z.s_noacc)} ${esc((s.how||[""])[L()])}</p>`}
+<button type="button" class="btn red" id="sdid">${esc(z.s_did)}</button><div id="sdone" class="done"></div>`;
+ $("send").onclick=async e=>{const b=e.target.closest("[data-cp]");if(b){await copyQ(b.dataset.cp);toast(t().cpd)}};
+ $("samt")?.addEventListener("input",e=>{const v=num(e.target.value);e.target.value=v?v.toLocaleString("vi-VN"):"";upMine(r.id,{amt:v});clearTimeout(initSend.t);initSend.t=setTimeout(()=>{if($("sqr"))$("sqr").src=qr(s,v,memoOf(s,r))},400)});
+ $("sdid").onclick=async()=>{upMine(r.id,{sent:Date.now()});const cv=$("rc");cv.width=1080;cv.height=1920;await fontsReady();drawDone(cv.getContext("2d"),1080,1920,{...r,to,fr},s);const bl=await blob(cv);const url=URL.createObjectURL(bl);
+  const cap=z.d_cap(s.w[L()])+new URL("tet.html",location.href).href+" #LìXìThương #ThươngVề";
+  $("sdone").innerHTML=`<h2>${esc(z.d_h)}</h2><p class="note">${esc(z.d_d)}</p><img src="${url}" alt="${esc(z.d_h)}"><div class="row"><button type="button" class="btn red" id="dsh">${esc(z.d_share)}</button><button type="button" class="btn line" id="dsv">${esc(z.d_save)}</button><button type="button" class="btn line" id="dcp">${esc(t().cpc)}</button></div><textarea readonly>${esc(cap)}</textarea>`;
+  const f=new File([bl],"li-xi-thuong-ve.png",{type:"image/png"});
+  $("dsh").onclick=()=>{if(mob&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:cap}).catch(()=>{});else{save(bl,f.name);toast(z.cpi)}};
+  $("dsv").onclick=()=>save(bl,f.name);$("dcp").onclick=async()=>{await copyQ(cap);toast(t().cpd)};
+  $("sdone").scrollIntoView({behavior:"smooth",block:"start"})}};
+/* the story-sized "sent" card: no amount, no bank details, clearly not a receipt */
+const drawDone=(c,w,h,r,s)=>{const d=D[r.d|0]||D[0],z=X2[lang],u=w/1080,cx=w/2;c.save();bgDraw(c,w,h,d,u,r.d*11+5);
+ branch(c,[[w+u*20,u*70],[w*.92,u*80],[w*.84,u*130],[w*.72,u*118]],u*.9,d,3);branch(c,[[-u*20,h-u*90],[w*.07,h-u*100],[w*.13,h-u*150],[w*.21,h-u*160]],u*.8,d,9);
+ c.textAlign="center";c.textBaseline="alphabetic";c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);c.letterSpacing=u*6+"px";c.fillText(z.k_top,cx,u*210);c.letterSpacing="0px";
+ c.fillStyle=d.ink;font(c,`italic 700 ${u*58}px "Playfair Display"`);c.fillText(z.k_by(r.to,r.fr),cx,u*310);
+ const wd=W[r.w|0][0];font(c,`400 ${u*(wd.length>4?250:320)}px "Water Brush"`);c.fillText(wd,cx,u*720);seal(c,Math.min(w-u*110,cx+c.measureText(wd).width/2+u*70),u*520,u*100,d,.1);
+ c.fillStyle=d.soft;font(c,`400 ${u*38}px "Be Vietnam Pro"`);c.fillText(z.k_to,cx,u*900);
+ c.fillStyle=d.ink;font(c,`700 ${u*54}px "Playfair Display"`);wrap(c,s.w[lang==="en"?1:0]+".",u*880).slice(0,3).forEach((l,i)=>c.fillText(l,cx,u*985+i*u*68));
+ /* the hidden amount: a gold envelope band with dots */
+ const by=u*1210;c.fillStyle=d.gold;c.beginPath();c.roundRect(cx-u*260,by,u*520,u*120,u*60);c.fill();c.fillStyle=d.sealT;font(c,`700 ${u*56}px "Be Vietnam Pro"`);c.fillText("• • • • • •  đ",cx,by+u*80);
+ c.fillStyle=d.soft;font(c,`italic 700 ${u*30}px "Playfair Display"`);c.fillText(z.k_hide,cx,by+u*175);
+ const dt=new Date();c.fillStyle=d.ink;font(c,`600 ${u*32}px "Be Vietnam Pro"`);c.fillText(`${lang==="vi"?"Tết Đinh Mùi":"Lunar New Year"} · ${dt.getDate()}.${dt.getMonth()+1}.${dt.getFullYear()}`,cx,u*1520);
+ c.fillStyle=d.ink;font(c,`600 ${u*30}px "Be Vietnam Pro"`);c.fillText("#LìXìThương  ·  #ThươngVề",cx,u*1700);c.fillStyle=d.soft;font(c,`400 ${u*27}px "Be Vietnam Pro"`);c.fillText(SITE,cx,u*1746);
+ font(c,`400 ${u*22}px "Be Vietnam Pro"`);c.fillText(z.k_note,cx,u*1800);c.restore()};
+
+/* ---------- the sender's own list, with live status when storage is connected ---------- */
+const mineList=async()=>{const a=MINE().slice().reverse(),z=x2();if(!$("mine"))return;$("mine").hidden=!a.length;if(!a.length)return;
+ if(SBON){try{const q=a.filter(x=>!x.s).map(x=>x.id);if(q.length){const r=await fetch(SBC.url+"/rest/v1/lixi?select=id,story&id=in.("+q.join(",")+")",{headers:sbh});if(r.ok){const rows=await r.json();rows.forEach(y=>{if(byK[y.story]){const x=upMine(y.id,{s:y.story,picked:Date.now()});if(x&&"Notification"in window&&Notification.permission==="granted")new Notification("🧧 "+z.s_h(x.to||t().dto),{body:byK[y.story].w[L()]})}})}}}catch(e){}}
+ const b=MINE().slice().reverse();
+ $("minel").innerHTML=b.map(x=>{const s=byK[x.s],st=x.sent?z.m_sent:s?z.m_pick:z.m_wait;return s?`<a href="tet.html#r=${enc({id:x.id,s:x.s,to:x.to,fr:x.fr,w:x.w,d:x.d,l:lang})}"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${esc(s.w[L()])}</span></a>`:`<a aria-disabled="true"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${new Date(x.made).toLocaleDateString(lang==="vi"?"vi-VN":"en-US")}${x.amt?" · "+vnd(x.amt):""}</span></a>`}).join("")};
+
 /* ---------- recipient ---------- */
 const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text();const tt=t(),cv=$("vc"),c=cv.getContext("2d"),s=byK[p.s];
  document.title=tt.shT+" · Thương Về";$("tap").textContent=tt.tap;
  let go=false,t0=0;const idle=()=>{if(go)return;drawCard(c,1080,1920,p,at(0));requestAnimationFrame(idle)};idle();
  const after=()=>{const a=$("aft"),here=new URL("./",location.href).href,story=s?`./#s=${encodeURIComponent(s.id)}`:"";
   a.innerHTML=(s?`<h2>${esc(tt.v_where)}</h2><p class="meta">${esc(s.m[L()])}</p><p><b>${esc(s.t[L()])}.</b> ${esc(s.x[L()])}</p><div class="row"><a class="btn" href="${story}">${esc(tt.v_read)}</a><a class="btn line" href="${story}">${esc(tt.v_help)}</a></div>`
-   :`<h2>${esc(tt.v_ch)}</h2><p class="meta">${esc(tt.v_chd)}</p><div class="pick">${[...SS.filter(x=>x.k[0]==="f").slice(0,4),...SS.filter(x=>x.k[0]!=="f").slice(0,4)].map(x=>`<a href="./#s=${encodeURIComponent(x.id)}"><b>${esc(x.t[L()])}</b><span>${esc(x.w[L()].replace(/^./,y=>y.toUpperCase()))}</span></a>`).join("")}</div><a class="btn line" href="./#stories">${lang==="vi"?"Xem tất cả câu chuyện":"See all stories"}</a>`)+
+   :`<div id="chz"></div>`)+
    `<div class="chain"><b>${esc(tt.v_pass)}</b><p>${esc(tt.v_passd(p.c))}</p><div class="row"><a class="btn red" href="tet.html#tiep=${enc({c:p.c,r:p.r,d:p.d})}">🧧 ${esc(tt.v_pass)}</a><button type="button" class="btn line" id="vs">${esc(tt.v_save)}</button></div></div>`+(s?`<p class="note">${esc(tt.v_note)}</p>`:"");
-  $("vs").addEventListener("click",async()=>{const cv2=$("rc");cv2.width=1080;cv2.height=1920;drawCard(cv2.getContext("2d"),1080,1920,p);save(await blob(cv2),"thiep-tet-thuong-ve.png")});
+  if(!s)choose(p);
+ $("vs").addEventListener("click",async()=>{const cv2=$("rc");cv2.width=1080;cv2.height=1920;drawCard(cv2.getContext("2d"),1080,1920,p);save(await blob(cv2),"thiep-tet-thuong-ve.png")});
   requestAnimationFrame(()=>a.classList.add("on"))};
  const open=()=>{if(go)return;go=true;$("tap").remove();t0=performance.now()-1300;const f=()=>{const x=(performance.now()-t0)/1000;drawCard(c,1080,1920,p,at(x));if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
  $("stage").addEventListener("click",open);$("stage").tabIndex=0;$("stage").setAttribute("role","button");$("stage").setAttribute("aria-label",tt.tap);$("stage").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
@@ -351,6 +488,7 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
  const q=new URLSearchParams(location.search);
  if(q.has("og")){const cv=document.createElement("canvas");cv.width=1200;cv.height=630;drawOG(cv.getContext("2d"),q.get("og"));window.OG=cv.toDataURL("image/jpeg",.86);return}
  const h=new URLSearchParams(location.hash.slice(1)),p=norm(dec(h.get("c")||""));
+ const r=dec(h.get("r")||"");if(r&&r.s){initSend(r);return}
  if(p)initView(p);else initMaker()})();
 }
 </script>

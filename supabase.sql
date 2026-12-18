@@ -48,3 +48,15 @@ create policy "admin can delete letters" on public.letters for delete
 
 create index if not exists letters_story_status on public.letters (story, status, created_at desc);
 create index if not exists checkins_created on public.checkins (created_at desc);
+
+-- ============ Thiệp Tết: which home a recipient chose ============
+-- Stores only a random card id and the chosen story key. No names, no amounts.
+create table if not exists public.lixi (
+  id text primary key check (id ~ '^[a-z0-9]{6,12}$'),
+  story text not null check (story ~ '^[fos]-[a-z0-9-]{2,90}$'),
+  chosen_at timestamptz not null default now()
+);
+alter table public.lixi enable row level security;
+create policy "anyone can record a choice once" on public.lixi for insert to anon with check (true);
+create policy "anyone can read a choice by id" on public.lixi for select to anon using (true);
+create policy "admin can delete" on public.lixi for delete to authenticated using (auth.jwt()->>'email' = 'YOUR_ADMIN_EMAIL');

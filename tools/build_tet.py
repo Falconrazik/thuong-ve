@@ -10,7 +10,8 @@ async def main():
         await pg.goto("file://"+ROOT+"/index.html");await pg.wait_for_timeout(800)
         q="Object.values(TV_X).map(o=>({id:o.id,key:o.key,m:o.m,t:o.x[0],x:o.x[1].split('\\n')[0],n:(TV_P[o.key]||{}).n}))"
         vi=await pg.evaluate(q);await pg.click("#lang");await pg.wait_for_timeout(400);en=await pg.evaluate(q)
-        json.dump({"vi":vi,"en":en},open("/tmp/st.json","w"),ensure_ascii=False)
+        ac=await pg.evaluate("({ac:TV_AC,bin:TV_BIN})")
+        json.dump({"vi":vi,"en":en,"ac":ac["ac"],"bin":ac["bin"]},open("/tmp/st.json","w"),ensure_ascii=False)
         subprocess.run(["python3",ROOT+"/tools/tet_stories.py","/tmp/st.json"],cwd=ROOT,check=True)
         src=open(ROOT+"/tet-stories.js").read();S=json.loads(src[src.index("=")+1:].strip().rstrip(";"))
         os.makedirs(ROOT+"/t",exist_ok=True)
