@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thiệp Tết · Thương Về</title>
-<meta name="description" content="Tết này, lì xì một điều tốt: giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết.">
+<meta name="description" content="Tết này, lì xì một điều tốt: gửi người bạn thương một tấm thiệp, để họ tự chọn một mái nhà đang chờ để gửi thương về.">
 <meta property="og:title" content="Lì xì một điều tốt · Thương Về">
-<meta property="og:description" content="Giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết.">
+<meta property="og:description" content="Gửi người bạn thương một tấm thiệp Tết, để họ tự chọn một mái nhà đang chờ để gửi thương về.">
 <meta property="og:image" content="https://falconrazik.github.io/thuong-ve/t/chon.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
@@ -111,19 +111,7 @@ textarea{min-height:96px;resize:vertical}
 </section>
 <div class="grid">
 <form id="f" novalidate>
-<fieldset><legend><b>1</b><span data-t="s1">Chọn cách lì xì</span></legend>
-<div class="mode">
-<label><input type="radio" name="mode" value="1" checked> <b data-t="m1">Tôi đã giúp thay cho họ</b><span data-t="m1d"></span></label>
-<label><input type="radio" name="mode" value="0"> <b data-t="m0">Lì xì để họ tự chọn</b><span data-t="m0d"></span></label>
-</div>
-</fieldset>
-<fieldset id="fs2"><legend><b>2</b><span data-t="s2">Gia đình bạn đã giúp</span></legend>
-<label for="st" data-t="stl">Câu chuyện</label>
-<select id="st"></select>
-<div class="sum" id="sum"></div>
-<label class="ok"><input type="checkbox" id="cf"> <span data-t="cf"></span></label>
-</fieldset>
-<fieldset><legend><b id="n3">3</b><span data-t="s3">Viết thiệp</span></legend>
+<fieldset><legend><b>1</b><span data-t="s3">Viết thiệp</span></legend>
 <div class="two">
 <div><label for="to"><span data-t="to">Gửi đến</span> <span class="hint" data-t="toh"></span></label><input type="text" id="to" maxlength="28" autocomplete="off"></div>
 <div><label for="fr"><span data-t="fr">Từ</span> <span class="hint" data-t="frh"></span></label><input type="text" id="fr" maxlength="28" autocomplete="off"></div>
@@ -136,12 +124,12 @@ textarea{min-height:96px;resize:vertical}
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
 <input type="text" id="city" maxlength="24" autocomplete="off">
 </fieldset>
-<fieldset><legend><b id="n4">4</b><span data-t="s4">Chọn mẫu thiệp</span></legend>
+<fieldset><legend><b>2</b><span data-t="s4">Chọn mẫu thiệp</span></legend>
 <div class="sw" id="sw"></div>
 <p class="err" id="err" role="alert"></p>
 <button type="submit" class="btn red" data-t="mk">Tạo thiệp</button>
 </fieldset>
-<fieldset id="out" hidden><legend><b>5</b><span data-t="s5">Chia sẻ</span></legend>
+<fieldset id="out" hidden><legend><b>3</b><span data-t="s5">Chia sẻ</span></legend>
 <label for="ln" data-t="lnl">Liên kết thiệp</label>
 <div class="link"><input type="text" id="ln" readonly><button type="button" class="btn" id="cpl" data-t="cp">Chép</button></div>
 <div class="row" id="shr"></div>
@@ -182,13 +170,13 @@ let lang="vi";try{lang=localStorage.getItem("gdn-lang")==="en"?"en":"vi"}catch(e
 const L=()=>lang==="vi"?0:1;
 const SITE="falconrazik.github.io/thuong-ve";
 const W=[["Thương","Love"],["An","Peace"],["Phúc","Blessings"],["Lộc","Good fortune"],["Khang","Good health"],["Bình an","Safe and well"]];
-const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một điều tốt: một mái nhà ở xa vừa ấm hơn một chút.","Món quà Tết năm nay không nằm trong phong bao, mà ở nụ cười của một gia đình đang chờ.","Thương gửi về nhà, dù mình đang ở xa. Chúc cả nhà một năm bình an.","Năm mới, chúc bạn luôn đủ đầy để còn có thương mà cho đi.","Viết lời chúc của riêng bạn"],
-en:["Happy Lunar New Year! This year my lì xì to you is a good deed: a home far away is a little warmer.","This year's Tết gift isn't in an envelope. It's in the smile of a family who was waiting.","Sending love home, even from far away. Wishing you all a peaceful year.","Wishing you a year full enough that there's always love to give.","Write your own wish"]};
+const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một điều tốt: cơ hội làm ấm một mái nhà đang chờ.","Món quà Tết năm nay không nằm trong phong bao, mà ở nụ cười bạn sẽ gửi về một gia đình đang chờ.","Thương gửi về nhà, dù mình đang ở xa. Chúc cả nhà một năm bình an.","Năm mới, chúc bạn luôn đủ đầy để còn có thương mà cho đi.","Viết lời chúc của riêng bạn"],
+en:["Happy Lunar New Year! This year my lì xì to you is a good deed: the chance to warm a home that is waiting.","This year's Tết gift isn't in an envelope. It's the smile you'll send to a family who is waiting.","Sending love home, even from far away. Wishing you all a peaceful year.","Wishing you a year full enough that there's always love to give.","Write your own wish"]};
 const D=[{n:["Phong bao đỏ","Red envelope"],bg:"#a8201a",bg2:"#6f110d",ink:"#fff4dc",soft:"#f6d9a8",gold:"#f2c14e",seal:"#f2c14e",sealT:"#7a120d",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
 {n:["Hoa đào","Peach blossom"],bg:"#fcebe6",bg2:"#f3c9c0",ink:"#6e1712",soft:"#8f4a40",gold:"#c0392b",seal:"#b3261e",sealT:"#fff4dc",fl:["#f3a3b4","#e86f8c"],fc:"#fff1c9",br:"#4a2a20"},
 {n:["Hoa mai","Apricot blossom"],bg:"#fbf3df",bg2:"#efdcab",ink:"#5e1a10",soft:"#7f5130",gold:"#c98a12",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffc928","#f2a900"],fc:"#c2561a",br:"#4a2a20"}];
 const T={vi:{nav:"Câu chuyện",lang:"English",kick:"Tết Đinh Mùi 2027",h1a:"Lì xì một",h1b:"điều tốt",
-lead:"Năm nay, thay vì một phong bao, hãy giúp một gia đình đang chờ thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết, kèm video để đăng story. Thiệp được tạo ngay trên máy bạn; chúng tôi không lưu tên hay lời chúc của bạn.",
+lead:"Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ đọc những câu chuyện thật và tự chọn một mái nhà đang chờ để gửi thương về. Kèm video để bạn đăng story. Thiệp được tạo ngay trên máy bạn; chúng tôi không lưu tên hay lời chúc.",
 s1:"Chọn cách lì xì",m1:"Tôi đã giúp thay cho họ",m1d:"Bạn đã chuyển giúp một gia đình qua kênh chính thức, và tặng điều tốt ấy cho người nhận.",m0:"Lì xì để họ tự chọn",m0d:"Người nhận mở thiệp, đọc các câu chuyện và tự chọn một mái nhà để giúp.",
 s2:"Gia đình bạn đã giúp",stl:"Câu chuyện",cf:"Tôi đã tự chuyển giúp gia đình này qua số tài khoản hoặc kênh chính thức trong câu chuyện. Thiệp sẽ ghi là người gửi tự xác nhận.",see:"Xem số tài khoản và câu chuyện ↗",
 s3:"Viết thiệp",to:"Gửi đến",toh:"(ví dụ: Mẹ, Bà ngoại, Lan)",fr:"Từ",frh:"(tên hoặc biệt danh)",wd:"Chữ thư pháp",wsl:"Lời chúc",city:"Thành phố của bạn",cityh:"(không bắt buộc, để vẽ chuỗi thương)",
@@ -205,7 +193,7 @@ tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",
 v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
 cap:(s,u)=>`Tết này mình lì xì một điều tốt 🧧 ${s} Mở thiệp và cùng gửi thương về: ${u}\n#LìXìThương #ThươngVề #Tết2027`,capd:w=>`Mình đã giúp ${w}.`,capc:"Chọn một mái nhà đang chờ và giúp thẳng đến gia đình.",shT:"Một lì xì thương gửi bạn 🧧"},
 en:{nav:"Stories",lang:"Tiếng Việt",kick:"Lunar New Year 2027",h1a:"Give a",h1b:"good deed",
-lead:"This year, instead of a red envelope, help a family who is waiting in the name of someone you love, then send them a Tết card with a video for your story. The card is made on your device; we don't store your names or wishes.",
+lead:"Send someone you love a Tết card. When they open the envelope, they read real stories and choose a home that is waiting to send love to. It comes with a video for your story. The card is made on your device; we don't store your names or wishes.",
 s1:"How to give",m1:"I helped in their name",m1d:"You sent help to a family through the official channel, and you're giving that good deed to the person you love.",m0:"Let them choose",m0d:"They open the card, read the stories and choose a home to help themselves.",
 s2:"The family you helped",stl:"Story",cf:"I sent help to this family myself, using the account number or official channel in the story. The card will say this was confirmed by the sender.",see:"See the account number and story ↗",
 s3:"Write the card",to:"To",toh:"(e.g. Mom, Grandma, Lan)",fr:"From",frh:"(name or nickname)",wd:"Calligraphy word",wsl:"Wish",city:"Your city",cityh:"(optional, draws the chain of love)",
@@ -307,13 +295,10 @@ const record=async(p,onp)=>{const cv=$("rc");cv.width=1080;cv.height=1920;const 
 
 /* ---------- maker ---------- */
 let P0={c:1,r:[]},word=0,des=0,cur=null,link="";
-const val=()=>norm({s:document.querySelector("input[name=mode]:checked").value==="1"?$("st").value:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
+const val=()=>norm({s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
 const pcx=$("pc").getContext("2d");
 let raf=0;const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p)})};
-const sumUp=()=>{const s=byK[$("st").value],tt=t();$("sum").innerHTML=s?`<b>${esc(s.t[L()])}</b>${esc(s.m[L()])}<br><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${tt.see}</a>`:""};
-const modeUp=()=>{const on=document.querySelector("input[name=mode]:checked").value==="1";$("fs2").hidden=!on;$("n3").textContent=on?3:2;$("n4").textContent=on?4:3;preview()};
 const fillMaker=()=>{const tt=t();
- $("st").innerHTML=SS.map(s=>`<option value="${esc(s.k)}">${esc(s.w[L()].replace(/^./,x=>x.toUpperCase()))}</option>`).join("");
  $("wd").innerHTML=W.map((x,i)=>`<button type="button" data-w="${i}" aria-pressed="${i===word}"><b>${x[0]}</b><span>${lang==="vi"?"":x[1]}</span></button>`).join("");
  $("sw").innerHTML=D.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===des}" aria-label="${esc(x.n[L()])}" style="background:linear-gradient(160deg,${x.bg},${x.bg2})"><span>${esc(x.n[L()])}</span></button>`).join("");
  const ws=$("ws"),wi=ws.selectedIndex>0?ws.selectedIndex:0;ws.innerHTML=WISH[lang].map((x,i)=>`<option value="${i}">${esc(x.length>60?x.slice(0,58)+"…":x)}</option>`).join("");ws.selectedIndex=wi;
@@ -325,8 +310,7 @@ const shareRow=p=>{const tt=t(),u=encodeURIComponent(link),mob=/Android|iPhone|i
  $("shr").innerHTML=(navigator.share?`<button type="button" class="btn red" id="nsh">${tt.sh}</button>`:"")+`<a class="btn line" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">${tt.fb}</a>`+(mob?`<a class="btn line" href="fb-messenger://share/?link=${u}">${tt.ms}</a>`:"");
  $("nsh")?.addEventListener("click",()=>navigator.share({title:T[p.l].shT,text:caption(p),url:link}).catch(()=>{}))};
 const make=e=>{e.preventDefault();const tt=t(),p=val();$("err").textContent="";
- if(document.querySelector("input[name=mode]:checked").value==="1"){if(!p.s){$("err").textContent=tt.e1;return}if(!$("cf").checked){$("err").textContent=tt.e2;$("cf").focus();return}}
- cur=p;const s=byK[p.s];link=new URL(`t/${s?s.sl:"chon"}.html`,location.href).href+"#c="+enc(p);
+ cur=p;link=new URL("t/chon.html",location.href).href+"#c="+enc(p);
  $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;$("vn").textContent=tt.vtip;$("out").scrollIntoView({behavior:"smooth",block:"start"})};
 const copy=async(v,b)=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}const o=b.textContent;b.textContent=t().cpd;setTimeout(()=>b.textContent=o,1400)};
 const still=async(h)=>{const cv=$("rc");cv.width=1080;cv.height=h;drawCard(cv.getContext("2d"),1080,h,cur);return blob(cv)};
@@ -335,10 +319,8 @@ const initMaker=()=>{$("maker").hidden=false;$("view").hidden=true;
  const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1));
  const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=tiep.d|0}
  fillMaker();text();
- const want=q.get("s");if(want&&byK[want])$("st").value=want;
- sumUp();modeUp();
  $("f").addEventListener("input",e=>{if(e.target.id==="m")$("m").dataset.own=1;preview()});
- $("f").addEventListener("change",e=>{if(e.target.name==="mode")modeUp();if(e.target.id==="st")sumUp();if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
+$("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
  $("wd").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;word=+b.dataset.w;$("wd").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
  $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;des=+b.dataset.d;$("sw").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
  $("f").addEventListener("submit",make);
@@ -348,7 +330,7 @@ const initMaker=()=>{$("maker").hidden=false;$("view").hidden=true;
  $("dv").addEventListener("click",async e=>{const b=e.currentTarget,tt=t();if(b.disabled)return;b.disabled=true;$("pg").hidden=false;$("vn").textContent=tt.vmk;
   const r=await record(cur,x=>$("pg").firstElementChild.style.width=Math.min(100,x*100)+"%");b.disabled=false;$("pg").hidden=true;
   if(!r){$("vn").textContent=tt.vno;return}$("vn").textContent=r.ext==="webm"?tt.vwebm:tt.vok;fileShare(r.b,"thiep-tet-thuong-ve."+r.ext)});
- $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}const k=$("st").value;fillMaker();$("st").value=k;text();sumUp();preview();if(cur){cur=val();make(new Event("submit"))}});
+ $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}fillMaker();text();preview();if(cur){cur=val();make(new Event("submit"))}});
  preview()};
 
 /* ---------- recipient ---------- */

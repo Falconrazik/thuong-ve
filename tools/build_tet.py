@@ -14,7 +14,7 @@ async def main():
         subprocess.run(["python3",ROOT+"/tools/tet_stories.py","/tmp/st.json"],cwd=ROOT,check=True)
         src=open(ROOT+"/tet-stories.js").read();S=json.loads(src[src.index("=")+1:].strip().rstrip(";"))
         os.makedirs(ROOT+"/t",exist_ok=True)
-        for s in S+[{"k":"","sl":"chon","w":None}]:
+        for s in [{"k":"","sl":"chon","w":None}]:
             o=await b.new_page();await o.goto(f"file://{ROOT}/tet.html?og={s['k']}");await o.wait_for_function("window.OG");d=await o.evaluate("window.OG");await o.close()
             open(f"{ROOT}/t/{s['sl']}.jpg","wb").write(base64.b64decode(d.split(",")[1]))
             desc=f"Ai đó đã giúp {s['w'][0]} thay cho bạn. Mở thiệp để đọc lời chúc Tết." if s["w"] else "Mở thiệp để đọc lời chúc Tết và chọn một mái nhà đang chờ để gửi thương về."
@@ -29,5 +29,5 @@ async def main():
 <script>location.replace("{dest}"+location.hash)</script></head>
 <body style="font-family:system-ui;padding:24px"><p><a href="{dest}">Mở thiệp Tết · Open the Tết card</a></p></body></html>
 """)
-        await b.close();print(len(S)+1,"share pages")
+        await b.close();print("share page t/chon.html")
 asyncio.run(main())

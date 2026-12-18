@@ -243,6 +243,34 @@ html.theming,html.theming *{transition:background-color .45s ease,color .45s eas
 .tetband h2{color:#fff4dc;font-size:clamp(28px,3.6vw,44px);margin:0 0 8px}.tetband h2::after{display:none}.tetband p{margin:0;max-width:620px;color:#f6d9a8}
 .tetband .tk{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#f2c14e;margin-bottom:8px}
 .tetband .btn{background:#f2c14e;color:#5e1a10;border:0;font-weight:700;padding:14px 22px;white-space:nowrap}.tetband .btn:hover{background:#fff4dc;color:#a8201a;box-shadow:none}</style>
+<style id="lrcss">
+#cards{display:block!important}#cards>.lr{min-width:0}.lr>*{min-width:0}
+.lr{display:grid;gap:22px}
+.lr-tray{display:flex;gap:10px;overflow-x:auto;padding:6px 2px 14px;scroll-snap-type:x proximity;scrollbar-width:thin}
+.env{flex:none;scroll-snap-align:center;width:156px;height:96px;position:relative;background:var(--panel);border:1.5px solid var(--line);padding:0 12px 10px;text-align:left;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;color:var(--ink);font:inherit;transition:transform .2s,border-color .2s}
+.env::before{content:"";position:absolute;left:0;right:0;top:0;height:44px;background:linear-gradient(to top right,transparent calc(50% - 1px),var(--line) 50%,transparent calc(50% + 1px)) left/50% 100% no-repeat,linear-gradient(to top left,transparent calc(50% - 1px),var(--line) 50%,transparent calc(50% + 1px)) right/50% 100% no-repeat}
+.env b{font-size:13px;line-height:1.25;font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.env span{font-size:11px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.env:hover{transform:translateY(-2px)}
+.env.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--panel))}
+.env.on::after{content:"";position:absolute;top:8px;right:8px;width:18px;height:22px;background:var(--accent);opacity:.85;-webkit-mask:radial-gradient(circle 2px,#0000 98%,#000) -2px -2px/5px 5px;mask:radial-gradient(circle 2px,#0000 98%,#000) -2px -2px/5px 5px}
+.letter{position:relative;background:light-dark(#fffdf6,#1b1917);padding:30px clamp(18px,4vw,56px) 26px;border:11px solid;border-image:repeating-linear-gradient(-45deg,#c9492f 0 13px,light-dark(#fffdf6,#1b1917) 13px 22px,#2f5f8f 22px 35px,light-dark(#fffdf6,#1b1917) 35px 44px) 11;box-shadow:0 18px 40px #00000022;outline:none}
+.lh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:22px}
+.hi{font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(26px,3vw,36px);line-height:1.2;color:var(--accent);padding-top:10px}
+.pm{flex:none;width:96px;height:96px;border:1.5px solid color-mix(in srgb,var(--soft) 70%,transparent);border-radius:50%;display:grid;place-content:center;text-align:center;transform:rotate(-11deg);color:var(--soft);font-size:9px;letter-spacing:.1em;line-height:1.35}
+.pm i{font-style:normal;max-width:80px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}.pm b{font-size:18px;letter-spacing:0;color:var(--ink);font-family:var(--serif)}
+#cards .letter .post{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:26px 44px;align-items:start;border:0;padding:0;margin:0}
+#cards .letter .post .tx{padding-top:0}
+.lf{text-align:right;margin-top:22px;padding-top:14px;border-top:1px dashed var(--line);font-family:"Dancing Script",cursive;font-size:22px;color:var(--soft)}
+.lr-nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.lr-nav span{color:var(--soft)}.lr-nav b{color:var(--ink)}
+.lr-nav .btn[disabled]{opacity:.35;pointer-events:none}
+.in-r{animation:lin .5s cubic-bezier(.2,.7,.2,1) both}.in-l{animation:lil .5s cubic-bezier(.2,.7,.2,1) both}
+@keyframes lin{from{opacity:0;transform:translateX(48px) rotate(.8deg)}}@keyframes lil{from{opacity:0;transform:translateX(-48px) rotate(-.8deg)}}
+@media (max-width:860px){#cards .letter .post{grid-template-columns:minmax(0,1fr)}.pm{width:72px;height:72px;font-size:8px}.pm b{font-size:15px}.lr-nav span{display:none}.lr-nav .btn{flex:1;padding-left:8px;padding-right:8px}.letter{padding:22px 16px 20px;border-width:9px}}
+@media (prefers-reduced-motion:reduce){.in-r,.in-l{animation:none}}
+#cards .letter .pic,#cards .letter figure{margin-left:0!important;margin-right:0!important;width:auto!important;max-width:100%}
+</style>
 </head>
 <body>
 <style>
@@ -278,7 +306,7 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 <p class="h2-cap" data-t="hero_c"></p>
 <div class="h2-names" aria-hidden="true"><div class="track" id="names"></div></div>
 </header>
-<section class="tetband" aria-label="Thiệp Tết"><div><p class="tk" data-vi="Tết Đinh Mùi 2027" data-en="Lunar New Year 2027">Tết Đinh Mùi 2027</p><h2 data-vi="Tết này, lì xì một điều tốt" data-en="This Tết, give a good deed as lì xì">Tết này, lì xì một điều tốt</h2><p data-vi="Giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết, kèm video để đăng story." data-en="Help a family in the name of someone you love, then send them a Tết card, with a video for your story.">Giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết, kèm video để đăng story.</p></div><a class="btn" href="tet.html" data-vi="🧧 Tạo thiệp Tết" data-en="🧧 Make a Tết card">🧧 Tạo thiệp Tết</a></section>
+<section class="tetband" aria-label="Thiệp Tết"><div><p class="tk" data-vi="Tết Đinh Mùi 2027" data-en="Lunar New Year 2027">Tết Đinh Mùi 2027</p><h2 data-vi="Tết này, lì xì một điều tốt" data-en="This Tết, give a good deed as lì xì">Tết này, lì xì một điều tốt</h2><p data-vi="Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ tự chọn một mái nhà đang chờ để gửi thương về. Kèm video để đăng story." data-en="Send someone you love a Tết card. When they open it, they choose a home that is waiting to send love to. Comes with a video for your story.">Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ tự chọn một mái nhà đang chờ để gửi thương về. Kèm video để đăng story.</p></div><a class="btn" href="tet.html" data-vi="🧧 Tạo thiệp Tết" data-en="🧧 Make a Tết card">🧧 Tạo thiệp Tết</a></section>
 <section class="band lm" id="map" aria-labelledby="lm_h">
 <div class="lm-g"><div class="lm-t">
 <p class="lm-k" data-ct="k"></p><h2 id="lm_h" data-ct="h"></h2><p class="lm-p" data-ct="p"></p>
@@ -596,7 +624,7 @@ const accb=(id,full)=>{const a=AC[id],L=S.lang==="vi"?0:1;if(!a)return"";const v
  return`<div class="acb${full?" full":""}"><div class="acr"><span class="acl">${v?"Số tài khoản":"Account no."} · ${esc(a.b)}</span><span class="acn" translate="no">${esc(n)}</span><span class="ach">${esc(a.h)} <i>(${esc(a.r[L])})</i></span></div><div class="acbt"><button type="button" class="cp" data-copy="${esc(a.n)}" aria-label="${v?"Chép số tài khoản":"Copy account number"} ${esc(a.n)}">${v?"Chép số":"Copy"}</button>${BIN[a.b]?`<button type="button" class="cp qrb" data-qr="${esc(qrU(a,id))}" aria-expanded="false">${v?"Hiện mã QR":"Show QR"}</button>`:""}</div><div class="qrw" hidden></div>${full?`${a.memo?`<p class="acm">${v?"Nội dung chuyển khoản":"Transfer note"}: <span>${esc(a.memo[L])}</span> <button type="button" class="cp sm" data-copy="${esc(a.memo[0])}">${v?"Chép":"Copy"}</button></p>`:""}<p class="acs">${v?"Nguồn":"Source"}: ${esc(a.src[L])}${a.u?` · <a href="${esc(a.u)}" target="_blank" rel="noopener">${esc(a.u.replace("https://",""))}</a>`:""}. ${v?"Đối chiếu ngày 18/12/2026. Hãy kiểm tra tên chủ tài khoản trên app ngân hàng trước khi chuyển.":"Checked 18 Dec 2026. Confirm the holder's name in your banking app before sending."}</p>`:""}</div>`};
 const vid=u=>(u||"").split("/").pop().split("?")[0];const CL={"le-thanh-nam":"r4q4FYQTkVE","luu-pham-ha-vy":"av1LhmDWiSU","tran-nguyen-tan-dung":"qKemRUmzxWY","nguyen-tran-bao-khanh":"J3SoMgiC2_Q","le-thi-hien":"TfAVoSQmeEo","nguyen-yen-nhi":"8jHvZPq4B5o","bui-thi-linh-dan":"HM0Xid50D38","ho-thi-quynh-chi":"lPYerXuzs44","le-thi-binh-an":"ms7Vg7cYvwk"};
 const yt=(id,label)=>`<div class="yt"><button type="button" data-yt="${esc(id)}" aria-label="${esc(label)}"><img src="https://i.ytimg.com/vi/${esc(id)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()"><span>▶ ${esc(label)}</span></button></div>`;
-const open=id=>{const o=X[id],t=T[S.lang],d=$("dlg");if(!o)return;d.innerHTML=`<div class="shut"><button type="button" data-shut>${t.shut}</button></div>${o.yt?yt(o.yt,t.ytw(o.ep))+`<p class="ytn">${esc(t.ytn)}</p>`:pic(o.ph,0,o.re)}<div class="tx">${o.done?`<span class="done">${t.helped}</span>`:""}<small>${esc(o.m)}</small><h3 id="d_h">${esc(o.x[0])}</h3>${o.x[1].split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}${o.x[2]?`<p class="need"><b>${t.need}</b>${esc(o.x[2])}</p>`:""}${accb(o.id,1)}${o.bar||""}${o.w?`<p class="warn">${esc(o.w)}</p>`:""}<div class="acts">${o.re?out(o.re[0],t.realb,"btn realb"):""}${o.go}<button type="button" class="btn line" data-log="${esc(o.key)}">${t.did}</button>${o.more||""}${!o.done&&o.key?`<a class="btn line" href="tet.html?s=${encodeURIComponent(o.key)}">${S.lang==="vi"?"🧧 Tặng thiệp Tết":"🧧 Send a Tết card"}</a>`:""}</div></div>`;d.setAttribute("aria-labelledby","d_h");if(!d.open)d.showModal();d.scrollTop=0;letters(o.key,o.x[0]&&P[o.key]?P[o.key].n[I()].split(",")[0]:o.x[0])};
+const open=id=>{const o=X[id],t=T[S.lang],d=$("dlg");if(!o)return;d.innerHTML=`<div class="shut"><button type="button" data-shut>${t.shut}</button></div>${o.yt?yt(o.yt,t.ytw(o.ep))+`<p class="ytn">${esc(t.ytn)}</p>`:pic(o.ph,0,o.re)}<div class="tx">${o.done?`<span class="done">${t.helped}</span>`:""}<small>${esc(o.m)}</small><h3 id="d_h">${esc(o.x[0])}</h3>${o.x[1].split("\n").map(p=>`<p>${esc(p)}</p>`).join("")}${o.x[2]?`<p class="need"><b>${t.need}</b>${esc(o.x[2])}</p>`:""}${accb(o.id,1)}${o.bar||""}${o.w?`<p class="warn">${esc(o.w)}</p>`:""}<div class="acts">${o.re?out(o.re[0],t.realb,"btn realb"):""}${o.go}<button type="button" class="btn line" data-log="${esc(o.key)}">${t.did}</button>${o.more||""}</div></div>`;d.setAttribute("aria-labelledby","d_h");if(!d.open)d.showModal();d.scrollTop=0;letters(o.key,o.x[0]&&P[o.key]?P[o.key].n[I()].split(",")[0]:o.x[0])};
 const list=()=>{
  const t=T[S.lang],i=I(),w=norm(S.q).split(/\s+/).filter(Boolean);
  $("street").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===S.k));
@@ -607,14 +635,26 @@ const list=()=>{
 };
 const stories=()=>{
  const t=T[S.lang],i=I(),num=x=>x.toLocaleString(i?"en-US":"vi-VN"),fam=E.flatMap(e=>e.f.map(x=>({...x,e})));
- const by={child:[...fam.map(x=>({id:x.s,h:card({id:x.s,ph:x.ph,m:`${x.nm?x.nm+" · ":""}${t[x.g](x.a)}, ${x.p} · Mái Ấm Gia Đình Việt, ${t.ep.toLowerCase()} ${x.e.n}`,x:[x[S.lang][0]||x.nm,x[S.lang][1],x[S.lang][2]||""],key:"f-"+x.s,yt:CL[x.s]||vid(x.e.y),ep:x.e.n,clip:!!CL[x.s],re:[H+x.s+"/",t.realc],go:out(H+x.s+"/",t.acc(x.b),"btn"),more:out(x.e.y,t.watch,"lnk")})})),...O.map(x=>({id:x.u,h:card({id:x.u,ph:x.ph,re:[x.u,""],m:(x.nm?x.nm+" · ":"")+x.o[i],x:x[S.lang],key:"o-"+x.u.split("/")[4],bar:`<div><div class="bar"><i style="width:${x.a/x.b*100}%"></i></div><small>${t.raised(num(x.a),num(x.b))}</small></div>`,go:out(x.u,t.open,"btn")})}))]};
- ["vendor","elder","animal"].forEach(c=>by[c]=A.filter(x=>x.cat.includes(c)).map(x=>({id:x.id,h:card({id:x.id,ph:x.ph,done:x.done,m:x.n+", "+x.m[i],x:x[S.lang],w:x.w?.[i],key:"s-"+x.id,go:x.go?out(x.go,t.giveto,"btn"):out(x.u,t.orig,"btn"),re:[x.u,t.real(x.cat)],more:(x.go?out(x.u,t.orig,"lnk"):"")+(x.g?out(gm(x.g[0]),x.g[i+1]||t.map,"lnk"):"")})})));
+ const by={child:[...fam.map(x=>({id:x.s,n:x.nm||t[x.g](x.a),pl:x.p,h:card({id:x.s,ph:x.ph,m:`${x.nm?x.nm+" · ":""}${t[x.g](x.a)}, ${x.p} · Mái Ấm Gia Đình Việt, ${t.ep.toLowerCase()} ${x.e.n}`,x:[x[S.lang][0]||x.nm,x[S.lang][1],x[S.lang][2]||""],key:"f-"+x.s,yt:CL[x.s]||vid(x.e.y),ep:x.e.n,clip:!!CL[x.s],re:[H+x.s+"/",t.realc],go:out(H+x.s+"/",t.acc(x.b),"btn"),more:out(x.e.y,t.watch,"lnk")})})),...O.map(x=>({id:x.u,n:x.nm||x[S.lang][0],pl:({"giup-cau-be-k-lu-quach-phau-thuat-ban-tay":"Đồng Nai","chung-tay-ho-tro-kinh-phi-phau-thuat-cho-chau-nguyen-anh-hieu":"Đắk Lắk"})[x.u.split("/")[4]]||"",h:card({id:x.u,ph:x.ph,re:[x.u,""],m:(x.nm?x.nm+" · ":"")+x.o[i],x:x[S.lang],key:"o-"+x.u.split("/")[4],bar:`<div><div class="bar"><i style="width:${x.a/x.b*100}%"></i></div><small>${t.raised(num(x.a),num(x.b))}</small></div>`,go:out(x.u,t.open,"btn")})}))]};
+ ["vendor","elder","animal"].forEach(c=>by[c]=A.filter(x=>x.cat.includes(c)).map(x=>({id:x.id,n:x.n,pl:x.m[i].split(" · ")[0].split(", ").pop(),h:card({id:x.id,ph:x.ph,done:x.done,m:x.n+", "+x.m[i],x:x[S.lang],w:x.w?.[i],key:"s-"+x.id,go:x.go?out(x.go,t.giveto,"btn"):out(x.u,t.orig,"btn"),re:[x.u,t.real(x.cat)],more:(x.go?out(x.u,t.orig,"lnk"):"")+(x.g?out(gm(x.g[0]),x.g[i+1]||t.map,"lnk"):"")})})));
  const seen=new Set(),pick=S.t==="all"?["child","vendor","elder","animal"].flatMap(c=>by[c].filter(x=>!seen.has(x.id)).slice(0,c==="child"?99:2).map(x=>(seen.add(x.id),x))):by[S.t]||[];
- $("cards").innerHTML=pick.map(x=>x.h).join("");
+ RD=pick;if(!(S.li<pick.length))S.li=0;reader();
  $("vend").hidden=!(S.t==="all"||S.t==="vendor");
  $("oldbox").hidden=!(S.t==="all"||S.t==="child");
   $("tabs").innerHTML=Object.keys(t.cat).map(k=>`<button type="button" data-tab="${k}" aria-pressed="${k===S.t}">${t.cat[k]}</button>`).join("");
 };
+/* stories, one letter at a time */
+let RD=[];
+const reader=(dir=0)=>{const v=S.lang==="vi",n=RD.length,k=S.li||0,x=RD[k],c=$("cards");if(!x){c.innerHTML="";return}
+ c.innerHTML=`<div class="lr"><div class="lr-tray" aria-label="${v?"Các lá thư":"The letters"}">${RD.map((y,j)=>`<button type="button" class="env${j===k?" on":""}" data-li="${j}"${j===k?' aria-current="true"':""}><b>${esc(y.n)}</b><span>${esc(y.pl||"")}</span></button>`).join("")}</div>
+<article class="letter${dir>0?" in-r":dir<0?" in-l":""}" aria-label="${v?"Lá thư":"Letter"} ${k+1} / ${n}"><header class="lh"><span class="hi">${v?"Gửi bạn, dù ở gần hay ở xa,":"To you, near or far,"}</span><span class="pm" aria-hidden="true"><i>${esc(un(x.pl||"Việt Nam").toUpperCase())}</i><b>${k+1}/${n}</b><i>THƯƠNG VỀ</i></span></header>${x.h}<div class="lf"><span>${v?"Thương Về kể lại, từ nguồn ghi trên thư":"Retold by Thương Về, from the source named in the letter"}</span></div></article>
+<div class="lr-nav"><button type="button" class="btn line" data-step="-1"${k===0?" disabled":""}>← ${v?"Thư trước":"Previous"}</button><span>${v?"Lá thư":"Letter"} <b>${k+1}</b> / ${n}</span><button type="button" class="btn" data-step="1"${k===n-1?" disabled":""}>${v?"Thư tiếp theo":"Next letter"} →</button></div></div>`;
+ const tr=c.querySelector(".lr-tray"),on=tr.querySelector(".on");tr.scrollTo({left:on.offsetLeft-tr.clientWidth/2+on.offsetWidth/2,behavior:dir?"smooth":"auto"})};
+const goL=j=>{if(j<0||j>=RD.length||j===S.li)return;const d=j>(S.li||0)?1:-1;S.li=j;reader(d);const l=$("cards").querySelector(".letter"),r=l.getBoundingClientRect();if(r.top<0||r.top>innerHeight*.6)l.scrollIntoView({behavior:"smooth",block:"start"})};
+$("cards").addEventListener("click",e=>{const b=e.target.closest("[data-li],[data-step]");if(!b)return;b.dataset.li!=null?goL(+b.dataset.li):goL((S.li||0)+ +b.dataset.step)});
+$("cards").addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowRight")goL((S.li||0)+1);if(e.key==="ArrowLeft")goL((S.li||0)-1)});
+{let sx=0,sy=0;$("cards").addEventListener("touchstart",e=>{if(e.target.closest(".lr-tray,.yt,iframe"))return sx=null;sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+$("cards").addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;if(Math.abs(dx)>70&&Math.abs(dy)<50)goL((S.li||0)+(dx<0?1:-1))},{passive:true})}
 const journal=()=>{
  const t=T[S.lang],i=I(),won=ST.filter(s=>s[3](J)).length;
  $("s_h").textContent=t.sh(won,ST.length);$("where").textContent=DB?t.w1:t.w0;
@@ -675,7 +715,7 @@ mq.addEventListener?.("change",lab);$("lang").addEventListener("click",lab);lab(
 
 $("lang").onclick=()=>{S.lang=S.lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",S.lang)}catch(e){}$("thanks").textContent="";text();cloudText()};
 $("street").onclick=e=>{const b=e.target.closest("button");if(b){S.k=b.dataset.k;list()}};
-$("tabs").onclick=e=>{const b=e.target.closest("button");if(b){S.t=b.dataset.tab;stories();$("tabs").querySelector(`[data-tab="${S.t}"]`).focus()}};
+$("tabs").onclick=e=>{const b=e.target.closest("button");if(b){S.t=b.dataset.tab;S.li=0;stories();$("tabs").querySelector(`[data-tab="${S.t}"]`).focus()}};
 $("chips").onclick=e=>{const b=e.target.closest("button");if(b){S.c=S.c===b.dataset.c?"":b.dataset.c;list()}};
 $("q").oninput=e=>{S.q=e.target.value;list()};
 $("count").onclick=e=>{if(e.target.id==="clear"){S.q=S.k=S.c="";$("q").value="";list();$("q").focus()}};

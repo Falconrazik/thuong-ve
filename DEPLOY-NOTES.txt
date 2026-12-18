@@ -44,5 +44,5 @@ BEFORE YOU SHARE IT PUBLICLY
 
 Thiệp Tết (tet.html)
 - After adding or changing stories in index.html, run: python3 tools/build_tet.py
-  It rebuilds tet-stories.js and the share pages t/<story>.html + t/<story>.jpg (link previews).
+  It rebuilds tet-stories.js (the stories a recipient can choose from) and the share page t/chon.html + t/chon.jpg (link preview).
 - Card text (names, wish, city) lives only in the link after #, never on a server.
