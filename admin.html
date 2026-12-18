@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Thương Về · Quản lý thư</title>
+<script src="config.js"></script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Playfair+Display:ital@0;1&family=Dancing+Script:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f4f1ea;--ink:#141414;--soft:#5b5853;--line:#14141426;--acc:#c9492f;--panel:#ebe7de}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:28px 18px 80px}h1{font:400 34px/1.1 "Playfair Display",serif;margin:0 0 6px}h2{font:400 24px "Playfair Display",serif;margin:28px 0 10px}
+.muted{color:var(--soft);font-size:14px}button,.btn{font:inherit;font-size:15px;padding:9px 16px;border:1px solid var(--ink);background:none;color:var(--ink);cursor:pointer;min-height:42px}button.p{background:var(--ink);color:var(--bg)}button.ok{background:#2f6e4f;border-color:#2f6e4f;color:#fff}button.no{border-color:var(--acc);color:var(--acc)}
+input,select{font:inherit;padding:9px 12px;border:1px solid var(--line);background:#fff;min-height:42px}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:22px 0 16px}.tabs button{border:0;border-bottom:2px solid transparent;min-height:44px}.tabs button[aria-pressed=true]{border-color:var(--acc);font-weight:600}
+.card{background:#fff;border:1px solid var(--line);padding:16px 18px;margin-bottom:12px}.card h3{margin:0 0 4px;font-size:15px}.card .body{font:21px/1.45 "Dancing Script",cursive;color:#28324a;margin:10px 0;white-space:pre-wrap}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.flag{background:#fdecea;color:#9a2b1c;font-size:13px;padding:2px 8px;display:inline-block;margin-left:6px}
+.print-only{display:none}
+@media print{body{background:#fff}.no-print{display:none!important}.print-only{display:block}.sheet{page-break-after:always;padding:24mm 18mm}.sheet:last-child{page-break-after:auto}.sheet h2{font:400 28px "Playfair Display",serif;margin:0 0 4px}.sheet .sub{color:#555;font-size:13px;margin-bottom:18px}.sheet .lt{border-top:1px solid #ddd;padding:12px 0;font:20px/1.45 "Dancing Script",cursive;color:#1f2a44;break-inside:avoid}.sheet .lt small{display:block;font:12px "Be Vietnam Pro",sans-serif;color:#666}}
+</style>
+</head>
+<body>
+<main>
+<div class="no-print">
+<h1>Quản lý thư thương</h1>
+<p class="muted">Trang dành riêng cho người quản lý Thương Về. Duyệt thư trước khi hiện công khai, in thư hằng tháng để gửi đến gia đình, và xóa đánh dấu sai trên bản đồ.</p>
+<div id="setup" hidden><h2>Chưa kết nối</h2><p>Hãy điền Project URL và anon key của Supabase vào tệp <code>config.js</code> rồi tải lại trang.</p></div>
+<div id="login" hidden><h2>Đăng nhập</h2><p class="muted">Nhập email quản lý. Một đường link đăng nhập sẽ được gửi đến hộp thư của bạn.</p><div class="row"><input id="em" type="email" placeholder="email@example.com" autocomplete="email" style="flex:1;min-width:220px"><button class="p" id="send">Gửi link đăng nhập</button></div><p id="lmsg" class="muted" role="status"></p></div>
+<div id="app" hidden>
+<div class="row" style="justify-content:space-between"><span class="muted" id="who"></span><button id="out">Đăng xuất</button></div>
+<div class="tabs" role="tablist"><button data-v="pending" aria-pressed="true">Chờ duyệt <span id="np"></span></button><button data-v="approved" aria-pressed="false">Đã duyệt</button><button data-v="print" aria-pressed="false">In thư hằng tháng</button><button data-v="map" aria-pressed="false">Bản đồ</button></div>
+<div id="view"></div>
+</div>
+</div>
+<div id="sheets" class="print-only"></div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"></script>
+<script>
+{
+const C=window.TV_SB||{},$=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const BAD=/(\d[\s.\-]?){8,}|@|https?:|www\.|\.com|\.vn\b|zalo|facebook|fb\.com/i;
+const fmt=d=>new Date(d).toLocaleString("vi-VN",{day:"2-digit",month:"2-digit",year:"numeric",hour:"2-digit",minute:"2-digit"});
+if(!C.url||!C.key||!window.supabase){$("setup").hidden=false}else{
+const db=supabase.createClient(C.url,C.key);let V="pending";
+const show=async()=>{const {data:{session}}=await db.auth.getSession();$("login").hidden=!!session;$("app").hidden=!session;if(session){$("who").textContent="Đang đăng nhập: "+session.user.email;render()}};
+$("send").onclick=async()=>{const e=$("em").value.trim();if(!e)return;$("lmsg").textContent="Đang gửi…";const {error}=await db.auth.signInWithOtp({email:e,options:{emailRedirectTo:location.href.split("#")[0],shouldCreateUser:false}});$("lmsg").textContent=error?"Không gửi được: "+error.message:"Đã gửi. Mở email và bấm vào đường link để đăng nhập."};
+$("out").onclick=async()=>{await db.auth.signOut();show()};
+document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;V=b.dataset.v;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()};
+const letters=async q=>{const {data,error}=await q;if(error){$("view").innerHTML=`<p class="flag">Lỗi: ${esc(error.message)}. Kiểm tra email quản lý trong quy tắc cơ sở dữ liệu.</p>`;return null}return data};
+const card=x=>`<div class="card" data-id="${x.id}"><h3>Gửi ${esc(x.story_name||x.story)}${BAD.test(x.body+" "+(x.name||""))?'<span class="flag">Có số điện thoại, email hoặc link</span>':""}</h3><div class="muted">${esc(x.name||"Giấu tên")}${x.place?" · "+esc(x.place):""} · ${fmt(x.created_at)}</div><div class="body">${esc(x.body)}</div><div class="row">${x.status==="pending"?'<button class="ok" data-a="approved">Duyệt</button><button class="no" data-a="rejected">Từ chối</button>':'<button class="no" data-a="rejected">Gỡ khỏi trang</button>'}<button data-a="del">Xóa hẳn</button></div></div>`;
+const render=async()=>{const v=$("view");v.innerHTML='<p class="muted">Đang tải…</p>';
+ const {count}=await db.from("letters").select("id",{count:"exact",head:true}).eq("status","pending");$("np").textContent=count?"("+count+")":"";
+ if(V==="pending"||V==="approved"){const d=await letters(db.from("letters").select("*").in("status",V==="pending"?["pending"]:["approved","sent"]).order("created_at",{ascending:V==="pending"}).limit(200));if(!d)return;v.innerHTML=d.length?d.map(card).join(""):'<p class="muted">Không có thư nào.</p>'}
+ else if(V==="print"){const now=new Date(),m=now.getFullYear()+"-"+String(now.getMonth()+1).padStart(2,"0");v.innerHTML=`<p class="muted">Chọn tháng, xem trước, rồi bấm In để lưu thành PDF (chọn "Lưu dưới dạng PDF" trong hộp thoại in). Mỗi gia đình được in trên trang riêng.</p><div class="row"><input type="month" id="mo" value="${m}"><button class="p" id="pv">Xem trước</button><button id="pr">In / Lưu PDF</button><button id="sent">Đánh dấu đã gửi</button></div><div id="prev"></div>`;
+  const load=async()=>{const [y,mm]=$("mo").value.split("-").map(Number),a=new Date(y,mm-1,1).toISOString(),b=new Date(y,mm,1).toISOString();const d=await letters(db.from("letters").select("*").eq("status","approved").gte("created_at",a).lt("created_at",b).order("created_at"));if(!d)return[];const g={};d.forEach(x=>(g[x.story_name||x.story]=g[x.story_name||x.story]||[]).push(x));
+   $("sheets").innerHTML=Object.entries(g).map(([n,l])=>`<section class="sheet"><h2>Gửi ${esc(n)}</h2><div class="sub">Những lời thương từ bạn đọc Thương Về, tháng ${mm}/${y}. Thư được chuyển qua chương trình hoặc tổ chức đã kể câu chuyện.</div>${l.map(x=>`<div class="lt">${esc(x.body)}<small>${esc(x.name||"Một người giấu tên")}${x.place?" · "+esc(x.place):""}</small></div>`).join("")}</section>`).join("");
+   $("prev").innerHTML=Object.keys(g).length?Object.entries(g).map(([n,l])=>`<div class="card"><h3>${esc(n)}</h3><div class="muted">${l.length} lá thư</div></div>`).join(""):'<p class="muted">Không có thư đã duyệt trong tháng này.</p>';return d};
+  let cur=await load();$("pv").onclick=async()=>{cur=await load()};$("mo").onchange=async()=>{cur=await load()};$("pr").onclick=()=>window.print();
+  $("sent").onclick=async()=>{if(!cur.length||!confirm("Đánh dấu "+cur.length+" lá thư là đã gửi?"))return;const {error}=await db.from("letters").update({status:"sent",reviewed_at:new Date().toISOString()}).in("id",cur.map(x=>x.id));alert(error?"Lỗi: "+error.message:"Đã cập nhật.");cur=await load()}}
+ else{const {data,error}=await db.from("checkins").select("*").order("created_at",{ascending:false}).limit(300);if(error){v.innerHTML=`<p class="flag">Lỗi: ${esc(error.message)}</p>`;return}v.innerHTML=`<p class="muted">${data.length} đánh dấu gần nhất. Xóa những đánh dấu sai hoặc spam.</p>`+data.map(x=>`<div class="card row" data-ci="${x.id}" style="justify-content:space-between"><span>${esc(x.city)} → ${esc(x.story)}<br><span class="muted">${fmt(x.created_at)}</span></span><button data-a="delci">Xóa</button></div>`).join("")}};
+$("view").onclick=async e=>{const b=e.target.closest("button[data-a]");if(!b)return;const a=b.dataset.a;
+ if(a==="delci"){const id=b.closest("[data-ci]").dataset.ci;if(!confirm("Xóa đánh dấu này?"))return;await db.from("checkins").delete().eq("id",id);return render()}
+ const id=b.closest("[data-id]").dataset.id;
+ if(a==="del"){if(!confirm("Xóa hẳn lá thư này? Không thể khôi phục."))return;await db.from("letters").delete().eq("id",id)}
+ else await db.from("letters").update({status:a,reviewed_at:new Date().toISOString()}).eq("id",id);render()};
+db.auth.onAuthStateChange(()=>show());show();
+}
+}
+</script>
+</body>
+</html>

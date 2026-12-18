@@ -1,0 +1,50 @@
+-- Thương Về: database setup for the Map of love and love letters.
+-- Run this once in Supabase: SQL Editor > New query > paste > Run.
+-- First replace YOUR_ADMIN_EMAIL (4 places) with the email you will use to sign in to admin.html.
+
+create extension if not exists pgcrypto;
+
+-- Map check-ins: only a city and the story key. No names, no amounts.
+create table if not exists public.checkins (
+  id uuid primary key default gen_random_uuid(),
+  story text not null check (story ~ '^[a-z]-[a-z0-9-]{2,110}$'),
+  city text not null check (char_length(city) between 2 and 60),
+  created_at timestamptz not null default now()
+);
+alter table public.checkins enable row level security;
+drop policy if exists "anyone can read check-ins" on public.checkins;
+create policy "anyone can read check-ins" on public.checkins for select using (true);
+drop policy if exists "anyone can add a check-in" on public.checkins;
+create policy "anyone can add a check-in" on public.checkins for insert with check (true);
+drop policy if exists "admin can delete check-ins" on public.checkins;
+create policy "admin can delete check-ins" on public.checkins for delete
+  using ((auth.jwt() ->> 'email') = 'YOUR_ADMIN_EMAIL');
+
+-- Love letters: always saved as "pending" until the admin approves them.
+create table if not exists public.letters (
+  id uuid primary key default gen_random_uuid(),
+  story text not null check (story ~ '^[a-z]-[a-z0-9-]{2,110}$'),
+  story_name text check (char_length(story_name) <= 120),
+  name text check (char_length(name) <= 40),
+  place text check (char_length(place) <= 60),
+  body text not null check (char_length(body) between 10 and 800),
+  status text not null default 'pending' check (status in ('pending','approved','rejected','sent')),
+  created_at timestamptz not null default now(),
+  reviewed_at timestamptz
+);
+alter table public.letters enable row level security;
+drop policy if exists "public sees approved letters" on public.letters;
+create policy "public sees approved letters" on public.letters for select
+  using (status in ('approved','sent') or (auth.jwt() ->> 'email') = 'YOUR_ADMIN_EMAIL');
+drop policy if exists "anyone can send a pending letter" on public.letters;
+create policy "anyone can send a pending letter" on public.letters for insert
+  with check (status = 'pending' and reviewed_at is null);
+drop policy if exists "admin can review letters" on public.letters;
+create policy "admin can review letters" on public.letters for update
+  using ((auth.jwt() ->> 'email') = 'YOUR_ADMIN_EMAIL');
+drop policy if exists "admin can delete letters" on public.letters;
+create policy "admin can delete letters" on public.letters for delete
+  using ((auth.jwt() ->> 'email') = 'YOUR_ADMIN_EMAIL');
+
+create index if not exists letters_story_status on public.letters (story, status, created_at desc);
+create index if not exists checkins_created on public.checkins (created_at desc);
