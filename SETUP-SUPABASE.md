@@ -1,0 +1,44 @@
+# Connecting Thương Về to Supabase (free)
+
+This turns on: the shared live map, love letters, and lì xì notifications
+(the sender's list updates by itself, plus an optional email).
+
+Never share your database password, the `service_role` key or any `sb_secret_…` key.
+The only things to send are the **Project URL** and the **publishable key**
+(`sb_publishable_…`, called the "anon" key on older projects).
+
+## A. Create the project (about 5 minutes)
+1. Go to https://supabase.com → Start your project → sign in with GitHub.
+2. New project → name `thuong-ve`, region **Southeast Asia (Singapore)**,
+   make a database password and keep it somewhere safe → Create.
+3. Left menu → **SQL Editor** → New query. Open `supabase.sql` from this repo,
+   replace all 6 copies of `YOUR_ADMIN_EMAIL` with your own email, paste it all → **Run**.
+4. Left menu → **Authentication → Users → Add user**: your email (this is the admin
+   who approves letters on `admin.html`).
+5. **Authentication → URL Configuration**:
+   - Site URL: `https://falconrazik.github.io/thuong-ve/`
+   - Redirect URLs → add `https://falconrazik.github.io/thuong-ve/admin.html`
+6. **Project Settings → API Keys**: copy the **Project URL** and the **publishable key**.
+   Send those two to Claude (or put them in `config.js` yourself).
+
+## B. Email notifications for lì xì (about 10 minutes, optional)
+7. Go to https://www.brevo.com → free account (300 emails/day).
+   **Senders, domains & IPs → Senders → Add a sender** with the email you want
+   notifications to come from, and confirm the verification email.
+8. Brevo → **SMTP & API → API keys → Generate a new API key**. Copy it.
+9. Supabase → **Edge Functions → Deploy a new function → Via editor**.
+   Name it `lixi-notify`, paste the code from
+   `supabase/functions/lixi-notify/index.ts`, and **turn off "Verify JWT"**. Deploy.
+10. Supabase → **Edge Functions → Secrets**, add:
+    - `BREVO_API_KEY` = the key from step 8
+    - `SENDER_EMAIL` = the sender you verified in step 7
+    - `SENDER_NAME` = `Thương Về`
+    - `WEBHOOK_SECRET` = any long random text (for example 40 random letters and numbers)
+11. Supabase → **Database → Webhooks → Create a new hook**:
+    - Name `lixi_chosen`, table `lixi`, event **Insert**
+    - Type **HTTP Request**, method POST,
+      URL `https://<your-project>.supabase.co/functions/v1/lixi-notify`
+    - HTTP headers: add `x-webhook-secret` = the same text as `WEBHOOK_SECRET`
+    - Create.
+12. Test: make a Tết card with your own email, open it in another browser, choose a family.
+    The email should arrive within a minute (check Spam the first time).
