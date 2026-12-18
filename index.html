@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
+<script>try{var t=localStorage.getItem("tv-theme");if(t==="dark"||t==="light")document.documentElement.dataset.theme=t}catch(e){}</script>
 <meta charset="utf-8">
 <title>Thương Về</title>
 <meta name="description" content="A bilingual Vietnamese and English giving guide for Vietnam. Stories with photos of struggling children, older street vendors, elders living alone and rescued animals, a weekly letter with one story, a directory of official hospitals, charities and platforms, and a private giving journal with stamps. Also called a charity directory, newsletter or donation tracker.">
@@ -179,6 +180,14 @@ nav.scrolled{backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:sa
 @keyframes h5bob{0%,100%{translate:0 0}50%{translate:0 1.2px}}
 @keyframes h5oar{0%,100%{rotate:0deg}50%{rotate:-14deg}}
 @media(prefers-reduced-motion:reduce){.h3 .h5-boat{transform:translate(540px,522px)}}
+</style><style>#theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:999px;background:none;color:inherit;cursor:pointer;transition:background .25s,border-color .25s,transform .4s cubic-bezier(.3,1.4,.5,1)}
+#theme:hover{border-color:var(--line);transform:rotate(-14deg)}#theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#theme svg{grid-area:1/1;transition:opacity .35s,transform .5s cubic-bezier(.3,1.3,.5,1)}
+#theme .ic-sun{opacity:0;transform:rotate(-90deg) scale(.6)}
+:root[data-theme=dark] #theme .ic-sun{opacity:1;transform:none}:root[data-theme=dark] #theme .ic-moon{opacity:0;transform:rotate(90deg) scale(.6)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .ic-sun{opacity:1;transform:none}:root:not([data-theme=light]) #theme .ic-moon{opacity:0;transform:rotate(90deg) scale(.6)}}
+html.theming,html.theming *{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease!important}
+@media(prefers-reduced-motion:reduce){html.theming,html.theming *{transition:none!important}}
 </style></head>
 <body>
 <style>
@@ -193,9 +202,9 @@ nav.scrolled{backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:sa
 h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:12em;text-wrap:balance}
 .hero p{font-size:19px;max-width:44ch;margin:18px 0 28px}.acts{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn.line{color:#fff}.hero small{position:absolute;z-index:1;right:16px;bottom:10px;font-size:13px;color:#e4ecee}
-@media(max-width:760px){.bar0{position:static}.top{gap:0 20px}#lang{order:-1}.top .logo{order:-2}.top .btn{display:none}.hero{min-height:600px}.hero>div{padding-bottom:72px}.hero small{left:16px}.hero::after{background:linear-gradient(0deg,#08141ce6 20%,#08141c4d 90%)}}
+@media(max-width:760px){.bar0{position:static}.top{gap:0 20px}#lang{order:-1}#theme{order:-1;width:40px;height:40px}.top .logo{order:-2}.top .btn{display:none}.hero{min-height:600px}.hero>div{padding-bottom:72px}.hero small{left:16px}.hero::after{background:linear-gradient(0deg,#08141ce6 20%,#08141c4d 90%)}}
 </style>
-<div class="bar0" id="top"><nav class="top"><a class="logo" href="#top"><svg class="lgm" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M5 21.5q3.5 1.2 6-1.2L24 8.5l13 11.8q2.5 2.4 6 1.2" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-t" d="M2 41.5C9 41.5 16 40 24 37C15 31 13 24.5 18 23C21 22 24 24 24 26.5C24 24 27 22 30 23C35 24.5 33 31 24 37C31 39.5 38 40.5 46 39.5" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Thương Về</span></a><a href="#stories" data-t="n1">Câu chuyện</a><a href="#places" data-t="n2">Nơi ủng hộ</a><a href="#journal" data-t="n3">Nhật ký của tôi</a><button id="lang" type="button">English</button><a class="btn" href="#letter" data-t="n4">Thư hằng tuần</a></nav></div>
+<div class="bar0" id="top"><nav class="top"><a class="logo" href="#top"><svg class="lgm" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M5 21.5q3.5 1.2 6-1.2L24 8.5l13 11.8q2.5 2.4 6 1.2" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-t" d="M2 41.5C9 41.5 16 40 24 37C15 31 13 24.5 18 23C21 22 24 24 24 26.5C24 24 27 22 30 23C35 24.5 33 31 24 37C31 39.5 38 40.5 46 39.5" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Thương Về</span></a><a href="#stories" data-t="n1">Câu chuyện</a><a href="#places" data-t="n2">Nơi ủng hộ</a><a href="#journal" data-t="n3">Nhật ký của tôi</a><button id="theme" type="button" aria-pressed="false"><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><button id="lang" type="button">English</button><a class="btn" href="#letter" data-t="n4">Thư hằng tuần</a></nav></div>
 <header class="hero2">
 <div class="h2-art" aria-hidden="true"><svg class="h2-svg h3" viewBox="0 0 900 640" preserveAspectRatio="xMidYMid meet">
 <defs>
@@ -640,6 +649,12 @@ const connect=async()=>{
  }catch(e){}
 };
 /* ---------- events ---------- */
+(()=>{const b=$("theme"),R=document.documentElement,mq=matchMedia("(prefers-color-scheme: dark)");
+const cur=()=>R.dataset.theme||(mq.matches?"dark":"light");
+const lab=()=>{const d=cur()==="dark",v=S.lang==="vi";b.setAttribute("aria-pressed",String(d));b.setAttribute("aria-label",d?(v?"Chuyển sang giao diện sáng":"Switch to light theme"):(v?"Chuyển sang giao diện tối":"Switch to dark theme"));b.title=b.getAttribute("aria-label")};
+b.onclick=()=>{const n=cur()==="dark"?"light":"dark";R.classList.add("theming");R.dataset.theme=n;try{localStorage.setItem("tv-theme",n)}catch(e){}lab();setTimeout(()=>R.classList.remove("theming"),500)};
+mq.addEventListener?.("change",lab);$("lang").addEventListener("click",lab);lab()})();
+
 $("lang").onclick=()=>{S.lang=S.lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",S.lang)}catch(e){}$("thanks").textContent="";text()};
 $("street").onclick=e=>{const b=e.target.closest("button");if(b){S.k=b.dataset.k;list()}};
 $("tabs").onclick=e=>{const b=e.target.closest("button");if(b){S.t=b.dataset.tab;stories();$("tabs").querySelector(`[data-tab="${S.t}"]`).focus()}};
