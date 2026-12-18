@@ -16,8 +16,8 @@ The only things to send are the **Project URL** and the **publishable key**
 4. Left menu → **Authentication → Users → Add user**: your email (this is the admin
    who approves letters on `admin.html`).
 5. **Authentication → URL Configuration**:
-   - Site URL: `https://falconrazik.github.io/thuong-ve/`
-   - Redirect URLs → add `https://falconrazik.github.io/thuong-ve/admin.html`
+   - Site URL: `https://thuongve.org/`
+   - Redirect URLs → add `https://thuongve.org/admin.html`
 6. **Project Settings → API Keys**: copy the **Project URL** and the **publishable key**.
    Send those two to Claude (or put them in `config.js` yourself).
 

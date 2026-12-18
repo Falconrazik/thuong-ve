@@ -3,7 +3,7 @@ Run from the repo root:  python3 tools/build_tet.py
 Makes tet-stories.js, t/<story>.html (link previews that open tet.html) and t/<story>.png (1200x630)."""
 import asyncio,base64,json,os,subprocess,html
 from playwright.async_api import async_playwright
-ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),".."));BASE="https://falconrazik.github.io/thuong-ve/"
+ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),".."));BASE="https://thuongve.org/"
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch();pg=await b.new_page()

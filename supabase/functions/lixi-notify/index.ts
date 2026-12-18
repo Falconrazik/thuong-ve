@@ -11,7 +11,7 @@
 // SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY / SUPABASE_SECRET_KEYS are provided by Supabase.
 // Deploy with "Verify JWT" turned OFF: the webhook proves itself with WEBHOOK_SECRET instead.
 
-const SITE = "https://falconrazik.github.io/thuong-ve/";
+const SITE = "https://thuongve.org/";
 const env = (k: string) => Deno.env.get(k) ?? "";
 
 function secretKey(): string {
