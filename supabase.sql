@@ -60,3 +60,18 @@ alter table public.lixi enable row level security;
 create policy "anyone can record a choice once" on public.lixi for insert to anon with check (true);
 create policy "anyone can read a choice by id" on public.lixi for select to anon using (true);
 create policy "admin can delete" on public.lixi for delete to authenticated using (auth.jwt()->>'email' = 'YOUR_ADMIN_EMAIL');
+
+-- ============ Thiệp Tết: optional email when the recipient chooses ============
+-- The browser can only add a row; nobody can read it from the site. The function
+-- lixi-notify reads it with the secret key, sends one email, then deletes the row.
+create table if not exists public.lixi_notify (
+  id text primary key check (id ~ '^[a-z0-9]{6,12}$'),
+  email text not null check (email ~* '^[^@\s]+@[^@\s]+\.[^@\s]+$' and length(email) <= 120),
+  to_name text check (length(to_name) <= 28),
+  fr_name text check (length(fr_name) <= 28),
+  w int default 0, d int default 0, l text default 'vi',
+  created_at timestamptz not null default now()
+);
+alter table public.lixi_notify enable row level security;
+create policy "anyone can ask to be emailed" on public.lixi_notify for insert to anon with check (true);
+-- no select/update/delete policy for anon: emails stay private
