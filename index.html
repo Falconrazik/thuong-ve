@@ -290,6 +290,13 @@ html.theming,html.theming *{transition:background-color .45s ease,color .45s eas
 @media (max-width:860px){.pm{width:72px;height:72px;font-size:8px}.pm b{font-size:15px}.letter{padding:22px 16px 20px;border-width:9px}.lr-nav [data-step="-1"] span{display:none}.lr-nav [data-step="-1"]{flex:none;width:56px;padding:0}.lr-nav [data-step="1"]{flex:1}.lr-c{font-size:14px;white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.lr-track{scroll-behavior:auto;transition:none}}
 </style>
+<style id="herofit">
+@media (min-width:861px){
+.hero2 .h2-in{position:relative;z-index:2;box-sizing:border-box;max-width:calc(100vw - min(45vw,600px) - max(0px,(100vw - 1240px)/2) - 24px)!important}
+.hero2 h1 span{white-space:normal!important;text-wrap:balance}
+.hero2 h1{font-size:clamp(38px,4.4vw,68px)!important}
+}
+</style>
 </head>
 <body>
 <style>
