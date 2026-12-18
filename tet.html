@@ -255,7 +255,7 @@ const envelope=(c,w,h,u,p,k,bob)=>{if(k>=1)return;const tt=t(),ew=u*620,eh=u*880
  const g=c.createLinearGradient(0,cy-eh/2,0,cy+eh/2);g.addColorStop(0,"#c52a20");g.addColorStop(1,"#8d150f");c.fillStyle=g;c.beginPath();c.roundRect(cx-ew/2,cy-eh/2,ew,eh,u*26);c.fill();
  c.strokeStyle="#f2c14e";c.lineWidth=u*3;c.beginPath();c.roundRect(cx-ew/2+u*22,cy-eh/2+u*22,ew-u*44,eh-u*44,u*16);c.stroke();
  c.save();c.translate(cx,cy-eh/2);c.scale(1,1-2*ease(fl));c.fillStyle="#a51e17";c.beginPath();c.moveTo(-ew/2,0);c.lineTo(ew/2,0);c.lineTo(0,eh*.36);c.closePath();c.fill();c.strokeStyle="#f2c14e";c.lineWidth=u*2;c.stroke();c.restore();
- if(fl<.5){c.fillStyle="#f2c14e";c.beginPath();c.arc(cx,cy-eh/2+eh*.36,u*92,0,7);c.fill();c.fillStyle="#8d150f";c.textAlign="center";c.textBaseline="middle";font(c,`400 ${u*92}px "Water Brush"`);c.fillText(W[p.w][0].split(" ")[0],cx,cy-eh/2+eh*.36+u*6)}
+ if(fl<.5){c.fillStyle="#f2c14e";c.beginPath();c.arc(cx,cy-eh/2+eh*.36,u*92,0,7);c.fill();c.fillStyle="#8d150f";c.textAlign="center";c.textBaseline="middle";{const sw=W[p.w][0].split(" ")[0];let fs=u*92;font(c,`400 ${fs}px "Water Brush"`);const mw=c.measureText(sw).width;if(mw>u*150){fs*=u*150/mw;font(c,`400 ${fs}px "Water Brush"`)}c.fillText(sw,cx,cy-eh/2+eh*.36+fs*.1)}}
  c.fillStyle="#fff4dc";c.textAlign="center";c.textBaseline="alphabetic";font(c,`600 ${u*30}px "Be Vietnam Pro"`);c.fillText(tt.c_env.toUpperCase(),cx,cy+eh*.2);font(c,`italic 700 ${u*52}px "Playfair Display"`);c.fillText(tt.c_from(p.fr||tt.dfr),cx,cy+eh*.2+u*70);
  c.restore()};
 /* st: env, word, txt, foot (0..1 each); full = finished card */
