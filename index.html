@@ -105,6 +105,19 @@ nav.scrolled{backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:sa
 </style>
 <style>@media(min-width:761px){.hero2 h1{font-size:clamp(44px,5.6vw,84px)}.hero2 h1 span{white-space:nowrap}.h2-in{max-width:none}}</style>
 <style>@media(max-width:760px){.hero2 h1{font-size:clamp(28px,8.4vw,46px)}.hero2 h1 span{white-space:nowrap}}</style>
+<style>
+.h2-svg .sun{opacity:0;transform-origin:610px 330px;animation:h2sun 3s 2.8s ease forwards,h2sunb 9s 5.8s ease-in-out infinite}
+.h2-svg .shade{opacity:0;animation:h2sun 2s 4s ease forwards}
+@keyframes h2sun{to{opacity:1}}
+@keyframes h2sunb{0%,100%{transform:scale(1)}50%{transform:scale(1.05)}}
+.h2-svg .thread{stroke:var(--accent);stroke-width:3.6;stroke-dasharray:1;stroke-dashoffset:1;animation:h2draw 5.2s .3s cubic-bezier(.65,0,.35,1) forwards}
+.h2-svg .thread2{stroke:var(--accent);stroke-width:1;opacity:.35;stroke-dasharray:1;stroke-dashoffset:1;animation:h2draw 5.2s .5s cubic-bezier(.65,0,.35,1) forwards}
+.h2-svg .motes circle{fill:var(--accent);opacity:0;animation:h2mote 7s ease-in-out infinite}
+.h2-svg .motes circle:nth-child(1){animation-delay:5.4s}.h2-svg .motes circle:nth-child(2){animation-delay:6.6s}.h2-svg .motes circle:nth-child(3){animation-delay:7.8s}.h2-svg .motes circle:nth-child(4){animation-delay:9s}.h2-svg .motes circle:nth-child(5){animation-delay:10.2s}.h2-svg .motes circle:nth-child(6){animation-delay:6s}
+@keyframes h2mote{0%{opacity:0;transform:translate(0,0)}25%{opacity:.8}100%{opacity:0;transform:translate(14px,-90px)}}
+@media(prefers-reduced-motion:reduce){.h2-svg .sun,.h2-svg .shade{opacity:1}.h2-svg .thread,.h2-svg .thread2{stroke-dashoffset:0}.h2-svg .motes{display:none}}
+</style>
+<style>.h2-facts{max-width:540px}</style>
 </head>
 <body>
 <style>
@@ -123,10 +136,19 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 </style>
 <div class="bar0" id="top"><nav class="top"><a class="logo" href="#top"><svg class="lgm" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M5 21.5q3.5 1.2 6-1.2L24 8.5l13 11.8q2.5 2.4 6 1.2" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><path class="mk-t" d="M2 41.5C9 41.5 16 40 24 37C15 31 13 24.5 18 23C21 22 24 24 24 26.5C24 24 27 22 30 23C35 24.5 33 31 24 37C31 39.5 38 40.5 46 39.5" fill="none" stroke="var(--accent)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Thương Về</span></a><a href="#stories" data-t="n1">Câu chuyện</a><a href="#places" data-t="n2">Nơi ủng hộ</a><a href="#journal" data-t="n3">Nhật ký của tôi</a><button id="lang" type="button">English</button><a class="btn" href="#letter" data-t="n4">Thư hằng tuần</a></nav></div>
 <header class="hero2">
-<div class="h2-art" aria-hidden="true"><svg class="h2-svg" viewBox="0 0 820 640" preserveAspectRatio="xMidYMid meet">
-<circle class="glow" cx="600" cy="370" r="190"/>
-<path class="ground" d="M60,561 C260,558 520,564 800,560" fill="none"/>
-<path class="thread" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-30,600 C80,600 160,585 230,555 C262,540 296,525 330,522 C250,462 228,384 280,362 C316,348 330,378 330,398 C330,378 346,348 382,362 C434,384 410,462 330,522 C380,540 440,564 490,560 L490,338 C484,348 464,358 442,352 L600,222 L758,352 C736,358 716,348 710,338 L710,560 C760,562 812,560 860,560"/>
+<div class="h2-art" aria-hidden="true"><svg class="h2-svg" viewBox="0 0 900 640" preserveAspectRatio="xMidYMid meet">
+<defs>
+<radialGradient id="sunG" cx=".5" cy=".5" r=".5"><stop offset="0" style="stop-color:var(--accent);stop-opacity:.16"/><stop offset=".6" style="stop-color:var(--accent);stop-opacity:.07"/><stop offset="1" style="stop-color:var(--accent);stop-opacity:0"/></radialGradient>
+<radialGradient id="shG" cx=".5" cy=".5" r=".5"><stop offset="0" style="stop-color:var(--ink);stop-opacity:.10"/><stop offset="1" style="stop-color:var(--ink);stop-opacity:0"/></radialGradient>
+<filter id="inkf" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter>
+</defs>
+<circle class="sun" cx="610" cy="330" r="230" fill="url(#sunG)"/>
+<ellipse class="shade" cx="600" cy="566" rx="210" ry="14" fill="url(#shG)"/>
+<g filter="url(#inkf)">
+<path id="th" class="thread" pathLength="1" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M-40,612 C60,614 150,598 220,566 C262,548 300,530 330,524 C262,474 236,402 278,376 C310,357 330,382 330,404 C330,382 350,357 382,376 C424,402 398,474 330,524 C378,548 446,568 488,562 C492,520 486,430 490,352 C478,358 454,360 432,344 C506,326 566,276 600,226 C634,276 694,326 768,344 C746,360 722,358 710,352 C714,430 708,520 714,562 C752,568 792,562 814,548 C834,536 828,514 810,518 C794,522 798,546 822,556 C844,564 866,562 890,556"/>
+<path class="thread2" pathLength="1" fill="none" stroke-linecap="round" d="M-40,612 C60,614 150,598 220,566 C262,548 300,530 330,524 C262,474 236,402 278,376 C310,357 330,382 330,404 C330,382 350,357 382,376 C424,402 398,474 330,524 C378,548 446,568 488,562 C492,520 486,430 490,352 C478,358 454,360 432,344 C506,326 566,276 600,226 C634,276 694,326 768,344 C746,360 722,358 710,352 C714,430 708,520 714,562 C752,568 792,562 814,548 C834,536 828,514 810,518 C794,522 798,546 822,556 C844,564 866,562 890,556" transform="translate(2.2,2.6)"/>
+</g>
+<g class="motes"><circle cx="560" cy="300" r="3.4"/><circle cx="640" cy="280" r="2.6"/><circle cx="600" cy="330" r="2.2"/><circle cx="520" cy="250" r="2.4"/><circle cx="680" cy="240" r="3"/><circle cx="330" cy="380" r="2.4"/></g>
 </svg></div>
 <div class="h2-in">
 <p class="h2-kick"><span class="dot"></span><span data-t="kick"></span></p>
