@@ -1,0 +1,43 @@
+THƯƠNG VỀ: HOW TO PUT THE SITE ONLINE
+=====================================
+
+This folder is the whole website: index.html plus the img folder.
+It needs no server code. Any static host works. Two free options:
+
+OPTION A: Netlify Drop (easiest, about 2 minutes)
+1. Unzip this file.
+2. Go to https://app.netlify.com/drop and sign up for free.
+3. Drag the unzipped "thuong-ve" folder onto the page.
+4. Netlify gives you a link like https://something.netlify.app.
+   You can rename it in Site settings, or connect your own domain.
+5. To update the site later, open the site in Netlify, go to Deploys and
+   drag the new folder in again.
+
+OPTION B: GitHub Pages
+1. Create a free GitHub account and a new public repository, for example "thuong-ve".
+2. Click "Add file" > "Upload files", drag in index.html and the img folder, then Commit.
+3. Go to Settings > Pages, choose "Deploy from a branch", branch "main", folder "/ (root)", Save.
+4. After a minute the site is live at https://YOUR-NAME.github.io/thuong-ve/
+
+YOUR OWN DOMAIN (optional, about 10 to 15 USD a year)
+Buy a name such as thuongve.org from any registrar, then follow
+Netlify's "Add custom domain" or GitHub's "Custom domain" steps.
+
+WHAT WORKS DIFFERENTLY FROM THE CLAUDE VERSION
+- YouTube: the children's stories play the official Mái Ấm Gia Đình Việt
+  episode inside the page (YouTube's own player, privacy-enhanced mode).
+- Giving journal: saved in each visitor's own browser on that device only.
+  Nothing is sent to you or stored on a server.
+- Weekly letter: the button shows "Sign-up opens soon" until you connect a
+  mailing service. Create a free MailerLite, Kit or Mailchimp account, make a
+  sign-up form, copy its public link, open index.html in a text editor, find
+      const NEWS="";
+  and paste the link between the quotes, e.g. const NEWS="https://...";
+  Turn on double opt-in and add a postal address to your emails.
+
+BEFORE YOU SHARE IT PUBLICLY
+- Read every story once against its official page (each card links to it).
+- Phone numbers marked with a hollow yellow circle were not verified: call to check.
+- The site never takes money. Keep it that way: donations go directly to the
+  official accounts on each organization's own page.
+- If you work at Amazon, check the outside-activities policy for personal projects.
