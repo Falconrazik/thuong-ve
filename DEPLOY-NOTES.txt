@@ -41,3 +41,8 @@ BEFORE YOU SHARE IT PUBLICLY
 - The site never takes money. Keep it that way: donations go directly to the
   official accounts on each organization's own page.
 - If you work at Amazon, check the outside-activities policy for personal projects.
+
+Thiệp Tết (tet.html)
+- After adding or changing stories in index.html, run: python3 tools/build_tet.py
+  It rebuilds tet-stories.js and the share pages t/<story>.html + t/<story>.jpg (link previews).
+- Card text (names, wish, city) lives only in the link after #, never on a server.

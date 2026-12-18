@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Thiệp Tết · Thương Về</title>
+<meta name="description" content="Tết này, lì xì một điều tốt: giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết.">
+<meta property="og:title" content="Lì xì một điều tốt · Thương Về">
+<meta property="og:description" content="Giúp một gia đình thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết.">
+<meta property="og:image" content="https://falconrazik.github.io/thuong-ve/t/chon.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#a8201a">
+<link rel="stylesheet" href="fonts.css">
+<script>try{const m=localStorage.getItem("tv-theme");if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141212);--ink:light-dark(#171313,#efe9df);--soft:light-dark(#5d5650,#aaa298);--line:light-dark(#17131326,#efe9df26);--panel:light-dark(#ebe5da,#1d1a19);--red:#a8201a;--red2:light-dark(#a8201a,#e0604c);--gold:#e2a33c;--serif:"Playfair Display",Georgia,serif}
+html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.top{display:flex;align-items:center;gap:16px;padding:14px max(16px,calc((100vw - 1160px)/2));border-bottom:1.5px solid var(--ink)}
+.logo{font-family:var(--serif);font-weight:700;font-size:20px;text-decoration:none;margin-right:auto}
+.top a.nl{font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+#lang{background:none;border:1.5px solid var(--ink);padding:4px 12px;cursor:pointer;font-size:14px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.hero{padding:48px 0 28px;border-bottom:1px solid var(--line)}
+.kick{color:var(--red2);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 12px}
+h1{font-family:var(--serif);font-size:clamp(38px,6vw,72px);line-height:1.02;margin:0 0 16px;letter-spacing:-.01em}
+h1 em{font-family:"Water Brush",var(--serif);font-style:normal;font-weight:400;color:var(--red2);font-size:1.15em}
+.lead{max-width:640px;color:var(--soft);font-size:18px;margin:0}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:40px;padding:32px 0 64px;align-items:start}
+.pv{position:sticky;top:16px}
+.pv canvas{width:100%;height:auto;display:block;box-shadow:0 18px 40px #0003}
+.pv p{font-size:13px;color:var(--soft);margin:10px 0 0}
+fieldset{border:0;border-top:1.5px solid var(--ink);margin:0 0 28px;padding:18px 0 0}
+legend{font-family:var(--serif);font-weight:700;font-size:22px;padding:0 10px 0 0}
+legend b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);color:#fff;font:600 14px "Be Vietnam Pro";margin-right:10px;vertical-align:3px}
+label{display:block;font-weight:600;font-size:14px;margin:14px 0 6px}
+.hint{font-weight:400;color:var(--soft);font-size:13px}
+input[type=text],select,textarea{width:100%;background:var(--bg);border:1.5px solid var(--line);padding:11px 12px;border-radius:0}
+input[type=text]:focus,select:focus,textarea:focus{outline:2px solid var(--red2);outline-offset:-1px;border-color:transparent}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.mode{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mode label{margin:0;border:1.5px solid var(--line);padding:14px;cursor:pointer;font-weight:400}
+.mode label:has(input:checked){border-color:var(--red2);box-shadow:inset 0 0 0 1px var(--red2)}
+.mode input{accent-color:var(--red)}
+.mode b{display:block;font-size:15px;margin:4px 0 2px}
+.mode span{font-size:13px;color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{background:none;border:1.5px solid var(--line);padding:6px 14px;cursor:pointer;display:grid;line-height:1.1;text-align:center}
+.chips button b{font:400 30px "Water Brush",cursive}
+.chips button span{font-size:11px;color:var(--soft)}
+.chips button[aria-pressed=true]{border-color:var(--red2);background:color-mix(in srgb,var(--red2) 10%,transparent)}
+.sw{display:flex;gap:12px}
+.sw button{width:74px;height:96px;border:1.5px solid var(--line);cursor:pointer;padding:0;position:relative}
+.sw button[aria-pressed=true]{outline:3px solid var(--red2);outline-offset:2px}
+.sw button span{position:absolute;inset:auto 0 -24px;font-size:12px;color:var(--soft)}
+.ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;background:var(--panel);padding:12px 14px;margin-top:14px}
+.ok input{margin-top:5px;accent-color:var(--red)}
+.sum{background:var(--panel);padding:12px 14px;margin-top:10px;font-size:14px}
+.sum b{display:block;font-family:var(--serif);font-size:17px}
+.sum a{font-weight:600;color:var(--red2)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--ink);color:var(--bg);border:1.5px solid var(--ink);padding:12px 20px;font-weight:600;text-decoration:none;cursor:pointer;letter-spacing:.01em}
+.btn:hover{background:var(--bg);color:var(--ink)}
+.btn.red{background:var(--red);border-color:var(--red);color:#fff}.btn.red:hover{background:var(--bg);color:var(--red2);border-color:var(--red2)}
+.btn.line{background:none;color:var(--ink)}.btn.line:hover{background:var(--ink);color:var(--bg)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.err{color:var(--red2);font-size:14px;font-weight:600;min-height:1.6em;margin:8px 0 0}
+#out[hidden]{display:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}
+.link{display:flex;gap:8px}.link input{flex:1;min-width:0;font-size:13px}
+.dl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.dl .btn{flex-direction:column;padding:12px 8px;font-size:14px;line-height:1.3}
+.dl .btn small{font-weight:400;font-size:12px;opacity:.75}
+.prog{height:4px;background:var(--line);margin:8px 0;overflow:hidden}.prog i{display:block;height:100%;width:0;background:var(--red2)}
+.note{font-size:13px;color:var(--soft)}
+.fine{font-size:13px;color:var(--soft);border-top:1px solid var(--line);padding-top:12px;margin-top:20px}
+/* recipient view */
+#view{max-width:560px;margin:0 auto;padding:24px 16px 64px}
+.stage{position:relative;cursor:pointer}
+.stage canvas{width:100%;height:auto;display:block;box-shadow:0 18px 40px #0003}
+.tap{position:absolute;left:50%;bottom:9%;transform:translateX(-50%);background:#000a;color:#fff;padding:10px 18px;border-radius:99px;font-weight:600;font-size:15px;white-space:nowrap;animation:pulse 1.6s ease-in-out infinite;pointer-events:none}
+@keyframes pulse{50%{transform:translateX(-50%) scale(1.06)}}
+.after{opacity:0;transform:translateY(16px);transition:.7s ease}.after.on{opacity:1;transform:none}
+.after h2{font-family:var(--serif);font-size:28px;line-height:1.15;margin:28px 0 6px}
+.after .meta{font-size:13px;color:var(--soft);margin:0 0 10px}
+.chain{background:var(--panel);padding:16px;margin:20px 0}
+.chain b{font-family:var(--serif);font-size:20px;display:block}
+.pick{display:grid;gap:10px;margin:12px 0}
+.pick a{display:block;border:1.5px solid var(--line);padding:12px 14px;text-decoration:none}
+.pick a:hover{border-color:var(--red2)}
+.pick b{display:block;font-family:var(--serif);font-size:17px}
+.pick span{font-size:13px;color:var(--soft)}
+.off{position:fixed;left:-99999px;top:0}
+@media (max-width:860px){.grid{grid-template-columns:1fr;gap:24px}.pv{position:static;max-width:360px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}.top a.nl{display:none}}
+@media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><a class="logo" href="./">Thương Về</a><a class="nl" href="./#stories" data-t="nav">Câu chuyện</a><button type="button" id="lang">English</button></header>
+
+<main id="maker">
+<div class="wrap">
+<section class="hero">
+<p class="kick" data-t="kick">Tết Đinh Mùi 2027</p>
+<h1><span data-t="h1a">Lì xì một</span> <em data-t="h1b">điều tốt</em></h1>
+<p class="lead" data-t="lead"></p>
+</section>
+<div class="grid">
+<form id="f" novalidate>
+<fieldset><legend><b>1</b><span data-t="s1">Chọn cách lì xì</span></legend>
+<div class="mode">
+<label><input type="radio" name="mode" value="1" checked> <b data-t="m1">Tôi đã giúp thay cho họ</b><span data-t="m1d"></span></label>
+<label><input type="radio" name="mode" value="0"> <b data-t="m0">Lì xì để họ tự chọn</b><span data-t="m0d"></span></label>
+</div>
+</fieldset>
+<fieldset id="fs2"><legend><b>2</b><span data-t="s2">Gia đình bạn đã giúp</span></legend>
+<label for="st" data-t="stl">Câu chuyện</label>
+<select id="st"></select>
+<div class="sum" id="sum"></div>
+<label class="ok"><input type="checkbox" id="cf"> <span data-t="cf"></span></label>
+</fieldset>
+<fieldset><legend><b id="n3">3</b><span data-t="s3">Viết thiệp</span></legend>
+<div class="two">
+<div><label for="to"><span data-t="to">Gửi đến</span> <span class="hint" data-t="toh"></span></label><input type="text" id="to" maxlength="28" autocomplete="off"></div>
+<div><label for="fr"><span data-t="fr">Từ</span> <span class="hint" data-t="frh"></span></label><input type="text" id="fr" maxlength="28" autocomplete="off"></div>
+</div>
+<label data-t="wd">Chữ thư pháp</label>
+<div class="chips" id="wd"></div>
+<label for="ws" data-t="wsl">Lời chúc</label>
+<select id="ws"></select>
+<textarea id="m" maxlength="160" style="margin-top:8px"></textarea>
+<label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
+<input type="text" id="city" maxlength="24" autocomplete="off">
+</fieldset>
+<fieldset><legend><b id="n4">4</b><span data-t="s4">Chọn mẫu thiệp</span></legend>
+<div class="sw" id="sw"></div>
+<p class="err" id="err" role="alert"></p>
+<button type="submit" class="btn red" data-t="mk">Tạo thiệp</button>
+</fieldset>
+<fieldset id="out" hidden><legend><b>5</b><span data-t="s5">Chia sẻ</span></legend>
+<label for="ln" data-t="lnl">Liên kết thiệp</label>
+<div class="link"><input type="text" id="ln" readonly><button type="button" class="btn" id="cpl" data-t="cp">Chép</button></div>
+<div class="row" id="shr"></div>
+<label data-t="dll">Tải về để đăng story hoặc bài viết</label>
+<div class="dl">
+<button type="button" class="btn red" id="dv"><span data-t="dv">Video story</span><small>9:16 · 8s</small></button>
+<button type="button" class="btn" id="di"><span data-t="di">Ảnh story</span><small>9:16</small></button>
+<button type="button" class="btn" id="df"><span data-t="df">Ảnh bài viết</span><small>4:5</small></button>
+</div>
+<div class="prog" id="pg" hidden><i></i></div>
+<p class="note" id="vn" data-t="vtip"></p>
+<label for="cap" data-t="capl">Chú thích gợi ý</label>
+<textarea id="cap" readonly></textarea>
+<div class="row"><button type="button" class="btn line" id="cpc" data-t="cpc">Chép chú thích</button></div>
+<p class="note" data-t="tip"></p>
+</fieldset>
+<p class="fine" data-t="fine"></p>
+</form>
+<div class="pv"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><p data-t="pvn"></p></div>
+</div>
+</div>
+</main>
+
+<main id="view" hidden>
+<div class="stage" id="stage"><canvas id="vc" width="1080" height="1920"></canvas><span class="tap" id="tap"></span></div>
+<div class="after" id="aft"></div>
+</main>
+
+<canvas id="rc" class="off" width="1080" height="1920"></canvas>
+
+<script src="tet-stories.js"></script>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const SS=window.TET_S||[],byK=Object.fromEntries(SS.map(s=>[s.k,s]));
+let lang="vi";try{lang=localStorage.getItem("gdn-lang")==="en"?"en":"vi"}catch(e){}
+const L=()=>lang==="vi"?0:1;
+const SITE="falconrazik.github.io/thuong-ve";
+const W=[["Thương","Love"],["An","Peace"],["Phúc","Blessings"],["Lộc","Good fortune"],["Khang","Good health"],["Bình an","Safe and well"]];
+const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một điều tốt: một mái nhà ở xa vừa ấm hơn một chút.","Món quà Tết năm nay không nằm trong phong bao, mà ở nụ cười của một gia đình đang chờ.","Thương gửi về nhà, dù mình đang ở xa. Chúc cả nhà một năm bình an.","Năm mới, chúc bạn luôn đủ đầy để còn có thương mà cho đi.","Viết lời chúc của riêng bạn"],
+en:["Happy Lunar New Year! This year my lì xì to you is a good deed: a home far away is a little warmer.","This year's Tết gift isn't in an envelope. It's in the smile of a family who was waiting.","Sending love home, even from far away. Wishing you all a peaceful year.","Wishing you a year full enough that there's always love to give.","Write your own wish"]};
+const D=[{n:["Phong bao đỏ","Red envelope"],bg:"#a8201a",bg2:"#6f110d",ink:"#fff4dc",soft:"#f6d9a8",gold:"#f2c14e",seal:"#f2c14e",sealT:"#7a120d",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{n:["Hoa đào","Peach blossom"],bg:"#fcebe6",bg2:"#f3c9c0",ink:"#6e1712",soft:"#8f4a40",gold:"#c0392b",seal:"#b3261e",sealT:"#fff4dc",fl:["#f3a3b4","#e86f8c"],fc:"#fff1c9",br:"#4a2a20"},
+{n:["Hoa mai","Apricot blossom"],bg:"#fbf3df",bg2:"#efdcab",ink:"#5e1a10",soft:"#7f5130",gold:"#c98a12",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffc928","#f2a900"],fc:"#c2561a",br:"#4a2a20"}];
+const T={vi:{nav:"Câu chuyện",lang:"English",kick:"Tết Đinh Mùi 2027",h1a:"Lì xì một",h1b:"điều tốt",
+lead:"Năm nay, thay vì một phong bao, hãy giúp một gia đình đang chờ thay cho người bạn thương, rồi gửi họ một tấm thiệp Tết, kèm video để đăng story. Thiệp được tạo ngay trên máy bạn; chúng tôi không lưu tên hay lời chúc của bạn.",
+s1:"Chọn cách lì xì",m1:"Tôi đã giúp thay cho họ",m1d:"Bạn đã chuyển giúp một gia đình qua kênh chính thức, và tặng điều tốt ấy cho người nhận.",m0:"Lì xì để họ tự chọn",m0d:"Người nhận mở thiệp, đọc các câu chuyện và tự chọn một mái nhà để giúp.",
+s2:"Gia đình bạn đã giúp",stl:"Câu chuyện",cf:"Tôi đã tự chuyển giúp gia đình này qua số tài khoản hoặc kênh chính thức trong câu chuyện. Thiệp sẽ ghi là người gửi tự xác nhận.",see:"Xem số tài khoản và câu chuyện ↗",
+s3:"Viết thiệp",to:"Gửi đến",toh:"(ví dụ: Mẹ, Bà ngoại, Lan)",fr:"Từ",frh:"(tên hoặc biệt danh)",wd:"Chữ thư pháp",wsl:"Lời chúc",city:"Thành phố của bạn",cityh:"(không bắt buộc, để vẽ chuỗi thương)",
+s4:"Chọn mẫu thiệp",mk:"Tạo thiệp",s5:"Chia sẻ",lnl:"Liên kết thiệp",cp:"Chép",cpd:"Đã chép",dll:"Tải về để đăng story hoặc bài viết",dv:"Video story",di:"Ảnh story",df:"Ảnh bài viết",
+vtip:"Video được dựng ngay trên máy bạn, mất khoảng 8 giây.",vmk:"Đang dựng video…",vok:"Xong. Video đã được tải về.",vwebm:"Trình duyệt này lưu video dạng WebM. Nếu Instagram không nhận, hãy dùng Ảnh story hoặc mở trang bằng Safari hay Chrome mới nhất.",vno:"Trình duyệt này chưa dựng được video. Hãy dùng Ảnh story.",
+capl:"Chú thích gợi ý",cpc:"Chép chú thích",tip:"Mẹo: đăng video lên story TikTok, Facebook hoặc Instagram, rồi gắn liên kết thiệp bằng sticker liên kết hoặc dán vào phần bình luận. Trên Zalo, hãy dùng nút Chia sẻ để gửi thẳng.",
+fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên và lời chúc chỉ nằm trong liên kết thiệp, không được lưu trên máy chủ.",pvn:"Xem trước. Thiệp thật có độ nét cao.",
+sh:"Chia sẻ",fb:"Facebook",ms:"Messenger",shf:"Gửi video",
+e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã tự chuyển giúp qua kênh chính thức.",
+dto:"bạn",dfr:"Một người thương bạn",
+c_top:"LÌ XÌ MỘT ĐIỀU TỐT",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_chw:"hãy chọn một mái nhà đang chờ để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
+og1:"Một lì xì thương gửi bạn",og2:w=>`Ai đó đã giúp ${w} thay cho bạn. Mở thiệp để đọc lời chúc.`,og3:"Mở thiệp để chọn một mái nhà đang chờ và đọc lời chúc.",
+tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Hãy chọn một mái nhà để gửi thương về",v_chd:"Mỗi câu chuyện có số tài khoản hoặc kênh chính thức để giúp thẳng đến gia đình.",
+v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
+cap:(s,u)=>`Tết này mình lì xì một điều tốt 🧧 ${s} Mở thiệp và cùng gửi thương về: ${u}\n#LìXìThương #ThươngVề #Tết2027`,capd:w=>`Mình đã giúp ${w}.`,capc:"Chọn một mái nhà đang chờ và giúp thẳng đến gia đình.",shT:"Một lì xì thương gửi bạn 🧧"},
+en:{nav:"Stories",lang:"Tiếng Việt",kick:"Lunar New Year 2027",h1a:"Give a",h1b:"good deed",
+lead:"This year, instead of a red envelope, help a family who is waiting in the name of someone you love, then send them a Tết card with a video for your story. The card is made on your device; we don't store your names or wishes.",
+s1:"How to give",m1:"I helped in their name",m1d:"You sent help to a family through the official channel, and you're giving that good deed to the person you love.",m0:"Let them choose",m0d:"They open the card, read the stories and choose a home to help themselves.",
+s2:"The family you helped",stl:"Story",cf:"I sent help to this family myself, using the account number or official channel in the story. The card will say this was confirmed by the sender.",see:"See the account number and story ↗",
+s3:"Write the card",to:"To",toh:"(e.g. Mom, Grandma, Lan)",fr:"From",frh:"(name or nickname)",wd:"Calligraphy word",wsl:"Wish",city:"Your city",cityh:"(optional, draws the chain of love)",
+s4:"Pick a design",mk:"Make the card",s5:"Share",lnl:"Card link",cp:"Copy",cpd:"Copied",dll:"Download for your story or a post",dv:"Story video",di:"Story image",df:"Post image",
+vtip:"The video is made right on your device and takes about 8 seconds.",vmk:"Making the video…",vok:"Done. The video has been downloaded.",vwebm:"This browser saves video as WebM. If Instagram won't take it, use the story image, or open this page in the latest Safari or Chrome.",vno:"This browser can't make the video yet. Use the story image instead.",
+capl:"Suggested caption",cpc:"Copy caption",tip:"Tip: post the video to your TikTok, Facebook or Instagram story, then add the card link with a link sticker or in the comments. For Zalo, use the Share button to send it directly.",
+fine:"Thương Về never receives money and doesn't check transfers. Names and wishes live only inside the card link and are never stored on a server.",pvn:"Preview. The real card is high resolution.",
+sh:"Share",fb:"Facebook",ms:"Messenger",shf:"Send video",
+e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself through the official channel.",
+dto:"you",dfr:"Someone who loves you",
+c_top:"A GOOD DEED AS LÌ XÌ",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_chw:"choose a home that is waiting and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
+og1:"A lì xì of love, for you",og2:w=>`Someone helped ${w} in your name. Open the card to read their wish.`,og3:"Open the card to choose a home that is waiting, and read the wish.",
+tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Choose a home to send love to",v_chd:"Every story has an account number or official channel, so help goes straight to the family.",
+v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} people. Send a good deed on to someone you love.`:"Send a good deed on to someone you love.",v_save:"Save the card",v_own:"Make my own card",v_note:"The sender confirmed they helped. Thương Về never receives money and doesn't check transfers.",
+cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose a home that is waiting and help the family directly.",shT:"A lì xì of love, for you 🧧"}};
+const t=()=>T[lang];
+
+/* payload in the link: never sent to any server (the part after # stays in the browser) */
+const enc=o=>{const b=new TextEncoder().encode(JSON.stringify(o));let s="";b.forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
+const dec=s=>{try{s=s.replace(/-/g,"+").replace(/_/g,"/");const b=atob(s);return JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0))))}catch(e){return null}};
+const clean=(s,n)=>String(s||"").replace(/[\u0000-\u001f<>]/g," ").replace(/\s+/g," ").trim().slice(0,n);
+const norm=p=>p&&{v:1,s:byK[p.s]?p.s:"",l:p.l==="en"?"en":"vi",to:clean(p.to,28),fr:clean(p.fr,28),w:Math.min(W.length-1,Math.max(0,p.w|0)),m:clean(p.m,160),d:Math.min(D.length-1,Math.max(0,p.d|0)),c:Math.min(9999,Math.max(1,p.c|0||1)),r:(Array.isArray(p.r)?p.r:[]).map(x=>clean(x,24)).filter(Boolean).slice(-6)};
+
+/* ---------- drawing ---------- */
+const rng=seed=>()=>(seed=(seed*16807)%2147483647)/2147483647;
+const cl=x=>Math.max(0,Math.min(1,x)),ease=x=>x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2;
+const wrap=(c,s,w)=>{const o=[];let l="";for(const x of String(s).split(" ")){const n=l?l+" "+x:x;if(c.measureText(n).width>w&&l){o.push(l);l=x}else l=n}if(l)o.push(l);return o};
+const font=(c,f)=>{c.font=f};
+const flower=(c,x,y,r,d,rot,open=1)=>{c.save();c.translate(x,y);c.rotate(rot);c.scale(open,open);
+ for(let i=0;i<5;i++){c.save();c.rotate(i*Math.PI*2/5);const g=c.createRadialGradient(0,-r*.55,r*.05,0,-r*.55,r*.62);g.addColorStop(0,d.fl[0]);g.addColorStop(1,d.fl[1]);c.fillStyle=g;c.beginPath();c.ellipse(0,-r*.55,r*.42,r*.56,0,0,Math.PI*2);c.fill();c.restore()}
+ c.strokeStyle=d.fc;c.lineWidth=r*.05;for(let i=0;i<9;i++){const a=i*Math.PI*2/9;c.beginPath();c.moveTo(0,0);c.lineTo(Math.cos(a)*r*.38,Math.sin(a)*r*.38);c.stroke();c.fillStyle=d.fc;c.beginPath();c.arc(Math.cos(a)*r*.4,Math.sin(a)*r*.4,r*.045,0,7);c.fill()}
+ c.fillStyle=d.fc;c.beginPath();c.arc(0,0,r*.14,0,7);c.fill();c.restore()};
+const bud=(c,x,y,r,d)=>{c.fillStyle=d.fl[1];c.beginPath();c.ellipse(x,y,r*.32,r*.42,.4,0,7);c.fill()};
+/* a blossom branch along a cubic curve; p = 0..1 how much of it has grown */
+const branch=(c,pts,u,d,seed,p=1)=>{const [a,b,e,f]=pts,B=(t,i)=>(1-t)**3*a[i]+3*(1-t)**2*t*b[i]+3*(1-t)*t*t*e[i]+t**3*f[i];
+ c.save();c.strokeStyle=d.br;c.lineCap="round";const N=40;for(let i=0;i<N*p;i++){const t0=i/N,t1=Math.min(p,(i+1)/N);c.lineWidth=u*(16-12*t0);c.beginPath();c.moveTo(B(t0,0),B(t0,1));c.lineTo(B(t1,0),B(t1,1));c.stroke()}
+ const R=rng(seed);const fl=[];for(let i=0;i<9;i++){const tt=.12+i*.1;if(tt>p)break;const x=B(tt,0),y=B(tt,1),side=i%2?1:-1,len=u*(40+R()*60);const tx=x+side*len*.6,ty=y-len*(.4+R()*.5);c.lineWidth=u*4;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo((x+tx)/2+side*u*10,(y+ty)/2,tx,ty);c.stroke();fl.push([tx,ty,u*(34+R()*22),R()*6,cl((p-tt)*6)]);if(R()>.4)fl.push([x+side*u*8,y+u*6,u*(26+R()*16),R()*6,cl((p-tt)*6)]);if(R()>.5)bud(c,(x+tx)/2,(y+ty)/2-u*8,u*30,d)}
+ fl.forEach(([x,y,r,ro,o])=>o>0&&flower(c,x,y,r,d,ro,.3+.7*o));c.restore()};
+const seal=(c,x,y,s,d,a=-.08)=>{c.save();c.translate(x,y);c.rotate(a);c.fillStyle=d.seal;c.beginPath();c.roundRect(-s/2,-s/2,s,s,s*.08);c.fill();c.strokeStyle=d.sealT;c.lineWidth=s*.035;c.strokeRect(-s*.4,-s*.4,s*.8,s*.8);c.fillStyle=d.sealT;c.textAlign="center";c.textBaseline="middle";font(c,`700 ${s*.2}px "Playfair Display"`);c.fillText("Thương",0,-s*.13);c.fillText("Về",0,s*.17);c.restore()};
+const bgDraw=(c,w,h,d,u,seed=7)=>{const g=c.createLinearGradient(0,0,w*.3,h);g.addColorStop(0,d.bg);g.addColorStop(1,d.bg2);c.fillStyle=g;c.fillRect(0,0,w,h);
+ const R=rng(seed);c.save();c.globalAlpha=.09;c.strokeStyle=d.gold;c.lineWidth=u*2.4;for(let i=0;i<26;i++){const x=R()*w,y=R()*h,r=u*(18+R()*30);for(let k=0;k<3;k++){c.beginPath();c.arc(x+k*r*.9,y,r*(1-k*.18),Math.PI,0);c.stroke()}}c.restore();
+ c.strokeStyle=d.gold;c.globalAlpha=.85;c.lineWidth=u*3;c.strokeRect(u*36,u*36,w-u*72,h-u*72);c.lineWidth=u*1.2;c.strokeRect(u*50,u*50,w-u*100,h-u*100);c.globalAlpha=1};
+/* the red lì xì envelope for the opening moment; k = 0 closed .. 1 gone */
+const envelope=(c,w,h,u,p,k,bob)=>{if(k>=1)return;const tt=t(),ew=u*620,eh=u*880,cx=w/2,cy=h*.5+bob;const fl=cl(k/.45),slide=cl((k-.4)/.6);
+ c.save();c.globalAlpha=1-ease(slide);c.translate(0,ease(slide)*h*.6);
+ c.fillStyle="#0000002a";c.beginPath();c.roundRect(cx-ew/2+u*10,cy-eh/2+u*24,ew,eh,u*26);c.fill();
+ const g=c.createLinearGradient(0,cy-eh/2,0,cy+eh/2);g.addColorStop(0,"#c52a20");g.addColorStop(1,"#8d150f");c.fillStyle=g;c.beginPath();c.roundRect(cx-ew/2,cy-eh/2,ew,eh,u*26);c.fill();
+ c.strokeStyle="#f2c14e";c.lineWidth=u*3;c.beginPath();c.roundRect(cx-ew/2+u*22,cy-eh/2+u*22,ew-u*44,eh-u*44,u*16);c.stroke();
+ c.save();c.translate(cx,cy-eh/2);c.scale(1,1-2*ease(fl));c.fillStyle="#a51e17";c.beginPath();c.moveTo(-ew/2,0);c.lineTo(ew/2,0);c.lineTo(0,eh*.36);c.closePath();c.fill();c.strokeStyle="#f2c14e";c.lineWidth=u*2;c.stroke();c.restore();
+ if(fl<.5){c.fillStyle="#f2c14e";c.beginPath();c.arc(cx,cy-eh/2+eh*.36,u*92,0,7);c.fill();c.fillStyle="#8d150f";c.textAlign="center";c.textBaseline="middle";font(c,`400 ${u*92}px "Water Brush"`);c.fillText(W[p.w][0].split(" ")[0],cx,cy-eh/2+eh*.36+u*6)}
+ c.fillStyle="#fff4dc";c.textAlign="center";c.textBaseline="alphabetic";font(c,`600 ${u*30}px "Be Vietnam Pro"`);c.fillText(tt.c_env.toUpperCase(),cx,cy+eh*.2);font(c,`italic 700 ${u*52}px "Playfair Display"`);c.fillText(tt.c_from(p.fr||tt.dfr),cx,cy+eh*.2+u*70);
+ c.restore()};
+/* st: env, word, txt, foot (0..1 each); full = finished card */
+const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],tt=T[p.l]||T.vi,s=byK[p.s],u=w/1080,story=h/w>1.5;
+ const prev=lang;lang=p.l;
+ c.save();c.textBaseline="alphabetic";bgDraw(c,w,h,d,u,p.d*11+5);
+ branch(c,[[w+u*20,u*70],[w*.92,u*80],[w*.84,u*130],[w*.72,u*118]],u*.9,d,3+p.d,st.grow);
+ branch(c,[[-u*20,h-u*90],[w*.07,h-u*100],[w*.13,h-u*150],[w*.21,h-u*160]],u*.8,d,9+p.d,st.grow);
+ const Y=story?{top:200,to:300,word:770,ws:330,mean:860,wish:1010,gift:1330,chain:1590,foot:1740}:{top:140,to:225,word:560,ws:280,mean:635,wish:745,gift:985,chain:1150,foot:1235};
+ for(const k in Y)Y[k]*=u;
+ c.textAlign="center";const cx=w/2;
+ c.globalAlpha=cl(st.txt*3);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);c.letterSpacing=u*7+"px";c.fillText(tt.c_top,cx,Y.top);c.letterSpacing="0px";
+ c.fillStyle=d.ink;font(c,`italic 700 ${u*62}px "Playfair Display"`);c.fillText(tt.c_to(p.to||tt.dto),cx,Y.to);c.globalAlpha=1;
+ if(st.word>0){const wd=W[p.w][0],sz=Y.ws*(wd.length>4?.74:1);font(c,`400 ${sz}px "Water Brush"`);const mw=c.measureText(wd).width;c.save();c.beginPath();c.rect(cx-mw/2-u*60,Y.word-sz,(mw+u*120)*ease(st.word),sz*1.5);c.clip();c.fillStyle=d.ink;c.fillText(wd,cx,Y.word);c.restore();
+  if(st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);seal(c,Math.min(w-u*110,cx+mw/2+u*70),Y.word-sz*.62,u*100,d,.1);c.globalAlpha=1}
+  if(p.l==="en"){c.globalAlpha=st.word;c.fillStyle=d.soft;font(c,`italic 700 ${u*30}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,cx,Y.mean);c.globalAlpha=1}}
+ if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*u*30);
+  c.fillStyle=d.ink;font(c,`400 ${u*(story?44:40)}px "Be Vietnam Pro"`);const lh=u*(story?66:58);wrap(c,p.m,u*840).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
+  const gy=Y.gift;c.strokeStyle=d.gold;c.lineWidth=u*2;c.beginPath();c.moveTo(cx-u*60,gy-u*76);c.lineTo(cx+u*60,gy-u*76);c.stroke();
+  c.fillStyle=d.soft;font(c,`400 ${u*36}px "Be Vietnam Pro"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):tt.c_ch(p.fr||tt.dfr),cx,gy);
+  c.fillStyle=d.ink;font(c,`700 ${u*(story?50:44)}px "Playfair Display"`);(s?wrap(c,s.w[p.l==="en"?1:0]+".",u*860):wrap(c,tt.c_chw,u*860)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*70+i*u*(story?62:56)));
+  c.restore()}
+ if(st.foot>0){c.globalAlpha=ease(st.foot);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);
+  if(p.c>1||p.r.length>1){c.fillText(tt.c_n(p.c).toUpperCase(),cx,Y.chain);if(p.r.length){c.fillStyle=d.ink;font(c,`italic 700 ${u*34}px "Playfair Display"`);c.fillText(p.r.join("  →  "),cx,Y.chain+u*52)}}
+  else if(s){c.fillStyle=d.soft;font(c,`400 ${u*26}px "Be Vietnam Pro"`);c.fillText("("+tt.c_self+")",cx,Y.chain)}
+  c.fillStyle=d.ink;font(c,`600 ${u*30}px "Be Vietnam Pro"`);c.fillText("#LìXìThương  ·  #ThươngVề",cx,Y.foot);c.fillStyle=d.soft;font(c,`400 ${u*27}px "Be Vietnam Pro"`);c.fillText(SITE,cx,Y.foot+u*46);c.globalAlpha=1}
+ if(st.env<1)envelope(c,w,h,u,p,st.env,Math.sin(Date.now()/380)*u*8*(st.env===0?1:0));
+ c.restore();lang=prev};
+/* link preview: no personal names, only the story */
+const drawOG=(c,k)=>{const w=1200,h=630,u=1.1,s=byK[k],d=D[0],tt=T.vi;bgDraw(c,w,h,d,u,5);branch(c,[[w+20,40],[w*.92,50],[w*.85,100],[w*.76,92]],u*.7,d,4);
+ c.textBaseline="alphabetic";c.textAlign="center";c.fillStyle=d.ink;font(c,`400 170px "Water Brush"`);c.fillText("Thương",310,370);seal(c,500,250,80,d,.1);
+ c.textAlign="left";c.fillStyle=d.gold;font(c,`600 22px "Be Vietnam Pro"`);c.letterSpacing="5px";c.fillText(tt.c_top,620,250);c.letterSpacing="0px";
+ c.fillStyle=d.ink;font(c,`700 50px "Playfair Display"`);wrap(c,tt.og1,520).forEach((l,i)=>c.fillText(l,620,312+i*60));
+ c.fillStyle=d.soft;font(c,`400 26px "Be Vietnam Pro"`);wrap(c,s?`Ai đó đã giúp ${s.w[0]} thay cho bạn.`:"Hãy chọn một mái nhà đang chờ để gửi thương về.",520).slice(0,3).forEach((l,i)=>c.fillText(l,620,440+i*38));
+ c.fillStyle=d.ink;font(c,`600 22px "Be Vietnam Pro"`);c.fillText("#LìXìThương · "+SITE,620,h-70)};
+
+const fontsReady=async()=>{try{await Promise.all(['400 60px "Water Brush"','400 40px "Be Vietnam Pro"','600 40px "Be Vietnam Pro"','700 40px "Be Vietnam Pro"','700 40px "Playfair Display"','italic 700 40px "Playfair Display"'].map(f=>document.fonts.load(f,"Thương Lộc Bình an ĐđƯư")))}catch(e){}};
+const blob=(cv,type="image/png")=>new Promise(r=>cv.toBlob(r,type,.92));
+const save=(b,name)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)};
+/* timeline of the opening, in seconds */
+const at=s=>({env:cl((s-1.3)/1.1),grow:cl((s-1.6)/2.2),word:cl((s-2.2)/1.5),txt:cl((s-3.5)/1.1),foot:cl((s-4.5)/.8)});
+const record=async(p,onp)=>{const cv=$("rc");cv.width=1080;cv.height=1920;const c=cv.getContext("2d");
+ if(!cv.captureStream||!window.MediaRecorder)return null;
+ const types=["video/mp4;codecs=avc1.42E01E","video/mp4;codecs=avc1","video/mp4","video/webm;codecs=vp9","video/webm;codecs=vp8","video/webm"],mt=types.find(x=>MediaRecorder.isTypeSupported(x));if(!mt)return null;
+ const stream=cv.captureStream(30),rec=new MediaRecorder(stream,{mimeType:mt,videoBitsPerSecond:7e6}),parts=[];rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
+ const done=new Promise(r=>rec.onstop=r);drawCard(c,1080,1920,p,at(0));rec.start(250);const t0=performance.now(),LEN=8;
+ await new Promise(res=>{const f=()=>{const s=(performance.now()-t0)/1000;drawCard(c,1080,1920,p,at(s));onp&&onp(s/LEN);if(s<LEN)requestAnimationFrame(f);else res()};requestAnimationFrame(f)});
+ rec.stop();await done;stream.getTracks().forEach(x=>x.stop());return{b:new Blob(parts,{type:mt.split(";")[0]}),ext:mt.includes("mp4")?"mp4":"webm"}};
+
+/* ---------- maker ---------- */
+let P0={c:1,r:[]},word=0,des=0,cur=null,link="";
+const val=()=>norm({s:document.querySelector("input[name=mode]:checked").value==="1"?$("st").value:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
+const pcx=$("pc").getContext("2d");
+let raf=0;const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p)})};
+const sumUp=()=>{const s=byK[$("st").value],tt=t();$("sum").innerHTML=s?`<b>${esc(s.t[L()])}</b>${esc(s.m[L()])}<br><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${tt.see}</a>`:""};
+const modeUp=()=>{const on=document.querySelector("input[name=mode]:checked").value==="1";$("fs2").hidden=!on;$("n3").textContent=on?3:2;$("n4").textContent=on?4:3;preview()};
+const fillMaker=()=>{const tt=t();
+ $("st").innerHTML=SS.map(s=>`<option value="${esc(s.k)}">${esc(s.w[L()].replace(/^./,x=>x.toUpperCase()))}</option>`).join("");
+ $("wd").innerHTML=W.map((x,i)=>`<button type="button" data-w="${i}" aria-pressed="${i===word}"><b>${x[0]}</b><span>${lang==="vi"?"":x[1]}</span></button>`).join("");
+ $("sw").innerHTML=D.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===des}" aria-label="${esc(x.n[L()])}" style="background:linear-gradient(160deg,${x.bg},${x.bg2})"><span>${esc(x.n[L()])}</span></button>`).join("");
+ const ws=$("ws"),wi=ws.selectedIndex>0?ws.selectedIndex:0;ws.innerHTML=WISH[lang].map((x,i)=>`<option value="${i}">${esc(x.length>60?x.slice(0,58)+"…":x)}</option>`).join("");ws.selectedIndex=wi;
+ if(!$("m").dataset.own)$("m").value=wi<4?WISH[lang][wi]:"";
+ $("to").placeholder=lang==="vi"?"Mẹ":"Mom";$("fr").placeholder=lang==="vi"?"Lan":"Lan";$("city").placeholder=lang==="vi"?"Seattle, Hà Nội…":"Seattle, Hanoi…"};
+const text=()=>{const tt=t();document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>{const v=tt[e.dataset.t];if(typeof v==="string")e.textContent=v});$("lang").textContent=tt.lang};
+const caption=p=>{const tt=T[p.l],s=byK[p.s];return tt.cap(s?tt.capd(s.w[p.l==="en"?1:0]):tt.capc,link)};
+const shareRow=p=>{const tt=t(),u=encodeURIComponent(link),mob=/Android|iPhone|iPad/i.test(navigator.userAgent);
+ $("shr").innerHTML=(navigator.share?`<button type="button" class="btn red" id="nsh">${tt.sh}</button>`:"")+`<a class="btn line" target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">${tt.fb}</a>`+(mob?`<a class="btn line" href="fb-messenger://share/?link=${u}">${tt.ms}</a>`:"");
+ $("nsh")?.addEventListener("click",()=>navigator.share({title:T[p.l].shT,text:caption(p),url:link}).catch(()=>{}))};
+const make=e=>{e.preventDefault();const tt=t(),p=val();$("err").textContent="";
+ if(document.querySelector("input[name=mode]:checked").value==="1"){if(!p.s){$("err").textContent=tt.e1;return}if(!$("cf").checked){$("err").textContent=tt.e2;$("cf").focus();return}}
+ cur=p;const s=byK[p.s];link=new URL(`t/${s?s.sl:"chon"}.html`,location.href).href+"#c="+enc(p);
+ $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;$("vn").textContent=tt.vtip;$("out").scrollIntoView({behavior:"smooth",block:"start"})};
+const copy=async(v,b)=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}const o=b.textContent;b.textContent=t().cpd;setTimeout(()=>b.textContent=o,1400)};
+const still=async(h)=>{const cv=$("rc");cv.width=1080;cv.height=h;drawCard(cv.getContext("2d"),1080,h,cur);return blob(cv)};
+const fileShare=async(b,name)=>{const f=new File([b],name,{type:b.type});if(navigator.canShare&&navigator.canShare({files:[f]})&&/Android|iPhone|iPad/i.test(navigator.userAgent)){try{await navigator.share({files:[f],text:caption(cur)});return}catch(e){if(e.name==="AbortError")return}}save(b,name)};
+const initMaker=()=>{$("maker").hidden=false;$("view").hidden=true;
+ const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1));
+ const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=tiep.d|0}
+ fillMaker();text();
+ const want=q.get("s");if(want&&byK[want])$("st").value=want;
+ sumUp();modeUp();
+ $("f").addEventListener("input",e=>{if(e.target.id==="m")$("m").dataset.own=1;preview()});
+ $("f").addEventListener("change",e=>{if(e.target.name==="mode")modeUp();if(e.target.id==="st")sumUp();if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
+ $("wd").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;word=+b.dataset.w;$("wd").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
+ $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;des=+b.dataset.d;$("sw").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
+ $("f").addEventListener("submit",make);
+ $("cpl").addEventListener("click",e=>copy(link,e.currentTarget));$("cpc").addEventListener("click",e=>copy($("cap").value,e.currentTarget));
+ $("di").addEventListener("click",async()=>fileShare(await still(1920),"thiep-tet-thuong-ve-story.png"));
+ $("df").addEventListener("click",async()=>fileShare(await still(1350),"thiep-tet-thuong-ve.png"));
+ $("dv").addEventListener("click",async e=>{const b=e.currentTarget,tt=t();if(b.disabled)return;b.disabled=true;$("pg").hidden=false;$("vn").textContent=tt.vmk;
+  const r=await record(cur,x=>$("pg").firstElementChild.style.width=Math.min(100,x*100)+"%");b.disabled=false;$("pg").hidden=true;
+  if(!r){$("vn").textContent=tt.vno;return}$("vn").textContent=r.ext==="webm"?tt.vwebm:tt.vok;fileShare(r.b,"thiep-tet-thuong-ve."+r.ext)});
+ $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}const k=$("st").value;fillMaker();$("st").value=k;text();sumUp();preview();if(cur){cur=val();make(new Event("submit"))}});
+ preview()};
+
+/* ---------- recipient ---------- */
+const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text();const tt=t(),cv=$("vc"),c=cv.getContext("2d"),s=byK[p.s];
+ document.title=tt.shT+" · Thương Về";$("tap").textContent=tt.tap;
+ let go=false,t0=0;const idle=()=>{if(go)return;drawCard(c,1080,1920,p,at(0));requestAnimationFrame(idle)};idle();
+ const after=()=>{const a=$("aft"),here=new URL("./",location.href).href,story=s?`./#s=${encodeURIComponent(s.id)}`:"";
+  a.innerHTML=(s?`<h2>${esc(tt.v_where)}</h2><p class="meta">${esc(s.m[L()])}</p><p><b>${esc(s.t[L()])}.</b> ${esc(s.x[L()])}</p><div class="row"><a class="btn" href="${story}">${esc(tt.v_read)}</a><a class="btn line" href="${story}">${esc(tt.v_help)}</a></div>`
+   :`<h2>${esc(tt.v_ch)}</h2><p class="meta">${esc(tt.v_chd)}</p><div class="pick">${[...SS.filter(x=>x.k[0]==="f").slice(0,4),...SS.filter(x=>x.k[0]!=="f").slice(0,4)].map(x=>`<a href="./#s=${encodeURIComponent(x.id)}"><b>${esc(x.t[L()])}</b><span>${esc(x.w[L()].replace(/^./,y=>y.toUpperCase()))}</span></a>`).join("")}</div><a class="btn line" href="./#stories">${lang==="vi"?"Xem tất cả câu chuyện":"See all stories"}</a>`)+
+   `<div class="chain"><b>${esc(tt.v_pass)}</b><p>${esc(tt.v_passd(p.c))}</p><div class="row"><a class="btn red" href="tet.html#tiep=${enc({c:p.c,r:p.r,d:p.d})}">🧧 ${esc(tt.v_pass)}</a><button type="button" class="btn line" id="vs">${esc(tt.v_save)}</button></div></div>`+(s?`<p class="note">${esc(tt.v_note)}</p>`:"");
+  $("vs").addEventListener("click",async()=>{const cv2=$("rc");cv2.width=1080;cv2.height=1920;drawCard(cv2.getContext("2d"),1080,1920,p);save(await blob(cv2),"thiep-tet-thuong-ve.png")});
+  requestAnimationFrame(()=>a.classList.add("on"))};
+ const open=()=>{if(go)return;go=true;$("tap").remove();t0=performance.now()-1300;const f=()=>{const x=(performance.now()-t0)/1000;drawCard(c,1080,1920,p,at(x));if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
+ $("stage").addEventListener("click",open);$("stage").tabIndex=0;$("stage").setAttribute("role","button");$("stage").setAttribute("aria-label",tt.tap);$("stage").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+ $("lang").addEventListener("click",()=>{location.href="tet.html"})};
+
+(async()=>{await fontsReady();
+ const q=new URLSearchParams(location.search);
+ if(q.has("og")){const cv=document.createElement("canvas");cv.width=1200;cv.height=630;drawOG(cv.getContext("2d"),q.get("og"));window.OG=cv.toDataURL("image/jpeg",.86);return}
+ const h=new URLSearchParams(location.hash.slice(1)),p=norm(dec(h.get("c")||""));
+ if(p)initView(p);else initMaker()})();
+}
+</script>
+</body>
+</html>
