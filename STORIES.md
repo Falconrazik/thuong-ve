@@ -16,15 +16,27 @@ Every story on thuongve.org lives in **`data/stories.js`**, one entry per person
 
 ## Sources
 
-| Source | What to take |
-|---|---|
-| Mái Ấm Gia Đình Việt: maiamgiadinhviet.vn/hoan-canh/ and the show's YouTube channel | Each new episode (Friday, HTV7) has three children. The official page lists each family's bank account. |
-| Dân trí, Tấm lòng nhân ái: dantri.com.vn/tam-long-nhan-ai.htm | Each case has a case number (mã số) and the newspaper's own giving channel. |
-| VnExpress, Tuổi Trẻ, Thanh Niên and provincial papers (Báo Cần Thơ, Báo Gia Lai…) | Charity sections that name the person and say how to help. |
-| GiveNow: givenow.vn/du-an/ | Fundraising projects by registered funds; money goes to the fund's official account. |
-| Save Vietnam's Wildlife, FOUR PAWS, other registered charities | Animal rescue stories with an official donation page. |
+Prefer sources that publish a **video on their own official YouTube channel** (we embed it) or real photos on their own page (we link to them; we never copy press photos, see below).
 
-Never use social-media posts, screenshots, or accounts that only appear in comments.
+| Source | Video? | How people give |
+|---|---|---|
+| Mái Ấm Gia Đình Việt (HTV7, Friday): maiamgiadinhviet.vn/hoan-canh/ and the show's YouTube clips | Yes, one clip per child | Each family's own bank account, on the official page |
+| Cặp lá yêu thương (VTV1, with the Bank for Social Policies): VTV's YouTube and vtv.vn | Yes | The programme's own account at Ngân hàng Chính sách xã hội; copy it from the current episode or official page, never from an old article |
+| Trái tim cho em (VTV, Quỹ Tấm lòng Việt, Viettel): children needing heart surgery | Yes | Quỹ Tấm lòng Việt's official channel for that case |
+| Sát cánh cùng gia đình Việt (VOH radio, TP.HCM): voh.com.vn | Sometimes | The programme account; VOH publishes weekly donor lists per case |
+| Dân trí, Tấm lòng nhân ái: dantri.com.vn/tam-long-nhan-ai.htm | Sometimes | The newspaper's account with the case number (mã số) |
+| VTC News, Lá lành đùm lá rách: vtcnews.vn/la-lanh-dum-la-rach-269.html | Sometimes | The newspaper's account; weekly donor lists |
+| VietNamNet charity pages | Sometimes | The newspaper's account; reporters deliver the money |
+| VnExpress, Tuổi Trẻ, Thanh Niên and provincial papers (Báo Cần Thơ, Báo Gia Lai…) | Sometimes | As the article says |
+| GiveNow (givenow.vn/du-an/) and Trái tim MoMo campaigns by registered funds | Photos on their page | The fund's official page or app |
+| Save Vietnam's Wildlife, FOUR PAWS, other registered charities | Yes, on their channels | Their official donation page |
+
+Never use social-media posts, screenshots, reposts, or accounts that only appear in comments.
+
+### Videos and images
+
+- **Video:** embed only a YouTube video posted on the programme's or organisation's **own official channel**, by its 11-character id in `video`, with `vc` naming the channel (e.g. `["Video chính thức của chương trình Cặp lá yêu thương trên kênh VTV.", "Official video by Cặp lá yêu thương on VTV's channel."]`). Never re-upload or download videos.
+- **Images:** press and charity photos belong to their owners, so we do not copy them onto the site. The card links to the real photos on the source page ("Xem ảnh thật"), and can carry one of our own ink-wash illustrations (`ph`). Only use a photo directly if its owner has given permission or it has an open licence (e.g. Wikimedia Commons CC BY), and record the credit in `art`.
 
 ## Rules that protect the people giving
 
@@ -48,6 +60,8 @@ Common to every entry
 | `ph`, `art` | Optional ink-wash illustration (`img/<ph>.svg`, caption in `art`) and the small stamp drawing used in the journal. |
 | `done` | `1` when the source says they have been helped. |
 | `checked` | `YYYY-MM-DD` the account was last compared with the source. |
+| `date` | `YYYY-MM-DD` the source published or aired the story. The site groups letters by this week ("Tuần này", "Tuần trước", …); stories older than six weeks go under "Trước đó". |
+| `video`, `vc` | Optional official YouTube video id for any story, and `[caption vi, caption en]` naming the channel (families use the show caption automatically). |
 | `tet` | Optional `{w: ["phrase vi", "phrase en"]}` used on the Tết card, e.g. "bà Ngô Thị Thương ở Đà Nẵng". Defaults to "<name> ở <province>". |
 
 Mái Ấm families (`type: "family"`): `ep` (episode number, must exist in `episodes`), `g` (`boy`/`girl`), `a` (age), `p` (province), `s` (slug), `nm` (full name), `b` (bank), `video` (11-character YouTube id of the child's clip). Add the episode to `episodes` as `{n, y}` first.

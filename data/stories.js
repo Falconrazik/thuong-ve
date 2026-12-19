@@ -53,7 +53,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-11"
   },
   {
    "key": "f-luu-pham-ha-vy",
@@ -90,7 +91,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-11"
   },
   {
    "key": "f-tran-nguyen-tan-dung",
@@ -127,7 +129,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-11"
   },
   {
    "key": "f-nguyen-tran-bao-khanh",
@@ -160,7 +163,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-04"
   },
   {
    "key": "f-le-thi-hien",
@@ -193,7 +197,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-04"
   },
   {
    "key": "f-nguyen-yen-nhi",
@@ -226,7 +231,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-12-04"
   },
   {
    "key": "f-bui-thi-linh-dan",
@@ -259,7 +265,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-11-27"
   },
   {
    "key": "f-ho-thi-quynh-chi",
@@ -292,7 +299,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-11-27"
   },
   {
    "key": "f-le-thi-binh-an",
@@ -325,7 +333,8 @@ window.TV_DATA={
      "Trang chính thức của chương trình và mô tả video tập này trên kênh Bee Comm Network",
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
-   }
+   },
+   "date": "2026-11-27"
   },
   {
    "key": "o-chung-tay-giup-be-bao-quyen-dieu-tri-khop-goi",
@@ -492,7 +501,8 @@ window.TV_DATA={
      "bà Lê Thị Hường ở Cần Thơ",
      "Mrs. Lê Thị Hường in Cần Thơ"
     ]
-   }
+   },
+   "date": "2026-03-05"
   },
   {
    "key": "s-ngo-thi-thuong",
@@ -537,7 +547,8 @@ window.TV_DATA={
      "bà Ngô Thị Thương ở Đà Nẵng",
      "Mrs. Ngô Thị Thương in Đà Nẵng"
     ]
-   }
+   },
+   "date": "2026-04-16"
   },
   {
    "key": "s-le-van-nuoc",
@@ -566,7 +577,8 @@ window.TV_DATA={
     "Mr. Lê Văn Nước, 68, lives in An Giang. His wife had a stroke and is bedridden. Nearly 70, he still goes out every day to sell lottery tickets so he can care for her.\nAfter Dân trí told their story, readers around the country gave more than 151 million đồng. In October 2026, the newspaper and the commune's Fatherland Front handed the money to him in person.\nHe thanked the readers and said he would put most of it in savings as a long-term fund for his wife's medicine. To him it is priceless support in old age, so the two of them can get through each day in peace.",
     "This appeal has closed. The story is here so you can see that help arrived."
    ],
-   "province": "An Giang"
+   "province": "An Giang",
+   "date": "2026-10-17"
   },
   {
    "key": "s-vi-thi-xuan",
@@ -611,7 +623,8 @@ window.TV_DATA={
      "cụ Vi Thị Xuân ở Lâm Đồng",
      "Mrs. Vi Thị Xuân, 75, in Lâm Đồng"
     ]
-   }
+   },
+   "date": "2026-12-09"
   },
   {
    "key": "s-chua-lam-quang",
@@ -658,7 +671,8 @@ window.TV_DATA={
      "các cụ ở chùa Lâm Quang",
      "the elders at Lâm Quang pagoda"
     ]
-   }
+   },
+   "date": "2025-12-01"
   },
   {
    "key": "s-te-te-cat-tien",
@@ -711,7 +725,8 @@ window.TV_DATA={
      "một chú tê tê được cứu ở Cát Tiên",
      "a rescued pangolin at Cát Tiên"
     ]
-   }
+   },
+   "date": "2026-08-01"
   },
   {
    "key": "s-gau-chinh",
@@ -752,7 +767,8 @@ window.TV_DATA={
      "gấu Chinh ở Ninh Bình",
      "Chinh the rescued bear in Ninh Bình"
     ]
-   }
+   },
+   "date": "2024-05-01"
   }
  ],
  "art": {

@@ -32,7 +32,6 @@ for x in D["stories"]:
         if x.get("g") not in("boy","girl"):err(k,"g must be boy or girl")
         if not isinstance(x.get("a"),int):err(k,"a (age) must be a number")
         prov=x.get("p")
-        if x.get("video") and not re.match(r"^[\w-]{11}$",x["video"]):err(k,"video must be an 11-character YouTube id")
     elif t=="fund":
         u=x.get("u","")
         if not u.startswith("https://"):err(k,"u must be the official https link")
@@ -66,6 +65,10 @@ for x in D["stories"]:
         if not(isinstance(a.get("src"),list) and len(a["src"])==2):err(k,"account src must say where the number was copied from [vi, en]")
     elif not(isinstance(a.get("no"),list) and len(a["no"])==2):err(k,"account without n needs no: [how to give vi, en]")
     if x.get("checked") and not re.match(r"^\d{4}-\d{2}-\d{2}$",x["checked"]):err(k,"checked must be YYYY-MM-DD")
+    if not x.get("date"):warn(k,"no date, so it is grouped under 'Trước đó' instead of its week")
+    elif not re.match(r"^\d{4}-\d{2}-\d{2}$",x["date"]):err(k,"date must be YYYY-MM-DD (when the source published or aired it)")
+    if x.get("video") and not re.match(r"^[\w-]{11}$",x["video"]):err(k,"video must be an 11-character YouTube id")
+    if x.get("video") and t!="family" and not(isinstance(x.get("vc"),list) and len(x["vc"])==2):err(k,"a video on a non-family story needs vc: [caption vi, caption en] naming the official channel")
 for w in W:print("warning ·",w)
 for e in E:print("ERROR   ·",e)
 print(f"{len(D['stories'])} stories, {len(E)} errors, {len(W)} warnings")
