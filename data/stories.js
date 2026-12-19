@@ -717,7 +717,15 @@ window.TV_DATA={
      "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức, không riêng cho chú tê tê này.",
      "SVW's official donate page. Gifts go to the group's general fund, not only to this pangolin."
     ],
-    "u": "https://www.svw.vn/donate"
+    "u": "https://www.svw.vn/donate",
+    "intl": {
+     "u": "https://www.svw.vn/donate",
+     "o": "Save Vietnam's Wildlife",
+     "m": [
+      "PayPal, hoặc chuyển khoản quốc tế bằng USD, EUR, GBP, AUD (thông tin trên trang của SVW)",
+      "PayPal, or an international transfer in USD, EUR, GBP or AUD (details on SVW's page)"
+     ]
+    }
    },
    "tet": {
     "sl": "s-te-te-cat-tien",
@@ -759,7 +767,15 @@ window.TV_DATA={
     "no": [
      "Four Paws nhận ủng hộ qua trang quyên góp trực tuyến, không công bố số tài khoản Việt Nam.",
      "Four Paws takes gifts through its online donate page and lists no Vietnamese bank account."
-    ]
+    ],
+    "intl": {
+     "u": "https://donate.four-paws.org/s/saddestbears",
+     "o": "FOUR PAWS",
+     "m": [
+      "Trang quyên góp trực tuyến của FOUR PAWS, nhận ủng hộ từ nước ngoài",
+      "FOUR PAWS' online donate page, open to donors abroad"
+     ]
+    }
    },
    "tet": {
     "sl": "s-gau-chinh",
@@ -1248,7 +1264,15 @@ window.TV_DATA={
     "no": [
      "Animals Asia nhận ủng hộ qua trang web chính thức (animalsasia.org, nút Donate). Thương Về chưa xác minh được số tài khoản trong nước nên không ghi số ở đây.",
      "Animals Asia takes gifts on its official site (animalsasia.org, Donate button). Thương Về could not verify a Vietnamese bank account, so none is listed here."
-    ]
+    ],
+    "intl": {
+     "u": "https://www.animalsasia.org/",
+     "o": "Animals Asia",
+     "m": [
+      "Trang chính thức của Animals Asia, bấm nút Donate",
+      "Animals Asia's official site, use the Donate button"
+     ]
+    }
    },
    "video": "_xMP-8LBNK8",
    "vc": [
@@ -1295,7 +1319,15 @@ window.TV_DATA={
     "no": [
      "Bài báo không kêu gọi quyên góp cho riêng các chú gấu này. Nếu muốn giúp những chú gấu còn bị nhốt, hãy ủng hộ qua trang chính thức của Animals Asia hoặc FOUR PAWS.",
      "The article makes no appeal for these bears. To help bears still in cages, give through the official sites of Animals Asia or FOUR PAWS."
-    ]
+    ],
+    "intl": {
+     "u": "https://www.animalsasia.org/",
+     "o": "Animals Asia",
+     "m": [
+      "Trang chính thức của Animals Asia, bấm nút Donate",
+      "Animals Asia's official site, use the Donate button"
+     ]
+    }
    },
    "tet": {
     "sl": "s-gau-oriole-cuckoo",
@@ -1337,7 +1369,15 @@ window.TV_DATA={
     "no": [
      "Bài báo không kêu gọi quyên góp cho riêng các chú gấu này. Nếu muốn giúp những chú gấu còn bị nhốt, hãy ủng hộ qua trang chính thức của Animals Asia hoặc FOUR PAWS.",
      "The article makes no appeal for these bears. To help bears still in cages, give through the official sites of Animals Asia or FOUR PAWS."
-    ]
+    ],
+    "intl": {
+     "u": "https://www.animalsasia.org/",
+     "o": "Animals Asia",
+     "m": [
+      "Trang chính thức của Animals Asia, bấm nút Donate",
+      "Animals Asia's official site, use the Donate button"
+     ]
+    }
    },
    "tet": {
     "sl": "s-gau-odyssey",
@@ -1380,7 +1420,15 @@ window.TV_DATA={
     "no": [
      "FOUR PAWS nhận ủng hộ qua trang quyên góp chính thức cho khu bảo tồn gấu ở Việt Nam. Thương Về không ghi số tài khoản vì đây là trang thanh toán quốc tế.",
      "FOUR PAWS takes gifts through its official donate page for the Vietnam bear sanctuary. No bank account is listed because it is an international payment page."
-    ]
+    ],
+    "intl": {
+     "u": "https://donate.four-paws.org/s/bearsanctuary-vietnam",
+     "o": "FOUR PAWS",
+     "m": [
+      "Trang quyên góp trực tuyến của FOUR PAWS, nhận ủng hộ từ nước ngoài",
+      "FOUR PAWS' online donate page, open to donors abroad"
+     ]
+    }
    },
    "tet": {
     "sl": "s-gau-lili-lulu-lac",
@@ -1434,7 +1482,15 @@ window.TV_DATA={
      "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
      "SVW's official donate page. Gifts go to the group's general fund."
     ],
-    "u": "https://www.svw.vn/donate"
+    "u": "https://www.svw.vn/donate",
+    "intl": {
+     "u": "https://www.svw.vn/donate",
+     "o": "Save Vietnam's Wildlife",
+     "m": [
+      "PayPal, hoặc chuyển khoản quốc tế bằng USD, EUR, GBP, AUD (thông tin trên trang của SVW)",
+      "PayPal, or an international transfer in USD, EUR, GBP or AUD (details on SVW's page)"
+     ]
+    }
    },
    "video": "UaefUoKFwOU",
    "vc": [
@@ -1493,7 +1549,15 @@ window.TV_DATA={
      "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
      "SVW's official donate page. Gifts go to the group's general fund."
     ],
-    "u": "https://www.svw.vn/donate"
+    "u": "https://www.svw.vn/donate",
+    "intl": {
+     "u": "https://www.svw.vn/donate",
+     "o": "Save Vietnam's Wildlife",
+     "m": [
+      "PayPal, hoặc chuyển khoản quốc tế bằng USD, EUR, GBP, AUD (thông tin trên trang của SVW)",
+      "PayPal, or an international transfer in USD, EUR, GBP or AUD (details on SVW's page)"
+     ]
+    }
    },
    "video": "DgxS0UTylKY",
    "vc": [
@@ -1553,7 +1617,15 @@ window.TV_DATA={
      "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
      "SVW's official donate page. Gifts go to the group's general fund."
     ],
-    "u": "https://www.svw.vn/donate"
+    "u": "https://www.svw.vn/donate",
+    "intl": {
+     "u": "https://www.svw.vn/donate",
+     "o": "Save Vietnam's Wildlife",
+     "m": [
+      "PayPal, hoặc chuyển khoản quốc tế bằng USD, EUR, GBP, AUD (thông tin trên trang của SVW)",
+      "PayPal, or an international transfer in USD, EUR, GBP or AUD (details on SVW's page)"
+     ]
+    }
    },
    "tet": {
     "sl": "s-te-te-cuc-phuong-6-2026",
