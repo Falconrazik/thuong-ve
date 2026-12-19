@@ -1072,12 +1072,12 @@ window.TV_DATA={
    "u": "https://thanhnien.vn/ba-ngoai-84-tuoi-ban-nhang-nuoi-chau-tot-nghiep-dai-hoc-loai-xuat-sac-185261207132102785.htm",
    "vi": [
     "Bán nhang nuôi cháu tốt nghiệp xuất sắc",
-    "Bà Trần Thị Phận 84 tuổi tự tay làm nhang và bán gần chợ Bình Điền, TP.HCM. Bằng những bó nhang ấy, bà nuôi đứa cháu ngoại khôn lớn.\nNăm nay cháu tốt nghiệp đại học loại xuất sắc. Đây là một câu chuyện vui: không cần quyên góp, nhưng nếu đi ngang chợ Bình Điền, ghé mua một bó nhang của bà là một cách nói lời cảm ơn.\nCâu chuyện của bà là lời nhắc rằng những gánh hàng nhỏ bên đường có thể nuôi cả một tương lai. Thương Về giữ câu chuyện này để cảm ơn bà, và để những ai đi ngang chợ Bình Điền nhớ ghé mua một bó nhang.",
+    "Bà Trần Thị Phận 84 tuổi tự tay làm nhang và bán gần chợ Bình Điền, TP.HCM. Bằng những bó nhang ấy, bà nuôi đứa cháu ngoại khôn lớn.\nNăm nay cháu tốt nghiệp đại học loại xuất sắc. Đây là một câu chuyện vui: không cần quyên góp, nhưng nếu đi ngang chợ Bình Điền, ghé mua một bó nhang của bà là một cách nói lời cảm ơn.\nCâu chuyện của bà là lời nhắc rằng những gánh hàng nhỏ bên đường có thể nuôi cả một tương lai. Thương Về giữ câu chuyện này ở đây như một lời cảm ơn bà.",
     "Không kêu gọi quyên góp. Mua nhang ủng hộ bà là đủ."
    ],
    "en": [
     "Selling incense, she raised a grandson to graduate with honors",
-    "Mrs. Trần Thị Phận, 84, makes incense by hand and sells it near Bình Điền market in Ho Chi Minh City. With those bundles she raised her grandson.\nThis year he graduated from university with honors. It is a happy story: no appeal, but if you pass Bình Điền market, buying a bundle from her is a way to say thank you.\nHer story is a reminder that a small roadside stall can carry a whole future. Thương Về keeps it here to thank her, and so anyone passing Bình Điền market remembers to buy a bundle of incense.",
+    "Mrs. Trần Thị Phận, 84, makes incense by hand and sells it near Bình Điền market in Ho Chi Minh City. With those bundles she raised her grandson.\nThis year he graduated from university with honors. It is a happy story: no appeal, but if you pass Bình Điền market, buying a bundle from her is a way to say thank you.\nHer story is a reminder that a small roadside stall can carry a whole future. Thương Về keeps it here as a thank-you to her.",
     "No appeal. Buying her incense is enough."
    ],
    "ph": "il-tran-thi-phan",
