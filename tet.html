@@ -217,7 +217,24 @@ textarea{min-height:96px;resize:vertical}
 #maker .sw button canvas{width:100%;height:100%;display:block}
 #maker .sw button span{inset:auto 0 -24px;font-weight:600;color:var(--ink)}
 #maker .sw button:hover{transform:translateY(-5px) rotate(-1deg)}
-#maker .sw button[aria-pressed=true]{outline:none;transform:translateY(-6px) scale(1.03);box-shadow:0 0 0 3px light-dark(#fffdf8,#1b1817),0 0 0 5px var(--acc),0 24px 30px -16px #0009}
+#maker .cvh{font:600 15px/1.3 "Be Vietnam Pro",sans-serif;margin:26px 0 10px;color:var(--ink)}
+.cv{display:flex;gap:12px;overflow-x:auto;padding:6px 4px 30px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.cv::-webkit-scrollbar{display:none}
+.cv button{flex:0 0 64px;scroll-snap-align:start;border:0;padding:0;background:none;cursor:pointer;position:relative;font:inherit}
+.cv button i{display:block;width:64px;aspect-ratio:320/500;border-radius:4px;background-size:cover;background-position:center;box-shadow:0 8px 14px -10px #0009;transition:transform .2s}
+.cv button span{position:absolute;left:-6px;right:-6px;top:calc(100% + 5px);font-size:10.5px;line-height:1.15;text-align:center;color:var(--soft)}
+.cv button[aria-pressed=true] i{transform:translateY(-4px);box-shadow:0 0 0 2px #fffdf8,0 0 0 4px var(--acc),0 14px 18px -10px #0009}
+.cv button[aria-pressed=true] span{color:var(--ink);font-weight:600}
+/* themed envelope covers on the recipient side */
+.lx.cv-on .lx-front{background:var(--ebg)}
+.lx.cv-on .lx-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.lx.cv-on .lx-back{background:var(--eback)}
+.lx.cv-on .lx-addr{left:47%;right:6%;top:71.5%;background:var(--el0);outline-color:color-mix(in srgb,var(--el2) 70%,transparent)}
+.lx.cv-on .lx-addr::before{background:var(--el1);border-color:var(--el2)}
+.lx.cv-on .lx-k{color:var(--el2)}.lx.cv-on .lx-rule{background:color-mix(in srgb,var(--el2) 55%,transparent)}
+.lx.cv-on .lx-to,.lx.cv-on .lx-from{color:var(--etoc)}
+.lx.cv-on .lx-seal svg rect:first-child{fill:var(--es0)}.lx.cv-on .lx-seal svg rect+rect{stroke:var(--es1)}.lx.cv-on .lx-seal b{color:var(--es1)}
+.sw button[aria-pressed=true]{outline:none;transform:translateY(-6px) scale(1.03);box-shadow:0 0 0 3px light-dark(#fffdf8,#1b1817),0 0 0 5px var(--acc),0 24px 30px -16px #0009}
 .seal-btn{width:100%;padding:18px 20px!important;font-size:18px!important;margin-top:4px;position:relative;overflow:hidden;background:linear-gradient(135deg,#c52a20,#8d150f)!important;border:0!important;color:#fff!important;box-shadow:0 16px 30px -14px #8d150f;transition:transform .2s,box-shadow .2s}
 .seal-btn:hover{transform:translateY(-2px);box-shadow:0 22px 34px -14px #8d150f}
 .seal-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#fff5 50%,transparent 65%);transform:translateX(-100%);animation:shine 3.2s 1s infinite}
@@ -410,6 +427,8 @@ textarea{min-height:96px;resize:vertical}
 <h2 data-n="q4">Chọn mẫu thiệp</h2>
 <p class="sub" data-n="p4">Mỗi mẫu là một tấm thiệp thật, đã có tên và lời chúc của bạn.</p>
 <div class="sw" id="sw"></div>
+<h3 class="cvh" data-n="q5e">Phong bao</h3>
+<div class="cv" id="cv" role="group"></div>
 <p class="err" id="err" role="alert"></p>
 <button type="submit" class="btn red seal-btn"><span class="sb-ic" aria-hidden="true">🧧</span><span data-t="mk">Tạo thiệp</span></button>
 </section>
@@ -466,7 +485,15 @@ const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một đi
 en:["Happy Lunar New Year! This year my lì xì to you is a good deed: the chance to help someone in need.","This year's Tết gift isn't in an envelope. It's the smile you'll send to someone in need.","Sending love home, even from far away. Wishing you all a peaceful year.","Wishing you a year full enough that there's always love to give.","Write your own wish"]};
 const D=[{n:["Phong bao đỏ","Red envelope"],bg:"#a8201a",bg2:"#6f110d",ink:"#fff4dc",soft:"#f6d9a8",gold:"#f2c14e",seal:"#f2c14e",sealT:"#7a120d",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
 {n:["Hoa đào","Peach blossom"],bg:"#fcebe6",bg2:"#f3c9c0",ink:"#6e1712",soft:"#8f4a40",gold:"#c0392b",seal:"#b3261e",sealT:"#fff4dc",fl:["#f3a3b4","#e86f8c"],fc:"#fff1c9",br:"#4a2a20"},
-{n:["Hoa mai","Apricot blossom"],bg:"#fbf3df",bg2:"#efdcab",ink:"#5e1a10",soft:"#7f5130",gold:"#c98a12",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffc928","#f2a900"],fc:"#c2561a",br:"#4a2a20"}];
+{n:["Hoa mai","Apricot blossom"],bg:"#fbf3df",bg2:"#efdcab",ink:"#5e1a10",soft:"#7f5130",gold:"#c98a12",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffc928","#f2a900"],fc:"#c2561a",br:"#4a2a20"},
+{k:"tt",art:1,e:"tt",n:["Truyền thống","Traditional"],bg:"#a11a12",bg2:"#6e0d08",ink:"#fff1d6",soft:"#f6d9a8",gold:"#f2cf73",seal:"#f2c14e",sealT:"#8d150f",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"tn",art:1,e:"tn",n:["Thư nhà","Letter home"],bg:"#f5efe2",bg2:"#e9e0cc",ink:"#1f2a44",soft:"#6b5f55",gold:"#c43d2b",seal:"#b8341f",sealT:"#f5efe2",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"gc",art:1,e:"gc",n:["Giấy cắt","Paper-cut"],bg:"#7d170f",bg2:"#e0683a",ink:"#fff0d6",soft:"#ffd9b0",gold:"#f7c873",seal:"#f3a15a",sealT:"#7d170f",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"td",art:1,e:"td",n:["Trống đồng","Bronze drum"],bg:"#16302a",bg2:"#0b1715",ink:"#efe3cc",soft:"#cfc3ab",gold:"#d9ad6c",seal:"#e7b877",sealT:"#16302a",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"mn",art:1,e:"mn",n:["Một nét","One stroke"],bg:"#f8f5ee",bg2:"#ece6da",ink:"#151312",soft:"#5d574f",gold:"#c0301f",seal:"#c0301f",sealT:"#f8f5ee",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"rs",art:1,e:"pd",n:["Riso hoa mai","Riso blossoms"],bg:"#f3eee4",bg2:"#e9e2d4",ink:"#1d3f6e",soft:"#1d6fc0",gold:"#ff3f9e",seal:"#ff3f9e",sealT:"#ffffff",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
+{k:"lu",art:1,e:"m1",n:["Lụa & dập nổi","Silk & emboss"],bg:"#efe6d4",bg2:"#e8dcc4",ink:"#4a3a22",soft:"#5c4b33",gold:"#c9a24f",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"}];
+const DART=D.map((x,i)=>i).filter(i=>D[i].art),D0=D.findIndex(x=>x.k==="tt");
 const T={vi:{nav:"Câu chuyện",nab:"Về chúng tôi",lang:"English",kick:"Tết Đinh Mùi 2027",h1a:"Lì xì một",h1b:"điều tốt",
 lead:"Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ đọc những câu chuyện thật và tự chọn một người đang cần giúp để gửi thương về. Không cần đăng ký, và chúng tôi không bao giờ nhận tiền.",
 s1:"Chọn cách lì xì",m1:"Tôi đã giúp thay cho họ",m1d:"Bạn đã chuyển giúp một gia đình qua kênh chính thức, và tặng điều tốt ấy cho người nhận.",m0:"Lì xì để họ tự chọn",m0d:"Người nhận mở thiệp, đọc các câu chuyện và tự chọn một người để giúp.",
@@ -539,7 +566,7 @@ const qr=(s,a,memo)=>`https://img.vietqr.io/image/${s.ac.bin}-${s.ac.n}-compact2
 const enc=o=>{const b=new TextEncoder().encode(JSON.stringify(o));let s="";b.forEach(x=>s+=String.fromCharCode(x));return btoa(s).replace(/\+/g,"-").replace(/\//g,"_").replace(/=+$/,"")};
 const dec=s=>{try{s=s.replace(/-/g,"+").replace(/_/g,"/");const b=atob(s);return JSON.parse(new TextDecoder().decode(Uint8Array.from(b,c=>c.charCodeAt(0))))}catch(e){return null}};
 const clean=(s,n)=>String(s||"").replace(/[\u0000-\u001f<>]/g," ").replace(/\s+/g," ").trim().slice(0,n);
-const norm=p=>p&&{v:1,s:byK[p.s]?p.s:"",l:p.l==="en"?"en":"vi",to:clean(p.to,28),fr:clean(p.fr,28),w:Math.min(W.length-1,Math.max(0,p.w|0)),m:clean(p.m,160),d:Math.min(D.length-1,Math.max(0,p.d|0)),c:Math.min(9999,Math.max(1,p.c|0||1)),id:String(p.id||"").replace(/[^a-z0-9]/g,"").slice(0,12),a:num(p.a||0),r:(Array.isArray(p.r)?p.r:[]).map(x=>clean(x,24)).filter(Boolean).slice(-6)};
+const norm=p=>p&&{v:1,s:byK[p.s]?p.s:"",l:p.l==="en"?"en":"vi",to:clean(p.to,28),fr:clean(p.fr,28),w:Math.min(W.length-1,Math.max(0,p.w|0)),m:clean(p.m,160),d:Math.min(D.length-1,Math.max(0,p.d|0)),e:byE[p.e]?p.e:"",c:Math.min(9999,Math.max(1,p.c|0||1)),id:String(p.id||"").replace(/[^a-z0-9]/g,"").slice(0,12),a:num(p.a||0),r:(Array.isArray(p.r)?p.r:[]).map(x=>clean(x,24)).filter(Boolean).slice(-6)};
 
 /* ---------- drawing ---------- */
 const rng=seed=>()=>(seed=(seed*16807)%2147483647)/2147483647;
@@ -572,8 +599,79 @@ const envelope=(c,w,h,u,p,k,bob)=>{if(k>=1)return;const tt=t(),ew=u*620,eh=u*880
  c.restore()};
 /* st: env, word, txt, foot (0..1 each); full = finished card */
 const bal=(c,t,mw)=>{const n=wrap(c,t,mw).length;if(n<2)return wrap(c,t,mw);let lo=mw*.5,hi=mw;for(let i=0;i<14;i++){const m=(lo+hi)/2;wrap(c,t,m).length>n?lo=m:hi=m}return wrap(c,t,hi)};
+/* ---------- art cards (designs 3..9) and envelope covers ---------- */
+const IMG={},img=src=>{if(!IMG[src]){const i=new Image();i.decoding="async";i.src=src;IMG[src]=i;i.onload=()=>dispatchEvent(new Event("tvimg"))}return IMG[src]};
+const okImg=i=>i&&i.complete&&i.naturalWidth>0;
+const need=p=>{const d=D[p.d],e=byE[p.e||d.e],a=[];if(d.art)a.push(artSrc(d.k));if(e&&e.k!=="tt")a.push(envSrc(e.k));return Promise.race([Promise.all(a.map(x=>{const i=img(x);return okImg(i)?1:new Promise(r=>{i.addEventListener("load",r,{once:true});i.addEventListener("error",r,{once:true})})})),new Promise(r=>setTimeout(r,6000))])};
+const ENV=[{k:"tt",n:["Truyền thống","Traditional"],bg:"#a8201a"},
+ {k:"tn",n:["Thư nhà","Airmail"],bg:"#f3ecdd",flap:"#ece3cf",flapE:"#d3c6a8",back:"#d9ccb0",lab:["#fffdf7","#fffdf7","#24508a"],toc:"#1f2a44",seal:["#b3261e","#fbe9c9"],ring:"#7e1a12"},
+ {k:"gc",n:["Giấy cắt","Paper-cut"],bg:"#7d170f",flap:"#9d1f14",flapE:"#c23a22",back:"#5a0d08",lab:["#ffe7c2","#fff3df","#c23a22"],toc:"#5a0d08",seal:["#f3a15a","#7d170f"],ring:"#e0683a"},
+ {k:"td",n:["Trống đồng","Bronze drum"],bg:"#16302a",flap:"#1d3d35",flapE:"#d9ad6c",back:"#0c1a17",lab:["#efe3c8","#f6ecd6","#b07a3c"],toc:"#1a2a26",seal:["#e7b877","#2a1a08"],ring:"#8a5a26"},
+ {k:"mn",n:["Một nét","One stroke"],bg:"#e39a2c",flap:"#d68a22",flapE:"#fff1cf",back:"#b8701a",lab:["#fbf8f1","#f6ecd6","#c8321f"],toc:"#3a1a0c",seal:["#c8321f","#fbf1dc"],ring:"#fbf1dc"},
+ {k:"pd",n:["Đào & son","Peach & red"],bg:"#fadde5",flap:"#f6c9d5",flapE:"#c8321f",back:"#e9b4c2",lab:["#fbf8f1","#fdf3f5","#c8321f"],toc:"#3a1410",seal:["#c8321f","#fbf1dc"],ring:"#fbf1dc"},
+ {k:"m1",n:["Mận chín","Ripe plum"],bg:"#8e2250",flap:"#9a2a5a",flapE:"#f0cf7a",back:"#5e1234",lab:["#fbf6ea","#fbf6ea","#c9a24f"],toc:"#4a1030",seal:["#e8bd5c","#5a3410"],ring:"#9c6b1c"},
+ {k:"b2",n:["Trời xuân","Spring sky"],bg:"#a9cbe6",flap:"#9cc2e0",flapE:"#fffbea",back:"#7fa9cc",lab:["#fbf8f1","#f6ecd6","#c9492f"],toc:"#1f2a44",seal:["#f6ecd6","#a8201a"],ring:"#c9492f"}];
+const byE=Object.fromEntries(ENV.map(x=>[x.k,x]));
+const envSrc=k=>`img/tet/e-${k}.jpg`,artSrc=k=>`img/tet/c-${k}.jpg`;
+/* text layouts, in a 540 x 960 card */
+const FX={wb:"400 S \"Water Brush\"",pf:"italic 700 S \"Playfair Display\"",ds:"600 S \"Dancing Script\"",dsb:"700 S \"Dancing Script\"",bv:"600 S \"Be Vietnam Pro\"",bvb:"700 S \"Be Vietnam Pro\""};
+const GOLD=["#9c6b1c","#f2cf73","#fff3c8","#d9a648","#f6dc8b","#8a5a16"],BRONZE=["#7a4f22","#e7b877","#fbe2b0","#b07a3c","#e8bf82","#8a5a26"];
+const LY={
+ tt:{x:270,cap:[250,"#f2cf73"],to:[302,"pf",31,"#fff1d6"],word:[528,206,"foil",GOLD],seal:[442,404,46],dv:[612,"#f2cf73"],wish:[662,"ds",27,"#fff1d6",390,37],gift:[788,"ds",21,"#f6d9a8","dsb",26,"#fff1d6",33],foot:[906,"#f2cf73"]},
+ tn:{x:52,al:"left",cap:[72,"#c43d2b"],sub:[92,"#6b5f55"],lead:[292,"#6b5f55"],to:[366,"wb",80,"#1f2a44","name"],rule:[384,"#1f2a4433",300],word:[598,214,"solid","#b8341f",-.08],seal:[452,598,54],wish:[676,"ds",26,"#2a2622",420,36],gift:[800,"ds",21,"#6b5f55","dsb",25,"#1f2a44",32],foot:[912,"#6b5f55"]},
+ gc:{x:270,cap:[70,"#f7c873"],to:[372,"pf",30,"#ffe3bd"],word:[540,168,"shadow","#fff0d6"],seal:[452,430,44],wish:[594,"ds",25,"#ffd9b0",410,33],gift:[702,"ds",20,"#ffd9b0","dsb",25,"#fff0d6",31],foot:[928,"#7d170f"]},
+ td:{x:270,cap:[72,"#d9ad6c"],word:[268,196,"foil",BRONZE],seal:[460,166,44],to:[334,"pf",29,"#efe3cc"],wish:[384,"ds",25,"#e6dac2",420,33],gift:[492,"ds",20,"#cfc3ab","dsb",25,"#efe3cc",31],foot:[928,"#d9ad6c"]},
+ mn:{x:270,cap:[96,"#5d574f"],sub2:1,word:[440,150,"solid","#151312"],seal:[424,248,44],to:[676,"pf",33,"#151312"],wish:[724,"ds",24,"#3a3530",420,32],gift:[836,"ds",19,"#8b8379","dsb",24,"#151312",30],foot:[936,"#8b8379"]},
+ rs:{x:46,al:"left",cap:[62,"#1d6fc0"],lead:[262,"#1d6fc0"],to:[338,"wb",76,"#ff3f9e","name"],word:[590,226,"riso","#1d6fc0"],wish:[650,"bv",19,"#1d3f6e",360,28],gift:[750,"bv",15,"#1d6fc0","bvb",19,"#1d3f6e",27],foot:[880,"#1d6fc0"]},
+ lu:{x:270,cap:[214,"#8c6a2a"],word:[450,170,"foil",GOLD],to:[612,"pf",31,"#4a3a22"],wish:[660,"ds",24,"#5c4b33",380,32],gift:[770,"ds",19,"#8c6a2a","dsb",24,"#4a3a22",30],foot:[876,"#8c6a2a"]}};
+const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0.al||"center";
+ const Y=v=>story?v*U:h/2+(v-480)*U*.7,F=v=>v*U*(story?1:.86),X=v=>v*U;
+ const im=img(artSrc(d.k));
+ if(okImg(im)){if(story)c.drawImage(im,0,0,w,h);else{const sh=im.naturalHeight*w/im.naturalWidth;c.drawImage(im,0,(h-sh)/2,w,sh)}}
+ else{const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,d.bg);g.addColorStop(1,d.bg2);c.fillStyle=g;c.fillRect(0,0,w,h)}
+ const x0=X(L0.x);c.textAlign=al;const ff=(k,sz)=>font(c,FX[k].replace("S",F(sz)+"px"));
+ const cap=(txt,y,col,sz=10.5,ls=.32)=>{c.fillStyle=col;font(c,`600 ${F(sz)}px "Be Vietnam Pro"`);c.letterSpacing=F(sz*ls)+"px";c.fillText(txt.toUpperCase(),x0+(al==="center"?F(sz*ls)/2:0),Y(y));c.letterSpacing="0px"};
+ const vi=p.l!=="en";
+ c.globalAlpha=cl(st.txt*3);
+ if(L0.cap)cap(tt.c_top,L0.cap[0],L0.cap[1]);
+ if(L0.sub)cap(vi?"Xuân Đinh Mùi · 2027":"Lunar New Year · 2027",L0.sub[0],L0.sub[1],9,.24);
+ if(L0.lead)cap(vi?"Gửi":"To",L0.lead[0],L0.lead[1],9.5,.3);
+ {const [y,f,sz,col,mode]=L0.to,name=p.to||tt.dto,txt=mode==="name"?name+",":tt.c_to(name);ff(f,sz);let fs=sz;while(c.measureText(txt).width>X(al==="center"?470:440)&&fs>sz*.5){fs*=.92;ff(f,fs)}c.fillStyle=col;c.fillText(txt,x0,Y(y))}
+ if(L0.rule){c.fillStyle=L0.rule[1];c.fillRect(x0,Y(L0.rule[0]),X(L0.rule[2]),Math.max(1,U))}
+ c.globalAlpha=1;
+ if(st.word>0){const [y,sz0,sty,col,rot=0]=L0.word,wd=W[p.w][0];let sz=sz0*(wd.length>4?.72:1);ff("wb",sz);let mw=c.measureText(wd).width;const lim=X(al==="center"?480:450);if(mw>lim){sz*=lim/mw;ff("wb",sz);mw=lim}
+  const wx=al==="center"?x0:x0-X(8),cx=al==="center"?x0:wx+mw/2,yy=Y(y);
+  c.save();c.beginPath();c.rect(cx-mw/2-X(40),yy-F(sz)*1.05,(mw+X(80))*ease(st.word),F(sz)*1.5);c.clip();c.translate(cx,yy);c.rotate(rot);c.translate(-cx,-yy);
+  if(sty==="foil"){const g=c.createLinearGradient(cx-mw/2,yy-F(sz)*.9,cx+mw/2,yy);col.forEach((v,i)=>g.addColorStop(i/(col.length-1),v));c.shadowColor="#00000066";c.shadowOffsetY=F(1.5);c.shadowBlur=F(3);c.fillStyle=g}
+  else if(sty==="shadow"){c.shadowColor="#3a0904aa";c.shadowOffsetY=F(6);c.shadowBlur=F(14);c.fillStyle=col}
+  else if(sty==="riso"){c.globalAlpha=.75;c.fillStyle="#ff5fae";c.fillText(wd,wx+X(6),yy+X(6));c.globalAlpha=1;c.globalCompositeOperation="multiply";c.fillStyle=col}
+  else c.fillStyle=col;
+  c.fillText(wd,wx,yy);c.restore();
+  if(L0.seal&&st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);const [sx,sy,ss]=L0.seal;seal(c,X(sx),Y(sy),F(ss),d,-.12);c.globalAlpha=1}
+  if(!vi){c.globalAlpha=st.word*.9;c.fillStyle=L0.wish[3];font(c,`italic 700 ${F(15)}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,x0,yy+F(sty==="riso"?40:30));c.globalAlpha=1}}
+ if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*U*14);
+  const [wy,wf,wsz,wc,wmw,wlh]=L0.wish;ff(wf,wsz);c.fillStyle=wc;bal(c,p.m,X(wmw)).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(wy)+i*F(wlh)));
+  if(L0.dv){const dy=Y(L0.dv[0]);c.strokeStyle=L0.dv[1];c.fillStyle=L0.dv[1];c.lineWidth=Math.max(1,U*.8);c.beginPath();c.moveTo(x0-X(60),dy);c.lineTo(x0-X(10),dy);c.moveTo(x0+X(10),dy);c.lineTo(x0+X(60),dy);c.stroke();c.save();c.translate(x0,dy);c.rotate(Math.PI/4);c.fillRect(-X(3),-X(3),X(6),X(6));c.restore()}
+  const [gy,g1,gs1,gc1,g2,gs2,gc2,glh]=L0.gift;ff(g1,gs1);c.fillStyle=gc1;c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),x0,Y(gy));
+  ff(g2,gs2);c.fillStyle=gc2;(s?bal(c,s.w[vi?0:1]+".",X(wmw+20)):bal(c,tt.c_chw,X(wmw+20))).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(gy)+F(glh)*(i+1)));
+  c.restore()}
+ if(st.foot>0){c.globalAlpha=ease(st.foot);const [fy,fc]=L0.foot;
+  if(p.c>1)cap(tt.c_n(p.c),fy-22,fc,8.5,.2);
+  cap(`${p.fr||tt.dfr} · #LìXìThương · ${SITE}`,fy,fc,9,.2);c.globalAlpha=1}
+};
+/* canvas envelope in the video, for a cover image */
+const envArt=(c,w,h,u,p,k,bob,e)=>{const im=img(envSrc(e.k));if(!okImg(im))return false;const tt=t(),ew=u*620,eh=ew*500/320,cx=w/2,cy=h*.5+bob,fl=cl(k/.45),slide=cl((k-.4)/.6),x=cx-ew/2,y=cy-eh/2;
+ c.save();c.globalAlpha=1-ease(slide);c.translate(0,ease(slide)*h*.6);
+ c.fillStyle="#0000002a";c.beginPath();c.roundRect(x+u*10,y+u*24,ew,eh,u*18);c.fill();
+ c.save();c.beginPath();c.roundRect(x,y,ew,eh,u*18);c.clip();c.drawImage(im,x,y,ew,eh);c.restore();
+ const lx=x+ew*.47,ly=y+eh*.72,lw=ew*.47,lh=eh*.176;c.save();c.translate(lx+lw/2,ly+lh/2);c.rotate(-.044);c.fillStyle=e.lab[0];c.shadowColor="#0005";c.shadowBlur=u*6;c.fillRect(-lw/2,-lh/2,lw,lh);c.shadowBlur=0;c.fillStyle=e.lab[1];c.strokeStyle=e.lab[2];c.lineWidth=u*1.5;c.fillRect(-lw/2+u*10,-lh/2+u*10,lw-u*20,lh-u*20);c.strokeRect(-lw/2+u*10,-lh/2+u*10,lw-u*20,lh-u*20);
+  c.textAlign="center";c.fillStyle=e.lab[2];font(c,`700 ${u*14}px "Be Vietnam Pro"`);c.fillText(p.l==="en"?"TO":"GỬI",0,-lh*.24);c.fillStyle=e.toc;font(c,`400 ${u*62}px "Water Brush"`);c.fillText(p.to||tt.dto,0,lh*.14);font(c,`700 ${u*26}px "Dancing Script"`);c.fillText(tt.c_from(p.fr||tt.dfr),0,lh*.38);c.restore();
+ c.save();c.translate(cx,y);c.scale(1,1-2*ease(fl));c.fillStyle=e.flap;c.shadowColor="#0005";c.shadowBlur=u*10;c.beginPath();c.moveTo(-ew/2,0);c.lineTo(ew/2,0);c.lineTo(ew/2,eh*.08);c.lineTo(0,eh*.416);c.lineTo(-ew/2,eh*.08);c.closePath();c.fill();c.shadowBlur=0;c.strokeStyle=e.flapE;c.lineWidth=u*2.4;c.beginPath();c.moveTo(-ew/2,eh*.08);c.lineTo(0,eh*.416);c.lineTo(ew/2,eh*.08);c.stroke();c.restore();
+ if(fl<.5){const sx=cx,sy=y+eh*.416,ss=u*118;c.save();c.translate(sx,sy);c.rotate(-.1);c.fillStyle=e.seal[0];c.beginPath();c.roundRect(-ss/2,-ss/2,ss,ss,u*6);c.fill();c.strokeStyle=e.seal[1];c.lineWidth=u*2;c.strokeRect(-ss*.4,-ss*.4,ss*.8,ss*.8);c.fillStyle=e.seal[1];c.textAlign="center";c.textBaseline="middle";font(c,`400 ${u*40}px "Water Brush"`);c.fillText("Thương",0,u*4);c.restore()}
+ c.restore();return true};
 const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],tt=T[p.l]||T.vi,s=byK[p.s],u=w/1080,story=h/w>1.5;
  const prev=lang;lang=p.l;
+ if(d.art){c.save();c.textBaseline="alphabetic";drawArt(c,w,h,p,st,d,tt,s);if(st.env<1){const e=byE[p.e||d.e];const bob=Math.sin(Date.now()/380)*u*8*(st.env===0?1:0);if(!(e&&e.k!=="tt"&&envArt(c,w,h,u,p,st.env,bob,e)))envelope(c,w,h,u,p,st.env,bob)}c.restore();lang=prev;return}
  c.save();c.textBaseline="alphabetic";bgDraw(c,w,h,d,u,p.d*11+5);
  branch(c,[[w+u*20,u*70],[w*.92,u*80],[w*.84,u*130],[w*.72,u*118]],u*.9,d,3+p.d,st.grow);
  branch(c,[[-u*20,h-u*90],[w*.07,h-u*100],[w*.13,h-u*150],[w*.21,h-u*160]],u*.8,d,9+p.d,st.grow);
@@ -611,7 +709,7 @@ const showImg=b=>{const u=URL.createObjectURL(b),o=document.createElement("div")
 const save=(b,name)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)};
 /* timeline of the opening, in seconds */
 const at=s=>({env:cl((s-1.3)/1.1),grow:cl((s-1.6)/2.2),word:cl((s-2.2)/1.5),txt:cl((s-3.5)/1.1),foot:cl((s-4.5)/.8)});
-const record=async(p,onp)=>{const cv=$("rc");cv.width=1080;cv.height=1920;const c=cv.getContext("2d");
+const record=async(p,onp)=>{await need(p);const cv=$("rc");cv.width=1080;cv.height=1920;const c=cv.getContext("2d");
  if(!cv.captureStream||!window.MediaRecorder)return null;
  const types=["video/mp4;codecs=avc1.42E01E","video/mp4;codecs=avc1","video/mp4","video/webm;codecs=vp9","video/webm;codecs=vp8","video/webm"],mt=types.find(x=>MediaRecorder.isTypeSupported(x));if(!mt)return null;
  const stream=cv.captureStream(30),rec=new MediaRecorder(stream,{mimeType:mt,videoBitsPerSecond:7e6}),parts=[];rec.ondataavailable=e=>e.data.size&&parts.push(e.data);
@@ -620,13 +718,13 @@ const record=async(p,onp)=>{const cv=$("rc");cv.width=1080;cv.height=1920;const 
  rec.stop();await done;stream.getTracks().forEach(x=>x.stop());return{b:new Blob(parts,{type:mt.split(";")[0]}),ext:mt.includes("mp4")?"mp4":"webm"}};
 
 /* ---------- maker ---------- */
-let CID=rid(),P0={c:1,r:[]},word=0,des=0,cur=null,link="";
-const val=()=>norm({id:CID,a:$("sha").checked?num($("amt").value):0,s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
+let CID=rid(),P0={c:1,r:[]},word=0,des=D0,cov="",cur=null,link="";
+const val=()=>norm({id:CID,a:$("sha").checked?num($("amt").value):0,s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,e:cov||D[des].e,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
 const pcx=$("pc").getContext("2d");
 let raf=0;const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p)})};
 const fillMaker=()=>{const tt=t();
  $("wd").innerHTML=W.map((x,i)=>`<button type="button" data-w="${i}" aria-pressed="${i===word}"><b>${x[0]}</b><span>${lang==="vi"?"":x[1]}</span></button>`).join("");
- $("sw").innerHTML=D.map((x,i)=>`<button type="button" data-d="${i}" aria-pressed="${i===des}" aria-label="${esc(x.n[L()])}" style="background:linear-gradient(160deg,${x.bg},${x.bg2})"><span>${esc(x.n[L()])}</span></button>`).join("");
+ $("sw").innerHTML=DART.map(i=>[D[i],i]).map(([x,i])=>`<button type="button" data-d="${i}" aria-pressed="${i===des}" aria-label="${esc(x.n[L()])}" style="background:linear-gradient(160deg,${x.bg},${x.bg2})"><span>${esc(x.n[L()])}</span></button>`).join("");
  const ws=$("ws"),wi=ws.selectedIndex>0?ws.selectedIndex:0;ws.innerHTML=WISH[lang].map((x,i)=>`<option value="${i}">${esc(x.length>60?x.slice(0,58)+"…":x)}</option>`).join("");ws.selectedIndex=wi;
  if(!$("m").dataset.own)$("m").value=wi<4?WISH[lang][wi]:"";
  $("to").placeholder=lang==="vi"?"Mẹ":"Mom";$("fr").placeholder=lang==="vi"?"Lan":"Lan";$("city").placeholder=lang==="vi"?"Seattle, Hà Nội…":"Seattle, Hanoi…"};
@@ -652,7 +750,7 @@ const still=async(h)=>{const cv=$("rc");cv.width=1080;cv.height=h;drawCard(cv.ge
 const fileShare=async(b,name)=>{const f=new File([b],name,{type:b.type});if(navigator.canShare&&navigator.canShare({files:[f]})&&/Android|iPhone|iPad/i.test(navigator.userAgent)){try{await navigator.share({files:[f],text:caption(cur)});return}catch(e){if(e.name==="AbortError")return}}save(b,name)};
 const initMaker=()=>{$("maker").hidden=false;$("maker").style.visibility="";$("view").hidden=true;
  const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1));
- const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=tiep.d|0}
+ const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=D[tiep.d|0]&&D[tiep.d|0].art?tiep.d|0:D0}
  fillMaker();text();
  $("f").addEventListener("input",e=>{if(e.target.id==="m")$("m").dataset.own=1;preview()});
 $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
@@ -674,10 +772,10 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
  preview();studio()};
 /* ---------- card studio: one step at a time, live card, small celebrations ---------- */
 const NT={vi:{hl1:"Chỉ mất một phút",hl2:"Không cần đăng ký",hl3:"Tiền đi thẳng đến người nhận",r0:"Người nhận",r1:"Chữ",r2:"Lời chúc",r3:"Lì xì",r4:"Mẫu thiệp",
-q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",p4:"Mỗi mẫu là tấm thiệp thật, đã có tên và lời chúc của bạn.",
+q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",q5e:"Phong bao lì xì",p4:"Mỗi mẫu là tấm thiệp thật, đã có tên và lời chúc của bạn.",
 back:"← Quay lại",next:"Tiếp",emReq:"Hãy nhập email để chúng tôi báo cho bạn khi người nhận chọn người cần giúp.",emBad:"Email này chưa đúng. Bạn kiểm tra lại giúp nhé.",dk:"Đã niêm phong",dh:"Thiệp của bạn đã sẵn sàng!",edit:"← Sửa thiệp",who:["Mẹ","Ba","Ông","Bà","Anh","Chị","Em","Thầy","Cô","Bạn thân"],mean:["tình thương","bình yên","phúc lành","may mắn","sức khỏe","an lành"]},
 en:{hl1:"Takes one minute",hl2:"No sign-up",hl3:"Money goes straight to the family",r0:"To",r1:"Word",r2:"Wish",r3:"Lì xì",r4:"Design",
-q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",p4:"Each one is your real card, with your names and wish.",
+q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",q5e:"Envelope",p4:"Each one is your real card, with your names and wish.",
 back:"← Back",next:"Next",emReq:"Please enter your email so we can tell you when they choose someone to help.",emBad:"That email doesn't look right. Please check it.",dk:"Sealed",dh:"Your card is ready!",edit:"← Edit the card",who:["Mom","Dad","Grandpa","Grandma","Brother","Sister","My love","Teacher","Best friend"],mean:null}};
 const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const N=()=>NT[lang],steps=[...document.querySelectorAll("#steps .st")],rail=[...document.querySelectorAll("#rail li")],mk=$("maker");let S=-1;
@@ -687,7 +785,11 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const wishes=()=>{const ws=$("ws"),a=WISH[lang];$("wsc").innerHTML=a.map((x,i)=>`<button type="button" data-wi="${i}" class="${i===a.length-1?"own":""}" aria-pressed="${i===ws.selectedIndex}">${esc(x)}</button>`).join("")};
  const count=()=>{$("mc").textContent=$("m").value.length+"/160"};
  const who=()=>{$("who").innerHTML=N().who.map(x=>`<button type="button" data-who="${esc(x)}">${esc(x)}</button>`).join("")};
- let tt=0;const thumbs=()=>{clearTimeout(tt);tt=setTimeout(()=>{const p=val();$("sw").querySelectorAll("[data-d]").forEach(b=>{let c=b.querySelector("canvas");if(!c){c=document.createElement("canvas");c.width=216;c.height=384;b.prepend(c)}drawCard(c.getContext("2d"),216,384,{...p,d:+b.dataset.d})})},180)};
+ const covers=()=>{const cur=cov||D[des].e;$("cv").innerHTML=ENV.map(x=>`<button type="button" data-e="${x.k}" aria-pressed="${x.k===cur}" aria-label="${esc(x.n[L()])}"><i style="background-image:url(${x.k==="tt"?"img/tet/e-tt.jpg":envSrc(x.k)})"></i><span>${esc(x.n[L()])}</span></button>`).join("")};
+ $("sw").addEventListener("click",()=>setTimeout(covers));
+ $("cv").addEventListener("click",e=>{const b=e.target.closest("[data-e]");if(!b)return;cov=b.dataset.e===D[des].e?"":b.dataset.e;covers();preview()});
+ addEventListener("tvimg",()=>{clearTimeout(window.__ti);window.__ti=setTimeout(()=>{thumbs();preview()},60)});
+ let tt=0;const thumbs=()=>{covers();clearTimeout(tt);tt=setTimeout(()=>{const p=val();$("sw").querySelectorAll("[data-d]").forEach(b=>{let c=b.querySelector("canvas");if(!c){c=document.createElement("canvas");c.width=216;c.height=384;b.prepend(c)}drawCard(c.getContext("2d"),216,384,{...p,d:+b.dataset.d})})},180)};
  const labels=()=>{document.querySelectorAll("[data-n]").forEach(e=>{const v=N()[e.dataset.n];if(typeof v==="string")e.textContent=v});nav()};
  const nav=()=>{$("nb").hidden=S===0;$("nx").hidden=S===steps.length-1;$("nxl").textContent=S<steps.length-1?N().next+": "+N()["r"+(S+1)]:""};
  const go=(n,focus=true)=>{n=Math.max(0,Math.min(steps.length-1,n));if(n===S&&!steps[n].hidden)return;const back=n<S;steps.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle("back",back)});S=n;
@@ -815,7 +917,7 @@ const LXMAI=`<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M8 54C18 44 22
 const LX=(p,cv,S0,done)=>{const st=$("stage"),vi=p.l!=="en",tt=T[p.l]||T.vi;
  const pre=document.createElement("canvas");pre.width=540;pre.height=960;drawCard(pre.getContext("2d"),540,960,p,S0);
  cv.classList.add("lxhide");
- const o=document.createElement("div");o.className="lx";o.innerHTML=`<div class="lx-bg">${LXSCN}<i class="lx-pt" style="--x:12%;--d:0s;--t:11s;--c:#f3a6b7"></i><i class="lx-pt" style="--x:28%;--d:3.5s;--t:13s;--c:#f0a3b4"></i><i class="lx-pt" style="--x:70%;--d:1.5s;--t:12s;--c:#f3a6b7"></i><i class="lx-pt" style="--x:86%;--d:6s;--t:14s;--c:#f0a3b4"></i><i class="lx-pt" style="--x:45%;--d:8s;--t:12.5s;--c:#f7c3cd"></i><i class="lx-pt" style="--x:60%;--d:4.5s;--t:15s;--c:#f7c3cd"></i></div><canvas class="lx-fx"></canvas><div class="lx-env" style="--rx:0deg;--ry:0deg"><div class="lx-glow"></div><div class="lx-in"><div class="lx-back"></div><img class="lx-card" alt="" src="${pre.toDataURL("image/jpeg",.9)}"><div class="lx-front">${LXSVG}<i class="lx-frame"></i><div class="lx-loc">Lộc</div><div class="lx-stamp"><div>${LXMAI}<small>THƯƠNG VỀ</small><b>2027</b></div></div><svg class="lx-pm" viewBox="0 0 120 120"><defs><path id="lxpc" d="M60 60m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><circle cx="60" cy="60" r="49" fill="none" stroke="#f3d27a" stroke-width="2"/><circle cx="60" cy="60" r="33" fill="none" stroke="#f3d27a" stroke-width="1.2"/><text font-size="10.5" letter-spacing="2.2" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif" font-weight="700"><textPath href="#lxpc">TẾT ĐINH MÙI · 2027 · VIỆT NAM ·</textPath></text><text x="60" y="58" text-anchor="middle" font-size="11" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif" font-weight="700">GỬI VỀ</text><text x="60" y="72" text-anchor="middle" font-size="8.5" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif">${new Date().getDate()} · ${new Date().getMonth()+1}</text></svg><div class="lx-addr"><span class="lx-k">${vi?"Gửi":"To"}</span><div class="lx-to">${esc(p.to||tt.dto)}</div><i class="lx-rule"></i><div class="lx-from">${esc((vi?"từ ":"from ")+(p.fr||tt.dfr))}</div></div></div><div class="lx-flap"><svg viewBox="0 0 100 62" preserveAspectRatio="none"><defs><linearGradient id="lxfg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c22f22"/><stop offset="1" stop-color="#94170f"/></linearGradient><clipPath id="lxfc"><path d="M0 0H100V6L50 62L0 6Z"/></clipPath></defs><path d="M0 0H100V6L50 62L0 6Z" fill="url(#lxfg)"/><g clip-path="url(#lxfc)"><path d="M0 6L50 62L100 6" fill="none" stroke="#3a0604" stroke-opacity=".25" stroke-width="1.2"/></g><path d="M4 3.5H96V6.2L50 56.5L4 6.2Z" fill="none" stroke="#f3d27a" stroke-width=".5"/><rect width="100" height="62" filter="url(#lxpaper)" clip-path="url(#lxfc)"/></svg></div><button type="button" class="lx-seal" aria-label="${esc(tt.tap)}"><span class="sh"></span><span class="sf"><svg viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" rx="6" fill="#f6e7c1"/><rect x="15" y="15" width="70" height="70" rx="3" fill="none" stroke="#b3261e" stroke-width="2.4" filter="url(#lxink)"/></svg><b>Thương</b></span><span class="sbw"><span class="sb"></span></span></button></div></div><p class="lx-hint" aria-live="polite"><i class="lx-line"></i><em>${esc(vi?"Chạm để mở":"Tap to open")}</em></p><i class="lx-sweep"></i>`;
+ const E=(x=>x&&x.k!=="tt"?x:null)(byE[p.e||D[p.d].e]);const o=document.createElement("div");o.className="lx"+(E?" cv-on":"");if(E)[["ebg",E.bg],["eback",`linear-gradient(${E.back},color-mix(in srgb,${E.back} 70%,#000))`],["el0",E.lab[0]],["el1",E.lab[1]],["el2",E.lab[2]],["etoc",E.toc],["es0",E.seal[0]],["es1",E.seal[1]],["efl",E.flap],["efe",E.flapE]].forEach(([k,v])=>o.style.setProperty("--"+k,v));o.innerHTML=`<div class="lx-bg">${LXSCN}<i class="lx-pt" style="--x:12%;--d:0s;--t:11s;--c:#f3a6b7"></i><i class="lx-pt" style="--x:28%;--d:3.5s;--t:13s;--c:#f0a3b4"></i><i class="lx-pt" style="--x:70%;--d:1.5s;--t:12s;--c:#f3a6b7"></i><i class="lx-pt" style="--x:86%;--d:6s;--t:14s;--c:#f0a3b4"></i><i class="lx-pt" style="--x:45%;--d:8s;--t:12.5s;--c:#f7c3cd"></i><i class="lx-pt" style="--x:60%;--d:4.5s;--t:15s;--c:#f7c3cd"></i></div><canvas class="lx-fx"></canvas><div class="lx-env" style="--rx:0deg;--ry:0deg"><div class="lx-glow"></div><div class="lx-in"><div class="lx-back"></div><img class="lx-card" alt="" src="${pre.toDataURL("image/jpeg",.9)}"><div class="lx-front">${E?`<img class="lx-art" alt="" src="${envSrc(E.k)}">`:`${LXSVG}<i class="lx-frame"></i><div class="lx-loc">Lộc</div><div class="lx-stamp"><div>${LXMAI}<small>THƯƠNG VỀ</small><b>2027</b></div></div><svg class="lx-pm" viewBox="0 0 120 120"><defs><path id="lxpc" d="M60 60m-41 0a41 41 0 1 1 82 0a41 41 0 1 1-82 0"/></defs><circle cx="60" cy="60" r="49" fill="none" stroke="#f3d27a" stroke-width="2"/><circle cx="60" cy="60" r="33" fill="none" stroke="#f3d27a" stroke-width="1.2"/><text font-size="10.5" letter-spacing="2.2" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif" font-weight="700"><textPath href="#lxpc">TẾT ĐINH MÙI · 2027 · VIỆT NAM ·</textPath></text><text x="60" y="58" text-anchor="middle" font-size="11" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif" font-weight="700">GỬI VỀ</text><text x="60" y="72" text-anchor="middle" font-size="8.5" fill="#f3d27a" font-family="Be Vietnam Pro,sans-serif">${new Date().getDate()} · ${new Date().getMonth()+1}</text></svg>`}<div class="lx-addr"><span class="lx-k">${vi?"Gửi":"To"}</span><div class="lx-to">${esc(p.to||tt.dto)}</div><i class="lx-rule"></i><div class="lx-from">${esc((vi?"từ ":"from ")+(p.fr||tt.dfr))}</div></div></div><div class="lx-flap"><svg viewBox="0 0 100 62" preserveAspectRatio="none"><defs><linearGradient id="lxfg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${E?E.flap:"#c22f22"}"/><stop offset="1" stop-color="${E?`color-mix(in srgb,${E.flap} 80%,#000)`:"#94170f"}"/></linearGradient><clipPath id="lxfc"><path d="M0 0H100V6L50 62L0 6Z"/></clipPath></defs><path d="M0 0H100V6L50 62L0 6Z" fill="url(#lxfg)"/><g clip-path="url(#lxfc)"><path d="M0 6L50 62L100 6" fill="none" stroke="#3a0604" stroke-opacity=".25" stroke-width="1.2"/></g><path d="M4 3.5H96V6.2L50 56.5L4 6.2Z" fill="none" stroke="${E?E.flapE:"#f3d27a"}" stroke-width=".5"/><rect width="100" height="62" filter="url(#lxpaper)" clip-path="url(#lxfc)"/></svg></div><button type="button" class="lx-seal" aria-label="${esc(tt.tap)}"><span class="sh"></span><span class="sf"><svg viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" rx="6" fill="#f6e7c1"/><rect x="15" y="15" width="70" height="70" rx="3" fill="none" stroke="#b3261e" stroke-width="2.4" filter="url(#lxink)"/></svg><b>Thương</b></span><span class="sbw"><span class="sb"></span></span></button></div></div><p class="lx-hint" aria-live="polite"><i class="lx-line"></i><em>${esc(vi?"Chạm để mở":"Tap to open")}</em></p><i class="lx-sweep"></i>`;
  st.appendChild(o);
  const env=o.querySelector(".lx-env"),card=o.querySelector(".lx-card"),hint=o.querySelector(".lx-hint em"),fx=o.querySelector(".lx-fx"),g=fx.getContext("2d");
  /* particles: gold sparks and apricot petals */
@@ -896,7 +998,7 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
   if(!done){if(mobi)showImg(b);else save(b,name)}}catch(e){console.error(e)}finally{btn.disabled=false;btn.textContent=lb}});
   requestAnimationFrame(()=>a.classList.add("on"))};
  const reveal=()=>{const t0=performance.now();const f=()=>{const x=1.5+(performance.now()-t0)/1000;drawCard(c,1080,1920,p,{...at(x),env:1});if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
- const open=()=>{if(go)return;go=true;$("tap")?.remove();LX(p,cv,S0,reveal)};
+ const open=()=>{if(go)return;go=true;need(p).then(()=>{$("tap")?.remove();drawCard(c,1080,1920,p,S0);LX(p,cv,S0,reveal)})};
  if(matchMedia("(prefers-reduced-motion: reduce)").matches){$("tap")?.remove();$("stage").addEventListener("click",()=>{if(go)return;go=true;reveal()},{once:true})}else open();
  $("lang").addEventListener("click",()=>{location.href="tet.html"})};
 
