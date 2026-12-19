@@ -3437,6 +3437,34 @@ window.TV_DATA={
    "",
    "IL",
    ""
+  ],
+  "il-bon-gau-bach-ma": [
+   "chú gấu ngồi dưới vầng trăng, song sắt đã ở lại phía sau",
+   "a bear beneath the moon, the bars left behind",
+   "",
+   "IL",
+   ""
+  ],
+  "il-te-te-bach-ma-4-2026": [
+   "tê tê cuộn tròn bên trứng kiến",
+   "a pangolin curled up beside ant eggs",
+   "",
+   "IL",
+   ""
+  ],
+  "il-te-te-rai-ca-ha-tinh": [
+   "tê tê cuộn tròn bên trứng kiến",
+   "a pangolin curled up beside ant eggs",
+   "",
+   "IL",
+   ""
+  ],
+  "il-te-te-tay-ninh": [
+   "tê tê cuộn tròn bên trứng kiến",
+   "a pangolin curled up beside ant eggs",
+   "",
+   "IL",
+   ""
   ]
  },
  "photo": {}
