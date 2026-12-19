@@ -14,6 +14,7 @@
 <meta name="theme-color" content="#a8201a">
 <link rel="stylesheet" href="fonts.css">
 <script src="config.js?v=2"></script>
+<script src="geo.js?v=1"></script>
 <script>try{const m=localStorage.getItem("tv-theme");if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141212);--ink:light-dark(#171313,#efe9df);--soft:light-dark(#5d5650,#aaa298);--line:light-dark(#17131326,#efe9df26);--panel:light-dark(#ebe5da,#1d1a19);--red:#a8201a;--red2:light-dark(#a8201a,#e0604c);--gold:#e2a33c;--serif:"Playfair Display",Georgia,serif}
@@ -121,6 +122,7 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:560px){.bank{grid-template-columns:1fr}.bank img{margin:0 auto}.shr{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.grid{grid-template-columns:1fr;gap:24px}.pv{position:static;max-width:360px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}.top a.nl{display:none}}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
+.cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}#geos{display:block;min-height:1em;margin-top:4px}
 </style>
 </head>
 <body>
@@ -152,7 +154,7 @@ textarea{min-height:96px;resize:vertical}
 <div id="emw" hidden><label for="em"><span data-t="em">Email để nhận thông báo</span> <span class="hint" data-t="emh"></span></label>
 <input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com"></div>
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
-<input type="text" id="city" maxlength="24" autocomplete="off">
+<div class="cityr"><input type="text" id="city" maxlength="24" autocomplete="off"><button type="button" class="geob" id="geo">📍</button></div><small class="hint" id="geos" role="status"></small>
 </fieldset>
 <fieldset><legend><b>2</b><span data-t="s4">Chọn mẫu thiệp</span></legend>
 <div class="sw" id="sw"></div>
@@ -212,7 +214,7 @@ const T={vi:{nav:"Câu chuyện",nab:"Về chúng tôi",lang:"English",kick:"T�
 lead:"Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ đọc những câu chuyện thật và tự chọn một người đang cần giúp để gửi thương về. Kèm video để bạn đăng story. Thiệp được tạo ngay trên máy bạn; chúng tôi không lưu tên hay lời chúc.",
 s1:"Chọn cách lì xì",m1:"Tôi đã giúp thay cho họ",m1d:"Bạn đã chuyển giúp một gia đình qua kênh chính thức, và tặng điều tốt ấy cho người nhận.",m0:"Lì xì để họ tự chọn",m0d:"Người nhận mở thiệp, đọc các câu chuyện và tự chọn một người để giúp.",
 s2:"Gia đình bạn đã giúp",stl:"Câu chuyện",cf:"Tôi đã tự chuyển giúp gia đình này qua số tài khoản hoặc kênh chính thức trong câu chuyện. Thiệp sẽ ghi là người gửi tự xác nhận.",see:"Xem số tài khoản và câu chuyện ↗",
-s3:"Viết thiệp",to:"Gửi đến",toh:"(ví dụ: Mẹ, Bà ngoại, Lan)",fr:"Từ",frh:"(tên hoặc biệt danh)",wd:"Chữ thư pháp",wsl:"Lời chúc",city:"Thành phố của bạn",cityh:"(không bắt buộc, để vẽ chuỗi thương)",
+s3:"Viết thiệp",to:"Gửi đến",toh:"(ví dụ: Mẹ, Bà ngoại, Lan)",fr:"Từ",frh:"(tên hoặc biệt danh)",wd:"Chữ thư pháp",wsl:"Lời chúc",city:"Thành phố của bạn",cityh:"(không bắt buộc)",geo:"📍 Dùng vị trí của tôi",geof:"Đang tìm thành phố của bạn…",geon:"Không lấy được vị trí, bạn gõ tên thành phố giúp nhé.",geok:"Chỉ tên thành phố được ghi trên thiệp.",
 s4:"Chọn mẫu thiệp",mk:"Tạo thiệp",s5:"Chia sẻ",lnl:"Liên kết thiệp",cp:"Chép",cpd:"Đã chép",dll:"Tải về để đăng story hoặc bài viết",dv:"Video story",di:"Ảnh story",df:"Ảnh bài viết",
 vtip:"Video được dựng ngay trên máy bạn, mất khoảng 8 giây.",vmk:"Đang dựng video…",vok:"Xong. Video đã được tải về.",vwebm:"Trình duyệt này lưu video dạng WebM. Nếu Instagram không nhận, hãy dùng Ảnh story hoặc mở trang bằng Safari hay Chrome mới nhất.",vno:"Trình duyệt này chưa dựng được video. Hãy dùng Ảnh story.",
 capl:"Chú thích gợi ý",cpc:"Chép chú thích",tip:"Mẹo: đăng video lên story TikTok, Facebook hoặc Instagram, rồi gắn liên kết thiệp bằng sticker liên kết hoặc dán vào phần bình luận. Trên Zalo, hãy dùng nút Chia sẻ để gửi thẳng.",
@@ -222,14 +224,14 @@ e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã
 dto:"bạn",dfr:"Một người thương bạn",
 c_top:"LÌ XÌ MỘT ĐIỀU TỐT",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a}, để bạn gửi về:`,c_chw:"hãy chọn một người đang cần giúp để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
 og1:"Một lì xì thương gửi bạn",og2:w=>`Ai đó đã giúp ${w} thay cho bạn. Mở thiệp để đọc lời chúc.`,og3:"Mở thiệp để chọn một người đang cần giúp và đọc lời chúc.",
-tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Hãy chọn một người để gửi thương về",v_chd:"Mỗi câu chuyện có số tài khoản hoặc kênh chính thức để giúp thẳng đến gia đình.",
+tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Bạn muốn giúp ai? Hãy chọn một người",v_chd:"Bấm vào từng người để đọc câu chuyện. Chọn xong, người gửi thiệp sẽ chuyển tiền thẳng đến gia đình đó. Bạn không cần làm gì thêm.",
 v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
 cap:(s,u)=>`Tết này mình lì xì một điều tốt 🧧 ${s} Mở thiệp và cùng gửi thương về: ${u}\n#LìXìThương #ThươngVề #Tết2027`,capd:w=>`Mình đã giúp ${w}.`,capc:"Chọn một người đang cần giúp và gửi thẳng đến tay họ.",shT:"Một lì xì thương gửi bạn 🧧"},
 en:{nav:"Stories",nab:"About us",lang:"Tiếng Việt",kick:"Lunar New Year 2027",h1a:"Give a",h1b:"good deed",
 lead:"Send someone you love a Tết card. When they open the envelope, they read real stories and choose someone in need to send love to. It comes with a video for your story. The card is made on your device; we don't store your names or wishes.",
 s1:"How to give",m1:"I helped in their name",m1d:"You sent help to a family through the official channel, and you're giving that good deed to the person you love.",m0:"Let them choose",m0d:"They open the card, read the stories and choose a home to help themselves.",
 s2:"The family you helped",stl:"Story",cf:"I sent help to this family myself, using the account number or official channel in the story. The card will say this was confirmed by the sender.",see:"See the account number and story ↗",
-s3:"Write the card",to:"To",toh:"(e.g. Mom, Grandma, Lan)",fr:"From",frh:"(name or nickname)",wd:"Calligraphy word",wsl:"Wish",city:"Your city",cityh:"(optional, draws the chain of love)",
+s3:"Write the card",to:"To",toh:"(e.g. Mom, Grandma, Lan)",fr:"From",frh:"(name or nickname)",wd:"Calligraphy word",wsl:"Wish",city:"Your city",cityh:"(optional)",geo:"📍 Use my location",geof:"Finding your city…",geon:"Couldn't get your location. Please type your city.",geok:"Only the city name goes on the card.",
 s4:"Pick a design",mk:"Make the card",s5:"Share",lnl:"Card link",cp:"Copy",cpd:"Copied",dll:"Download for your story or a post",dv:"Story video",di:"Story image",df:"Post image",
 vtip:"The video is made right on your device and takes about 8 seconds.",vmk:"Making the video…",vok:"Done. The video has been downloaded.",vwebm:"This browser saves video as WebM. If Instagram won't take it, use the story image, or open this page in the latest Safari or Chrome.",vno:"This browser can't make the video yet. Use the story image instead.",
 capl:"Suggested caption",cpc:"Copy caption",tip:"Tip: post the video to your TikTok, Facebook or Instagram story, then add the card link with a link sticker or in the comments. For Zalo, use the Share button to send it directly.",
@@ -239,7 +241,7 @@ e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself
 dto:"you",dfr:"Someone who loves you",
 c_top:"A GOOD DEED AS LÌ XÌ",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"choose someone in need and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
 og1:"A lì xì of love, for you",og2:w=>`Someone helped ${w} in your name. Open the card to read their wish.`,og3:"Open the card to choose someone in need, and read the wish.",
-tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Choose a home to send love to",v_chd:"Every story has an account number or official channel, so help goes straight to the family.",
+tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Who would you like to help? Choose one person",v_chd:"Tap each person to read their story. Once you choose, the person who sent you this card will send the money straight to that family. You don't need to do anything else.",
 v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} people. Send a good deed on to someone you love.`:"Send a good deed on to someone you love.",v_save:"Save the card",v_own:"Make my own card",v_note:"The sender confirmed they helped. Thương Về never receives money and doesn't check transfers.",
 cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose someone in need and help them directly.",shT:"A lì xì of love, for you 🧧"}};
 const t=()=>T[lang];
@@ -255,7 +257,7 @@ k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
 mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(optional; we email you when they choose, then delete this address)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
-pick:"Choose this home",pickh:"Where should this lì xì go?",pickd:"Every family below has an official account number. When you choose, the sender transfers straight to that family.",
+pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Every family below has an official account number. When you choose, the sender transfers straight to that family.",
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
 rmsg:(w,u)=>`I chose ${w} 🧧 Open this to send the lì xì: ${u}`,
 s_h:to=>`${to} chose`,s_d:"Your lì xì goes here. Send it straight to the family using the official account below.",s_acc:"Account number",s_amt:"Amount",s_memo:"Transfer note",s_qr:"Scan with your banking app: the account and amount are filled in.",s_chk:"Check the account holder's name in your banking app before sending.",s_read:"Read the story",s_did:"I've sent it",s_noacc:"This story has no account of its own.",
@@ -371,7 +373,9 @@ const fillMaker=()=>{const tt=t();
  if(!$("m").dataset.own)$("m").value=wi<4?WISH[lang][wi]:"";
  $("to").placeholder=lang==="vi"?"Mẹ":"Mom";$("fr").placeholder=lang==="vi"?"Lan":"Lan";$("city").placeholder=lang==="vi"?"Seattle, Hà Nội…":"Seattle, Hanoi…"};
 const text=()=>{const tt=t();document.documentElement.lang=lang;document.querySelectorAll("[data-t]").forEach(e=>{const v=tt[e.dataset.t]??X2[lang][e.dataset.t];if(typeof v==="string")e.textContent=v});$("lang").textContent=tt.lang};
-const caption=p=>{const tt=T[p.l],s=byK[p.s];return tt.cap(s?tt.capd(s.w[p.l==="en"?1:0]):tt.capc,link)};
+const caption=p=>{const s=byK[p.s],vi=p.l!=="en",fr=p.fr||(vi?"Mình":"I"),to=p.to||(vi?"bạn":"you"),am=p.a?(vi?" "+p.a.toLocaleString("vi-VN")+"đ":" of "+p.a.toLocaleString("vi-VN")+"đ"):"";
+ if(s){const w=s.w[vi?0:1];return vi?`🧧 Chúc mừng năm mới, ${to}! ${fr} đã lì xì thay ${to} cho ${w}.\nMở thiệp tại đây: ${link}\n#LìXìThương`:`🧧 Happy Lunar New Year, ${to}! ${fr} gave a lì xì in your name to ${w}.\nOpen your card here: ${link}\n#LìXìThương`}
+ return vi?`🧧 Chúc mừng năm mới, ${to}! ${fr} gửi ${to} một bao lì xì Tết${am}.\nMở thiệp tại đây: ${link}\nTrong thiệp có lời chúc. ${to[0].toUpperCase()+to.slice(1)} chỉ cần chọn một người đang khó khăn, ${fr} sẽ gửi tiền giúp họ.\n#LìXìThương`:`🧧 Happy Lunar New Year, ${to}! ${fr} sent you a Tết lì xì${am}.\nOpen your card here: ${link}\nInside is a New Year wish. Just choose someone who is struggling, and ${fr} will send the money to help them.\n#LìXìThương`};
 const shareRow=p=>{const tt=t(),z=x2(),u=encodeURIComponent(link);
  const ic=(c,l)=>`<i style="background:${c}">${l}</i>`;
  $("shr").innerHTML=`<button type="button" data-sh="z">${ic("#0068ff","Z")}${z.z}</button><button type="button" data-sh="m">${ic("linear-gradient(135deg,#0099ff,#a033ff,#ff5280)","M")}${z.me}</button><button type="button" data-sh="i">${ic("linear-gradient(45deg,#f9a825,#e91e63,#7b1fa2)","IG")}${z.ig}</button><a target="_blank" rel="noopener" href="https://www.facebook.com/sharer/sharer.php?u=${u}">${ic("#1877f2","f")}${z.fb}</a>`;
@@ -383,7 +387,8 @@ const copyQ=async v=>{try{await navigator.clipboard.writeText(v)}catch(e){const 
 const make=e=>{e.preventDefault();const tt=t(),p=val();$("err").textContent="";
  cur=p;link=new URL("t/chon.html",location.href).href+"#c="+enc(p);
  {const em=$("em").value.trim();if(SBON&&em&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)&&!make.sent?.[p.id+em]){(make.sent||={})[p.id+em]=1;{const row={id:p.id,email:em,to_name:p.to||null,fr_name:p.fr||null,w:p.w,d:p.d,l:p.l},am=num($("amt").value)||0,post=b=>fetch(SBC.url+"/rest/v1/lixi_notify",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify(b)});post({...row,a:am}).then(r=>r.ok?r:post(row)).then(r=>{if(r.ok)toast(x2().emok)}).catch(()=>{})}}}{const a=MINE().filter(x=>x.id!==p.id);a.push({id:p.id,to:p.to,fr:p.fr,amt:num($("amt").value),w:p.w,d:p.d,made:Date.now()});saveMine(a);mineList()}
- $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;$("vn").textContent=tt.vtip;$("out").scrollIntoView({behavior:"smooth",block:"start"})};
+ $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;
+ if(SBON){const k=Array.from(crypto.getRandomValues(new Uint8Array(7)),x=>"abcdefghjkmnpqrstuvwxyz23456789"[x%31]).join(""),long=link;fetch(SBC.url+"/rest/v1/cards",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify({id:k,p})}).then(r=>{if(r.ok&&cur===p&&link===long){link=new URL("t/",location.href).href+"#"+k;$("ln").value=link;$("cap").value=caption(p);shareRow(p)}}).catch(()=>{})}$("vn").textContent=tt.vtip;$("out").scrollIntoView({behavior:"smooth",block:"start"})};
 const copy=async(v,b)=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}const o=b.textContent;b.textContent=t().cpd;setTimeout(()=>b.textContent=o,1400)};
 const still=async(h)=>{const cv=$("rc");cv.width=1080;cv.height=h;drawCard(cv.getContext("2d"),1080,h,cur);return blob(cv)};
 const fileShare=async(b,name)=>{const f=new File([b],name,{type:b.type});if(navigator.canShare&&navigator.canShare({files:[f]})&&/Android|iPhone|iPad/i.test(navigator.userAgent)){try{await navigator.share({files:[f],text:caption(cur)});return}catch(e){if(e.name==="AbortError")return}}save(b,name)};
@@ -493,9 +498,14 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
 (async()=>{await fontsReady();
  const q=new URLSearchParams(location.search);
  if(q.has("og")){const cv=document.createElement("canvas");cv.width=1200;cv.height=630;drawOG(cv.getContext("2d"),q.get("og"));window.OG=cv.toDataURL("image/jpeg",.86);return}
- const h=new URLSearchParams(location.hash.slice(1)),p=norm(dec(h.get("c")||""));
+ const h=new URLSearchParams(location.hash.slice(1));let p=norm(dec(h.get("c")||""));
+ const sk=h.get("k");if(!p&&sk&&/^[a-z0-9]{5,16}$/.test(sk)&&SBON){try{const r=await fetch(SBC.url+"/rest/v1/cards?select=p&id=eq."+sk,{headers:sbh});const j=r.ok?await r.json():[];if(j[0])p=norm(j[0].p)}catch(e){}}
  const r=dec(h.get("r")||"");if(r&&r.s){initSend(r);return}
- if(p)initView(p);else initMaker()})();
+ if(p)initView(p);else{initMaker();{const g=window.TVGEO,ci=$("city"),gb=$("geo"),gs=$("geos");const nm=c=>lang==="en"?c[1]:c[0];
+ const run=async quiet=>{if(!g)return;if(!quiet)gs.textContent=t().geof;try{const q=await g.locate(),c=g.near(q.la,q.lo,150);if(c){ci.value=nm(c);try{localStorage.setItem("tv-city",c[0])}catch(e){}gs.textContent=t().geok;ci.dispatchEvent(new Event("input",{bubbles:true}))}else if(!quiet)gs.textContent=t().geon}catch(e){if(!quiet)gs.textContent=t().geon}};
+ if(gb){gb.textContent=t().geo;gb.onclick=()=>run(false)}
+ if(ci&&!ci.value){let sv="";try{sv=localStorage.getItem("tv-city")||""}catch(e){}const c=sv&&g&&g.byName(sv);if(c&&!/^Nơi khác/.test(sv))ci.value=nm(c);else if(g)g.granted().then(ok=>ok&&run(true))}
+ ci&&ci.addEventListener("change",()=>{const c=g&&g.byName(ci.value.trim());if(c)try{localStorage.setItem("tv-city",c[0])}catch(e){}})}}})();
 }
 </script>
 </body>

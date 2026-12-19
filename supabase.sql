@@ -91,3 +91,16 @@ grant delete on public.checkins, public.lixi to authenticated;
 
 -- added later (safe to run again)
 alter table public.lixi_notify add column if not exists a bigint default 0;
+
+-- Short card links (thuongve.org/t/#abc1234): the card's text, saved so the link stays short.
+create table if not exists public.cards (
+  id text primary key check (id ~ '^[a-z0-9]{5,16}$'),
+  p jsonb not null check (octet_length(p::text) < 4000),
+  created_at timestamptz not null default now()
+);
+alter table public.cards enable row level security;
+drop policy if exists "anyone can read a card" on public.cards;
+create policy "anyone can read a card" on public.cards for select using (true);
+drop policy if exists "anyone can save a card" on public.cards;
+create policy "anyone can save a card" on public.cards for insert with check (true);
+grant select, insert on public.cards to anon, authenticated;

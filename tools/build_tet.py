@@ -30,5 +30,7 @@ async def main():
 <script>location.replace("{dest}"+location.hash)</script></head>
 <body style="font-family:system-ui;padding:24px"><p><a href="{dest}">Mở thiệp Tết · Open the Tết card</a></p></body></html>
 """)
-        await b.close();print("share page t/chon.html")
+        ix=open(f"{ROOT}/t/chon.html").read().replace('content="https://thuongve.org/t/chon.html"','content="https://thuongve.org/t/"').replace('<script>location.replace("../tet.html"+location.hash)</script>','<script>var h=location.hash.slice(1);location.replace("../tet.html"+(/^[a-z0-9]{5,16}$/.test(h)?"#k="+h:location.hash))</script>')
+        open(f"{ROOT}/t/index.html","w").write(ix)
+        await b.close();print("share pages t/chon.html, t/index.html")
 asyncio.run(main())
