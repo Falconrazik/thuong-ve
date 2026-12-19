@@ -4,13 +4,14 @@
 
 create extension if not exists pgcrypto;
 
--- Map check-ins: only a city and the story key. No names, no amounts.
+-- Map check-ins: a city, the story key and an optional self-reported amount (shown only as totals). No names.
 create table if not exists public.checkins (
   id uuid primary key default gen_random_uuid(),
   story text not null check (story ~ '^[a-z]-[a-z0-9-]{2,110}$'),
   city text not null check (char_length(city) between 2 and 60),
   created_at timestamptz not null default now()
 );
+alter table public.checkins add column if not exists amount bigint default 0 check (amount between 0 and 100000000);
 alter table public.checkins enable row level security;
 drop policy if exists "anyone can read check-ins" on public.checkins;
 create policy "anyone can read check-ins" on public.checkins for select using (true);
