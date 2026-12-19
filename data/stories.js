@@ -19,6 +19,264 @@ window.TV_DATA={
  ],
  "stories": [
   {
+   "key": "s-vang-ngoc-hoa",
+   "type": "story",
+   "id": "vang-ngoc-hoa",
+   "cat": [
+    "child"
+   ],
+   "art": "mount",
+   "n": "Bé Vàng Ngọc Hoa",
+   "m": [
+    "5 tuổi, Điện Biên · Dân trí, Tết Nhân ái 2027, mã số 260209, 14/12/2026",
+    "5, Điện Biên · Dân trí, Tết Nhân ái 2027, case 260209, December 14, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/tieng-goi-me-cua-be-gai-vung-bien-va-uoc-mong-mot-mua-tet-am-20261207175539734.htm",
+   "vi": [
+    "Bé gái vùng biên mong mẹ được đi chữa bệnh trước Tết",
+    "Vàng Ngọc Hoa 5 tuổi, sống ở xã Sín Thầu, Điện Biên, xã biên giới xa nhất của tỉnh. Mẹ bé, chị Lỳ Ly Nhu, mắc lupus ban đỏ hệ thống hơn năm năm, thường xuyên ngất và suy kiệt. Gia đình đã vay nợ hơn 100 triệu đồng nên chưa thể đưa chị đi viện tiếp.\nAnh trai của Hoa, Vàng Chí Thành, tốt nghiệp lớp 12 năm 2025 nhưng phải ở nhà phụ việc và chăm mẹ. Điều chị Nhu mong nhất là có tiền để tiếp tục điều trị.\nCâu chuyện nằm trong chương trình Tết Nhân ái 2027 của báo Dân trí, phối hợp với Mặt trận Tổ quốc tỉnh Điện Biên, xã Sín Thầu và các đồn biên phòng Leng Su Sìn, A Pa Chải, Sen Thượng. Chương trình nhận ủng hộ đến ngày 30/1/2027.",
+    "Tiền điều trị cho mẹ Hoa và một cái Tết ấm cho gia đình."
+   ],
+   "en": [
+    "A 5-year-old on the border hoping her mother can get treatment before Tết",
+    "Vàng Ngọc Hoa, 5, lives in Sín Thầu, Điện Biên's most remote border commune. Her mother, Lỳ Ly Nhu, has had systemic lupus for more than five years and often faints from exhaustion. The family owes more than 100 million đồng and cannot afford further hospital care.\nHoa's brother, Vàng Chí Thành, finished high school in 2025 but stays home to work and look after their mother. What Nhu wants most is the money to continue treatment.\nThe story is part of Dân trí's Tết Nhân ái 2027 drive, run with Điện Biên's Fatherland Front, Sín Thầu commune and the Leng Su Sìn, A Pa Chải and Sen Thượng border posts. Gifts are accepted until January 30, 2027.",
+    "Treatment for Hoa's mother and a warm Tết for the family."
+   ],
+   "ph": "il-vang-ngoc-hoa",
+   "province": "Điện Biên",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 260209: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 260209: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-vang-ngoc-hoa",
+    "w": [
+     "bé Vàng Ngọc Hoa ở Điện Biên",
+     "Vàng Ngọc Hoa in Điện Biên"
+    ]
+   },
+   "date": "2026-12-14",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-nguyen-ngoc-tue-nhi",
+   "type": "story",
+   "id": "nguyen-ngoc-tue-nhi",
+   "cat": [
+    "child"
+   ],
+   "art": "ward",
+   "n": "Bé Nguyễn Ngọc Tuệ Nhi",
+   "m": [
+    "11 tuổi, Hà Nội · Dân trí, mã số 6177, 13/12/2026",
+    "11, Hà Nội · Dân trí, case 6177, December 13, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/be-gai-ton-thuong-nao-bo-me-vay-hon-300-trieu-dong-van-khong-du-chua-tri-20261206205740221.htm",
+   "vi": [
+    "Bé gái tổn thương não, bố mẹ vay hơn 300 triệu vẫn chưa đủ",
+    "Nguyễn Ngọc Tuệ Nhi 11 tuổi, ở xã Vân Đình, Hà Nội. Sau năm ngày sốt, bé bị viêm não chảy máu chất trắng: tay chân tê yếu, nói khó, rồi phải thở máy. Bé qua được cơn nguy kịch nhưng còn di chứng tổn thương não nặng.\nMẹ bé, chị Trần Thị Bé Bảy, vốn làm may tại nhà, đã nghỉ việc để chăm con. Bố làm công nhân xây dựng, thu nhập bấp bênh. Nhà còn một con đang đi học và ông bà già không có lương hưu.\nGia đình đã vay mượn hơn 300 triệu đồng. Bệnh viện Nhi Hà Nội dự trù giai đoạn điều trị và phục hồi chức năng tiếp theo cần khoảng 150 triệu đồng, và đã đề nghị báo Dân trí kết nối giúp gia đình.",
+    "Khoảng 150 triệu đồng cho điều trị và phục hồi chức năng."
+   ],
+   "en": [
+    "An 11-year-old with brain damage, her parents over 300 million in debt",
+    "Nguyễn Ngọc Tuệ Nhi, 11, lives in Vân Đình commune, Hà Nội. After five days of fever she developed haemorrhagic leukoencephalitis: weak, numb limbs, slurred speech, then a ventilator. She survived the crisis but has severe brain damage.\nHer mother, Trần Thị Bé Bảy, used to sew at home and gave up work to care for her. Her father is a construction worker with an unsteady income. There is another child in school and grandparents with no pension.\nThe family has borrowed more than 300 million đồng. Hà Nội Children's Hospital estimates the next stage of treatment and rehabilitation at about 150 million đồng, and asked Dân trí to help connect the family with support.",
+    "About 150 million đồng for treatment and rehabilitation."
+   ],
+   "ph": "il-nguyen-ngoc-tue-nhi",
+   "province": "Hà Nội",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6177: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6177: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-nguyen-ngoc-tue-nhi",
+    "w": [
+     "bé Nguyễn Ngọc Tuệ Nhi ở Hà Nội",
+     "Nguyễn Ngọc Tuệ Nhi in Hà Nội"
+    ]
+   },
+   "date": "2026-12-13",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-dinh-van-lanh",
+   "type": "story",
+   "id": "dinh-van-lanh",
+   "cat": [
+    "child"
+   ],
+   "art": "city",
+   "n": "Anh Đinh Văn Lành và gia đình",
+   "m": [
+    "Bắc Ninh · Dân trí, mã số 6181, 19/12/2026",
+    "Bắc Ninh · Dân trí, case 6181, December 19, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/nguoi-dan-ong-phu-ho-chat-chiu-lo-cho-vo-benh-va-3-nguoi-than-khuyet-tat-20261205005531908.htm",
+   "vi": [
+    "Người thợ phụ hồ một mình lo cho vợ bệnh và ba người thân khuyết tật",
+    "Anh Đinh Văn Lành sinh năm 1977, sống ở phường Song Liễu, Bắc Ninh, làm phụ hồ khoảng 10 đến 15 ngày mỗi tháng, mỗi ngày 350.000 đến 400.000 đồng. Anh đau xương khớp nên không còn làm nổi việc nặng.\nVợ anh, chị Nguyễn Thị Tiền, mắc hội chứng thận hư mãn tính, không còn lao động được và phải tái khám, uống thuốc hằng tháng. Mẹ anh, bà Nguyễn Thị Lang, khiếm thị và câm điếc bẩm sinh; em gái anh, chị Nguyễn Thị Chanh, câm điếc bẩm sinh. Con trai anh, Đinh Văn Mạnh, khuyết tật vận động tay và chân phải, đã mổ hai lần chưa như mong muốn; Mạnh vừa tốt nghiệp ngành Kế toán nhưng chưa có việc làm. Hai con gái nhỏ vẫn đang đi học.\nBa người khuyết tật mỗi người nhận 810.000 đồng trợ cấp mỗi tháng, nhưng thuốc men, viện phí và sách vở đã khiến kinh tế gia đình kiệt quệ.",
+    "Thuốc men cho chị Tiền, việc học của hai bé gái và một công việc cho Mạnh."
+   ],
+   "en": [
+    "A labourer caring alone for a sick wife and three disabled relatives",
+    "Đinh Văn Lành, born in 1977, lives in Song Liễu ward, Bắc Ninh, and works as a construction labourer 10 to 15 days a month at 350,000 to 400,000 đồng a day. Joint pain means he can no longer manage heavy work.\nHis wife, Nguyễn Thị Tiền, has chronic nephrotic syndrome, can no longer work and needs monthly check-ups and medicine. His mother, Nguyễn Thị Lang, has been blind, deaf and unable to speak since birth; his sister, Nguyễn Thị Chanh, was born deaf and unable to speak. His son, Đinh Văn Mạnh, has a disability in his right arm and leg and has had two operations without the hoped-for result; he has just graduated in accounting but has no job yet. Two young daughters are still in school.\nThe three disabled family members each receive an 810,000-đồng monthly allowance, but medicine, hospital fees and school costs have drained the family.",
+    "Medicine for Tiền, schooling for the two girls and a job for Mạnh."
+   ],
+   "ph": "il-dinh-van-lanh",
+   "province": "Bắc Ninh",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6181: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6181: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-dinh-van-lanh",
+    "w": [
+     "gia đình anh Đinh Văn Lành ở Bắc Ninh",
+     "Đinh Văn Lành's family in Bắc Ninh"
+    ]
+   },
+   "date": "2026-12-19",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-vi-xuan-nha",
+   "type": "story",
+   "id": "vi-xuan-nha",
+   "cat": [
+    "child"
+   ],
+   "art": "leak",
+   "n": "Em Vi Xuân Nhã",
+   "m": [
+    "17 tuổi, Lạng Sơn · Dân trí, mã số 6180, 18/12/2026",
+    "17, Lạng Sơn · Dân trí, case 6180, December 18, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/bo-mat-me-roi-di-cau-be-khuyet-tat-song-don-doc-trong-ngoi-nha-cu-nat-20261203155619683.htm",
+   "vi": [
+    "Bố mất, mẹ rời đi, cậu bé khuyết tật sống trong ngôi nhà sắp sập",
+    "Vi Xuân Nhã sinh năm 2009, sống ở xã Bình Gia, Lạng Sơn, và bị khuyết tật trí tuệ. Bố em, cũng là người khuyết tật do di chứng chất độc hóa học, mất năm 2021. Khi Nhã 16 tuổi, mẹ rời nhà và từ đó không liên lạc được. Người thân gần nhất là ông nội Vi Văn An, cựu chiến binh 82 tuổi.\nNhà thuộc diện hộ nghèo nhiều năm. Nhã nhận trợ cấp 810.000 đồng mỗi tháng và đi làm thuê: phơi nông sản hay đóng gói hoa hồi được 100.000 đồng một ngày, dắt bò thuê được 50.000 đến 70.000 đồng một chuyến.\nNgôi nhà dựng từ năm 2008 không có móng, tường nứt, mái lợp tạm, có thể sập khi mưa bão. Trưởng thôn nói điều Nhã cần nhất là một mái nhà chắc chắn.",
+    "Một ngôi nhà kiên cố, an toàn cho Nhã."
+   ],
+   "en": [
+    "Father gone, mother left: a disabled teenager alone in a collapsing house",
+    "Vi Xuân Nhã, born in 2009, lives in Bình Gia commune, Lạng Sơn, and has an intellectual disability. His father, also disabled by the after-effects of Agent Orange, died in 2021. When Nhã was 16 his mother left home and has not been reachable since. His nearest relative is his grandfather, Vi Văn An, an 82-year-old veteran.\nThe household has been classed as poor for years. Nhã receives an 810,000-đồng monthly allowance and takes casual work: 100,000 đồng a day drying crops or packing star anise, 50,000 to 70,000 đồng a trip herding someone's cow.\nThe house, put up in 2008, has no foundation, cracked walls and a makeshift roof, and could collapse in a storm. The village head says what Nhã needs most is a sturdy roof over his head.",
+    "A safe, solid house for Nhã."
+   ],
+   "ph": "il-vi-xuan-nha",
+   "province": "Lạng Sơn",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6180: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6180: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-vi-xuan-nha",
+    "w": [
+     "em Vi Xuân Nhã ở Lạng Sơn",
+     "Vi Xuân Nhã in Lạng Sơn"
+    ]
+   },
+   "date": "2026-12-18",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-hoang-thuy-sen",
+   "type": "story",
+   "id": "hoang-thuy-sen",
+   "cat": [
+    "child"
+   ],
+   "art": "lamp",
+   "n": "Em Hoàng Thuý Sen",
+   "m": [
+    "17 tuổi, Tuyên Quang · Dân trí, mã số 6178, 15/12/2026",
+    "17, Tuyên Quang · Dân trí, case 6178, December 15, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/nu-sinh-tuyen-quang-lam-thue-gom-8-trieu-dong-mong-cuu-me-ung-thu-vu-20261210161507314.htm",
+   "vi": [
+    "Nữ sinh đi làm thuê gom 8 triệu đồng để lo cho mẹ ung thư",
+    "Hoàng Thuý Sen 17 tuổi, đang học lớp 12, sống ở xã Yên Lập, Tuyên Quang. Bố em mất tháng 8/2024. Cuối năm đó, mẹ em, chị Nông Thị Nguyệt, phát hiện ung thư vú và từ đó không còn làm được việc nặng. Anh trai em đi làm xa.\nNhững lần đầu đi viện, tiền thuốc và đi lại tốn 3 đến 4 triệu đồng mỗi lần; nay mỗi lần tái khám vẫn hơn 1 triệu đồng. Sen đi làm thuê ở Bắc Ninh, dành dụm được 8 triệu đồng và gửi gần hết về cho mẹ.\nHai mẹ con đang ở trong căn nhà tạm đã xuống cấp; xây lại một ngôi nhà ước khoảng 200 triệu đồng. Sen mong được học tiếp để thi vào ngành Sư phạm.",
+    "Tiền chữa bệnh cho mẹ, một mái nhà an toàn và việc học của Sen."
+   ],
+   "en": [
+    "A schoolgirl who worked to save 8 million đồng for her mother's cancer care",
+    "Hoàng Thuý Sen, 17, is in her final year of high school and lives in Yên Lập commune, Tuyên Quang. Her father died in August 2024. Late that year her mother, Nông Thị Nguyệt, was diagnosed with breast cancer and can no longer do heavy work. Sen's older brother works far from home.\nEarly hospital trips cost 3 to 4 million đồng each in medicine and travel; each check-up still costs over 1 million. Sen took labouring work in Bắc Ninh, saved 8 million đồng and sent most of it to her mother.\nMother and daughter live in a run-down temporary house; rebuilding is estimated at about 200 million đồng. Sen hopes to keep studying and train as a teacher.",
+    "Her mother's treatment, a safe home and Sen's schooling."
+   ],
+   "ph": "il-hoang-thuy-sen",
+   "province": "Tuyên Quang",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6178: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6178: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-hoang-thuy-sen",
+    "w": [
+     "em Hoàng Thuý Sen ở Tuyên Quang",
+     "Hoàng Thuý Sen in Tuyên Quang"
+    ]
+   },
+   "date": "2026-12-15",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-ngo-thuy-van",
+   "type": "story",
+   "id": "ngo-thuy-van",
+   "cat": [
+    "child"
+   ],
+   "art": "ward",
+   "n": "Bé Ngô Thúy Vân",
+   "m": [
+    "9 tuổi, Ninh Bình · Dân trí, mã số 6179, 14/12/2026",
+    "9, Ninh Bình · Dân trí, case 6179, December 14, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/bac-si-bach-mai-neu-duoc-dieu-tri-be-van-co-50-co-hoi-khoi-benh-20261214144303778.htm",
+   "vi": [
+    "Bé 9 tuổi mắc ung thư máu, hai anh chị em chờ mổ tim",
+    "Ngô Thúy Vân 9 tuổi, ở xã Bình Lục, Ninh Bình, đang điều trị bạch cầu cấp dòng lympho tại Khoa Nhi - Sơ sinh, Bệnh viện Bạch Mai cơ sở Ninh Bình. Bác sĩ Nguyễn Thị Ngân cho biết nếu được điều trị tích cực, đủ phác đồ, bé có khoảng 50% cơ hội khỏi bệnh.\nMẹ bé, chị Đinh Thị Hòa, làm công nhân may thời vụ; bố làm phụ hồ. Nhà có ít ruộng, thu nhập bấp bênh. Hai anh chị em của Vân, một sinh năm 2014 và một sinh năm 2022, đều mắc bệnh tim nặng và đang chờ phẫu thuật.\nRiêng giai đoạn điều trị tấn công của Vân dự kiến khoảng 70 triệu đồng mỗi đợt, và bé phải điều trị nhiều đợt. Gia đình đã vay hơn 300 triệu đồng.",
+    "Tiền điều trị ung thư cho Vân và mổ tim cho hai anh chị em."
+   ],
+   "en": [
+    "A 9-year-old with leukaemia, and two siblings awaiting heart surgery",
+    "Ngô Thúy Vân, 9, of Bình Lục commune, Ninh Bình, is being treated for acute lymphoblastic leukaemia in the paediatrics ward of Bạch Mai Hospital's Ninh Bình campus. Dr. Nguyễn Thị Ngân says that with full, intensive treatment she has about a 50% chance of recovery.\nHer mother, Đinh Thị Hòa, sews in a factory on seasonal contracts; her father is a construction labourer. The family has little farmland and an unsteady income. Vân's two siblings, born in 2014 and 2022, both have serious heart disease and are waiting for surgery.\nVân's intensive phase alone is expected to cost about 70 million đồng per round, and she needs several rounds. The family has already borrowed more than 300 million đồng.",
+    "Cancer treatment for Vân and heart surgery for her two siblings."
+   ],
+   "ph": "il-ngo-thuy-van",
+   "province": "Ninh Bình",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6179: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6179: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-ngo-thuy-van",
+    "w": [
+     "bé Ngô Thúy Vân ở Ninh Bình",
+     "Ngô Thúy Vân in Ninh Bình"
+    ]
+   },
+   "date": "2026-12-14",
+   "checked": "2026-12-19"
+  },
+  {
    "key": "f-le-thanh-nam",
    "type": "family",
    "ep": 216,
@@ -2604,6 +2862,48 @@ window.TV_DATA={
   "il-snnc-cho-linh-dam": [
    "chú chó nhỏ bên hồ",
    "a small dog by the lake",
+   "",
+   "IL",
+   ""
+  ],
+  "il-ngo-thuy-van": [
+   "giường bệnh, cây truyền dịch và người mẹ ngồi canh",
+   "a hospital bed, a drip stand and a mother keeping watch",
+   "",
+   "IL",
+   ""
+  ],
+  "il-hoang-thuy-sen": [
+   "cô gái khoác túi lên đường, mẹ ngồi trước căn nhà nứt",
+   "a girl setting out with her bag, her mother at the door of a cracked house",
+   "",
+   "IL",
+   ""
+  ],
+  "il-vi-xuan-nha": [
+   "cậu bé dắt bò qua ngôi nhà nứt",
+   "a boy leading a cow past a cracked house",
+   "",
+   "IL",
+   ""
+  ],
+  "il-dinh-van-lanh": [
+   "người thợ vác gạch, cả nhà ngồi bên nhau",
+   "a builder carrying bricks, his family seated together",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-ngoc-tue-nhi": [
+   "người mẹ nắm tay con gái tập đứng",
+   "a mother holding her daughter's hands as she learns to stand",
+   "",
+   "IL",
+   ""
+  ],
+  "il-vang-ngoc-hoa": [
+   "núi cao, mẹ và bé gái bên chiếc bánh chưng",
+   "high mountains, a mother and small girl beside a bánh chưng",
    "",
    "IL",
    ""
