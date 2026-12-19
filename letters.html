@@ -136,6 +136,20 @@ dialog.open .who{font-size:23px;margin-right:90px}
 .dx{position:absolute;right:-4px;top:-54px;width:40px;height:40px;border-radius:50%;border:1px solid #ffffff66;background:transparent;color:#fff;font-size:22px;cursor:pointer}
 .dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;justify-content:center}
 .dl a{font-size:14px;color:#fff;text-decoration:none;border:1px solid #ffffff80;padding:8px 14px}.dl a:hover{background:#ffffff1a}
+/* write a letter */
+dialog.wr{border:1px solid var(--line);padding:30px 30px 26px 52px;max-width:min(600px,94vw);width:100%;max-height:92vh;overflow:auto;background:light-dark(#fffdf6,#1f1c19) linear-gradient(90deg,transparent 32px,light-dark(#e7b4a6,#6b3a30) 32px 33px,transparent 33px);color:var(--ink);box-shadow:0 3px 0 -1px light-dark(#fffdf6,#1f1c19),0 3px 0 0 var(--line),0 40px 80px -30px #000c}
+dialog.wr::backdrop{background:#0d1719b8;backdrop-filter:blur(5px)}
+.wr h2{font:600 clamp(26px,4vw,34px)/1.2 "Dancing Script",cursive;color:var(--red);margin:0 40px 6px 0}
+.wr>p{margin:0 0 18px;font-size:14px;line-height:1.6;color:var(--soft)}
+.wr .wx{position:absolute;right:12px;top:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.wr label{display:grid;gap:5px;font-size:13px;font-weight:600;letter-spacing:.04em;margin-bottom:14px}
+.wr select,.wr input:not([type=checkbox]),.wr textarea{font:16px/1.5 "Be Vietnam Pro",sans-serif;font-weight:400;letter-spacing:0;color:var(--ink);background:light-dark(#fff,#151311);border:1px solid light-dark(#17131355,#efe9df44);padding:10px 12px;min-height:46px;width:100%}
+.wr textarea{min-height:140px;resize:vertical;font:22px/1.5 "Dancing Script",cursive}
+.wr .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:520px){.wr .two{grid-template-columns:1fr}dialog.wr{padding:26px 18px 22px 40px;background-position:0 0}}
+.wr .rd{font-size:13px;color:var(--blue);margin:-8px 0 14px;display:inline-block}
+.wr .rules{font-size:13px;color:var(--soft);margin:0 0 10px}
+.wr .ok{display:flex;gap:10px;align-items:flex-start;font-weight:400;letter-spacing:0;font-size:14px}.wr .ok input{margin-top:3px;width:18px;height:18px}
+.wr .msg{min-height:1.4em;font-size:14px;margin:10px 0 0;color:var(--blue)}.wr .msg.err{color:var(--red)}
 footer{border-top:1.5px solid var(--ink);padding:22px 0;font-size:13px;color:var(--soft)}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){.note,.note .sw,.swl,.wm .arc,.wm .halo{animation:none!important}.wm .arc{stroke-dashoffset:0}}
 </style>
@@ -161,7 +175,7 @@ footer{border-top:1.5px solid var(--ink);padding:22px 0;font-size:13px;color:var
   <h1 data-vi-html="Thương gửi về <em>từ khắp nơi</em>" data-en-html="Love sent home <em>from everywhere</em>">Thương gửi về <em>từ khắp nơi</em></h1>
   <p class="lead" data-vi="Những lá thư nhỏ bạn đọc viết cho các em, các cụ và những người đang cố gắng mưu sinh, phơi trên sợi dây trước hiên nhà. Mỗi tháng, Thương Về gom thư gửi đến chương trình hoặc tổ chức đã kể câu chuyện, nhờ họ mang đến tận tay." data-en="Small letters readers wrote to children, elders and people working hard to get by, pegged on a line in front of the house. Each month Thương Về gathers them and sends them to the show or organisation that told the story, asking them to carry them home.">Những lá thư nhỏ bạn đọc viết cho các em, các cụ và những người đang cố gắng mưu sinh, phơi trên sợi dây trước hiên nhà.</p>
   <dl class="stats" id="stats"></dl>
-  <div class="acts"><a class="cta" href="./#stories"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span data-vi="Viết một lời thương" data-en="Write a letter">Viết một lời thương</span></a><a class="cta ghost" href="#from" data-vi="Thư đến từ đâu?" data-en="Where are they from?">Thư đến từ đâu?</a></div>
+  <div class="acts"><a class="cta" href="./#stories" data-write=""><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg><span data-vi="Viết một lời thương" data-en="Write a letter">Viết một lời thương</span></a><a class="cta ghost" href="#from" data-vi="Thư đến từ đâu?" data-en="Where are they from?">Thư đến từ đâu?</a></div>
  </div>
  <div class="demo" id="demo" hidden><span data-vi="Bản xem thử: đây là thư mẫu, không phải thư thật của bạn đọc." data-en="Preview: these are sample letters, not real ones from readers.">Bản xem thử</span></div>
 </section>
@@ -179,6 +193,7 @@ footer{border-top:1.5px solid var(--ink);padding:22px 0;font-size:13px;color:var
 </main>
 <footer><div class="wrap"><span>© 2026 Thương Về · thuongve.org</span><span data-vi="Không một đồng qua tay chúng tôi." data-en="Not a single đồng passes through us.">Không một đồng qua tay chúng tôi.</span></div></footer>
 <dialog class="open" id="dlg" aria-label="Lá thư"></dialog>
+<dialog class="wr" id="wdlg" aria-labelledby="w_h"></dialog>
 
 <script src="config.js?v=2"></script>
 <script src="data/stories.js?v=15"></script>
@@ -235,7 +250,7 @@ const drawLines=()=>{const box=$("lines"),mb=$("more");mb.hidden=true;
  if(state==="load"){box.innerHTML=`<div class="grp"><div class="line"><div class="row"><svg class="rope"></svg>${[0,1,2,3].map(i=>`<div class="blank" style="--r:${(i%2?1:-1)*1.5}deg"></div>`).join("")}</div></div></div>`;hangAll();return}
  if(state==="off"||state==="err"){box.innerHTML=emptyLine(t(state),"",`<a class="cta" href="./#stories">${esc(t("go"))}</a>`);hangAll();return}
  const list=filtered();
- if(!list.length){box.innerHTML=ALL.length?emptyLine(t("emptyF"),"",`<button class="cta ghost" type="button" data-reset>${esc(t("clear"))}</button>`):emptyLine(t("emptyH"),t("emptyP"),`<a class="cta" href="./#stories">${esc(t("go"))}</a>`);hangAll();return}
+ if(!list.length){box.innerHTML=ALL.length?emptyLine(t("emptyF"),"",`<button class="cta ghost" type="button" data-reset>${esc(t("clear"))}</button>`):emptyLine(t("emptyH"),t("emptyP"),`<a class="cta" href="./#stories" data-write="">${esc(t("go"))}</a>`);hangAll();return}
  const groups=[];list.slice(0,SHOW).forEach(x=>{const m=monday(x.created_at).getTime(),g=groups[groups.length-1];if(g&&g.m===m)g.l.push(x);else groups.push({m,l:[x]})});
  const pr=perRow();let k=0;
  box.innerHTML=groups.map(g=>{const m=new Date(g.m),rows=[],nr=Math.ceil(g.l.length/pr),per=Math.ceil(g.l.length/nr);for(let i=0;i<g.l.length;i+=per)rows.push(g.l.slice(i,i+per));
@@ -263,8 +278,28 @@ $("cities").onclick=e=>{const d=e.target.closest("[data-city]");if(d)pickCity(d.
 $("cities").onkeydown=e=>{const d=e.target.closest("[data-city]");if(d&&e.key==="Enter")pickCity(d.dataset.city)};
 $("more").onclick=()=>{SHOW+=40;drawLines()};
 const dlg=$("dlg");
-const openL=x=>{if(!x)return;dlg.innerHTML=`<button class="dx" type="button" aria-label="${esc(t("close"))}">×</button><div class="sw" style="position:relative">${PEG}${paper(x,true)}</div><div class="dl"><a href="./#stories">${esc(t("story"))} →</a><a href="./#stories">${esc(t("write"))}</a></div>`;dlg.showModal()};
+const openL=x=>{if(!x)return;dlg.innerHTML=`<button class="dx" type="button" aria-label="${esc(t("close"))}">×</button><div class="sw" style="position:relative">${PEG}${paper(x,true)}</div><div class="dl"><a href="${rdLink(x.story)}">${esc(t("story"))} →</a><a href="./#stories" data-write="${esc(x.story)}">${esc(t("write"))}</a></div>`;dlg.showModal()};
 dlg.addEventListener("click",e=>{if(e.target===dlg||e.target.closest(".dx"))dlg.close()});
+/* write a letter right here: pick a story, write, send (saved as pending until approved) */
+const W={vi:{h:"Viết một lời thương",p:"Chọn người bạn muốn gửi, rồi viết vài dòng động viên. Thư được duyệt trước khi hiện trên dây phơi. Mỗi tháng, Thương Về gom thư gửi đến chương trình hoặc tổ chức đã kể câu chuyện, nhờ họ chuyển đến gia đình.",to:"Gửi đến",pick:"Chọn một người…",rd:"Đọc câu chuyện của người này ↗",body:"Lời thương",ph:"Viết lời thương của bạn…",name:"Tên hoặc biệt danh (không bắt buộc)",place:"Bạn ở đâu?",none:"Không muốn ghi",rules:"Xin đừng ghi số điện thoại, email, đường link, hay hứa hẹn tiền và quà trong thư. Các em nhỏ cần được bảo vệ.",ok:"Tôi đồng ý cho thư được hiển thị công khai và được chuyển đến gia đình.",send:"Gửi lời thương",sending:"Đang gửi…",thanks:"Cảm ơn bạn. Lời thương đang chờ duyệt. Sau khi duyệt, thư sẽ hiện trên dây phơi và được gửi đến tổ chức đã kể câu chuyện vào cuối tháng.",noTo:"Hãy chọn người bạn muốn gửi thư.",short:"Thư cần ít nhất 10 chữ.",bad:"Thư có số điện thoại, email hoặc đường link. Hãy bỏ chúng đi giúp chúng tôi.",need:"Hãy đánh dấu ô đồng ý.",err:"Chưa gửi được. Hãy thử lại sau.",g:{child:"Trẻ em",vendor:"Người bán hàng rong",elder:"Người già",animal:"Động vật",other:"Khác"}},
+en:{h:"Write a letter of love",p:"Choose who to write to, then a few words of encouragement. Letters are reviewed before they go on the line. Each month Thương Về gathers them and sends them to the show or organisation that told the story, asking them to pass them on.",to:"To",pick:"Choose someone…",rd:"Read this person's story ↗",body:"Your letter",ph:"Write your letter…",name:"Name or nickname (optional)",place:"Where are you?",none:"Rather not say",rules:"Please don't include phone numbers, emails, links, or promises of money or gifts. The children need to be protected.",ok:"I agree that my letter can be shown publicly and passed on to the family.",send:"Send my letter",sending:"Sending…",thanks:"Thank you. Your letter is waiting for review. Once approved it goes on the line and is sent to the organisation that told the story at the end of the month.",noTo:"Please choose who to write to.",short:"Letters need at least 10 characters.",bad:"Your letter has a phone number, email or link. Please remove it.",need:"Please tick the consent box.",err:"Couldn't send. Please try again later.",g:{child:"Children",vendor:"Street vendors",elder:"Elders",animal:"Animals",other:"Other"}}};
+const BAD=/(\d[\s.\-]?){8,}|@|https?:|www\.|\.com|\.vn\b|zalo|facebook|fb\.com/i;
+const wdlg=$("wdlg");
+const storyOpts=sel=>{const g={child:[],vendor:[],elder:[],animal:[],other:[]};(window.TV_DATA?.stories||[]).forEach(x=>{const s=window.TV_STORY?TV_STORY(x.key):null;if(!s||!s.name)return;const c=["child","vendor","elder","animal"].find(c=>s.cat.includes(c))||"other";g[c].push({k:x.key,n:s.name+(s.province?" · "+s.province:""),d:!!x.done})});
+ return`<option value="">${esc(W[L].pick)}</option>`+Object.entries(g).filter(([,a])=>a.length).map(([c,a])=>`<optgroup label="${esc(W[L].g[c])}">${a.sort((p,q)=>p.d-q.d).map(o=>`<option value="${esc(o.k)}"${o.k===sel?" selected":""}>${esc(o.n)}</option>`).join("")}</optgroup>`).join("")};
+const cityOpts=sel=>`<option value="">${esc(W[L].none)}</option>`+CITY.map(c=>`<option value="${esc(c[0])}"${c[0]===sel?" selected":""}>${esc(L==="en"?c[1]:c[0])}</option>`).join("");
+const rdLink=k=>!k?"":/^[fs]-/.test(k)?`./#s=${encodeURIComponent(k.slice(2))}`:"./#stories";
+const openW=k=>{const w=W[L],lc=(()=>{try{return localStorage.getItem("tv-city")||""}catch(e){return""}})();if(dlg.open)dlg.close();
+ wdlg.innerHTML=`<button class="wx" type="button" aria-label="${esc(t("close"))}">×</button><h2 id="w_h">${esc(w.h)}</h2><p>${esc(w.p)}</p><form novalidate><label>${esc(w.to)}<select name="to" required>${storyOpts(k)}</select></label><a class="rd" target="_blank" rel="noopener"${k?` href="${rdLink(k)}"`:" hidden"}>${esc(w.rd)}</a><label>${esc(w.body)}<textarea name="body" maxlength="800" required placeholder="${esc(w.ph)}"></textarea></label><div class="two"><label>${esc(w.name)}<input name="nm" maxlength="40" autocomplete="nickname"></label><label>${esc(w.place)}<select name="pl">${cityOpts(lc)}</select></label></div><p class="rules">${esc(w.rules)}</p><label class="ok"><input type="checkbox" name="ok"><span>${esc(w.ok)}</span></label><button class="cta" type="submit">${esc(w.send)}</button><p class="msg" role="status"></p></form>`;
+ wdlg.showModal();(k?wdlg.querySelector("textarea"):wdlg.querySelector("select")).focus()};
+wdlg.addEventListener("click",e=>{if(e.target===wdlg||e.target.closest(".wx"))wdlg.close()});
+wdlg.addEventListener("change",e=>{if(e.target.name!=="to")return;const a=wdlg.querySelector(".rd"),k=e.target.value;a.hidden=!k;if(k)a.href=rdLink(k)});
+wdlg.addEventListener("submit",async e=>{e.preventDefault();const f=e.target,w=W[L],m=f.querySelector(".msg"),b=f.querySelector("button"),k=f.to.value,body=f.body.value.trim(),nm=f.nm.value.trim(),pl=f.pl.value;m.className="msg err";
+ if(!k){m.textContent=w.noTo;f.to.focus();return}if(body.length<10){m.textContent=w.short;return}if(BAD.test(body)||BAD.test(nm)){m.textContent=w.bad;return}if(!f.ok.checked){m.textContent=w.need;return}
+ b.disabled=true;m.className="msg";m.textContent=w.sending;
+ try{const s=window.TV_STORY?TV_STORY(k):null,r=await fetch(SB.url+"/rest/v1/letters",{method:"POST",headers:{apikey:SB.key,"Content-Type":"application/json",Prefer:"return=minimal"},body:JSON.stringify({story:k,story_name:s?s.name:null,name:nm||null,place:pl||null,body})});if(!r.ok)throw 0;
+  if(pl){try{localStorage.setItem("tv-city",pl)}catch(_){}}f.body.value="";f.ok.checked=false;m.textContent=w.thanks}catch(_){m.className="msg err";m.textContent=w.err}b.disabled=false});
+document.addEventListener("click",e=>{const a=e.target.closest("[data-write]");if(!a||!SB.url||!SB.key)return;e.preventDefault();openW(a.dataset.write||F.s||"")});
 let rz,lw=innerWidth;addEventListener("resize",()=>{clearTimeout(rz);rz=setTimeout(()=>{if(innerWidth===lw)return;lw=innerWidth;if(state==="ok")drawLines();else hangAll()},160)});
 const apply=()=>{document.documentElement.lang=L;document.querySelectorAll("[data-vi]").forEach(e=>e.textContent=e.dataset[L]);document.querySelectorAll("[data-vi-html]").forEach(e=>e.innerHTML=L==="en"?e.dataset.enHtml:e.dataset.viHtml);$("lang").textContent=L==="en"?"Tiếng Việt":"English";document.title=t("title");all()};
 $("lang").onclick=()=>{L=L==="en"?"vi":"en";try{localStorage.setItem("gdn-lang",L)}catch(e){}apply()};
