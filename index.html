@@ -38,6 +38,17 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}sv
 @keyframes qrin{from{opacity:0}to{opacity:1}}
 .lv-sent{display:flex;align-items:center;gap:7px;font-size:14px;font-weight:600;color:#2f7a4a;margin:0 0 10px}.lv-ok2{color:#2f7a4a;font-weight:600}.lv-board{display:inline-block;font-size:14px;color:var(--brick);text-decoration:none;border-bottom:1px dashed currentColor;margin:-4px 0 12px}
 .exs .read.rd{display:inline;min-height:0;margin:0 0 0 4px;font-size:15px;white-space:nowrap}.lvn{display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:14.5px;font-weight:600;padding:0 4px;min-height:44px;border:0;background:none;color:var(--brick);text-decoration:underline;text-underline-offset:4px;cursor:pointer}.cta .wl{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--brick);border:1.5px solid var(--brick)}.cta .wl:hover{background:var(--brick);color:#fff}
+.lr-tray .env{width:206px;height:118px;padding:0 16px 12px;background:#fbf7ee;border:1px solid #0000000f;border-radius:0;color:#171313;box-shadow:0 8px 16px -12px #0008;justify-content:flex-end}
+.lr-tray .env::before{content:"";position:absolute;inset:0;height:auto;border:6px solid transparent;border-image:repeating-linear-gradient(-45deg,#c9492f 0 8px,#fbf7ee 8px 13px,#2f5f8f 13px 21px,#fbf7ee 21px 26px) 6;background:none;pointer-events:none}
+.lr-tray .env .est{position:absolute;right:13px;top:13px;width:40px;height:48px;padding:3px;background:radial-gradient(circle,#fbf7ee 1.7px,transparent 2.1px) -3px -3px/5.2px 5.2px,#efe6d3;transform:rotate(3deg);box-shadow:0 1px 2px #0002}
+.lr-tray .env .est img{display:block;width:100%;height:100%;object-fit:cover;background:#efe7d6}
+.lr-tray .env .epm{position:absolute;right:10px;top:50px;width:40px;height:40px;border-radius:50%;border:1.2px solid #2f5f8fa8;color:#2f5f8fc8;font:600 6px/1.3 "Be Vietnam Pro",sans-serif;font-style:normal;letter-spacing:.05em;text-transform:uppercase;display:grid;place-content:center;text-align:center;transform:rotate(-14deg);overflow:hidden;padding:0 2px}
+.lr-tray .env em{font-style:normal;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#6a625a;margin-bottom:1px}
+.lr-tray .env b{font:600 19px/1.12 "Dancing Script",cursive;color:#1f2a44;padding-right:46px;-webkit-line-clamp:2}
+.lr-tray .env span{font-size:11px;color:#6a625a;margin-top:2px}
+.lr-tray .env:hover{transform:translateY(-3px) rotate(-.6deg)}
+.lr-tray .env.on{background:#fff6ec;outline:2px solid #b8391f;outline-offset:2px;transform:none}
+.lr-tray .env.on::after{display:none}.lr-tray{padding-top:10px!important;padding-bottom:12px!important}.lr-tray .env span{padding-right:46px}
 </style>
 <style>
 .hero2{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);border-bottom:1.5px solid var(--ink);min-height:min(820px,calc(100svh - 60px));display:grid;grid-template-rows:1fr auto auto;isolation:isolate}
@@ -893,7 +904,7 @@ const wkLabel=w=>{const v=S.lang==="vi";if(!w)return v?"Trước đó":"Earlier"
  return(w===now?(v?"Tuần này · ":"This week · "):w===pv?(v?"Tuần trước · ":"Last week · "):(v?"Tuần ":"Week of "))+r};
 const wkGroup=y=>{const w=wkOf(y.dt);if(!w)return"";const age=(Date.now()-new Date(w))/864e5;return age>42?"":w};
 const reader=()=>{const v=S.lang==="vi",n=RD.length,c=$("cards");if(!n){c.innerHTML="";return}const k=Math.min(S.li||0,n-1);
- c.innerHTML=`<div class="lr"><div class="lr-tray" aria-label="${v?"Các lá thư":"The letters"}">${RD.map((y,j)=>{const g=wkGroup(y),pg=j?wkGroup(RD[j-1]):null;return(g!==pg?`<span class="wk">${esc(wkLabel(g))}</span>`:"")+`<button type="button" class="env" data-li="${j}"><b>${esc(y.n)}</b><span>${esc(y.pl||"")}</span></button>`}).join("")}</div>
+ c.innerHTML=`<div class="lr"><div class="lr-tray" aria-label="${v?"Các lá thư":"The letters"}">${RD.map((y,j)=>{const g=wkGroup(y),pg=j?wkGroup(RD[j-1]):null;return(g!==pg?`<span class="wk">${esc(wkLabel(g))}</span>`:"")+`<button type="button" class="env" data-li="${j}">${(()=>{const s=window.TV_STORY?TV_STORY(y.k):null,ph=s&&s.ph;return ph?`<i class="est"><img src="img/${esc(ph)}.svg" alt="" loading="lazy"></i>`:""})()}${y.pl?`<i class="epm">${esc(y.pl)}${y.dt?`<br>${esc(y.dt.slice(8,10)+"·"+y.dt.slice(5,7))}`:""}</i>`:""}<em>${v?"Gửi":"To"}</em><b>${esc(y.n)}</b><span>${esc(y.pl||"")}</span></button>`}).join("")}</div>
 <p class="lr-hint">${v?"Vuốt hoặc cuộn ngang để đọc lá thư tiếp theo":"Swipe or scroll sideways for the next letter"}</p>
 <div class="lr-track" tabindex="0" aria-label="${v?"Các lá thư, cuộn ngang":"Letters, scroll sideways"}">${RD.map((y,j)=>letterH(y,j,n,v)).join("")}</div>
 <div class="lr-nav"><button type="button" class="btn line" data-step="-1" aria-label="${v?"Thư trước":"Previous letter"}">←<span> ${v?"Thư trước":"Previous"}</span></button><span class="lr-c">${v?"Lá thư":"Letter"} <b id="lr_n">${k+1}</b> / ${n}</span><button type="button" class="btn" data-step="1">${v?"Thư tiếp theo":"Next letter"} →</button></div></div>`;
