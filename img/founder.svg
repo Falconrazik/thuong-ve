@@ -53,10 +53,6 @@
 <path d="M112 136q9 4 18-1" stroke-width="1.8" opacity=".6"/>
 </g>
 </g>
-<!-- seal -->
-<g transform="translate(196 60) rotate(-6)">
-<rect x="-17" y="-17" width="34" height="34" rx="3" fill="#b42a1e" filter="url(#br)"/>
-<text x="0" y="6" text-anchor="middle" font-family="Water Brush, 'Dancing Script', cursive" font-size="18" fill="#fbf1dd">Huy</text>
-</g>
+
 <circle cx="120" cy="120" r="118" fill="none" stroke="#1c1a18" stroke-opacity=".12"/>
 </svg>
