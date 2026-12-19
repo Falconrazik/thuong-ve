@@ -243,6 +243,25 @@ html.theming,html.theming *{transition:background-color .45s ease,color .45s eas
 .tetband h2{color:#fff4dc;font-size:clamp(28px,3.6vw,44px);margin:0 0 8px}.tetband h2::after{display:none}.tetband p{margin:0;max-width:620px;color:#f6d9a8}
 .tetband .tk{font-size:13px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:#f2c14e;margin-bottom:8px}
 .tetband .btn{background:#f2c14e;color:#5e1a10;border:0;font-weight:700;padding:14px 22px;white-space:nowrap}.tetband .btn:hover{background:#fff4dc;color:#a8201a;box-shadow:none}</style>
+<style id="tetcss2">
+.tetband{display:block!important;padding:clamp(48px,6vw,88px) max(16px,calc((100vw - var(--W,1160px))/2))!important;background:radial-gradient(circle at 85% 20%,#c23b22 0,transparent 55%),linear-gradient(135deg,#a8201a,#5e0f0b)!important}
+.tb-in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+.tetband h2{font-size:clamp(32px,4.4vw,56px)!important;line-height:1.08;margin:0 0 16px!important}
+.tb-lead{font-size:18px;line-height:1.7;max-width:36em!important;color:#fbe3c0!important;margin:0 0 28px!important}
+.tb-steps{list-style:none;padding:0;margin:0 0 30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px}
+.tb-steps li{display:flex;gap:14px;align-items:flex-start;padding-top:14px;border-top:1px solid #f2c14e55}
+.tb-steps b{font-family:"Playfair Display",Georgia,serif;font-size:22px;color:#f2c14e;line-height:1.2;flex:none}
+.tb-steps h3{color:#fff4dc;font-size:18px;margin:0 0 4px;font-family:"Playfair Display",Georgia,serif}
+.tb-steps p{font-size:14.5px;line-height:1.6;color:#f6d9a8!important;margin:0!important}
+.tb-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
+.tb-note{font-size:13.5px;color:#f6d9a8;max-width:30em}
+.tb-art{margin:0;position:relative;justify-self:center;width:min(320px,100%)}
+.tb-art img{display:block;width:100%;height:auto;box-shadow:0 24px 50px #0006;transform:rotate(3deg);border:1px solid #f2c14e66;position:relative;z-index:1}
+.tb-env{position:absolute;left:-14%;bottom:-6%;width:70%;aspect-ratio:1.5;background:linear-gradient(160deg,#d63b2a,#8f1912);transform:rotate(-8deg);box-shadow:0 14px 30px #0005;border:1px solid #f2c14e88}
+.tb-env::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom right,transparent 49.5%,#f2c14e88 50%,transparent 50.5%) left/50% 60% no-repeat,linear-gradient(to bottom left,transparent 49.5%,#f2c14e88 50%,transparent 50.5%) right/50% 60% no-repeat}
+.tb-art figcaption{font-size:12.5px;color:#f6d9a8;text-align:center;margin-top:28px;position:relative;z-index:1}
+@media (max-width:860px){.tb-in{grid-template-columns:minmax(0,1fr)}.tb-art{order:-1;width:min(240px,70%)}.tb-steps{grid-template-columns:minmax(0,1fr)}}
+</style>
 <style id="lrcss">
 #cards{display:block!important}#cards>.lr{min-width:0}.lr>*{min-width:0}
 .lr{display:grid;gap:14px}
@@ -368,7 +387,18 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 <p class="h2-cap" data-t="hero_c"></p>
 <div class="h2-names" aria-hidden="true"><div class="track" id="names"></div></div>
 </header>
-<section class="tetband" aria-label="Thiệp Tết"><div><p class="tk" data-vi="Tết Đinh Mùi 2027" data-en="Lunar New Year 2027">Tết Đinh Mùi 2027</p><h2 data-vi="Tết này, lì xì một điều tốt" data-en="This Tết, give a good deed as lì xì">Tết này, lì xì một điều tốt</h2><p data-vi="Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ tự chọn một người đang cần giúp để gửi thương về. Kèm video để đăng story." data-en="Send someone you love a Tết card. When they open it, they choose someone in need to send love to. Comes with a video for your story.">Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ tự chọn một người đang cần giúp để gửi thương về. Kèm video để đăng story.</p></div><a class="btn" href="tet.html" data-vi="🧧 Tạo thiệp Tết" data-en="🧧 Make a Tết card">🧧 Tạo thiệp Tết</a></section>
+<section class="tetband" id="lixi" aria-label="Lì xì Thương">
+<div class="tb-in">
+<div class="tb-txt">
+<p class="tk" data-vi="Tết Đinh Mùi 2027 · Điều chỉ có ở Thương Về" data-en="Lunar New Year 2027 · Only on Thương Về">Tết Đinh Mùi 2027 · Điều chỉ có ở Thương Về</p>
+<h2 data-vi="Tết này, lì xì một điều tốt" data-en="This Tết, give a good deed as lì xì">Tết này, lì xì một điều tốt</h2>
+<p class="tb-lead" data-vi="Thay vì một phong bao mừng tuổi, hãy tặng người bạn thương một cơ hội làm điều tốt. Họ mở thiệp, đọc những câu chuyện thật và tự chọn người mình muốn giúp. Bạn là người chuyển khoản, nhưng món quà thì thuộc về cả hai." data-en="Instead of an envelope of money, give someone you love the chance to do something good. They open the card, read real stories and choose who to help. You make the transfer, but the gift belongs to you both.">Thay vì một phong bao mừng tuổi, hãy tặng người bạn thương một cơ hội làm điều tốt. Họ mở thiệp, đọc những câu chuyện thật và tự chọn người mình muốn giúp. Bạn là người chuyển khoản, nhưng món quà thì thuộc về cả hai.</p>
+<ol class="tb-steps"><li><b>01</b><div><h3 data-vi="Viết thiệp" data-en="Write the card">Viết thiệp</h3><p data-vi="Chọn chữ thư pháp, lời chúc và số tiền bạn định lì xì. Thiệp được tạo ngay trên máy, không cần đăng ký tài khoản." data-en="Pick a calligraphy word, a wish and the amount you plan to give. The card is made right in your browser; no sign-up needed.">Chọn chữ thư pháp, lời chúc và số tiền bạn định lì xì. Thiệp được tạo ngay trên máy, không cần đăng ký tài khoản.</p></div></li><li><b>02</b><div><h3 data-vi="Gửi đi" data-en="Send it">Gửi đi</h3><p data-vi="Gửi liên kết qua Zalo hay Messenger, hoặc đăng video thiệp lên story Facebook, Instagram, TikTok." data-en="Share the link on Zalo or Messenger, or post the card video to your Facebook, Instagram or TikTok story.">Gửi liên kết qua Zalo hay Messenger, hoặc đăng video thiệp lên story Facebook, Instagram, TikTok.</p></div></li><li><b>03</b><div><h3 data-vi="Người nhận tự chọn" data-en="They choose">Người nhận tự chọn</h3><p data-vi="Người nhận mở phong bao, đọc những câu chuyện thật và chọn một người họ muốn giúp. Bạn nhận email báo ngay lúc đó." data-en="Your loved one opens the envelope, reads real stories and chooses someone they want to help. You get an email the moment they choose.">Người nhận mở phong bao, đọc những câu chuyện thật và chọn một người họ muốn giúp. Bạn nhận email báo ngay lúc đó.</p></div></li><li><b>04</b><div><h3 data-vi="Bạn chuyển, cùng lan tỏa" data-en="You give, and share the joy">Bạn chuyển, cùng lan tỏa</h3><p data-vi="Mã QR đã điền sẵn số tài khoản chính thức và số tiền. Chuyển xong, bạn nhận một tấm ảnh kỷ niệm đã che số tiền để khoe lên story." data-en="The QR code comes filled in with the official account and your amount. Once you&#x27;ve sent it, you get a keepsake image, amount hidden, to share.">Mã QR đã điền sẵn số tài khoản chính thức và số tiền. Chuyển xong, bạn nhận một tấm ảnh kỷ niệm đã che số tiền để khoe lên story.</p></div></li></ol>
+<div class="tb-cta"><a class="btn" href="tet.html" data-vi="🧧 Tạo thiệp Tết" data-en="🧧 Make a Tết card">🧧 Tạo thiệp Tết</a><span class="tb-note" data-vi="Miễn phí · không cần đăng ký · tiền đi thẳng đến người nhận, Thương Về không giữ tiền." data-en="Free · no sign-up · money goes straight to the family; Thương Về never holds it.">Miễn phí · không cần đăng ký · tiền đi thẳng đến người nhận, Thương Về không giữ tiền.</span></div>
+</div>
+<figure class="tb-art"><div class="tb-env" aria-hidden="true"></div><img src="img/tet-card.jpg" alt="" width="320" height="569" loading="lazy"><figcaption data-vi="Thiệp mẫu: chữ thư pháp, lời chúc của bạn và lời mời chọn một người để giúp." data-en="Sample card: a calligraphy word, your wish and an invitation to choose someone to help.">Thiệp mẫu: chữ thư pháp, lời chúc của bạn và lời mời chọn một người để giúp.</figcaption></figure>
+</div>
+</section>
 <section class="band lm" id="map" aria-labelledby="lm_h">
 <div class="lm-g"><div class="lm-t">
 <p class="lm-k" data-ct="k"></p><h2 id="lm_h" data-ct="h"></h2><p class="lm-p" data-ct="p"></p>
