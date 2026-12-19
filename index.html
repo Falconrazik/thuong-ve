@@ -428,7 +428,19 @@ let t;document.addEventListener("input",e=>{const i=e.target.closest(".gin");if(
 @media (min-width:1700px){:root{--W:1360px;--AW:700px}.hero2 h1{font-size:clamp(38px,4.2vw,84px)!important}.hero2 .h2-lead{font-size:19px}}
 @media (min-width:2200px){:root{--W:1560px;--AW:820px}.hero2 h1{font-size:clamp(38px,4vw,100px)!important}body{font-size:17px}}
 </style>
-</head>
+<style id="feedlive">
+.lm-feed{gap:0}
+.lm-feed li{padding:8px 0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+.lm-feed li small{display:inline;margin-left:8px;font-size:12px}
+.lm-feed li.more{cursor:default;font-size:12.5px;border-bottom:0!important;opacity:.8}
+.lm-feed li.in{animation:feedin .6s ease-out}
+@keyframes feedin{from{opacity:0;transform:translateY(-8px);background:#c9492f14}to{opacity:1;transform:none;background:transparent}}
+#lm_feed{position:relative}
+.lm-sub[data-ct=recent]::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#c9492f;margin-right:8px;vertical-align:2px;animation:ldot 2s ease-in-out infinite}
+.lm-livedot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#c9492f;margin-right:8px;vertical-align:2px;animation:ldot 2s ease-in-out infinite}
+@keyframes ldot{50%{opacity:.25}}
+@media(prefers-reduced-motion:reduce){.lm-feed li.in,.lm-livedot{animation:none}}
+</style></head>
 <body>
 <style>
 .bar0{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(16px,calc((100vw - var(--W,1160px))/2))}
@@ -885,7 +897,7 @@ E.forEach(e=>e.f.forEach(x=>SPROV["f-"+x.s]=x.p));for(const k in SPROV){SPROV[k]
 const ISL=[[386, 263], [392, 265], [411, 252], [421, 249], [397, 274], [400, 281], [409, 261], [383, 279], [480, 483], [484, 476], [474, 490], [467, 539], [501, 501], [522, 497], [491, 458], [540, 472], [421, 548], [446, 534], [477, 447], [533, 541], [494, 523], [554, 501], [512, 476]];
 const ANCH0={na:[665,-10],eu:[-115,-10],ea:[665,170],oc:[665,610],sea:[-115,610],me:[-115,300],oth:[-115,140]},ANCHM={na:[600,-10],eu:[-20,-10],ea:[600,170],oc:[600,610],sea:[-20,610],me:[-20,300],oth:[-20,140]},MOBM=()=>matchMedia("(max-width:860px)").matches;let ANCH=MOBM()?ANCHM:ANCH0;
 let CI=[];const lci=()=>{try{return JSON.parse(localStorage.getItem("tv-ci")||"[]")}catch(e){return[]}};
-const loadCI=async()=>{if(SBON()){try{CI=await sb("checkins?select=story,city,amount,created_at&order=created_at.desc&limit=2000")}catch(e){try{CI=await sb("checkins?select=story,city,created_at&order=created_at.desc&limit=2000")}catch(e2){CI=lci()}}}else CI=lci();drawMap()};
+const loadCI=async()=>{const _n=(CI&&CI[0]&&CI[0].created_at)||"";if(SBON()){try{CI=await sb("checkins?select=story,city,amount,created_at&order=created_at.desc&limit=2000")}catch(e){try{CI=await sb("checkins?select=story,city,created_at&order=created_at.desc&limit=2000")}catch(e2){CI=lci()}}}else CI=lci();window.__ciNew=!!_n&&CI[0]&&CI[0].created_at!==_n;drawMap()};setInterval(()=>{if(!document.hidden)loadCI()},30000);
 const addCI=async(story,city,amount)=>{amount=Math.min(Math.max(0,Math.round(+amount||0)),100000000);const row={story,city,amount,created_at:new Date().toISOString()};if(SBON()){try{await sb("checkins",{method:"POST",body:JSON.stringify(amount?{story,city,amount}:{story,city})})}catch(e){if(amount)try{await sb("checkins",{method:"POST",body:JSON.stringify({story,city})})}catch(e2){}}}try{const d=JSON.parse(localStorage.getItem("tv-did")||"[]");if(!d.includes(story)){d.push(story);localStorage.setItem("tv-did",JSON.stringify(d))}}catch(e){}const l=lci();l.unshift(row);try{localStorage.setItem("tv-ci",JSON.stringify(l.slice(0,100)))}catch(e){}CI=[row,...CI];drawMap()};
 const ago=d=>{const m=Math.max(0,(Date.now()-new Date(d))/6e4),u=lt("u");return m<1?lt("now"):m<60?lt("ago")(Math.round(m),u[0]):m<1440?lt("ago")(Math.round(m/60),u[1]):lt("ago")(Math.round(m/1440),u[2])};
 const cname=n=>{const c=cityBy(n);return c?(S.lang==="vi"?c[0]:c[1]):n};
@@ -900,7 +912,7 @@ const drawMap=()=>{const svg=$("lm_svg");if(!svg)return;const i=I();
  const st={};$("lm_src").innerHTML=Object.entries(ab).map(([n,c])=>{const r=cityBy(n)[4],a=ANCH[r]||ANCH.oth,o=st[r]=(st[r]||0)+1;const y=a[1]+(o-1)*(MOBM()?28:20),anc=a[0]>300?"end":"start";return`<circle class="lm-sc" data-c="${esc(n)}" cx="${a[0]}" cy="${a[1]}" r="5"/><text class="lm-sl" x="${a[0]+(anc==="end"?-10:10)}" y="${y+4}" text-anchor="${anc}">${esc(cname(n))} <tspan>${c}</tspan></text>`}).join("")+[...new Set(CI.map(x=>x.city))].filter(n=>cityBy(n)?.[4]==="vn").map(n=>{const [x,y]=srcPt(n);return`<circle class="lm-sc" data-c="${esc(n)}" cx="${x}" cy="${y}" r="4.5"/>`}).join("");
  const cities=new Set(CI.map(x=>x.city)).size,stories=new Set(CI.map(x=>x.story)).size;
  const tot=CI.reduce((a,x)=>a+(+x.amount||0),0);$("lm_stats").innerHTML=[[CI.length,lt("s1")],[cities,lt("s2")],[stories,lt("s3")],[fmtM(tot),lt("s4")]].map(([n,l])=>`<div><b>${n}</b>${esc(l)}</div>`).join("");
- $("lm_feed").innerHTML=CI.length?CI.slice(0,6).map(x=>`<li data-p="${esc(SPROV[x.story]||"")}" tabindex="0"><b>${esc(lt("someone")(cname(x.city)))}</b> ${esc(lt("helped"))} ${esc(P[x.story]?.n[i]||"")}<small>${esc(ago(x.created_at))}</small></li>`).join(""):`<li>${esc(lt("none"))}</li>`;
+ $("lm_feed").innerHTML=CI.length?CI.slice(0,3).map((x,k)=>`<li class="${k===0&&window.__ciNew?"in":""}" data-p="${esc(SPROV[x.story]||"")}" tabindex="0"><b>${esc(lt("someone")(cname(x.city)))}</b> ${esc(lt("helped"))} ${esc(P[x.story]?.n[i]||"")}<small>${esc(ago(x.created_at))}</small></li>`).join("")+(CI.length>3?`<li class="more">${esc(S.lang==="vi"?"và "+(CI.length-3)+" lượt giúp khác trên bản đồ":"and "+(CI.length-3)+" more on the map")}</li>`:""):`<li>${esc(lt("none"))}</li>`;
  $("lm_note").textContent=SBON()?lt("live"):lt("local");
  window.hcUpd&&hcUpd();window.factsUpd&&factsUpd();
 };
