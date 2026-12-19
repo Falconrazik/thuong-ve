@@ -208,6 +208,7 @@ textarea{min-height:96px;resize:vertical}
 #maker .tg i::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
 #maker .tg input:checked+i{background:var(--acc)}#maker .tg input:checked+i::after{transform:translateX(18px)}
 #maker .tg input:focus-visible+i{outline:2px solid var(--acc);outline-offset:2px}
+#maker .req>span:first-child::after{content:" *";color:var(--acc)}#maker #emm{min-height:0;margin:6px 0 0}#maker input[aria-invalid=true]{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:-1px}
 #maker input[type=email]{width:100%;background:var(--bg);border:1.5px solid var(--line);padding:11px 12px}
 .cityr{display:flex;gap:8px}.cityr input{flex:1}
 /* step 5: designs */
@@ -399,8 +400,8 @@ textarea{min-height:96px;resize:vertical}
 <div class="chips amts" id="amts"><button type="button" data-a="100000">100.000đ</button><button type="button" data-a="200000">200.000đ</button><button type="button" data-a="500000">500.000đ</button><button type="button" data-a="1000000">1.000.000đ</button></div>
 <div class="amtw"><input type="text" id="amt" inputmode="numeric" autocomplete="off" placeholder="200.000"><span>đ</span></div>
 <label class="ok tg"><input type="checkbox" id="sha"><i></i><span data-t="sha">Ghi số tiền trên thiệp</span></label>
-<div id="emw" hidden><label for="em"><span data-t="em">Email để nhận thông báo</span> <span class="hint" data-t="emh"></span></label>
-<input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com"></div>
+<div id="emw" hidden><label for="em" class="req"><span data-t="em">Email để nhận thông báo</span> <span class="hint" data-t="emh"></span></label>
+<input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com" required aria-required="true" aria-describedby="emm"><p class="err" id="emm" role="alert"></p></div>
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
 <div class="cityr"><input type="text" id="city" maxlength="24" autocomplete="off"><button type="button" class="geob" id="geo">📍</button></div><small class="hint" id="geos" role="status"></small>
 </section>
@@ -502,7 +503,7 @@ v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} p
 cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose someone in need and help them directly.",shT:"A lì xì of love, for you 🧧"}};
 const t=()=>T[lang];
 const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
-mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(không bắt buộc; chúng tôi email cho bạn khi người nhận chọn xong, rồi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
+mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(để biết ngay khi người nhận chọn người cần giúp; gửi xong chúng tôi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"Khác",cpz:"Đã chép liên kết. Hãy dán vào khung chat Zalo.",cpm:"Đã chép liên kết. Hãy dán vào Messenger.",cpi:"Đã lưu ảnh story và chép liên kết. Đăng ảnh lên story Instagram, rồi thêm sticker liên kết.",
 pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Bấm vào từng người để đọc câu chuyện. Khi đã chắc chắn, bấm “Chọn giúp người này” để xác nhận. Mỗi người đều có số tài khoản chính thức, và người gửi sẽ chuyển thẳng đến họ.",
 chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
@@ -511,7 +512,7 @@ s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuy�
 d_h:"Lì xì đã về đến nhà",m_ok:c=>`✓ Đã thêm một chấm từ ${c} lên Bản đồ yêu thương.`,m_ask:"Thêm lì xì này lên Bản đồ yêu thương? Chỉ hiện tên thành phố.",m_go:"Thêm lên bản đồ",m_see:"Xem bản đồ",d_d:"Đây là tấm ảnh để bạn đăng story. Số tiền được che đi.",d_share:"Đăng lên story",d_save:"Lưu ảnh",d_cap:(w)=>`Tết này nhà mình lì xì cho ${w} 🧧 Bạn cũng có thể chọn một người để giúp: `,
 k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,k_to:"lì xì Tết cho",k_hide:"số tiền được giữ kín",k_note:"người gửi tự xác nhận · không phải biên lai ngân hàng"},
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
-mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(optional; we email you when they choose, then delete this address)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
+mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(so you know the moment they choose; we delete it after sending)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
 pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Tap a person to read their story. When you are sure, tap “Choose this person” to confirm. Everyone here has an official account, and the sender transfers straight to them.",
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
@@ -674,10 +675,10 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
 /* ---------- card studio: one step at a time, live card, small celebrations ---------- */
 const NT={vi:{hl1:"Chỉ mất một phút",hl2:"Không cần đăng ký",hl3:"Tiền đi thẳng đến người nhận",r0:"Người nhận",r1:"Chữ",r2:"Lời chúc",r3:"Lì xì",r4:"Mẫu thiệp",
 q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",p4:"Mỗi mẫu là tấm thiệp thật, đã có tên và lời chúc của bạn.",
-back:"← Quay lại",next:"Tiếp",dk:"Đã niêm phong",dh:"Thiệp của bạn đã sẵn sàng!",edit:"← Sửa thiệp",who:["Mẹ","Ba","Ông","Bà","Anh","Chị","Em","Thầy","Cô","Bạn thân"],mean:["tình thương","bình yên","phúc lành","may mắn","sức khỏe","an lành"]},
+back:"← Quay lại",next:"Tiếp",emReq:"Hãy nhập email để chúng tôi báo cho bạn khi người nhận chọn người cần giúp.",emBad:"Email này chưa đúng. Bạn kiểm tra lại giúp nhé.",dk:"Đã niêm phong",dh:"Thiệp của bạn đã sẵn sàng!",edit:"← Sửa thiệp",who:["Mẹ","Ba","Ông","Bà","Anh","Chị","Em","Thầy","Cô","Bạn thân"],mean:["tình thương","bình yên","phúc lành","may mắn","sức khỏe","an lành"]},
 en:{hl1:"Takes one minute",hl2:"No sign-up",hl3:"Money goes straight to the family",r0:"To",r1:"Word",r2:"Wish",r3:"Lì xì",r4:"Design",
 q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",p4:"Each one is your real card, with your names and wish.",
-back:"← Back",next:"Next",dk:"Sealed",dh:"Your card is ready!",edit:"← Edit the card",who:["Mom","Dad","Grandpa","Grandma","Brother","Sister","My love","Teacher","Best friend"],mean:null}};
+back:"← Back",next:"Next",emReq:"Please enter your email so we can tell you when they choose someone to help.",emBad:"That email doesn't look right. Please check it.",dk:"Sealed",dh:"Your card is ready!",edit:"← Edit the card",who:["Mom","Dad","Grandpa","Grandma","Brother","Sister","My love","Teacher","Best friend"],mean:null}};
 const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const N=()=>NT[lang],steps=[...document.querySelectorAll("#steps .st")],rail=[...document.querySelectorAll("#rail li")],mk=$("maker");let S=-1;
  const quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -709,6 +710,11 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const burst=()=>{if(quiet)return;const r=tl.getBoundingClientRect(),d=D[des]||D[0],cs=[...d.fl,"#f2c14e",d.seal];for(let i=0;i<46;i++){const p=document.createElement("i"),a=Math.random()*Math.PI*2,v=120+Math.random()*320;p.className="burst";p.style.left=r.left+r.width/2+"px";p.style.top=r.top+r.height*.45+"px";p.style.background=cs[i%cs.length];p.style.setProperty("--dx",Math.cos(a)*v+"px");p.style.setProperty("--dy",Math.sin(a)*v+160+"px");p.style.setProperty("--r",(Math.random()*720-360)+"deg");document.body.appendChild(p);setTimeout(()=>p.remove(),1500)}};
  new MutationObserver(()=>{const on=!$("out").hidden;if(on&&!R.classList.contains("done")){R.classList.add("done");burst()}else if(!on)R.classList.remove("done")}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
  $("edit").onclick=()=>{$("out").hidden=true;go(4,false);R.querySelector(".panel").scrollIntoView({behavior:"smooth",block:"start"})};
+ /* the email is required: it is how the sender learns who was chosen */
+ const emOK=()=>{const w=$("emw");if(!w||w.hidden)return true;const v=$("em").value.trim(),m=$("emm");if(v&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent="";$("em").removeAttribute("aria-invalid");return true}m.textContent=v?N().emBad:N().emReq;$("em").setAttribute("aria-invalid","true");return false};
+ document.addEventListener("submit",e=>{if(e.target!==$("f")||emOK())return;e.preventDefault();e.stopImmediatePropagation();go(3,false);$("em").focus()},true);
+ $("nx").addEventListener("click",e=>{if(S===3&&!emOK()){e.stopImmediatePropagation();$("em").focus()}},true);
+ $("em").addEventListener("input",()=>{if($("emm").textContent)emOK()});
  labels();words();wishes();who();count();acc();go(0,false);steps.forEach((s,i)=>s.hidden=i!==0)};
 
 
