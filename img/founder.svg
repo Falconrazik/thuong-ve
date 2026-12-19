@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240">
+<defs>
+<filter id="br" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".08" numOctaves="3" seed="7" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="3.2"/></filter>
+<filter id="wc" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency=".02" numOctaves="3" seed="3" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="30" result="d"/><feGaussianBlur in="d" stdDeviation="6"/></filter>
+<radialGradient id="bg" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fbe9c8"/><stop offset=".7" stop-color="#f1c98a"/><stop offset="1" stop-color="#e2a33c"/></radialGradient>
+<clipPath id="c"><circle cx="120" cy="120" r="118"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="240" height="240" fill="url(#bg)"/>
+<ellipse cx="170" cy="70" rx="60" ry="44" fill="#f6d9a8" filter="url(#wc)" opacity=".9"/>
+<ellipse cx="120" cy="230" rx="120" ry="60" fill="#c9492f" filter="url(#wc)" opacity=".28"/>
+<g filter="url(#br)" fill="#1c1a18">
+<path d="M84 112c-6-34 14-60 42-60 26 0 44 20 40 48-4-14-14-24-30-28-18-4-36 6-44 24-2 6-4 12-8 16z" opacity=".95"/>
+<path d="M90 110c2 22 16 40 34 42 20 2 36-16 38-40-6 20-20 32-38 30-16-2-28-14-34-32z" opacity=".85"/>
+<path d="M30 240c8-40 38-66 74-72 8 12 32 14 44 2 36 10 60 36 64 70z" opacity=".9"/>
+</g>
+<path d="M150 178c18 6 34 20 42 40" fill="none" stroke="#efe8da" stroke-width="2" opacity=".5" filter="url(#br)"/>
+<g transform="translate(172 168) rotate(-8)"><rect width="30" height="30" rx="3" fill="#a8201a"/><text x="15" y="20" text-anchor="middle" font-family="Georgia,serif" font-size="11" font-weight="700" fill="#fff4dc">Huy</text></g>
+</g>
+</svg>
