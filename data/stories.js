@@ -44,7 +44,7 @@ window.TV_DATA={
     "Dũng, 14, is in 9th grade and lives in Nam Định ward, Ninh Bình. His parents divorced; his father left when the youngest was two days old. His mother, Nguyễn Thị Đào, 39, raises three boys alone despite spinal degeneration from long hours sitting at work. His brothers, An, 11, and Phúc, 7, both have tongue-tie and struggle to speak clearly.\nShe works as a sales assistant at a friend's plumbing shop for about 7 million đồng a month. In the evenings she makes artificial flowers at 200 đồng each, earning at most 30,000 to 40,000 đồng more a day, and she sells fruit online, delivering it herself by motorbike. They have no home of their own and rent a cramped room for 1 million đồng a month plus utilities. Some meals are plain rice with sesame salt.\nAs the eldest, Dũng cycles An to school every morning. The two cook, split the chores and collect scrap; in the evenings all three study and make flowers with their mother. Dũng wants to do well at school so he can one day support his mother and brothers, and hopes the four of them will have a warm home and full meals.",
     "A stable place to live for the four of them, and food and school costs for the three boys."
    ],
-   "video": "nA1vF9Meeiw",
+   "video": "oLCHGE9U2q4",
    "account": {
     "h": "Nguyễn Thị Đào",
     "r": [
@@ -54,11 +54,16 @@ window.TV_DATA={
     "n": "1072583512",
     "b": "Vietcombank",
     "src": [
-     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
-     "The show's official page (episode 217)"
+     "Trang chính thức của chương trình và mô tả video trên kênh Hoa Sen Home",
+     "The show's official page and the video description on the Hoa Sen Home channel"
     ]
    },
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-nguyen-quang-dung-am-gia-dinh-viet-tap-217_1-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/nguyen-quang-dung/"
+   }
   },
   {
    "key": "f-bui-thi-minh-thuy",
@@ -82,7 +87,7 @@ window.TV_DATA={
     "Thúy, 15, lives in An Bình commune, Phú Thọ. Her mother died three years ago of kidney failure and stomach disease. While alive she did heavy labour to raise the children, and before she died she sold a small plot of land to build the family a bathroom and toilet. Her father, Bùi Văn Kiêm, 55, has had a mental illness since he was 40 and struggles to look after himself. Her sister, Bùi Thị Thảo, 30, has a congenital condition affecting her mind, which has recently worsened.\nThe household lives on about 750,000 đồng a month in social allowances for her father and sister. The house is run-down and leaks in many places when it rains hard. Some days they eat only cold rice with fish sauce or salt; now and then relatives bring food.\nAlongside school, Thúy does all the housework and cares for her father and sister. She has been a top student for years and has just started 10th grade. She dreams of teaching literature or geography, with a steady job so she can provide for her father and sister.",
     "Daily food, fixing the leaking roof and keeping Thúy in school."
    ],
-   "video": "nA1vF9Meeiw",
+   "video": "MTjjVA5fUhg",
    "account": {
     "h": "Bùi Thị Minh Thuý",
     "r": [
@@ -92,11 +97,16 @@ window.TV_DATA={
     "n": "183326269868",
     "b": "LPBank",
     "src": [
-     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
-     "The show's official page (episode 217)"
+     "Trang chính thức của chương trình và mô tả video trên kênh Hoa Sen Home",
+     "The show's official page and the video description on the Hoa Sen Home channel"
     ]
    },
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-bui-thi-minh-thuy-am-gia-dinh-viet-tap-217_1-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/bui-thi-minh-thuy/"
+   }
   },
   {
    "key": "f-thach-thi-van-anh",
@@ -120,7 +130,7 @@ window.TV_DATA={
     "Vân Anh, 14, is in 9th grade and lives in Khánh Nhạc commune, Ninh Bình. Her father, Thạch Văn Trắng, 38, repairs sewing machines and is the main earner. Her mother, Phạm Thị Chiêm, 39, has had facial muscle atrophy for over ten years; one side of her face is deformed and she suffers migraines and neck pain. She was advised to have surgery but can't afford it and takes painkillers. At home she assembles sandals, 480,000 đồng for 120 pairs, about five days' work.\nHer youngest brother, Thạch Trung Hiếu, 2, has serious congenital heart disease and has had two heart operations. His heart is still enlarged; he cries at night, runs fevers and must go to Hà Nội for regular check-ups, and doctors say he may need more surgery. His medicine costs 3 to 4 million đồng a month, travel another 1.5 million. The family owes 50 million đồng borrowed for clean water, at about 500,000 đồng a month in interest, and about 40 million to relatives for Hiếu's care. Their house, on her grandfather's land, is low, damp and run-down, stifling under its tin roof in summer.\nVân Anh and her brother Đạt, 9, help cook, wash up, sweep and take turns holding the baby. Đạt's old pencil case is far too small, but he doesn't dare ask for a new one. Vân Anh has been a top student for years and cries when she talks about her brother's illness. She dreams of becoming a doctor to treat her mother and brother, and of finishing the education her father had to give up.",
     "Check-ups, medicine and possible further surgery for baby Hiếu, treatment for their mother and paying down debts."
    ],
-   "video": "nA1vF9Meeiw",
+   "video": "TNYFnrK_nEQ",
    "account": {
     "h": "Phạm Thị Chiêm",
     "r": [
@@ -130,11 +140,16 @@ window.TV_DATA={
     "n": "3306205353471",
     "b": "Agribank",
     "src": [
-     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
-     "The show's official page (episode 217)"
+     "Trang chính thức của chương trình và mô tả video trên kênh Hoa Sen Home",
+     "The show's official page and the video description on the Hoa Sen Home channel"
     ]
    },
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-thach-thi-van-anh-am-gia-dinh-viet-tap-217_2-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/thach-thi-van-anh/"
+   }
   },
   {
    "key": "s-cao-thi-huyen-trang",
@@ -188,7 +203,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-07",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://image.sggp.org.vn/1200x630/Uploaded/2026/dureixrxkw/2026_12_07/benh-nhan-6036-9127.jpg.webp",
+    "by": "Báo Sài Gòn Giải Phóng",
+    "from": "https://www.sggp.org.vn/nu-sinh-bi-di-dang-mach-mau-nao-gia-dinh-can-tien-chua-tri-post885515.html"
+   }
   },
   {
    "key": "s-le-huynh-anh-thu",
@@ -242,7 +262,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-11",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://image.sggp.org.vn/1200x630/Uploaded/2026/dureixrxkw/2026_12_11/can-giup-do-6238-598.jpg.webp",
+    "by": "Báo Sài Gòn Giải Phóng",
+    "from": "https://www.sggp.org.vn/cha-gap-nan-con-chong-choi-benh-hiem-ngheo-post886216.html"
+   }
   },
   {
    "key": "s-vang-ngoc-hoa",
@@ -285,7 +310,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-14",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/71PtQsPY51kq0mPF5MKZ23NEcCA=/zoom/1200_630/2026/12/07/nhan-ai-tet-2027-ung-ho-nguoi-dan-noi-bien-gioi-3-cropped-1796640666327.jpg?watermark=v1,v2",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/tieng-goi-me-cua-be-gai-vung-bien-va-uoc-mong-mot-mua-tet-am-20261207175539734.htm"
+   }
   },
   {
    "key": "s-nguyen-ngoc-tue-nhi",
@@ -328,7 +358,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-13",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/pST8-3PPZFom0JYn7Gp6m1hb_Fk=/zoom/1200_630/2026/12/06/nhan-ai-hoan-canh-tue-nhi-3-cropped-1796564641983.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/be-gai-ton-thuong-nao-bo-me-vay-hon-300-trieu-dong-van-khong-du-chua-tri-20261206205740221.htm"
+   }
   },
   {
    "key": "s-dinh-van-lanh",
@@ -371,7 +406,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-19",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/7zfTm4mUR2MqDBhS67rddWcVIpg=/zoom/1200_630/2026/12/05/nhan-ai-hoan-canh-dinh-van-lanh-song-lieu-bn-5-cropped-1796404510837.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/nguoi-dan-ong-phu-ho-chat-chiu-lo-cho-vo-benh-va-3-nguoi-than-khuyet-tat-20261205005531908.htm"
+   }
   },
   {
    "key": "s-vi-xuan-nha",
@@ -414,7 +454,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-18",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/vr9PF3d7IRKm_gEFaGUCSrp4GDY=/zoom/1200_630/2026/12/03/nhan-ai-hoan-canh-vi-xuan-nha-binh-gia-cropped-1796287276472.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/bo-mat-me-roi-di-cau-be-khuyet-tat-song-don-doc-trong-ngoi-nha-cu-nat-20261203155619683.htm"
+   }
   },
   {
    "key": "s-hoang-thuy-sen",
@@ -457,7 +502,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-15",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/zxkm9ViC2RAAEgLwHQXmB89bciY=/zoom/1200_630/2026/12/10/2-cropped-1796893631237.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/nu-sinh-tuyen-quang-lam-thue-gom-8-trieu-dong-mong-cuu-me-ung-thu-vu-20261210161507314.htm"
+   }
   },
   {
    "key": "s-ngo-thuy-van",
@@ -500,7 +550,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-14",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/oKztPQBOWlSjtGUbYV0rW0foA-k=/zoom/1200_630/2026/12/14/nhan-ai-bm-nb-huonghong1s-cropped-1797234057449.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/bac-si-bach-mai-neu-duoc-dieu-tri-be-van-co-50-co-hoi-khoi-benh-20261214144303778.htm"
+   }
   },
   {
    "key": "f-le-thanh-nam",
@@ -538,7 +593,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-11"
+   "date": "2026-12-11",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-le-thanh-nam-am-gia-dinh-viet-tap-216_1-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/le-thanh-nam/"
+   }
   },
   {
    "key": "f-luu-pham-ha-vy",
@@ -576,7 +636,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-11"
+   "date": "2026-12-11",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-luu-pham-ha-vy-am-gia-dinh-viet-tap-216_1-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/luu-pham-ha-vy/"
+   }
   },
   {
    "key": "f-tran-nguyen-tan-dung",
@@ -614,7 +679,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-11"
+   "date": "2026-12-11",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/12/hoan-canh-em-tran-nguyen-tan-dung-am-gia-dinh-viet-tap-216_2-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/tran-nguyen-tan-dung/"
+   }
   },
   {
    "key": "f-nguyen-tran-bao-khanh",
@@ -648,7 +718,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-nguyen-tran-bao-khanh-mai-am-gia-dinh-viet-tap-215-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/nguyen-tran-bao-khanh/"
+   }
   },
   {
    "key": "f-le-thi-hien",
@@ -682,7 +757,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-le-thi-hien-mai-am-gia-dinh-viet-tap-215_2-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/le-thi-hien/"
+   }
   },
   {
    "key": "f-nguyen-yen-nhi",
@@ -716,7 +796,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-12-04"
+   "date": "2026-12-04",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-nguyen-yen-nhi-mai-am-gia-dinh-viet-tap-215-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/nguyen-yen-nhi/"
+   }
   },
   {
    "key": "f-bui-thi-linh-dan",
@@ -750,7 +835,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-11-27"
+   "date": "2026-11-27",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-bui-thi-linh-dan-mai-am-gia-dinh-viet-tap-214_2-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/bui-thi-linh-dan/"
+   }
   },
   {
    "key": "f-ho-thi-quynh-chi",
@@ -784,7 +874,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-11-27"
+   "date": "2026-11-27",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-ho-thi-quynh-chi-mai-am-gia-dinh-viet-tap-214_1-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/ho-thi-quynh-chi/"
+   }
   },
   {
    "key": "f-le-thi-binh-an",
@@ -818,7 +913,12 @@ window.TV_DATA={
      "The show's official page and this episode's YouTube description on Bee Comm Network"
     ]
    },
-   "date": "2026-11-27"
+   "date": "2026-11-27",
+   "photo": {
+    "u": "https://maiamgiadinhviet.vn/wp-content/uploads/2026/11/hoan-canh-em-le-thi-binh-an-mai-am-gia-dinh-viet-tap-214_2-1200x800.jpg",
+    "by": "Mái Ấm Gia Đình Việt",
+    "from": "https://maiamgiadinhviet.vn/hoan-canh/le-thi-binh-an/"
+   }
   },
   {
    "key": "o-chung-tay-giup-be-bao-quyen-dieu-tri-khop-goi",
@@ -1408,7 +1508,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-10",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/9/tnw-la-lanh-1-17942411295871976994301-179424117213515187406-107-0-1707-2560-crop-17942411964161409992948.jpg",
+    "by": "Báo Thanh Niên",
+    "from": "https://thanhnien.vn/xot-long-canh-ba-cu-nuoi-3-chau-ngoai-185261109232410295.htm"
+   }
   },
   {
    "key": "s-dang-thi-hoa",
@@ -3169,5 +3274,6 @@ window.TV_DATA={
    "IL",
    ""
   ]
- }
+ },
+ "photo": {}
 };
