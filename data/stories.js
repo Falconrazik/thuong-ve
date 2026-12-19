@@ -1604,6 +1604,655 @@ window.TV_DATA={
    "done": 1,
    "date": "2026-06-06",
    "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-mai-am-tam-thoi",
+   "type": "story",
+   "id": "snnc-mai-am-tam-thoi",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Hơn 300 chó mèo cần nhà",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 23/11/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, November 23, 2026"
+   ],
+   "u": "https://sannhanhieucho.com/gap-lam-roi-mong-cac-ban-giup-cac-be-tai-san-co-duoc-mot-mai-am-dung-nghia-a",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Hơn 300 bé phải rời Sân trong 10 ngày",
+    "Sân Nhà Nhiều Chó ở Hà Nội đang chăm hơn 1.400 chó mèo bị bỏ rơi, bị thương hoặc được cứu khỏi lò mổ. Theo cam kết với xã, Sân ở Đoài Phương phải giảm xuống còn 400 bé, nên hơn 300 cún và mèo cần được chuyển đi gấp.\nSân đang tìm người nhận nuôi hoặc chăm tạm trong khoảng 10 ngày. Nếu chưa thể nhận nuôi, một khoản ủng hộ nhỏ cũng giúp Sân có thức ăn, thuốc và chỗ ở cho các bé trong lúc chuyển nhà.",
+    "Người nhận nuôi, người chăm tạm, và tiền thức ăn, thuốc men trong lúc chuyển chỗ."
+   ],
+   "en": [
+    "More than 300 dogs and cats must leave the shelter in 10 days",
+    "Sân Nhà Nhiều Chó in Hà Nội cares for more than 1,400 dogs and cats that were abandoned, injured or saved from slaughter. Under its agreement with the commune, the Đoài Phương site must come down to 400 animals, so more than 300 dogs and cats need to move urgently.\nThe center is looking for adopters or fosters within about 10 days. If you can't take one in, a small gift helps with food, medicine and space while they move.",
+    "Adopters, fosters, and money for food and medicine during the move."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-mai-am-tam-thoi",
+   "tet": {
+    "sl": "s-snnc-mai-am-tam-thoi",
+    "w": [
+     "hơn 300 chó mèo ở Sân Nhà Nhiều Chó",
+     "300+ dogs and cats at Sân Nhà Nhiều Chó"
+    ]
+   },
+   "date": "2026-11-23",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-gia-thuong-cat",
+   "type": "story",
+   "id": "snnc-cho-gia-thuong-cat",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó già ở Thượng Cát",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 26/11/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 26/11/2026"
+   ],
+   "u": "https://sannhanhieucho.com/mot-em-cho-gia-mot-ca-cap-cuu-va-hy-vong-mong-manh",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Một ca cấp cứu và hy vọng mong manh",
+    "Một chú chó già, gầy yếu nằm ven đường Tân Dân, Thượng Cát, Hà Nội. Khối u trên người chú đã vỡ và nhiễm trùng, ruồi nhặng bu đầy.\nSân Nhà Nhiều Chó đưa chú đến bệnh viện thú y và chú được phẫu thuật cấp cứu ngay. Bác sĩ nói chú cần nhiều tháng để hồi phục và vẫn còn nhiều rủi ro. Sân mong chú khỏe lại và tìm được một gia đình cho những năm cuối đời.",
+    "Chi phí phẫu thuật, thuốc và chăm sóc hậu phẫu."
+   ],
+   "en": [
+    "An emergency, and a fragile hope",
+    "An old, thin dog lay by Tân Dân road in Thượng Cát, Hà Nội. A tumor on his body had burst and become infected, and flies covered him.\nSân Nhà Nhiều Chó took him to a vet hospital for emergency surgery. Vets say recovery will take months and carries real risk. The center hopes he heals and finds a family for his last years.",
+    "Surgery, medicine and after-care."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-gia-thuong-cat",
+   "tet": {
+    "sl": "s-snnc-cho-gia-thuong-cat",
+    "w": [
+     "chú chó già ở Thượng Cát",
+     "an old dog in Thượng Cát"
+    ]
+   },
+   "date": "2026-11-26",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-chua-thay",
+   "type": "story",
+   "id": "snnc-cho-chua-thay",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó gần Chùa Thầy",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 23/11/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 23/11/2026"
+   ],
+   "u": "https://sannhanhieucho.com/em-cun-bi-bong",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Thoi thóp bên đường, giờ đã qua cơn nguy",
+    "Chị Thu thấy một chú chó già nằm thoi thóp ven đường gần Chùa Thầy, Hà Nội. Máu loang khắp người chú, cổ có một vết thủng sâu, có lẽ do tai nạn.\nChú được đưa về phòng thú y của Sân Nhà Nhiều Chó và cấp cứu. Đã có lúc mọi người tưởng chú không qua khỏi, nhưng giờ chú tạm vượt qua giai đoạn khó nhất. Sân đang tìm cho chú một gia đình.",
+    "Thuốc, chăm sóc vết thương, và một gia đình nhận nuôi."
+   ],
+   "en": [
+    "Near death by the road, now past the worst",
+    "Ms. Thu found an old dog barely breathing by the road near Chùa Thầy pagoda in Hà Nội, covered in blood with a deep wound in his neck, likely from an accident.\nHe was rushed to Sân Nhà Nhiều Chó's own vet room. At one point no one thought he would make it, but he is through the hardest stretch. The center is looking for a family for him.",
+    "Medicine, wound care, and an adopting family."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-chua-thay",
+   "tet": {
+    "sl": "s-snnc-cho-chua-thay",
+    "w": [
+     "chú chó gần Chùa Thầy",
+     "a dog found near Chùa Thầy"
+    ]
+   },
+   "date": "2026-11-23",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-meo-bai-rac",
+   "type": "story",
+   "id": "snnc-meo-bai-rac",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Em mèo ở bãi rác",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 31/7/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 31/7/2026"
+   ],
+   "u": "https://sannhanhieucho.com/ai-bo-quen-em-meo-bi-benh-o-bai-rac-the-nay",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Ai đã để quên em ở bãi rác?",
+    "Trên đê Nguyễn Khoái, Hà Nội, một em mèo ốm bị bỏ lại ở bãi rác, bên cạnh chiếc balo và vài món đồ.\nEm rất yếu và được đưa đến bệnh viện thú y để cấp cứu. Em vẫn đang được điều trị, và Sân Nhà Nhiều Chó mong tìm được người nhận nuôi hoặc chăm tạm cho em.",
+    "Chi phí điều trị, và người nhận nuôi hoặc chăm tạm."
+   ],
+   "en": [
+    "Who left her at the dump?",
+    "On the Nguyễn Khoái embankment in Hà Nội, a sick cat was left at a rubbish dump beside a backpack and a few belongings.\nShe was very weak and taken to a vet hospital for emergency care. She is still being treated, and Sân Nhà Nhiều Chó hopes to find an adopter or foster for her.",
+    "Treatment costs, and an adopter or foster."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-meo-bai-rac",
+   "tet": {
+    "sl": "s-snnc-meo-bai-rac",
+    "w": [
+     "em mèo bị bỏ ở bãi rác",
+     "a cat left at the dump"
+    ]
+   },
+   "date": "2026-07-31",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-ba-chan",
+   "type": "story",
+   "id": "snnc-cho-ba-chan",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó ba chân",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 27/5/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 27/5/2026"
+   ],
+   "u": "https://sannhanhieucho.com/troi-nong-muon-ngop-tho-ma-nguoi-ta-nhin-thay-mot-em-cho-voi-bo-long-day-com-ban-thiu-chi-con-3-chan-le-let-tren-con-pho-van-tien-dung",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Ba chân, giữa trưa nắng phố Văn Tiến Dũng",
+    "Giữa trưa nắng gắt, người ta thấy một chú chó chỉ còn ba chân, bộ lông dày bết bẩn, lê lết trên phố Văn Tiến Dũng, Hà Nội. Có lúc chú nằm sát hàng rào sắt để tránh nắng.\nChị Hương tìm thấy chú và báo cho Sân Nhà Nhiều Chó. Chú được đưa đến bệnh viện thú y để khám và chăm sóc, và giờ đã là thành viên mới của Sân.",
+    "Thức ăn, thuốc và chăm sóc lâu dài."
+   ],
+   "en": [
+    "Three legs, under the midday sun on Văn Tiến Dũng street",
+    "In harsh midday heat, people saw a three-legged dog with a thick, filthy coat dragging himself along Văn Tiến Dũng street in Hà Nội, sometimes lying against an iron fence for shade.\nMs. Hương found him and called Sân Nhà Nhiều Chó. He was taken to a vet hospital and is now the center's newest member.",
+    "Food, medicine and long-term care."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-ba-chan",
+   "tet": {
+    "sl": "s-snnc-cho-ba-chan",
+    "w": [
+     "chú chó ba chân ở Hà Nội",
+     "a three-legged dog in Hà Nội"
+    ]
+   },
+   "date": "2026-05-27",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-be-vang",
+   "type": "story",
+   "id": "snnc-be-vang",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Bé Vàng",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 10/6/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 10/6/2026"
+   ],
+   "u": "https://sannhanhieucho.com/em-cho-nho-bi-thuong-uot-nhu-chuot-lot-giua-pho-dong-nguoi-mong-tim-lai-gia-dinh-hoac-mot-mai-am-moi-cho-em",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Ướt sũng giữa phố đông, em vẫn quấn người",
+    "Ngày 3/6/2026, “em bé Vàng” được thấy lạc trên đường Tô Hiệu, Hà Nội: gầy gò, mất nước, với nhiều vết thương hở ở nách, miệng và lưng.\nSân Nhà Nhiều Chó nhờ một phòng khám thú y đón và chăm em. Vàng thân thiện và rất quấn người. Nếu không ai nhận lại, Sân sẽ tìm cho em một gia đình mới, vì nhà chung và phòng khám đều đang quá tải.",
+    "Chăm sóc vết thương, và một gia đình mới."
+   ],
+   "en": [
+    "Soaked on a busy street, and still so friendly",
+    "On June 3, 2026, a small dog the center calls “little Vàng” was found lost on Tô Hiệu street in Hà Nội: thin, dehydrated, with open wounds on her armpit, mouth and back.\nSân Nhà Nhiều Chó had a vet clinic take her in. Vàng is friendly and loves people. If no one claims her, the center will find her a new family, as its shelter and partner clinics are full.",
+    "Wound care, and a new family."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-be-vang",
+   "tet": {
+    "sl": "s-snnc-be-vang",
+    "w": [
+     "bé Vàng ở Hà Nội",
+     "little Vàng in Hà Nội"
+    ]
+   },
+   "date": "2026-06-10",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-thanh-cong",
+   "type": "story",
+   "id": "snnc-cho-thanh-cong",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó ở Thành Công",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 25/1/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 25/1/2026"
+   ],
+   "u": "https://sannhanhieucho.com/cho-gap-tai-nan-tai-khu-vuc-thanh-cong-ha-noi-can-tim-lai-gia-dinh",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Bị ô tô đâm hai lần, chú vẫn cố lết đi",
+    "Ở khu Thành Công, Hà Nội, người chứng kiến kể một chú chó bị ô tô đâm hai lần liên tiếp. Hai chân sau không còn đứng được, chú tự lết đi trong đau đớn và hoảng sợ.\nHai người tốt bụng báo tin, và Sân Nhà Nhiều Chó đưa chú đi cấp cứu. Sân vẫn đang tìm chủ cũ của chú, và cần người góp chi phí điều trị.",
+    "Chi phí cấp cứu và điều trị."
+   ],
+   "en": [
+    "Hit by a car twice, still trying to crawl away",
+    "In Thành Công, Hà Nội, witnesses saw a dog hit by a car twice in a row. His hind legs gave way, and he dragged himself along in pain and fear.\nTwo kind strangers raised the alarm, and Sân Nhà Nhiều Chó took him for emergency care. The center is still looking for his family and needs help with treatment costs.",
+    "Emergency and treatment costs."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-thanh-cong",
+   "tet": {
+    "sl": "s-snnc-cho-thanh-cong",
+    "w": [
+     "chú chó gặp nạn ở Thành Công",
+     "a dog hurt in Thành Công"
+    ]
+   },
+   "date": "2026-01-25",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-au-co",
+   "type": "story",
+   "id": "snnc-cho-au-co",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó trên đường Âu Cơ",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 10/1/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 10/1/2026"
+   ],
+   "u": "https://sannhanhieucho.com/em-cho-toi-nghiep-mang-tren-minh-nhung-ton-thuong-lac-long-tren-con-duong-au-co",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Những khối u vỡ và một mùa đông lạnh",
+    "Giữa ngày rét, một chú chó lạc vào một khách sạn trên đường Âu Cơ, Hà Nội. Trên người chú có nhiều khối u đã vỡ, lở loét và chảy dịch liên tục.\nChú được sơ cứu rồi chuyển đến bệnh viện thú y để điều trị, và sắp bắt đầu truyền hóa chất. Đây là một chặng điều trị dài và tốn kém.",
+    "Chi phí hóa trị và điều trị."
+   ],
+   "en": [
+    "Burst tumors and a cold winter",
+    "On a freezing day, a dog wandered into a hotel on Âu Cơ road in Hà Nội. Several tumors on his body had burst, with open sores that kept weeping.\nHe was given first aid, then moved to a vet hospital, and is about to start chemotherapy. It is a long, costly course of treatment.",
+    "Chemotherapy and treatment costs."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-au-co",
+   "tet": {
+    "sl": "s-snnc-cho-au-co",
+    "w": [
+     "chú chó trên đường Âu Cơ",
+     "a dog found on Âu Cơ road"
+    ]
+   },
+   "date": "2026-01-10",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-26-chu-cho-hoa-lac",
+   "type": "story",
+   "id": "snnc-26-chu-cho-hoa-lac",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "26 chú chó ở Hòa Lạc",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 2/1/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 2/1/2026"
+   ],
+   "u": "https://sannhanhieucho.com/26-sinh-mang-va-co-hoi-duoc-song-them-mot-lan",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "26 sinh mạng, thêm một lần được sống",
+    "Ở một khu định cư tại Hòa Lạc, Hà Nội, một đàn chó, cả chó mẹ lẫn chó con, bị nuôi bằng cơm thừa để bán thịt và chưa từng được tiêm phòng. Dịch Parvo bùng lên, nhiều con đã chết.\nĐội thú y của Sân Nhà Nhiều Chó cùng bác sĩ tình nguyện đã đến cứu 26 con còn sống, trong đó 14 con dương tính với Parvo. Sau những ngày đầu điều trị, đàn chó đã ổn định hơn; một bé quá yếu đã không qua khỏi.",
+    "Dịch truyền, kim tiêm 3 ml, thuốc bổ và thuốc điều trị."
+   ],
+   "en": [
+    "26 lives, and one more chance",
+    "At a settlement in Hòa Lạc, Hà Nội, a group of dogs, mothers and puppies, were fed scraps to be sold for meat and had never been vaccinated. Parvo broke out and many died.\nSân Nhà Nhiều Chó's vet team and volunteer vets rescued the 26 survivors; 14 tested positive for Parvo. After the first days of treatment the group has stabilized; one puppy was too weak and did not survive.",
+    "IV fluids, 3 ml syringes, supplements and medicine."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-26-chu-cho-hoa-lac",
+   "tet": {
+    "sl": "s-snnc-26-chu-cho-hoa-lac",
+    "w": [
+     "26 chú chó được cứu ở Hòa Lạc",
+     "26 dogs rescued in Hòa Lạc"
+    ]
+   },
+   "date": "2026-01-02",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-meo-hoc-vien",
+   "type": "story",
+   "id": "snnc-meo-hoc-vien",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Em mèo ở Học viện Cảnh sát",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 1/1/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 1/1/2026"
+   ],
+   "u": "https://sannhanhieucho.com/em-meo-toi-nghiep-duoc-phat-hien-tai-mot-goc-o-hoc-vien-canh-sat-vao-ngay-dau-tien-cua-nam-moi",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Ngày đầu năm mới, em không còn tự đi được",
+    "Sáng 1/1/2026, một em mèo được thấy nằm ở một góc Học viện Cảnh sát, Hà Nội. Em bụng to, có thể vừa sinh con, nhưng không tự đi được.\nEm bị liệt, rất yếu, xuất huyết vùng bụng, nghi tổn thương cột sống. Sân Nhà Nhiều Chó đang theo dõi sát và chờ em ổn định để khám thêm.",
+    "Chi phí khám, chụp chiếu và điều trị."
+   ],
+   "en": [
+    "On New Year's Day, she could no longer walk",
+    "On the morning of January 1, 2026, a cat was found in a corner of the Police Academy in Hà Nội. Her belly was swollen, perhaps from just giving birth, and she could not walk.\nShe is paralysed, very weak, bleeding internally, with a suspected spinal injury. Sân Nhà Nhiều Chó is watching her closely until she is stable enough for more tests.",
+    "Exams, scans and treatment."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-meo-hoc-vien",
+   "tet": {
+    "sl": "s-snnc-meo-hoc-vien",
+    "w": [
+     "em mèo được cứu ngày đầu năm",
+     "a cat rescued on New Year's Day"
+    ]
+   },
+   "date": "2026-01-01",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-snnc-cho-linh-dam",
+   "type": "story",
+   "id": "snnc-cho-linh-dam",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Chú chó ở hồ Linh Đàm",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó, 4/1/2026",
+    "Hà Nội · Sân Nhà Nhiều Chó, 4/1/2026"
+   ],
+   "u": "https://sannhanhieucho.com/chu-cho-toi-nghiep-lac-long-giua-thoi-tiet-gia-buot-gan-khu-vuc-ho-linh-dam",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Đi một mình bên hồ giữa trời rét",
+    "Đầu năm 2026, một chú chó nhỏ hiền lành đi lang thang một mình quanh bãi xe gần hồ Linh Đàm, Hà Nội, giữa trời rét buốt.\nKết quả xét nghiệm nhanh cho thấy chú mắc Parvo. Không ai biết chú bị lạc rồi mới ốm, hay bị bỏ lại vì ốm. Chú đang được điều trị tại bệnh viện thú y.",
+    "Chi phí điều trị Parvo, và một gia đình nhận nuôi."
+   ],
+   "en": [
+    "Alone by the lake in the bitter cold",
+    "In early 2026, a small, gentle dog wandered alone around a parking area by Linh Đàm lake in Hà Nội, in freezing weather.\nA quick test showed he has Parvo. No one knows if he got lost and then fell ill, or was abandoned because he was ill. He is being treated at a vet hospital.",
+    "Parvo treatment, and an adopting family."
+   ],
+   "w": [
+    "Sân Nhà Nhiều Chó cũng cần người nhận nuôi hoặc chăm tạm. Hotline của Sân: 0988 015 445.",
+    "Sân Nhà Nhiều Chó also needs adopters and fosters. Hotline: 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm em",
+     "the rescue center caring for this animal"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Chép đúng từ trang quyên góp chính thức của Sân Nhà Nhiều Chó; app Vietcombank hiện tên người nhận là T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Tiền vào quỹ chung để chăm hơn 1.400 chó mèo của Sân.",
+     "Copied from Sân Nhà Nhiều Chó's official donate page; the Vietcombank app shows the recipient as T.TAM CUU HO CHO MEO SAN NHA NHIEU CHO. Gifts go to the shared fund caring for the center's 1,400+ dogs and cats."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "ph": "il-snnc-cho-linh-dam",
+   "tet": {
+    "sl": "s-snnc-cho-linh-dam",
+    "w": [
+     "chú chó nhỏ ở hồ Linh Đàm",
+     "a small dog at Linh Đàm lake"
+    ]
+   },
+   "date": "2026-01-04",
+   "checked": "2026-12-19"
   }
  ],
  "art": {
@@ -1806,6 +2455,83 @@ window.TV_DATA={
   "il-te-te-cuc-phuong-6-2026": [
    "những vòng vảy tê tê cuộn tròn trong sương xanh",
    "pangolin scales curled in green mist",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-mai-am-tam-thoi": [
+   "những chú chó, chú mèo đứng chờ một mái nhà",
+   "dogs and cats waiting for a home",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-gia-thuong-cat": [
+   "chú chó già nằm nghỉ sau ca mổ",
+   "an old dog resting after surgery",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-chua-thay": [
+   "chú chó nằm nghỉ, mái chùa xa xa",
+   "a dog resting, a pagoda roof far away",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-meo-bai-rac": [
+   "em mèo ngồi bên chiếc balo bị bỏ lại",
+   "a cat beside an abandoned backpack",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-ba-chan": [
+   "chú chó ba chân dưới nắng",
+   "a three-legged dog under the sun",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-be-vang": [
+   "bé Vàng dưới mưa",
+   "little Vàng in the rain",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-thanh-cong": [
+   "chú chó nằm bên vạch qua đường",
+   "a dog lying by a crosswalk",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-au-co": [
+   "chú chó đứng giữa hai dãy phố trong mưa rét",
+   "a dog between city buildings in cold rain",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-26-chu-cho-hoa-lac": [
+   "đàn chó nhỏ được cứu",
+   "a rescued pack of young dogs",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-meo-hoc-vien": [
+   "em mèo nằm yên dưới mái hiên",
+   "a cat lying still under an eave",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-cho-linh-dam": [
+   "chú chó nhỏ bên hồ",
+   "a small dog by the lake",
    "",
    "IL",
    ""
