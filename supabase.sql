@@ -73,6 +73,7 @@ create table if not exists public.lixi_notify (
   to_name text check (length(to_name) <= 28),
   fr_name text check (length(fr_name) <= 28),
   w int default 0, d int default 0, l text default 'vi',
+  a bigint default 0 check (a >= 0 and a <= 1000000000),
   created_at timestamptz not null default now()
 );
 alter table public.lixi_notify enable row level security;
@@ -86,3 +87,6 @@ grant select, insert on public.checkins, public.letters, public.lixi to anon, au
 grant insert on public.lixi_notify to anon, authenticated;
 grant update, delete on public.letters to authenticated;
 grant delete on public.checkins, public.lixi to authenticated;
+
+-- added later (safe to run again)
+alter table public.lixi_notify add column if not exists a bigint default 0;
