@@ -15,9 +15,9 @@ const SITE = "https://thuongve.org/";
 const env = (k: string) => Deno.env.get(k) ?? "";
 
 function secretKey(): string {
-  const legacy = env("SUPABASE_SERVICE_ROLE_KEY");
-  if (legacy) return legacy;
-  try { return JSON.parse(env("SUPABASE_SECRET_KEYS"))["default"] ?? ""; } catch { return ""; }
+  // Prefer the new secret key; legacy JWT keys may be disabled on newer projects.
+  try { const k = JSON.parse(env("SUPABASE_SECRET_KEYS"))["default"]; if (k) return k; } catch { /* none */ }
+  return env("SUPABASE_SERVICE_ROLE_KEY");
 }
 const db = (path: string, init: RequestInit = {}) => {
   const k = secretKey();
@@ -52,7 +52,8 @@ Deno.serve(async (req) => {
   if (body?.type !== "INSERT" || !rec?.id || !rec?.story) return new Response("ignored");
 
   const r = await db(`lixi_notify?id=eq.${encodeURIComponent(rec.id)}&select=*`);
-  const rows = r.ok ? await r.json() : [];
+  if (!r.ok) return new Response("db read failed " + r.status + ": " + (await r.text()), { status: 500 });
+  const rows = await r.json();
   if (!rows.length) return new Response("no email for this card");
   const n = rows[0];
   const en = n.l === "en";
