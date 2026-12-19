@@ -126,7 +126,46 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
 .cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}.smap{margin-top:18px;padding-top:14px;border-top:1px solid #0002}.smap .btn{display:inline-block;margin-top:6px}#geos{display:block;min-height:1em;margin-top:4px}
 </style>
-<style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style></head>
+<style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
+.stage canvas.lxhide{opacity:0}
+.lx{position:absolute;inset:0;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;--pull:0}
+.lx-fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.lx-env{position:absolute;left:13%;width:74%;top:20%;aspect-ratio:.64;perspective:1100px;transform:translateY(calc(var(--pull)*22%));transition:opacity .6s,transform .7s cubic-bezier(.3,.7,.2,1)}
+.lx-in{position:absolute;inset:0;perspective:900px;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .25s ease-out;animation:lxfloat 4.5s ease-in-out infinite}
+@keyframes lxfloat{50%{translate:0 -10px}}
+.lx.open .lx-in{animation:none}
+.lx-back{position:absolute;inset:0;transform:translateZ(-3px);border-radius:10px;background:linear-gradient(#7d120d,#5c0c08);box-shadow:0 30px 60px -20px #3b0705aa,0 8px 18px #0004}
+.lx-card{position:absolute;left:10%;width:80%;top:7%;border-radius:4px;box-shadow:0 6px 20px #0005;transform:translateZ(-1px) translateY(calc(var(--pull)*-104%));pointer-events:none}
+.lx-front{position:absolute;inset:0;transform:translateZ(1px);border-radius:10px;overflow:hidden;background:radial-gradient(120% 70% at 50% 0%,#d23a2c,#a8201a 55%,#86160f);box-shadow:inset 0 0 0 1px #ffffff1f}
+.lx-front:before{content:"";position:absolute;inset:0;opacity:.18;background:radial-gradient(circle at 0 0,transparent 9px,#f2c14e 10px,transparent 11px) 0 0/28px 28px,radial-gradient(circle at 14px 14px,transparent 9px,#f2c14e 10px,transparent 11px) 0 0/28px 28px}
+.lx-frame{position:absolute;inset:5%;border:1.5px solid #f2c14e;border-radius:6px;box-shadow:inset 0 0 0 4px #a8201a,inset 0 0 0 5px #f2c14e88}
+.lx-med{position:absolute;left:50%;top:64%;width:38%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ffe7a3,#f2c14e 45%,#c98a12);box-shadow:0 0 0 3px #a8201a,0 0 0 5px #f2c14e,0 6px 18px #0005}
+.lx-med span{font-family:"Water Brush",cursive;font-size:clamp(34px,13vw,64px);color:#8a150f;line-height:1;translate:0 6%}
+.lx-to{position:absolute;left:0;right:0;bottom:11%;text-align:center;font-family:"Dancing Script",cursive;font-weight:700;font-size:clamp(20px,6vw,30px);color:#ffe7a3;text-shadow:0 1px 0 #0004}
+.lx-from{position:absolute;left:0;right:0;bottom:7%;text-align:center;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#f6d9a8cc}
+.lx-shine{position:absolute;inset:-40%;background:linear-gradient(110deg,transparent 42%,#fff6 50%,transparent 58%);mix-blend-mode:overlay;animation:lxshine 3.6s ease-in-out infinite;pointer-events:none}
+@keyframes lxshine{0%,55%{translate:-60% 0}100%{translate:60% 0}}
+.lx-flap{position:absolute;left:0;right:0;top:0;height:40%;transform-origin:50% 0;transform:translateZ(2px) rotateX(0deg);transition:transform .75s cubic-bezier(.5,0,.2,1),z-index 0s .3s;z-index:4;filter:drop-shadow(0 5px 6px #0005)}
+.lx-flap i{position:absolute;inset:0;clip-path:polygon(0 0,100% 0,100% 8%,50% 100%,0 8%);background:linear-gradient(#c22f22,#99190f);border-radius:10px 10px 0 0}
+.lx-flap i:after{content:"";position:absolute;inset:0;clip-path:polygon(4% 2%,96% 2%,96% 8%,50% 94%,4% 8%);border:0;background:linear-gradient(#0000,#0000),linear-gradient(#f2c14e,#f2c14e);opacity:.0}
+.lx.open .lx-flap{transform:rotateX(178deg);z-index:1}
+.lx-back{z-index:0}.lx-card{z-index:2}.lx-front{z-index:3}
+.lx-seal{position:absolute;left:50%;top:39%;translate:-50% -50%;z-index:5;width:22%;aspect-ratio:1;border-radius:50%;border:0;cursor:pointer;background:radial-gradient(circle at 35% 30%,#fff3c4,#f2c14e 38%,#c48810 80%,#9c6a08);box-shadow:inset 0 -3px 6px #7a4b0444,inset 0 2px 4px #fff8,0 0 0 2px #a8201a,0 0 0 4px #f2c14e,0 8px 16px #0006;display:grid;place-items:center;transition:transform .45s cubic-bezier(.5,-0.4,.3,1.4),opacity .45s;animation:lxbeat 1.8s ease-in-out infinite}
+.lx-seal b{font-family:"Water Brush",cursive;font-weight:400;font-size:clamp(14px,4.6vw,22px);color:#7a120d}
+.lx-seal:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@keyframes lxbeat{0%,100%{scale:1}50%{scale:1.07}}
+.lx.open .lx-seal{transform:scale(1.6) rotate(-25deg);opacity:0;pointer-events:none;animation:none}
+.lx-hint{position:absolute;left:0;right:0;bottom:1.5%;margin:0;text-align:center;color:#fff;font-size:15px;font-weight:600;pointer-events:none;z-index:6;text-shadow:0 1px 3px #0008}
+.lx-hint em{font-style:normal;background:#00000059;padding:8px 16px;border-radius:99px;backdrop-filter:blur(4px)}
+.lx-ch{display:block;font-size:22px;line-height:1;opacity:0;margin-bottom:4px}
+.lx.pullme .lx-ch{opacity:1;animation:lxch 1.2s ease-in-out infinite}
+@keyframes lxch{0%{translate:0 8px;opacity:0}50%{opacity:1}100%{translate:0 -10px;opacity:0}}
+.lx.pullme .lx-card{animation:lxpeek 1.6s ease-in-out infinite}
+@keyframes lxpeek{50%{translate:0 -4%}}
+.lx.done .lx-env{opacity:0;transform:translateY(40%) scale(.9)}
+.lx.done{pointer-events:none}
+
+</style></head>
 <body>
 <header class="top"><a class="logo" href="./"><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="vertical-align:-9px;margin-right:8px"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/><g transform="translate(37 25.5) rotate(-14)"><rect width="10" height="7" rx=".8" fill="#fff8ea" stroke="#161513" stroke-width="1.3"/><path d="M.5 .7L5 4.1L9.5 .7" fill="none" stroke="#161513" stroke-width="1.2" stroke-linejoin="round"/></g></svg>Thương Về</a><a class="nl" href="./#stories" data-t="nav">Câu chuyện</a><a class="nl" href="about.html" data-t="nab">Về chúng tôi</a><button type="button" id="lang">English</button></header>
 
@@ -507,10 +546,56 @@ const mineList=async()=>{const a=MINE().slice().reverse(),z=x2();if(!$("mine"))r
  const b=MINE().slice().reverse();
  $("minel").innerHTML=b.map(x=>{const s=byK[x.s],st=x.sent?z.m_sent:s?z.m_pick:z.m_wait;return s?`<a href="tet.html#r=${enc({id:x.id,s:x.s,to:x.to,fr:x.fr,w:x.w,d:x.d,l:lang})}"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${esc(s.w[L()])}</span></a>`:`<a aria-disabled="true"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${new Date(x.made).toLocaleDateString(lang==="vi"?"vi-VN":"en-US")}${x.amt?" · "+vnd(x.amt):""}</span></a>`}).join("")};
 
+
+/* ---------- the opening: a red envelope you open with your own hands ---------- */
+const LX=(p,cv,S0,done)=>{const st=$("stage"),vi=p.l!=="en",tt=T[p.l]||T.vi;
+ const pre=document.createElement("canvas");pre.width=540;pre.height=960;drawCard(pre.getContext("2d"),540,960,p,S0);
+ cv.classList.add("lxhide");
+ const o=document.createElement("div");o.className="lx";o.innerHTML=`<canvas class="lx-fx"></canvas><div class="lx-env" style="--rx:0deg;--ry:0deg"><div class="lx-in"><div class="lx-back"></div><img class="lx-card" alt="" src="${pre.toDataURL("image/jpeg",.85)}"><div class="lx-front"><div class="lx-frame"></div><div class="lx-med"><span>${esc(vi?"Lộc":"Lộc")}</span></div><div class="lx-to">${esc((vi?"Gửi ":"To ")+(p.to||tt.dto))}</div><div class="lx-from">${esc((vi?"từ ":"from ")+(p.fr||tt.dfr))}</div><i class="lx-shine"></i></div><div class="lx-flap"><i></i></div><button type="button" class="lx-seal" aria-label="${esc(tt.tap)}"><b>${esc(vi?"Thương":"Thương")}</b></button></div></div><p class="lx-hint" aria-live="polite"><span class="lx-ch">⌃</span><em>${esc(vi?"Chạm vào con dấu để mở":"Tap the seal to open")}</em></p>`;
+ st.appendChild(o);
+ const env=o.querySelector(".lx-env"),card=o.querySelector(".lx-card"),hint=o.querySelector(".lx-hint em"),fx=o.querySelector(".lx-fx"),g=fx.getContext("2d");
+ /* particles: gold sparks and apricot petals */
+ let P=[],raf=0;const DPR=Math.min(2,devicePixelRatio||1);
+ const size=()=>{fx.width=st.clientWidth*DPR;fx.height=st.clientHeight*DPR};size();addEventListener("resize",size);
+ const burst=(x,y,n,pet)=>{for(let k=0;k<n;k++){const a=-Math.PI/2+(Math.random()-.5)*(pet?2.6:3.6),v=(pet?3:5)+Math.random()*(pet?6:7);P.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,r:pet?5+Math.random()*6:1.5+Math.random()*2.2,rot:Math.random()*6,vr:(Math.random()-.5)*.3,life:1,pet,c:pet?(Math.random()<.5?"#ffc928":"#f7b733"):(Math.random()<.6?"#ffe39a":"#fff")})}if(!raf)raf=requestAnimationFrame(tick)};
+ const tick=()=>{g.clearRect(0,0,fx.width,fx.height);P=P.filter(q=>q.life>0);for(const q of P){q.x+=q.vx*DPR*.6;q.y+=q.vy*DPR*.6;q.vy+=q.pet?.09:.16;q.vx*=.985;q.rot+=q.vr;q.life-=q.pet?.007:.018;g.save();g.globalAlpha=Math.max(0,Math.min(1,q.life*1.6));g.translate(q.x,q.y);g.rotate(q.rot);g.fillStyle=q.c;
+   if(q.pet){for(let i=0;i<5;i++){g.rotate(Math.PI*2/5);g.beginPath();g.ellipse(0,-q.r*DPR*.55,q.r*DPR*.38,q.r*DPR*.6,0,0,Math.PI*2);g.fill()}g.fillStyle="#c2561a";g.beginPath();g.arc(0,0,q.r*DPR*.22,0,7);g.fill()}
+   else{g.shadowColor="#ffd36b";g.shadowBlur=8*DPR;g.beginPath();g.arc(0,0,q.r*DPR,0,7);g.fill()}g.restore()}
+  raf=P.length?requestAnimationFrame(tick):0};
+ const at0=el=>{const a=el.getBoundingClientRect(),b=st.getBoundingClientRect();return{x:(a.left-b.left+a.width/2)*DPR,y:(a.top-b.top)*DPR,w:a.width,h:a.height}};
+ /* tilt with the pointer or the phone */
+ const tilt=(x,y)=>{env.style.setProperty("--ry",(x*10).toFixed(2)+"deg");env.style.setProperty("--rx",(-y*8).toFixed(2)+"deg")};
+ const pm=e=>{const b=st.getBoundingClientRect();tilt((e.clientX-b.left)/b.width-.5,(e.clientY-b.top)/b.height-.5)};st.addEventListener("pointermove",pm);
+ const dor=e=>{if(e.gamma==null)return;tilt(Math.max(-1,Math.min(1,e.gamma/30))*.5,Math.max(-1,Math.min(1,(e.beta-40)/30))*.5)};addEventListener("deviceorientation",dor);
+ const buzz=n=>{try{navigator.vibrate&&navigator.vibrate(n)}catch(e){}};
+ /* phase 1: break the seal */
+ let ph=0,pull=0,drag=null;
+ const H=()=>card.offsetHeight*1.02;
+ const setPull=v=>{pull=Math.max(0,Math.min(1,v));o.style.setProperty("--pull",pull.toFixed(3))};
+ const unseal=()=>{if(ph)return;ph=1;buzz(18);o.classList.add("open");const r=at0(o.querySelector(".lx-seal"));burst(r.x,r.y+r.h*DPR/2,26,false);
+  setTimeout(()=>{hint.textContent=vi?"Vuốt lên để rút thiệp, hoặc chạm vào thiệp":"Swipe up to pull out the card, or tap it";o.classList.add("pullme")},520)};
+ /* phase 2: pull the card out */
+ const finish=()=>{if(ph===3)return;ph=3;buzz([12,40,22]);o.classList.remove("pullme");o.classList.add("done");
+  const r=at0(env);burst(r.x,r.y,46,true);burst(r.x,r.y,30,false);
+  const a=card.getBoundingClientRect(),b=st.getBoundingClientRect();
+  cv.style.transformOrigin="0 0";cv.style.transition="none";cv.style.transform=`translate(${a.left-b.left}px,${a.top-b.top}px) scale(${a.width/b.width})`;cv.classList.remove("lxhide");cv.getBoundingClientRect();
+  card.style.visibility="hidden";
+  requestAnimationFrame(()=>{cv.style.transition="transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .9s";cv.style.transform="none"});
+  setTimeout(()=>{st.removeEventListener("pointermove",pm);removeEventListener("deviceorientation",dor);removeEventListener("resize",size);done()},650);
+  setTimeout(()=>{o.querySelector(".lx-env").remove();o.querySelector(".lx-hint").remove()},1000);
+  setTimeout(()=>{if(!P.length)o.remove();else{const w=setInterval(()=>{if(!P.length){clearInterval(w);o.remove()}},300)}},2600)};
+ const autoPull=()=>{if(ph!==1)return;ph=2;const t0=performance.now(),from=pull;const f=()=>{const k=Math.min(1,(performance.now()-t0)/700),e=1-Math.pow(1-k,3);setPull(from+(1-from)*e);if(k<1)requestAnimationFrame(f);else finish()};requestAnimationFrame(f)};
+ o.addEventListener("pointerdown",e=>{if(ph===0){unseal();return}if(ph!==1)return;drag={y:e.clientY,p:pull,t:performance.now(),moved:false};o.setPointerCapture(e.pointerId)});
+ o.addEventListener("pointermove",e=>{if(!drag)return;const dy=drag.y-e.clientY;if(Math.abs(dy)>6)drag.moved=true;setPull(drag.p+dy/H());if(pull>.08)o.classList.remove("pullme")});
+ const up=e=>{if(!drag)return;const d=drag;drag=null;if(!d.moved){autoPull();return}if(pull>.42)autoPull();else{const t0=performance.now(),from=pull;const f=()=>{const k=Math.min(1,(performance.now()-t0)/350);setPull(from*(1-k*(2-k)));if(k<1)requestAnimationFrame(f);else o.classList.add("pullme")};requestAnimationFrame(f)}};
+ o.addEventListener("pointerup",up);o.addEventListener("pointercancel",up);
+ o.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();if(ph===0)unseal();else autoPull()}});
+ setTimeout(()=>o.querySelector(".lx-seal").focus({preventScroll:true}),400)};
+
 /* ---------- recipient ---------- */
 const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text();const tt=t(),cv=$("vc"),c=cv.getContext("2d"),s=byK[p.s];
  document.title=tt.shT+" · Thương Về";$("tap").textContent=tt.tap;
- let go=false,t0=0;const idle=()=>{if(go)return;drawCard(c,1080,1920,p,at(0));requestAnimationFrame(idle)};idle();
+ let go=false;const S0={env:1,grow:0,word:0,txt:0,foot:0};drawCard(c,1080,1920,p,S0);
  const after=()=>{const a=$("aft"),here=new URL("./",location.href).href,story=s?`./#s=${encodeURIComponent(s.id)}`:"";
   a.innerHTML=(s?`<h2>${esc(tt.v_where)}</h2><p class="meta">${esc(s.m[L()])}</p><p><b>${esc(s.t[L()])}.</b> ${esc(s.x[L()])}</p><div class="row"><a class="btn" href="${story}">${esc(tt.v_read)}</a><a class="btn line" href="${story}">${esc(tt.v_help)}</a></div>`
    :`<div id="chz"></div>`)+
@@ -521,8 +606,9 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
   if(mobi){try{const f=new File([b],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});done=true}}catch(e){if(e.name==="AbortError")done=true}}
   if(!done){if(mobi)showImg(b);else save(b,name)}}catch(e){console.error(e)}finally{btn.disabled=false;btn.textContent=lb}});
   requestAnimationFrame(()=>a.classList.add("on"))};
- const open=()=>{if(go)return;go=true;$("tap").remove();t0=performance.now()-1300;const f=()=>{const x=(performance.now()-t0)/1000;drawCard(c,1080,1920,p,at(x));if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
- $("stage").addEventListener("click",open);$("stage").tabIndex=0;$("stage").setAttribute("role","button");$("stage").setAttribute("aria-label",tt.tap);$("stage").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
+ const reveal=()=>{const t0=performance.now();const f=()=>{const x=1.5+(performance.now()-t0)/1000;drawCard(c,1080,1920,p,{...at(x),env:1});if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
+ const open=()=>{if(go)return;go=true;$("tap")?.remove();LX(p,cv,S0,reveal)};
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches){$("tap")?.remove();$("stage").addEventListener("click",()=>{if(go)return;go=true;reveal()},{once:true})}else open();
  $("lang").addEventListener("click",()=>{location.href="tet.html"})};
 
 (async()=>{await fontsReady();
