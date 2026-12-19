@@ -293,7 +293,7 @@ html.theming,html.theming *{transition:background-color .45s ease,color .45s eas
 @media (max-width:860px){.fq{grid-template-columns:minmax(0,1fr);gap:20px}.fq-h{position:static}}
 </style>
 <style id="lmcss2">
-.lm{--g:light-dark(#c9492f,#ff8a6a);--r:light-dark(#1f4f8f,#8fb4ff);background:var(--panel,#ebe7de)!important;color:var(--ink)!important;position:relative;--W:1400px}
+.lm{--g:light-dark(#c9492f,#ff8a6a);--r:light-dark(#1f4f8f,#8fb4ff);background:var(--panel,#ebe7de)!important;color:var(--ink)!important;position:relative}
 .lm::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(-45deg,#c9492f 0 14px,transparent 14px 22px,#1f4f8f 22px 36px,transparent 36px 44px)}
 .lm .lm-g{grid-template-columns:minmax(280px,340px) minmax(0,1fr);gap:24px 40px;align-items:start}
 .lm-k{color:var(--g)!important;font-weight:600}.lm h2{color:var(--ink)!important}.lm-p{color:var(--soft)!important}
@@ -327,6 +327,13 @@ svg.focus .lm-arc{opacity:.12!important}svg.focus .lm-arc.on{opacity:1!important
 .lm-arc{stroke-width:calc(1.6px*var(--zf,1))!important}svg.focus .lm-arc.on{stroke-width:calc(2.6px*var(--zf,1))!important}.lm-vn{stroke-width:calc(1.1px*var(--zf,1))!important}
 .lm-hint{padding-right:52px}
 @media(max-width:860px){.lm-m svg{--pf:21px;--sf:17px;--if:17px;--ef:26px}.lm-m{padding:8px}.lm-hint{font-size:12px}}
+.lm{background:var(--bg)!important}
+.lm-m{isolation:isolate;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.lm-m::before{content:"";position:absolute;inset:-6% -4%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side at 55% 50%,light-dark(#c9492f0d,#ff8a6a10),transparent 75%)}
+.lm-z{border:0!important;background:none!important;gap:6px}.lm-z button{border:1px solid var(--line)!important;background:var(--bg)!important;border-radius:50%;width:36px;height:36px;box-shadow:0 2px 6px #0000000f}
+.lm-hint{left:0!important;top:0!important}
+.lm-leg{justify-content:flex-start;margin-top:4px}
+.lm-pop{box-shadow:0 18px 40px -12px #0004!important}
 </style>
 <style id="lrcss">
 #cards{display:block!important}#cards>.lr{min-width:0}.lr>*{min-width:0}
