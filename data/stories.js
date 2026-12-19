@@ -144,11 +144,11 @@ window.TV_DATA={
    "nm": "Nguyễn Trần Bảo Khánh",
    "vi": [
     "",
-    "Mẹ của Bảo Khánh mất năm 2023, khi đang mang thai em bé thứ ba. Cha em bị tai nạn năm 2012, mắt chỉ còn nhìn mờ, nhưng vẫn nhận đủ việc nặng, mùa gặt thì bắt chuột đồng đem bán. Anh trai 13 tuổi vừa qua một trận ốm nặng, mỗi tháng vẫn tốn khoảng 600.000 đồng tiền thuốc. Căn nhà xây từ năm 1994, mưa lớn là nước dột ướt cả giường. Em mơ làm bác sĩ để chữa cho bà, cho anh và cho người nghèo."
+    "Bảo Khánh 11 tuổi, sống ở Ninh Bình cùng bố Nguyễn Tất Tuấn 37 tuổi, anh trai Thành 13 tuổi và bà nội Nguyễn Thị Chăm 69 tuổi. Năm 2023, mẹ em đang mang thai em bé thứ ba thì lên cơn co giật, đột quỵ ngay lúc đang đi giao hàng và mất sau đó. Đến giờ Khánh vẫn day dứt vì chưa kịp nói với mẹ rằng em yêu mẹ; em hay mơ thấy mẹ và mong được gặp lại.\nBố em bị tai nạn giao thông nặng từ năm 2012, mắt phải chỉ còn nhìn được khoảng 20%, mắt trái chừng 60 đến 70%. Dù vậy anh vẫn nhận đủ việc nặng như bốc vác, bốc tôn, mùa gặt thì đi bắt chuột đồng đem bán. Bà nội bị gan nhiễm mỡ và cao huyết áp nhưng vẫn lo cơm nước, giặt giũ cho hai cháu. Anh Thành từng bị viêm màng não cấp hồi tháng 7/2026, nay vẫn phải tái khám và uống thuốc khoảng 600.000 đồng mỗi tháng ngoài bảo hiểm.\nNhững hôm không có tiền mua thức ăn, bố xin da lợn về luộc cho các con. Hai anh em chỉ có vài bộ đồ đi học mặc thay phiên, có hôm phải mặc lại đồ cũ từ thời tiểu học. Căn nhà xây từ năm 1994 dột nhiều chỗ; mưa lớn là nước dột ướt gần nửa giường. Khánh mơ làm bác sĩ để chữa bệnh cho bà và anh, rồi giúp người nghèo. Trước mắt, em chỉ mong cả nhà đủ ăn mỗi ngày và căn nhà được sửa lại."
    ],
    "en": [
     "",
-    "Bảo Khánh's mother died in 2023 while pregnant with a third child. His father was hurt in an accident in 2012 and can barely see, yet takes any heavy job he can, and catches field rats to sell at harvest. His brother, 13, is recovering from a serious illness and still needs about 600,000 đồng of medicine a month. Their house, built in 1994, leaks onto the beds in heavy rain. He dreams of becoming a doctor to treat his grandmother, his brother and other poor families."
+    "Bảo Khánh is 11 and lives in Ninh Bình with his father Nguyễn Tất Tuấn, 37, his brother Thành, 13, and his grandmother Nguyễn Thị Chăm, 69. In 2023, while pregnant with her third child, his mother had a seizure and a stroke while out delivering goods, and died soon after. Khánh still aches that he never got to tell her he loved her; he dreams of her often.\nHis father was badly hurt in a road accident in 2012 and now sees only about 20% in his right eye and 60 to 70% in his left. He still takes whatever heavy work he can find, loading goods and roofing sheets, and in harvest season he catches field rats to sell. Their grandmother has a fatty liver and high blood pressure but still cooks and washes for the boys. Thành had acute meningitis in July 2026 and still needs check-ups and about 600,000 đồng of medicine a month beyond insurance.\nOn days without money for food, their father asks for pork skin to boil. The brothers share a few school outfits; some days they wear clothes from primary school. The house, built in 1994, leaks so badly that rain soaks half the bed. Khánh wants to become a doctor to treat his grandmother and brother and then help poor people. For now he hopes for enough food each day and a repaired roof."
    ],
    "video": "J3SoMgiC2_Q",
    "account": {
@@ -178,11 +178,11 @@ window.TV_DATA={
    "nm": "Lê Thị Hiền",
    "vi": [
     "",
-    "Mẹ một mình nuôi Hiền và gần như không còn nhìn thấy sau một tai nạn. Bà ngoại 67 tuổi hay chóng mặt nhưng vẫn đi bộ bắt cua, bắt ốc, ngày may được 20.000 đến 30.000 đồng, có hôm về tay không. Nhà dột, ngập khi mưa và không có nhà vệ sinh; mỗi lần bão, cả nhà phải sang nhà hàng xóm. Ngày nghỉ em theo bà đi bắt ốc. Hỏi điều ước, em khóc và chỉ xin một căn nhà không dột."
+    "Hiền 10 tuổi, sống ở Thanh Hóa cùng mẹ Lê Thị Loan 34 tuổi và bà ngoại Lê Thị Liên 67 tuổi. Mẹ em là mẹ đơn thân. Từ năm lên 5, mẹ bị một tai nạn làm hỏng hoàn toàn mắt phải; mắt trái sau đó bị viêm và giờ gần như không nhìn rõ. Mỗi tháng mẹ nhận 750.000 đồng trợ cấp xã hội.\nBà ngoại bị rối loạn tuần hoàn não và rối loạn tiền đình, hay choáng váng, nhưng vẫn nuôi vài con gà và đi bộ đi mò cua, bắt ốc vì nhà không có xe. Ốc bán được khoảng 8.000 đồng một lạng; có hôm bà kiếm được 20.000 đến 30.000 đồng, có hôm về tay không. Ngày nghỉ, Hiền theo bà ra đồng bắt ốc.\nCăn nhà xuống cấp nặng: mái dột, nền ngập mỗi khi mưa, không có nhà vệ sinh hay bếp riêng, đồ đạc chỉ là chiếc giường cũ và bộ bàn ghế mục. Mỗi lần bão về, cả nhà phải sang nhờ hàng xóm. Hiền mơ làm cô giáo. Khi được hỏi điều ước, em bật khóc và chỉ xin một mái nhà chắc chắn cho bà và mẹ."
    ],
    "en": [
     "",
-    "Hiền's mother raises her alone and has lost almost all her sight after an accident. Her grandmother, 67, suffers dizzy spells but still walks out to catch crabs and snails, earning 20,000 to 30,000 đồng on a good day and nothing on others. The house leaks, floods in the rain and has no toilet; in storms the family shelters with a neighbor. On days off, Hiền goes snail-catching with her grandmother. Asked for a wish, she cried and asked only for a house that doesn't leak."
+    "Hiền is 10 and lives in Thanh Hóa with her mother Lê Thị Loan, 34, and her grandmother Lê Thị Liên, 67. Her mother raises her alone. At five, her mother lost her right eye in an accident; her left eye later became inflamed and she can now barely see. She receives 750,000 đồng a month in social support.\nHer grandmother has circulation and balance problems and often feels dizzy, yet she keeps a few chickens and walks to the fields to catch crabs and snails, since the family has no vehicle. Snails sell for about 8,000 đồng per 100 grams; some days she earns 20,000 to 30,000 đồng, some days nothing. On days off, Hiền goes with her.\nThe house is badly run down: the roof leaks, the floor floods when it rains, there is no toilet or proper kitchen, and the furniture is an old bed and rotting chairs. In storms the family shelters with neighbours. Hiền dreams of becoming a teacher. Asked for a wish, she cried and asked only for a solid roof for her grandmother and mother."
    ],
    "video": "TfAVoSQmeEo",
    "account": {
@@ -212,11 +212,11 @@ window.TV_DATA={
    "nm": "Nguyễn Yến Nhi",
    "vi": [
     "",
-    "Mẹ của Yến Nhi bị động kinh từ năm 6 tuổi, lên cơn thường xuyên nên không đi làm được. Bà ngoại 66 tuổi đi giúp việc xa nhà, mỗi tháng gửi về khoảng 2 triệu đồng, mỗi lần về thăm rồi đi lại khóc. Nhi tự nấu cơm, dọn nhà, và ở cạnh lấy nước, lấy thuốc mỗi khi mẹ lên cơn; có sáng em nhịn đói đạp xe đến trường. Em mong bà có vốn nuôi gà, vịt để được về sống gần hai mẹ con."
+    "Yến Nhi 10 tuổi, sống ở Ninh Bình cùng mẹ Nguyễn Thị Hoài 37 tuổi và bà ngoại Nguyễn Thị Lý 66 tuổi. Bố không sống cùng và không chăm sóc em. Mẹ em bị động kinh từ năm 6 tuổi, thường lên cơn co giật, có lần suýt gặp nguy hiểm vì ngã xuống sông. Mỗi tháng mẹ phải lên bệnh viện ở Ninh Bình lấy thuốc và tiêm, và chỉ có 750.000 đồng trợ cấp khuyết tật.\nĐể có tiền, bà ngoại đi giúp việc xa nhà, mỗi tháng gửi về khoảng 2 triệu đồng. Ở nhà, Nhi tự nấu cơm, dọn dẹp, và ở cạnh mẹ lấy nước, lấy thuốc mỗi khi mẹ lên cơn. Bữa ăn thường chỉ có cơm, rau và trứng; có những buổi sáng em đạp xe đến trường với cái bụng đói vì nhà hết tiền.\nNhi thích học Toán, Tiếng Việt và Mỹ thuật. Em muốn vẽ một bức tranh gia đình có đủ bố mẹ, ông bà. Lớn lên, em muốn mở một cửa hàng đồ dùng nhà bếp để có tiền chữa bệnh cho mẹ. Còn bây giờ, em chỉ mong bà có chút vốn nuôi gà, vịt hay bò để được về sống gần hai mẹ con."
    ],
    "en": [
     "",
-    "Yến Nhi's mother has had epilepsy since she was 6, with frequent seizures that keep her from working. Her grandmother, 66, works as a live-in helper far away, sends home about 2 million đồng a month, and cries each time she leaves again. Nhi cooks, cleans, and stays by her mother with water and medicine when a seizure comes; some mornings she cycles to school without breakfast. She wishes her grandmother had money to raise chickens and ducks so she could come home to live with them."
+    "Yến Nhi is 10 and lives in Ninh Bình with her mother Nguyễn Thị Hoài, 37, and her grandmother Nguyễn Thị Lý, 66. Her father does not live with or support her. Her mother has had epilepsy since age six and has frequent seizures; once she nearly fell into a river. Each month she must go to a hospital in Ninh Bình for medicine and injections, and she has only a 750,000-đồng disability allowance.\nTo earn money, her grandmother works as a live-in helper far away and sends home about 2 million đồng a month. At home Nhi cooks, cleans, and stays by her mother with water and medicine during seizures. Meals are usually rice, vegetables and eggs; some mornings she cycles to school hungry because there is no money left.\nNhi loves maths, Vietnamese and art. She wants to paint a family picture with both parents and grandparents. When she grows up, she wants to open a kitchenware shop to pay for her mother's treatment. For now she hopes her grandmother can get a little money to raise chickens, ducks or a cow and come home to live near them."
    ],
    "video": "8jHvZPq4B5o",
    "account": {
@@ -246,11 +246,11 @@ window.TV_DATA={
    "nm": "Bùi Thị Linh Đan",
    "vi": [
     "",
-    "Cha của Linh Đan mang nhiều thương tật từ nhỏ và khi đi làm xa, giờ chỉ làm được việc vặt quanh nhà. Mẹ làm phụ hồ ở Hà Nội, mỗi lần về người đầy vết bầm. Bà nội 65 tuổi nuôi gà, bán sả, riềng để mua thức ăn cho cháu. Em thiếu ba quyển vở mà không dám xin; chiếc áo đồng phục mặc từ lớp 5 vẫn được em giữ gìn cẩn thận. Bản thân em cũng có bệnh cần mổ, nhưng em chỉ mơ làm bác sĩ để chữa cho cha."
+    "Linh Đan sinh năm 2014, là người Mường, sống ở Phú Thọ cùng bố Bùi Văn Quyên 38 tuổi, mẹ Lò Thị Lả 37 tuổi và em trai Tuấn 5 tuổi. Em út vừa cai sữa được một tháng thì mẹ đã phải lên Hà Nội làm phụ hồ, công việc không ổn định, mỗi ngày được 250.000 đến 300.000 đồng; mùa cấy gặt mẹ mới về làm ruộng.\nBố em từ nhỏ đã nhiều lần bị thương, phải mổ vùng đầu và bụng, mất một ngón chân vì máy móc, tay lại có dị tật, nên chỉ làm được việc nhẹ, kiếm 100.000 đến 150.000 đồng một ngày. Bà nội Bùi Thị Hích 65 tuổi nuôi gà, bán riềng sả kiếm 20.000 đến 30.000 đồng mỗi ngày, trên người có một khối bướu lớn mà chưa có tiền chữa. Bữa cơm nhiều hôm chỉ có rau hoặc cà chua luộc.\nChính Đan cũng bị thoát vị bẹn nhưng chưa có tiền mổ, phải hạn chế chạy nhảy. Nhà không có nhà tắm, nhà vệ sinh, em phải sang nhà bà. Em còn thiếu ba quyển vở, chiếc áo đi học đã mặc từ năm lớp 5. Đan mơ làm bác sĩ để chữa bệnh cho bố và cho người nghèo, và mong có một mái nhà ổn định để mẹ được về bên gia đình."
    ],
    "en": [
     "",
-    "Linh Đan's father has carried injuries since childhood and from work away from home, and can now only do odd jobs nearby. Her mother works construction in Hà Nội and comes home covered in bruises. Her grandmother, 65, raises chickens and sells lemongrass and galangal to buy the children food. Linh Đan is short three notebooks but won't ask; she has worn the same school shirt since grade 5 and keeps it with care. She needs an operation herself, yet her dream is to become a doctor and treat her father."
+    "Linh Đan, born in 2014, is Mường and lives in Phú Thọ with her father Bùi Văn Quyên, 38, her mother Lò Thị Lả, 37, and her brother Tuấn, 5. A month after her brother was weaned, her mother left for Hà Nội to work on building sites for 250,000 to 300,000 đồng a day, with no steady work; she comes home only to plant and harvest.\nHer father was injured many times as a child, had surgery on his head and abdomen, lost a toe to machinery and has a deformed hand, so he can only do light work for 100,000 to 150,000 đồng a day. Her grandmother Bùi Thị Hích, 65, raises chickens and sells galangal and lemongrass for 20,000 to 30,000 đồng a day, and has a large untreated growth. Many meals are just greens or boiled tomatoes.\nĐan herself has an inguinal hernia but no money for surgery, so she must avoid running. The house has no bathroom or toilet; she uses her grandmother's. She is short three notebooks and still wears the school shirt she had in fifth grade. She dreams of becoming a doctor for her father and for poor people, and of a stable home so her mother can come back."
    ],
    "video": "HM0Xid50D38",
    "account": {
@@ -280,11 +280,11 @@ window.TV_DATA={
    "nm": "Hồ Thị Quỳnh Chi",
    "vi": [
     "",
-    "Cha của Quỳnh Chi mất đầu năm 2026 vì bệnh gan, mẹ đã đi bước nữa. Bà nội 58 tuổi đau cột sống vẫn rửa bát thuê, giúp việc nhà, ngày được 100.000 đến 200.000 đồng để nuôi ba anh em. Chi ngày ngày đạp xe chở em gái đi học và nhiều năm liền có giấy khen. Em tiếc chưa kịp từ biệt cha, chưa kịp nấu cho cha món rau muống xào. Em mơ làm ca sĩ, như những bài hát cha từng dạy."
+    "Quỳnh Chi sinh năm 2015, sống ở Thanh Hóa cùng anh trai, em gái và bà nội Lê Thị Hà 58 tuổi. Bố em mất đầu năm 2026 vì u gan. Chi không kịp nói lời tạm biệt, cũng chưa kịp nấu cho bố món rau muống xào bố thích. Mẹ đã ly hôn và có gia đình mới từ khoảng bốn năm trước; ông nội mất cách đây ba năm.\nBà nội bị thoái hóa và lệch cột sống, phải uống thuốc thường xuyên, có lúc nằm viện, nhưng vẫn đi làm thuê đủ việc như rửa chén, giúp việc nhà, mỗi ngày được 100.000 đến 200.000 đồng. Căn nhà xây từ năm 2002 đã xuống cấp, mái tôn hư hỏng nhiều chỗ. Bà chỉ mong sửa được mái nhà và có chút vốn chăn nuôi để không phải đi làm thuê nữa.\nChi học giỏi nhiều năm liền, tự đạp xe đi học và chở em gái theo. Bố từng dạy em hát, và em mơ trở thành ca sĩ. Điều Chi lo nhất bây giờ là sức khỏe của bà; em chỉ mong bà khỏe để ba anh em được tiếp tục đến trường."
    ],
    "en": [
     "",
-    "Quỳnh Chi's father died in early 2026 of liver disease, and her mother has remarried. Her grandmother, 58, has a spinal condition but still washes dishes and cleans for others, earning 100,000 to 200,000 đồng a day to raise the three children. Chi cycles her little sister to school every day and has won certificates of merit for years. She regrets never saying goodbye to her father or cooking him his favorite stir-fried morning glory. She dreams of becoming a singer, like the songs he taught her."
+    "Quỳnh Chi, born in 2015, lives in Thanh Hóa with her brother, her little sister and her grandmother Lê Thị Hà, 58. Her father died of a liver tumour in early 2026. Chi never got to say goodbye, or to cook him the stir-fried morning glory he loved. Her mother divorced and remarried about four years ago; her grandfather died three years ago.\nHer grandmother has spinal degeneration and a curved spine, takes medicine constantly and is sometimes hospitalised, yet she takes any paid work she can, washing dishes and cleaning houses, for 100,000 to 200,000 đồng a day. The house, built in 2002, is falling apart and the tin roof is badly damaged. She hopes to fix the roof and find a little capital to raise animals so she can stop working for others.\nChi has been a top student for years. She cycles to school with her little sister on the back. Her father taught her to sing, and she dreams of becoming a singer. Her biggest worry is her grandmother's health; she only hopes her grandmother stays well so all three children can stay in school."
    ],
    "video": "lPYerXuzs44",
    "account": {
@@ -314,11 +314,11 @@ window.TV_DATA={
    "nm": "Lê Thị Bình An",
    "vi": [
     "",
-    "Mẹ của Bình An mang bệnh lâu năm, có lúc lên cơn không nhận ra con. Ông ngoại 76 tuổi cũng yếu nhưng là chỗ dựa lớn nhất, luôn dặn em học để sau này lo cho mẹ. Ba ông cháu sống nhờ làm thuê theo mùa và vài khoản trợ cấp nhỏ. Em giữ nỗi buồn cho riêng mình và không đòi hỏi gì, chỉ mong mẹ và ông khỏe để em được lớn lên bên họ."
+    "Bình An sinh năm 2014, sống ở Thanh Hóa cùng mẹ Lê Thị Vân 53 tuổi và ông ngoại Lê Hữu Kỹ 76 tuổi. Bố rời đi từ khi em còn nhỏ và đã có gia đình riêng; thỉnh thoảng bố về thăm hoặc gọi điện, khi có điều kiện thì gửi 500.000 đến 1 triệu đồng, không cố định.\nMẹ em sức khỏe không ổn định, có lúc không kiểm soát được bản thân, đập phá đồ đạc, có lúc không nhận ra con. Mẹ và ông đều phải uống thuốc thường xuyên. Ba ông cháu sống chủ yếu nhờ đi làm theo mùa vụ, thu nhập bấp bênh, nuôi thêm vài con gà để có cái ăn. Ngoài ra mẹ có 750.000 đồng trợ cấp mỗi tháng, ông và An mỗi người 500.000 đồng.\nÔng ngoại là người động viên và là chỗ dựa lớn nhất của em. An sợ nhất là một ngày ông không còn, khi đó mẹ con em sẽ chẳng còn ai. Em đôi khi tủi thân vì thiếu tình thương của bố nhưng thường giữ kín trong lòng. Ông chỉ mong cháu học giỏi, có việc làm ổn định để lo cho mẹ; còn An mong ông và mẹ luôn khỏe để em được tiếp tục đi học."
    ],
    "en": [
     "",
-    "Bình An's mother has a long-term illness and at times does not recognize her daughter. Her grandfather, 76, is frail too but is her greatest support, always telling her to study so she can care for her mother. The three live on seasonal farm work and a few small allowances. She keeps her sadness to herself and asks for nothing, only that her mother and grandfather stay well so she can grow up with them."
+    "Bình An, born in 2014, lives in Thanh Hóa with her mother Lê Thị Vân, 53, and her grandfather Lê Hữu Kỹ, 76. Her father left when she was small and has another family; now and then he visits or calls, and when he can he sends 500,000 to 1 million đồng, not regularly.\nHer mother's health is unstable: at times she cannot control herself, breaks things, or does not recognise her daughter. Both her mother and grandfather take medicine every day. The three live mostly on seasonal farm work with little and uncertain income, plus a few chickens. Her mother receives 750,000 đồng a month in support, and An and her grandfather 500,000 each.\nHer grandfather is her biggest source of encouragement and her anchor. An's greatest fear is that one day he will be gone and she and her mother will have no one. She sometimes feels hurt by her father's absence but keeps it to herself. Her grandfather hopes she studies well and finds steady work to care for her mother; An hopes both of them stay healthy so she can keep studying."
    ],
    "video": "ms7Vg7cYvwk",
    "account": {
@@ -787,12 +787,12 @@ window.TV_DATA={
    "u": "https://vietnamnet.vn/ngay-nhat-ve-chai-dem-ban-chao-ba-u70-gong-ganh-nuoi-4-chau-mo-coi-2519889.html",
    "vi": [
     "Ban ngày nhặt ve chai, ban đêm bán cháo nuôi bốn cháu",
-    "Bà Nguyễn Thị Vân 66 tuổi, ở Quảng Trị. Bốn đứa cháu của bà mồ côi, và giờ chỉ còn bà là chỗ dựa.\nBan ngày bà đi nhặt ve chai, tối đến lại nấu một nồi cháo mang đi bán tới khuya. Mỗi đồng kiếm được đều dành cho cơm ăn và việc học của các cháu.\nTuổi đã cao, sức đã yếu, bà chỉ mong mình còn khỏe đủ lâu để các cháu lớn lên và được đi học đến nơi đến chốn.",
+    "Bà Nguyễn Thị Vân 66 tuổi, ở Quảng Trị. Bốn đứa cháu của bà mồ côi, và giờ chỉ còn bà là chỗ dựa.\nBan ngày bà đi nhặt ve chai, tối đến lại nấu một nồi cháo mang đi bán tới khuya. Mỗi đồng kiếm được đều dành cho cơm ăn và việc học của các cháu.\nTuổi đã cao, sức đã yếu, bà chỉ mong mình còn khỏe đủ lâu để các cháu lớn lên và được đi học đến nơi đến chốn.\nVietNamNet đang nhận ủng hộ cho bốn cháu với mã số 2026.158. Khi chuyển, hãy ghi đúng nội dung báo yêu cầu để tiền đến đúng nơi.",
     "Tiền ăn học cho bốn cháu và chi phí sinh hoạt hằng ngày."
    ],
    "en": [
     "Scrap by day, porridge by night, for four orphaned grandchildren",
-    "Mrs. Nguyễn Thị Vân, 66, lives in Quảng Trị. Her four grandchildren are orphans, and she is now all they have.\nBy day she collects scrap; at night she cooks a pot of porridge and sells it until late. Every đồng goes to their food and schooling.\nShe is old and tired, and her one wish is to stay well long enough for the children to grow up and finish school.",
+    "Mrs. Nguyễn Thị Vân, 66, lives in Quảng Trị. Her four grandchildren are orphans, and she is now all they have.\nBy day she collects scrap; at night she cooks a pot of porridge and sells it until late. Every đồng goes to their food and schooling.\nShe is old and tired, and her one wish is to stay well long enough for the children to grow up and finish school.\nVietNamNet is collecting gifts for the four children under case 2026.158. Use exactly the note the paper asks for so the money reaches them.",
     "Food and schooling for four grandchildren, and daily living costs."
    ],
    "ph": "il-nguyen-thi-van",
@@ -830,12 +830,12 @@ window.TV_DATA={
    "u": "https://thanhnien.vn/cu-ba-84-tuoi-di-bo-ban-banh-cam-nuoi-2-chau-co-song-sinh-mo-coi-me-185261119125650867.htm",
    "vi": [
     "84 tuổi, đi bộ bán bánh cam nuôi hai chắt mồ côi",
-    "Cụ Nguyễn Thị Bê 84 tuổi, sống ở phường Tân Hưng, TP.HCM. Mỗi ngày cụ đi bộ bán bánh cam, kiếm được khoảng 70.000 đồng.\nSố tiền ấy nuôi hai đứa chắt sinh đôi đã mồ côi mẹ. Ở cái tuổi người khác được con cháu phụng dưỡng, cụ vẫn phải tự đi từng con hẻm để các cháu có bữa cơm.",
+    "Cụ Nguyễn Thị Bê 84 tuổi, sống ở phường Tân Hưng, TP.HCM. Mỗi ngày cụ đi bộ bán bánh cam, kiếm được khoảng 70.000 đồng.\nSố tiền ấy nuôi hai đứa chắt sinh đôi đã mồ côi mẹ. Ở cái tuổi người khác được con cháu phụng dưỡng, cụ vẫn phải tự đi từng con hẻm để các cháu có bữa cơm.\nThương Về chưa có cách gửi trực tiếp cho cụ. Nếu bạn ở TP.HCM, ghé mua bánh cam của cụ ở phường Tân Hưng là một cách giúp ngay hôm nay; hoặc liên hệ báo Thanh Niên qua bài gốc để hỏi cách ủng hộ.",
     "Tiền ăn, sữa và học hành cho hai chắt."
    ],
    "en": [
     "At 84, she walks the streets selling bánh cam for twin great-grandsons",
-    "Mrs. Nguyễn Thị Bê, 84, lives in Tân Hưng ward, Ho Chi Minh City. Each day she walks the streets selling bánh cam and earns about 70,000 đồng.\nThat money feeds her twin great-grandsons, whose mother has died. At an age when others are cared for, she still walks alley after alley so the boys have a meal.",
+    "Mrs. Nguyễn Thị Bê, 84, lives in Tân Hưng ward, Ho Chi Minh City. Each day she walks the streets selling bánh cam and earns about 70,000 đồng.\nThat money feeds her twin great-grandsons, whose mother has died. At an age when others are cared for, she still walks alley after alley so the boys have a meal.\nThương Về has no direct way to send her money yet. If you're in Ho Chi Minh City, buying her bánh cam in Tân Hưng ward helps today; or contact Thanh Niên through the original article to ask how to give.",
     "Food, milk and schooling for the twins."
    ],
    "ph": "il-nguyen-thi-be",
@@ -866,18 +866,18 @@ window.TV_DATA={
    "art": "lamp",
    "n": "Cụ Ngô Thị Tần",
    "m": [
-    "78 tuổi, Nghệ An · Thanh Niên, 10/11/2026",
-    "78, Nghệ An · Thanh Niên, November 10, 2026"
+    "gần 80 tuổi, Nghệ An · Báo Nghệ An 12/3/2026; Thanh Niên 10/11/2026",
+    "nearly 80, Nghệ An · Báo Nghệ An, Mar 12, 2026; Thanh Niên, Nov 10, 2026"
    ],
    "u": "https://thanhnien.vn/xot-long-canh-ba-cu-nuoi-3-chau-ngoai-185261109232410295.htm",
    "vi": [
     "78 tuổi, một mình nuôi ba cháu ngoại",
-    "Cụ Ngô Thị Tần 78 tuổi, ở Nghệ An, đang một mình nuôi ba đứa cháu ngoại.\nTuổi già, sức yếu, nhưng ba đứa trẻ chỉ còn trông vào bà. Mỗi bữa cơm, mỗi cuốn vở của các cháu đều là nỗi lo của cụ.",
+    "Cụ Ngô Thị Tần gần 80 tuổi, sống ở xã Hải Lộc, Nghệ An, một mình nuôi ba đứa cháu. Mẹ các cháu bỏ đi từ nhiều năm trước, từ đó bặt tin; các cháu không biết bố mình là ai. Cháu lớn nhất, Thắng, 13 tuổi; cháu út còn chưa vào lớp Một.\nMỗi tháng cụ nhận 500.000 đồng trợ cấp người cao tuổi, nhưng khoảng 350.000 đồng đã dành để mua thuốc bổ não. Ngoài ra cụ bán ít rau, mỗi lần được vài chục nghìn; Thắng đi cào ngao kiếm thêm. Nhà thuộc diện cận nghèo, bữa ăn chủ yếu là gạo hỗ trợ và rau vườn, thịt cá rất hiếm.\nCăn nhà xây năm 2019 bằng 25 triệu đồng vay ngân hàng và tiền hảo tâm giúp, đến giờ khoản vay vẫn chưa trả hết. Gian bếp bị bão làm hỏng vẫn chưa sửa được. Thắng mong học hết cấp ba và có một công việc ổn định để đỡ đần bà và các em.",
     "Tiền ăn và học cho ba cháu."
    ],
    "en": [
     "At 78, raising three grandchildren alone",
-    "Mrs. Ngô Thị Tần, 78, lives in Nghệ An and is raising her three grandchildren on her own.\nShe is old and frail, but the children have no one else. Every meal and every school notebook is her worry.",
+    "Mrs. Ngô Thị Tần, nearly 80, lives in Hải Lộc commune, Nghệ An, and is raising three grandchildren on her own. Their mother left years ago and has not been heard from; the children do not know their father. The eldest, Thắng, is 13; the youngest has not yet started first grade.\nShe receives a 500,000-đồng monthly elderly allowance, but about 350,000 goes on brain medication. She also sells a few vegetables for tens of thousands of đồng at a time, and Thắng gathers clams to sell. The family is classed as near-poor; meals are mostly donated rice and garden greens, and meat or fish are rare.\nTheir house was built in 2019 with a 25-million-đồng bank loan plus donations, and the loan is still not repaid. A storm damaged the kitchen and it has not been fixed. Thắng hopes to finish high school and find steady work to support his grandmother and siblings.",
     "Food and schooling for three grandchildren."
    ],
    "ph": "il-ngo-thi-tan",
@@ -927,12 +927,12 @@ window.TV_DATA={
    "u": "https://thanhnien.vn/cu-ba-83-tuoi-lung-cong-ban-banh-muu-sinh-uoc-duoc-gui-con-trai-xau-so-vao-chua-185260516120533065.htm",
    "vi": [
     "Lưng còng bán bánh, mong gửi tro cốt con trai vào chùa",
-    "Cụ Đặng Thị Hoa 83 tuổi, lưng đã còng, vẫn đi bán bánh tai yến, bánh xếp ở khu Khánh Hội, TP.HCM.\nCon trai cụ mất, để lại khoản nợ tiền lo tang. Điều cụ mong nhất bây giờ là trả xong nợ và gửi được tro cốt của con vào chùa cho yên lòng.",
+    "Cụ Đặng Thị Hoa 83 tuổi, lưng đã còng, vẫn đi bán bánh tai yến, bánh xếp ở khu Khánh Hội, TP.HCM.\nCon trai cụ mất, để lại khoản nợ tiền lo tang. Điều cụ mong nhất bây giờ là trả xong nợ và gửi được tro cốt của con vào chùa cho yên lòng.\nBáo Thanh Niên nhận ủng hộ cho cụ qua tài khoản của báo và chuyển lại tận tay cụ. Hãy ghi rõ nội dung \"Giúp đỡ bà Đặng Thị Hoa\" để báo chuyển đúng người.",
     "Trả nợ tiền tang lễ và gửi tro cốt con trai vào chùa."
    ],
    "en": [
     "Bent with age, she sells cakes to lay her son to rest",
-    "Mrs. Đặng Thị Hoa, 83, is bent with age but still sells bánh tai yến and bánh xếp around Khánh Hội, Ho Chi Minh City.\nHer son died and left a funeral debt. Her greatest wish is to pay it off and place his ashes in a pagoda.",
+    "Mrs. Đặng Thị Hoa, 83, is bent with age but still sells bánh tai yến and bánh xếp around Khánh Hội, Ho Chi Minh City.\nHer son died and left a funeral debt. Her greatest wish is to pay it off and place his ashes in a pagoda.\nThanh Niên collects gifts for her through its own account and hands them to her. Write \"Giúp đỡ bà Đặng Thị Hoa\" in the transfer note so it reaches the right person.",
     "Paying the funeral debt and placing her son's ashes in a pagoda."
    ],
    "ph": "il-dang-thi-hoa",
@@ -981,12 +981,12 @@ window.TV_DATA={
    "u": "https://dantri.com.vn/tam-long-nhan-ai/me-don-than-ban-tung-to-ve-so-mong-co-tien-cuu-con-trai-u-nao-20261029144951055.htm",
    "vi": [
     "Bán từng tờ vé số, mong đủ tiền mổ cho con",
-    "Chị Lâm Thúy Loan sinh năm 1980, một mình nuôi con ở Cần Thơ bằng nghề bán vé số.\nCon trai chị, bé Hưng sinh năm 2024, bị u não và cần mổ lần thứ hai. Mỗi tờ vé số bán được chỉ lời vài nghìn đồng, quá xa so với chi phí điều trị.",
+    "Chị Lâm Thúy Loan sinh năm 1980, một mình nuôi con ở Cần Thơ bằng nghề bán vé số.\nCon trai chị, bé Hưng sinh năm 2024, bị u não và cần mổ lần thứ hai. Mỗi tờ vé số bán được chỉ lời vài nghìn đồng, quá xa so với chi phí điều trị.\nBé Hưng cần mổ lần hai, và mỗi ngày trôi qua là thêm một ngày chị Loan lo không đủ tiền. Báo Dân trí đang nhận ủng hộ cho mẹ con chị theo mã số 6145.",
     "Chi phí phẫu thuật lần hai và điều trị cho bé Hưng."
    ],
    "en": [
     "Selling lottery tickets one by one for her son's surgery",
-    "Ms. Lâm Thúy Loan, born 1980, raises her son alone in Cần Thơ by selling lottery tickets.\nHer son Hưng, born in 2024, has a brain tumor and needs a second operation. Each ticket earns her a few thousand đồng, far from what treatment costs.",
+    "Ms. Lâm Thúy Loan, born 1980, raises her son alone in Cần Thơ by selling lottery tickets.\nHer son Hưng, born in 2024, has a brain tumor and needs a second operation. Each ticket earns her a few thousand đồng, far from what treatment costs.\nHưng needs a second operation, and each day Ms. Loan worries she won't have enough. Dân trí is collecting gifts for them under case number 6145.",
     "Costs of Hưng's second surgery and treatment."
    ],
    "ph": "il-lam-thuy-loan",
@@ -1029,12 +1029,12 @@ window.TV_DATA={
    "u": "https://phunuvietnam.vn/nhung-nguoi-me-chua-mot-ngay-ngoi-nghi-238260818143706101.htm",
    "vi": [
     "Gánh hàng giữa phố, lo cho đứa cháu bị ung thư",
-    "Bà Đới Thị Hòa 68 tuổi, quê Thanh Hóa, ra Hà Nội bán hàng rong. Mỗi ngày bà kiếm khoảng 200.000 đồng, trong khi tiền thuê trọ ở chung đã hơn 2 triệu đồng mỗi tháng.\nĐứa cháu nội mới khoảng một tuổi của bà bị ung thư. Bà vẫn gánh hàng đi mỗi ngày, vì nghỉ một hôm là thiếu một phần tiền chữa bệnh cho cháu.",
+    "Bà Đới Thị Hòa 68 tuổi, quê Thanh Hóa. Ngay sau Tết, bà ra Hà Nội, thuê chung một phòng trọ chưa tới 10 mét vuông với hai người đồng hương, tiền phòng hơn 2,1 triệu đồng mỗi tháng.\nSáng nào bà cũng mang ít hàng đi bán rong khắp các phố, nắng mưa không nghỉ. Ngày đắt hàng được khoảng 200.000 đồng, ngày ế chỉ đủ tiền bữa trưa. Các con bà đều đã có gia đình riêng nhưng cũng còn vất vả. Bà rời quê chủ yếu để đỡ đần con trai lo cho đứa cháu nội mới hơn một tuổi đang điều trị ung thư.\nMỗi đồng bà kiếm được là để bớt đi phần viện phí, tiền ăn ở cho gia đình con. Bà nói không muốn trông vào con cái, nên còn làm được ngày nào thì bà vẫn cố làm.",
     "Tiền chữa bệnh cho cháu và tiền trọ."
    ],
    "en": [
     "Carrying her pole through Hà Nội for a grandson with cancer",
-    "Mrs. Đới Thị Hòa, 68, from Thanh Hóa, sells goods on the streets of Hà Nội. She earns about 200,000 đồng a day, while her shared room costs over 2 million a month.\nHer grandson, about a year old, has cancer. She carries her pole every day, because a day off means less for his treatment.",
+    "Mrs. Đới Thị Hòa, 68, is from Thanh Hóa. Right after Tết she came to Hà Nội and shares a room under 10 square metres with two people from her home province, for over 2.1 million đồng a month.\nEvery morning she takes a few goods out to sell on the streets, rain or shine. On a good day she makes about 200,000 đồng; on a slow day, barely enough for lunch. Her children are grown with families of their own, and they struggle too. She left home mainly to help her son care for his baby, just over a year old, who is being treated for cancer.\nEvery đồng she earns goes toward the hospital bills and living costs. She says she doesn't want to depend on her children, so as long as she can work, she will.",
     "Treatment for her grandson, and rent."
    ],
    "ph": "il-doi-thi-hoa",
@@ -1072,12 +1072,12 @@ window.TV_DATA={
    "u": "https://thanhnien.vn/ba-ngoai-84-tuoi-ban-nhang-nuoi-chau-tot-nghiep-dai-hoc-loai-xuat-sac-185261207132102785.htm",
    "vi": [
     "Bán nhang nuôi cháu tốt nghiệp xuất sắc",
-    "Bà Trần Thị Phận 84 tuổi tự tay làm nhang và bán gần chợ Bình Điền, TP.HCM. Bằng những bó nhang ấy, bà nuôi đứa cháu ngoại khôn lớn.\nNăm nay cháu tốt nghiệp đại học loại xuất sắc. Đây là một câu chuyện vui: không cần quyên góp, nhưng nếu đi ngang chợ Bình Điền, ghé mua một bó nhang của bà là một cách nói lời cảm ơn.",
+    "Bà Trần Thị Phận 84 tuổi tự tay làm nhang và bán gần chợ Bình Điền, TP.HCM. Bằng những bó nhang ấy, bà nuôi đứa cháu ngoại khôn lớn.\nNăm nay cháu tốt nghiệp đại học loại xuất sắc. Đây là một câu chuyện vui: không cần quyên góp, nhưng nếu đi ngang chợ Bình Điền, ghé mua một bó nhang của bà là một cách nói lời cảm ơn.\nCâu chuyện của bà là lời nhắc rằng những gánh hàng nhỏ bên đường có thể nuôi cả một tương lai. Thương Về giữ câu chuyện này để cảm ơn bà, và để những ai đi ngang chợ Bình Điền nhớ ghé mua một bó nhang.",
     "Không kêu gọi quyên góp. Mua nhang ủng hộ bà là đủ."
    ],
    "en": [
     "Selling incense, she raised a grandson to graduate with honors",
-    "Mrs. Trần Thị Phận, 84, makes incense by hand and sells it near Bình Điền market in Ho Chi Minh City. With those bundles she raised her grandson.\nThis year he graduated from university with honors. It is a happy story: no appeal, but if you pass Bình Điền market, buying a bundle from her is a way to say thank you.",
+    "Mrs. Trần Thị Phận, 84, makes incense by hand and sells it near Bình Điền market in Ho Chi Minh City. With those bundles she raised her grandson.\nThis year he graduated from university with honors. It is a happy story: no appeal, but if you pass Bình Điền market, buying a bundle from her is a way to say thank you.\nHer story is a reminder that a small roadside stall can carry a whole future. Thương Về keeps it here to thank her, and so anyone passing Bình Điền market remembers to buy a bundle of incense.",
     "No appeal. Buying her incense is enough."
    ],
    "ph": "il-tran-thi-phan",
@@ -1115,12 +1115,12 @@ window.TV_DATA={
    "u": "https://vnexpress.net/mon-qua-cua-nhung-nguoi-dung-cho-co-be-mo-coi-ban-rau-5105158.html",
    "vi": [
     "Cô bé bán rau cùng bà đã được giúp",
-    "Lường Thị Ngọc Bích 14 tuổi mồ côi, cùng bà ngoại Cao Thị Nguyệt 74 tuổi bán trứng và măng ở Sầm Sơn, Thanh Hóa.\nSau khi câu chuyện được đăng, nhiều người đã gửi giúp khoảng 40 triệu đồng, kèm một chiếc xe đạp và bàn học cho Bích. Thương Về giữ câu chuyện ở đây như một lời cảm ơn những người đã cho đi.",
+    "Lường Thị Ngọc Bích 14 tuổi mồ côi, cùng bà ngoại Cao Thị Nguyệt 74 tuổi bán trứng và măng ở Sầm Sơn, Thanh Hóa.\nSau khi câu chuyện được đăng, nhiều người đã gửi giúp khoảng 40 triệu đồng, kèm một chiếc xe đạp và bàn học cho Bích. Thương Về giữ câu chuyện ở đây như một lời cảm ơn những người đã cho đi.\nBà cháu vẫn bán hàng ở chợ như trước, nhưng giờ Bích có xe đạp đi học và một góc học tập của riêng mình. Đó là món quà của những người không quen biết.",
     "Đã được giúp, không cần gửi thêm."
    ],
    "en": [
     "The girl who sells vegetables with her grandmother has been helped",
-    "Lường Thị Ngọc Bích, 14 and orphaned, sells eggs and bamboo shoots with her grandmother Cao Thị Nguyệt, 74, in Sầm Sơn, Thanh Hóa.\nAfter the story ran, readers sent about 40 million đồng, plus a bicycle and a study desk. Thương Về keeps it here as a thank-you to those who gave.",
+    "Lường Thị Ngọc Bích, 14 and orphaned, sells eggs and bamboo shoots with her grandmother Cao Thị Nguyệt, 74, in Sầm Sơn, Thanh Hóa.\nAfter the story ran, readers sent about 40 million đồng, plus a bicycle and a study desk. Thương Về keeps it here as a thank-you to those who gave.\nThey still sell at the market, but Bích now has a bicycle for school and a desk of her own, gifts from strangers.",
     "Already helped; no need to send more."
    ],
    "ph": "il-luong-thi-ngoc-bich",
@@ -1145,18 +1145,18 @@ window.TV_DATA={
    "art": "lamp",
    "n": "Bà Vũ Thị Loan",
    "m": [
-    "67 tuổi, Thanh Hóa · Dân trí, mã số 6176, 5/12/2026",
-    "67, Thanh Hóa · Dân trí, case 6176, December 5, 2026"
+    "67 tuổi, Thanh Hóa · Dân trí, mã số 6176, 12/12/2026",
+    "67, Thanh Hóa · Dân trí, case 6176, December 12, 2026"
    ],
    "u": "https://dantri.com.vn/tam-long-nhan-ai/me-67-tuoi-cam-co-so-do-3-nam-rong-chay-chua-cho-con-20261205070708922.htm",
    "vi": [
     "Mẹ 67 tuổi cầm cố nhà, ba năm chạy chữa cho con",
-    "Bà Vũ Thị Loan 67 tuổi, ở Thanh Hóa. Con trai bà, anh Nguyễn Văn Bính sinh năm 1986, bị liệt sau một tai nạn năm 2023.\nBa năm qua, bà đã chi khoảng 400 triệu đồng để chữa trị cho con và phải cầm cố cả sổ đỏ. Giờ bà vẫn ngày ngày chăm con, lo từng bữa ăn, từng lần thuốc.",
+    "Bà Vũ Thị Loan 67 tuổi, ở Thanh Hóa, góa chồng từ năm 2005. Hai con gái đã vào Đắk Lắk lập nghiệp, ở nhà chỉ còn bà và người con trai duy nhất, anh Nguyễn Văn Bính sinh năm 1986. Giữa năm 2023, anh bị tai nạn giao thông, chấn thương sọ não, liệt nửa người và mất khả năng nói.\nTrước tai nạn, anh là công nhân với thu nhập ít ỏi. Anh lập gia đình năm 2018 và có một con gái sau thời gian chữa hiếm muộn; nay vợ chồng đã ly thân. Suốt ba năm qua, một mình bà Loan lo từng bữa ăn, từng lần vệ sinh cho con. Nằm lâu ngày, lưng anh bị loét, nhiễm trùng, hoại tử, có lúc sốt cao liên tục.\nTiền chạy chữa và đi lại đã lên gần 400 triệu đồng; bà phải vay mượn nhiều nơi và thế chấp cả căn nhà đang ở. Anh vừa được chuyển ra Hà Nội để phẫu thuật xử lý vết loét, và bác sĩ cho biết anh còn cần chăm sóc vết thương và tập phục hồi lâu dài. Bà Loan nói tiền đã cạn, bà không biết xoay xở thế nào để đóng viện phí.",
     "Chi phí điều trị, phục hồi và sinh hoạt cho hai mẹ con."
    ],
    "en": [
     "At 67, she mortgaged her home to care for her son",
-    "Mrs. Vũ Thị Loan, 67, lives in Thanh Hóa. Her son Nguyễn Văn Bính, born 1986, has been paralysed since an accident in 2023.\nOver three years she has spent about 400 million đồng on his care and had to mortgage the family home. She still looks after him every day, every meal and every dose.",
+    "Mrs. Vũ Thị Loan, 67, of Thanh Hóa, was widowed in 2005. Her two daughters moved to Đắk Lắk for work, leaving her with her only son, Nguyễn Văn Bính, born 1986. In mid-2023 he was in a road accident that left him with a brain injury, paralysed down one side and unable to speak.\nBefore the accident he was a factory worker on a small wage. He married in 2018 and had a daughter after fertility treatment; the couple have since separated. For three years Mrs. Loan alone has fed and cleaned him. Lying in bed so long, he developed back sores that became infected and necrotic, with spells of high fever.\nTreatment and travel have cost nearly 400 million đồng; she borrowed from many people and mortgaged the house they live in. He has just been moved to Hà Nội for surgery on the sores, and doctors say he will need long wound care and rehabilitation. She says the money is gone and she does not know how to pay the hospital.",
     "Treatment, rehabilitation and living costs for mother and son."
    ],
    "ph": "il-vu-thi-loan",
@@ -1179,7 +1179,7 @@ window.TV_DATA={
      "Mrs. Vũ Thị Loan in Thanh Hóa"
     ]
    },
-   "date": "2026-12-05",
+   "date": "2026-12-12",
    "checked": "2026-12-19"
   },
   {
@@ -1198,12 +1198,12 @@ window.TV_DATA={
    "u": "https://dantri.com.vn/tam-long-nhan-ai/hon-234-trieu-dong-thap-len-hy-vong-cho-nguoi-ba-80-tuoi-cham-chau-bai-nao-20261031210401398.htm",
    "vi": [
     "Hơn 234 triệu đồng đến với bà và cháu",
-    "Bà Nguyễn Thị Thủy sinh năm 1946, ở Bắc Ninh, ngày đêm chăm cháu nội Ngô Duy Hiếu sinh năm 2024 bị bại não.\nBạn đọc báo Dân trí đã gửi 234.554.124 đồng, và số tiền đã được trao tận tay bà. Thương Về giữ câu chuyện ở đây như một lời cảm ơn.",
+    "Bà Nguyễn Thị Thủy sinh năm 1946, ở Bắc Ninh, ngày đêm chăm cháu nội Ngô Duy Hiếu sinh năm 2024 bị bại não.\nBạn đọc báo Dân trí đã gửi 234.554.124 đồng, và số tiền đã được trao tận tay bà. Thương Về giữ câu chuyện ở đây như một lời cảm ơn.\nCâu chuyện đã khép lại, nhưng tấm lòng của bạn đọc vẫn ở lại với hai bà cháu.",
     "Đã được giúp, không cần gửi thêm."
    ],
    "en": [
     "More than 234 million đồng reached her and her grandson",
-    "Mrs. Nguyễn Thị Thủy, born 1946, in Bắc Ninh, cares day and night for her grandson Ngô Duy Hiếu, born 2024, who has cerebral palsy.\nDân trí readers gave 234,554,124 đồng, which was handed to her. Thương Về keeps the story here as a thank-you.",
+    "Mrs. Nguyễn Thị Thủy, born 1946, in Bắc Ninh, cares day and night for her grandson Ngô Duy Hiếu, born 2024, who has cerebral palsy.\nDân trí readers gave 234,554,124 đồng, which was handed to her. Thương Về keeps the story here as a thank-you.\nThe appeal is closed, but readers' kindness stays with them.",
     "Already helped; no need to send more."
    ],
    "ph": "il-nguyen-thi-thuy",
@@ -1234,12 +1234,12 @@ window.TV_DATA={
    "u": "https://www.animalsasia.org/four-bears-rescued-after-voluntary-transfer-from-ho-chi-minh-city/",
    "vi": [
     "Sầu Riêng, Măng Cụt, Mít và Bòn Bon đã về rừng Bạch Mã",
-    "Bốn chú gấu, hai gấu ngựa và hai gấu chó, đều đã hơn 20 tuổi, được một cơ sở ở TP.HCM tự nguyện giao lại. Animals Asia đặt tên các chú theo bốn loại trái cây: Durian, Mangosteen, Jackfruit và Langsat.\nCác chú được đưa ra trung tâm cứu hộ ở Vườn quốc gia Bạch Mã, Huế. Langsat đã mất thị lực một bên mắt, Mangosteen bị mất một phần bàn chân trước. Sau hơn hai mươi năm, giờ các chú mới được chạm chân lên cỏ.",
+    "Bốn chú gấu, hai gấu ngựa và hai gấu chó, mỗi loài một đực một cái, đều đã hơn 20 tuổi. Các chú bị nuôi suốt đời ở một cơ sở kinh doanh tại TP.HCM, cho đến khi người chủ tự nguyện giao lại mà không nhận đồng hỗ trợ nào. Animals Asia đặt tên các chú theo bốn loại trái cây miền Nam: Sầu Riêng, Măng Cụt, Mít và Bòn Bon.\nCùng chính quyền và Vườn quốc gia Bạch Mã, Animals Asia đưa các chú đi khoảng 900 km ra khu bảo tồn ở Bạch Mã, Huế, trong những chiếc lồng chuyên dụng để bớt căng thẳng. Đến nơi, các chú được cách ly và đội thú y bắt đầu chăm sóc.\nCả bốn đều mang dấu vết của nhiều năm bị bỏ bê. Bòn Bon đã mất thị lực một bên mắt; Măng Cụt, một cô gấu ngựa, bị mất một phần bàn chân trước. Sau hơn hai mươi năm, giờ các chú mới được chạm chân lên cỏ.",
     "Thức ăn, chăm sóc thú y và nơi ở bán hoang dã cho gấu già."
    ],
    "en": [
     "Durian, Mangosteen, Jackfruit and Langsat reach Bạch Mã",
-    "Four bears, two moon bears and two sun bears, all over 20, were voluntarily handed over by a business in Ho Chi Minh City. Animals Asia named them after fruits: Durian, Mangosteen, Jackfruit and Langsat.\nThey were taken to the sanctuary at Bạch Mã National Park in Huế. Langsat has lost sight in one eye, and Mangosteen is missing part of a forepaw. After two decades, they can finally feel grass underfoot.",
+    "Four bears, two moon bears and two sun bears, one male and one female of each, are all over 20. They spent their lives at a business in Ho Chi Minh City until the owner gave them up voluntarily, with no payment. Animals Asia named them after southern fruits: Durian, Mangosteen, Jackfruit and Langsat.\nWith local authorities and Bạch Mã National Park, Animals Asia moved them about 900 km to its sanctuary at Bạch Mã in Huế, in specialist crates designed to reduce stress. On arrival they entered quarantine and the vet team began their recovery.\nAll four show signs of years of neglect. Langsat has lost sight in one eye, and Mangosteen, a female moon bear, is missing part of a forepaw. After two decades, they can finally feel grass underfoot.",
     "Food, veterinary care and a semi-wild home for elderly bears."
    ],
    "go": "https://www.animalsasia.org/",
@@ -1281,12 +1281,12 @@ window.TV_DATA={
    "u": "https://dtinews.dantri.com.vn/vietnam-today/two-captive-bears-handed-over-after-20-years-in-nghe-an-20260422214644953.htm",
    "vi": [
     "Hai mươi năm trong lồng ở Nghệ An",
-    "Oriole và Cuckoo là hai gấu cái, mỗi chú nặng khoảng 90 kg, đã sống hơn 20 năm trong lồng ở xã Quang Đồng, Nghệ An.\nTháng 4/2026, hai chú được giao lại và đưa vào Vườn quốc gia Bạch Mã. Lần đầu sau hai thập kỷ, hai chú có cỏ, có cây và có nhau ngoài song sắt.",
+    "Oriole và Cuckoo là hai cô gấu ngựa, mỗi cô nặng khoảng 90 kg, đã sống hơn 20 năm trong lồng sắt ở xã Quang Đồng, Nghệ An. Chính quyền gắn chip cho hai cô từ năm 2005. Sau nhiều lần được vận động, gia đình nuôi đã tự nguyện giao lại.\nNgày 22/4/2026, Animals Asia cùng kiểm lâm và Vườn quốc gia Bạch Mã kiểm tra sức khỏe, gây mê và đưa hai cô ngay trong ngày về Trung tâm cứu hộ gấu Việt Nam ở Bạch Mã. Hai cô sẽ cách ly ít nhất 30 ngày trước khi được làm quen dần với khu bán hoang dã.\nNăm 2005, Nghệ An có hơn 570 con gấu bị nuôi nhốt; nay chỉ còn hơn 10. Cả nước vẫn còn khoảng 150 con gấu bị nhốt trong nhà dân, nhiều con từng bị hút mật. Đây là lần cứu hộ thứ ba của Animals Asia trong năm 2026 và là con gấu thứ 297 tổ chức cứu ở Việt Nam.",
     "Chăm sóc lâu dài cho gấu được cứu."
    ],
    "en": [
     "Twenty years in a cage in Nghệ An",
-    "Oriole and Cuckoo are two female bears of about 90 kg each, kept in cages for more than 20 years in Quang Đồng commune, Nghệ An.\nIn April 2026 they were handed over and taken to Bạch Mã National Park. For the first time in two decades, they have grass, trees and each other beyond the bars.",
+    "Oriole and Cuckoo are two female moon bears of about 90 kg each, kept in iron cages for over 20 years in Quang Đồng commune, Nghệ An. Authorities microchipped them in 2005. After repeated outreach, the household gave them up voluntarily.\nOn April 22, 2026, Animals Asia, forest rangers and Bạch Mã National Park checked their health, sedated them and moved them the same day to the Vietnam Bear Rescue Centre at Bạch Mã. They will spend at least 30 days in quarantine before slowly being introduced to a semi-wild enclosure.\nIn 2005 Nghệ An had over 570 captive bears; now just over 10 remain. About 150 bears are still caged in private homes across Vietnam, many once used for bile. This was Animals Asia's third rescue of 2026 and its 297th bear rescued in Vietnam.",
     "Long-term care for rescued bears."
    ],
    "ph": "il-gau-oriole-cuckoo",
@@ -1323,12 +1323,12 @@ window.TV_DATA={
    "u": "https://en.vietnamplus.vn/rescued-asiatic-black-bear-finds-sanctuary-at-bach-ma-national-park-post352144.vnp",
    "vi": [
     "Từ năm 2010 đến nay, lần đầu có một khoảng trời",
-    "Odyssey là gấu ngựa cái khoảng 20 tuổi, nặng 80 đến 90 kg, bị nuôi nhốt ở Phúc Thọ, Hà Nội từ năm 2010.\nTháng 7/2026, Odyssey được chuyển đến khu bảo tồn ở Vườn quốc gia Bạch Mã. Cái tên Odyssey, chuyến hành trình dài, rất hợp với một chú gấu đã chờ mười sáu năm để được về.",
+    "Odyssey là một cô gấu ngựa gần 20 tuổi, bị một hộ dân ở xã Phúc Thọ, Hà Nội nuôi nhốt từ năm 2010. Cô gầy yếu, chỉ nặng 80 đến 90 kg, và cần được chăm sóc thú y nhiều.\nCô được gây mê, đặt vào lồng vận chuyển chuyên dụng và đi một chặng đường dài từ Hà Nội vào Trung tâm cứu hộ gấu Việt Nam ở Vườn quốc gia Bạch Mã, Huế. Ở đó cô được khám toàn diện, cách ly ít nhất 30 ngày rồi mới làm quen dần với khu bán hoang dã.\nMười sáu năm trước, bà Virginia McKenna và bà Jill Robinson của Animals Asia đã gặp cô lần đầu. Năm 2018, bà Virginia nhận ra cô nhờ một mảng lông vàng nâu trên mõm. Hà Nội đã chuyển 11 trong số 30 con gấu được cứu về Bạch Mã.",
     "Chăm sóc lâu dài cho gấu được cứu."
    ],
    "en": [
     "Caged since 2010, now under open sky",
-    "Odyssey is a female moon bear of about 20, weighing 80 to 90 kg, kept captive in Phúc Thọ, Hà Nội since 2010.\nIn July 2026 she was moved to the sanctuary at Bạch Mã National Park. Her name, a long journey, suits a bear who waited sixteen years to come home.",
+    "Odyssey is a moon bear of nearly 20, kept by a farmer in Phúc Thọ commune, Hà Nội, since 2010. She is frail and underweight at 80 to 90 kg and needs extensive vet care.\nShe was sedated and carried in a specialist transport cage on the long trip from Hà Nội to the Vietnam Bear Rescue Centre at Bạch Mã National Park, Huế. There she gets a full exam and at least 30 days of quarantine before slowly moving into a semi-wild enclosure.\nSixteen years ago, Dame Virginia McKenna and Dr Jill Robinson of Animals Asia first met her; in 2018 Dame Virginia recognised her by a golden-brown patch on her muzzle. Hà Nội has moved 11 of its 30 rescued bears to Bạch Mã.",
     "Long-term care for rescued bears."
    ],
    "ph": "il-gau-odyssey",
@@ -1365,12 +1365,12 @@ window.TV_DATA={
    "u": "https://www.four-paws.org/our-stories/rescues-success-stories/rescue-bears-lili-lulu-and-lac",
    "vi": [
     "Ba chú gấu từ Nghệ An, giờ đã quen nhà mới",
-    "Lili, Lulu và Lạc được FOUR PAWS cứu ở Nghệ An năm 2019 và đưa về Khu bảo tồn gấu BEAR SANCTUARY Ninh Bình.\nBản tin tháng 5/2026 của tổ chức kể ba chú đã quen với hồ nước, cây cối và những người chăm sóc như chị Vũ Thị Bích Liên. Khu bảo tồn vẫn cần người góp để nuôi các chú suốt đời.",
+    "Lili, Lulu và Lạc là ba chú gấu ngựa được cứu khỏi một trại nuôi gấu lấy mật ở Nghệ An. Ngày 30/5/2019, chính quyền tịch thu ba chú, và đội FOUR PAWS chỉ có vài giờ để chuẩn bị. Khi đó cả ba còn nhỏ, lẽ ra vẫn đang ở bên mẹ ngoài rừng, và đến nơi thì sợ hãi vô cùng.\nGiờ đây mỗi chú một tính cách. Lạc, cậu đực duy nhất, ham chơi, mê nước và thích tắm vòi sen, hay lén lấy bao tải của hàng xóm Lulu. Lili thân với Lạc, ngủ chung hang, từng đứng ra bênh khi có gấu khác làm phiền Lạc; dạo này cô cũng hay chơi với Lulu, thích xé thân chuối và ngâm mình trong hồ.\nBa chú sống ở Khu bảo tồn gấu BEAR SANCTUARY Ninh Bình, dự án của FOUR PAWS tại Việt Nam từ năm 2017, được chị Vũ Thị Bích Liên chăm sóc. Bản tin tháng 5/2026 cho biết cả ba đã quen nhà mới. Khu bảo tồn cần người góp để nuôi các chú suốt đời.",
     "Thức ăn và chăm sóc suốt đời ở khu bảo tồn Ninh Bình."
    ],
    "en": [
     "Three bears from Nghệ An, settled in their new home",
-    "Lili, Lulu and Lạc were rescued by FOUR PAWS in Nghệ An in 2019 and brought to BEAR SANCTUARY Ninh Bình.\nThe group's May 2026 update says all three have settled in with pools, trees and caretakers such as Vũ Thị Bích Liên. The sanctuary still needs support to care for them for life.",
+    "Lili, Lulu and Lạc are moon bears rescued from a bile farm in Nghệ An. Authorities confiscated them on May 30, 2019, and the FOUR PAWS team had only hours to prepare. They were cubs who should still have been with their mother in the wild, and they arrived terrified.\nToday each has a personality. Lạc, the only male, is playful, loves water and showers, and steals hessian bags from his neighbour Lulu. Lili is close to Lạc and shares his den, once stepping in when another bear bothered him; lately she spends time with Lulu too, loves tearing apart banana trees and lazing in the pool.\nThey live at BEAR SANCTUARY Ninh Bình, a FOUR PAWS project in Vietnam since 2017, cared for by Vũ Thị Bích Liên. A May 2026 update says all three have settled into their home. The sanctuary needs support to care for them for life.",
     "Food and lifelong care at the Ninh Bình sanctuary."
    ],
    "ph": "il-gau-lili-lulu-lac",
@@ -1408,12 +1408,12 @@ window.TV_DATA={
    "u": "https://www.vietnam.vn/hue-dua-9-con-te-te-java-ve-moi-truong-tu-nhien",
    "vi": [
     "Chín “chiến binh nhỏ” trở về rừng",
-    "Ngày 22/4/2026, Vườn quốc gia Bạch Mã cùng Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả chín chú tê tê Java về rừng.\nCác chú đều được cứu từ những vụ săn bắt, buôn bán trái phép. Trước khi thả, từng chú được kiểm dịch, chăm sóc và theo dõi kỹ để đủ sức tự sống giữa rừng.",
+    "Ngày 22/4/2026, Vườn quốc gia Bạch Mã cùng Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả chín chú tê tê Java về rừng.\nCác chú đều được cứu từ những vụ săn bắt, buôn bán trái phép. Trước khi thả, từng chú được kiểm dịch, chăm sóc và theo dõi kỹ để đủ sức tự sống giữa rừng.\nTê tê Java nằm trong danh sách Cực kỳ nguy cấp và bị săn bắt chủ yếu để lấy vảy. Tính đến giữa năm 2026, SVW đã cứu hộ 1.823 cá thể tê tê và thả 1.019 cá thể về rừng.",
     "Chi phí cứu hộ, phục hồi và tái thả tê tê."
    ],
    "en": [
     "Nine “little warriors” go back to the forest",
-    "On April 22, 2026, Bạch Mã National Park, Save Vietnam's Wildlife and Cúc Phương National Park released nine Sunda pangolins into the forest.\nAll were rescued from poaching and trafficking. Before release, each was quarantined, cared for and closely watched until strong enough to live wild.",
+    "On April 22, 2026, Bạch Mã National Park, Save Vietnam's Wildlife and Cúc Phương National Park released nine Sunda pangolins into the forest.\nAll were rescued from poaching and trafficking. Before release, each was quarantined, cared for and closely watched until strong enough to live wild.\nSunda pangolins are Critically Endangered, hunted mainly for their scales. By mid-2026 SVW had rescued 1,823 pangolins and released 1,019.",
     "Rescue, rehabilitation and release costs."
    ],
    "go": "https://www.svw.vn/donate",
@@ -1464,15 +1464,15 @@ window.TV_DATA={
     "Hà Tĩnh · Save Vietnam's Wildlife, 5/1/2026",
     "Hà Tĩnh · Save Vietnam's Wildlife, January 5, 2026"
    ],
-   "u": "https://svw.vn/?p=36988",
+   "u": "https://www.sggp.org.vn/tha-nhieu-dong-vat-quy-hiem-ve-tu-nhien-post837430.html",
    "vi": [
     "Mười bảy cá thể quý hiếm về rừng Vũ Quang",
-    "Ngày 5/1/2026, Save Vietnam's Wildlife cùng Vườn quốc gia Cúc Phương và Vũ Quang thả 12 tê tê Java và 5 rái cá vuốt bé về tự nhiên ở Hà Tĩnh.\nCả hai loài đều ở mức Cực kỳ nguy cấp. Đến nay SVW đã cứu gần 5.000 động vật hoang dã, trong đó hơn 1.800 cá thể tê tê.",
+    "Ngày 5/1/2026, Save Vietnam's Wildlife cùng Vườn quốc gia Cúc Phương và Vũ Quang thả 12 tê tê Java và 5 rái cá vuốt bé về tự nhiên ở Hà Tĩnh.\nCả hai loài đều ở mức Cực kỳ nguy cấp. Đến nay SVW đã cứu gần 5.000 động vật hoang dã, trong đó hơn 1.800 cá thể tê tê.\nTính đến giữa năm 2026, SVW đã cứu hộ 1.823 cá thể tê tê và thả 1.019 cá thể về rừng, với tỷ lệ tái thả thành công trên 70%. Mỗi lần thả là cả một hành trình: kiểm dịch, phục hồi, khảo sát nơi thả và theo dõi sau đó.",
     "Chi phí cứu hộ, phục hồi và tái thả."
    ],
    "en": [
     "Seventeen rare animals return to Vũ Quang",
-    "On January 5, 2026, Save Vietnam's Wildlife with Cúc Phương and Vũ Quang national parks released 12 Sunda pangolins and 5 Asian small-clawed otters in Hà Tĩnh.\nBoth species are Critically Endangered. SVW has now rescued nearly 5,000 wild animals, more than 1,800 of them pangolins.",
+    "On January 5, 2026, Save Vietnam's Wildlife with Cúc Phương and Vũ Quang national parks released 12 Sunda pangolins and 5 Asian small-clawed otters in Hà Tĩnh.\nBoth species are Critically Endangered. SVW has now rescued nearly 5,000 wild animals, more than 1,800 of them pangolins.\nBy mid-2026 SVW had rescued 1,823 pangolins and released 1,019, with a release success rate above 70%. Each release is a journey: quarantine, rehabilitation, site surveys and follow-up.",
     "Rescue, rehabilitation and release costs."
    ],
    "go": "https://www.svw.vn/donate",
@@ -1526,12 +1526,12 @@ window.TV_DATA={
    "u": "https://van.nongnghiepmoitruong.vn/releasing-8-rare-javan-pangolins-back-into-the-wild-d408375.html",
    "vi": [
     "Có một chú chưa từng biết rừng",
-    "Đầu tháng 6/2026, Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả tám chú tê tê Java về tự nhiên. Một trong số đó được sinh ra ngay tại trung tâm cứu hộ.\nTrước mỗi lần thả, đội ngũ khảo sát kỹ nơi thả, và từng chú phải khỏe, không bệnh, biết tự vệ và tự kiếm ăn.",
+    "Đầu tháng 6/2026, Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả tám chú tê tê Java về tự nhiên. Một trong số đó được sinh ra ngay tại trung tâm cứu hộ.\nTrước mỗi lần thả, đội ngũ khảo sát kỹ nơi thả, và từng chú phải khỏe, không bệnh, biết tự vệ và tự kiếm ăn.\nTê tê Java nằm trong danh sách Cực kỳ nguy cấp. Việc một chú sinh ra ngay ở trung tâm được thả về rừng cho thấy chương trình nhân nuôi bảo tồn có thể góp phần đưa loài này trở lại. Tính đến giữa năm 2026, SVW đã thả 1.019 cá thể tê tê về rừng.",
     "Chi phí cứu hộ, phục hồi và tái thả tê tê."
    ],
    "en": [
     "One of them had never known the forest",
-    "In early June 2026, Save Vietnam's Wildlife and Cúc Phương National Park released eight Sunda pangolins. One was born at the rescue center itself.\nBefore each release the team surveys the site, and every pangolin must be healthy, disease-free, and able to defend itself and forage.",
+    "In early June 2026, Save Vietnam's Wildlife and Cúc Phương National Park released eight Sunda pangolins. One was born at the rescue center itself.\nBefore each release the team surveys the site, and every pangolin must be healthy, disease-free, and able to defend itself and forage.\nSunda pangolins are Critically Endangered. Releasing one born at the center shows conservation breeding can help bring the species back. By mid-2026 SVW had released 1,019 pangolins.",
     "Rescue, rehabilitation and release costs."
    ],
    "ph": "il-te-te-cuc-phuong-6-2026",
@@ -1581,12 +1581,12 @@ window.TV_DATA={
    "u": "https://baomoi.com/tay-ninh-tha-ca-the-te-te-java-quy-hiem-ve-lai-moi-truong-tu-nhien-c55502036.epi",
    "vi": [
     "Một người nông dân đã trả chú về rừng",
-    "Ngày 6/6/2026, một người dân ở xã Dương Minh Châu, Tây Ninh phát hiện một chú tê tê Java trong rẫy nhà mình. Thay vì giữ lại, ông báo cho chính quyền, và chú đã được thả về rừng.\nĐây là một tin vui: không cần quyên góp. Câu chuyện nhắc rằng chỉ một cuộc gọi cũng có thể cứu một con vật đang bị săn đến bờ tuyệt chủng.",
+    "Ngày 6/6/2026, một người dân ở xã Dương Minh Châu, Tây Ninh phát hiện một chú tê tê Java trong rẫy nhà mình. Thay vì giữ lại, ông báo cho chính quyền, và chú đã được thả về rừng.\nĐây là một tin vui: không cần quyên góp. Câu chuyện nhắc rằng chỉ một cuộc gọi cũng có thể cứu một con vật đang bị săn đến bờ tuyệt chủng.\nTê tê Java là loài Cực kỳ nguy cấp, bị săn bắt, buôn bán để lấy vảy và thịt. Mỗi con được trả về rừng là thêm một cơ hội cho cả loài.",
     "Không kêu gọi quyên góp."
    ],
    "en": [
     "A farmer sent it back to the forest",
-    "On June 6, 2026, a man in Dương Minh Châu commune, Tây Ninh found a Sunda pangolin on his farmland. Instead of keeping it, he called the authorities, and it was released into the forest.\nIt is good news with no appeal. It is a reminder that one phone call can save an animal hunted to the edge of extinction.",
+    "On June 6, 2026, a man in Dương Minh Châu commune, Tây Ninh found a Sunda pangolin on his farmland. Instead of keeping it, he called the authorities, and it was released into the forest.\nIt is good news with no appeal. It is a reminder that one phone call can save an animal hunted to the edge of extinction.\nSunda pangolins are Critically Endangered and trafficked for scales and meat. Every one returned to the forest is another chance for the species.",
     "No appeal."
    ],
    "province": "Tây Ninh",
@@ -1622,12 +1622,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Hơn 300 bé phải rời Sân trong 10 ngày",
-    "Sân Nhà Nhiều Chó ở Hà Nội đang chăm hơn 1.400 chó mèo bị bỏ rơi, bị thương hoặc được cứu khỏi lò mổ. Theo cam kết với xã, Sân ở Đoài Phương phải giảm xuống còn 400 bé, nên hơn 300 cún và mèo cần được chuyển đi gấp.\nSân đang tìm người nhận nuôi hoặc chăm tạm trong khoảng 10 ngày. Nếu chưa thể nhận nuôi, một khoản ủng hộ nhỏ cũng giúp Sân có thức ăn, thuốc và chỗ ở cho các bé trong lúc chuyển nhà.",
+    "Sân Nhà Nhiều Chó ở Hà Nội đang chăm hơn 1.400 chó mèo bị bỏ rơi, bị thương hoặc được cứu khỏi lò mổ. Theo cam kết với xã, Sân ở Đoài Phương phải giảm xuống còn 400 bé, nên hơn 300 cún và mèo cần được chuyển đi gấp.\nSân đang tìm người nhận nuôi hoặc chăm tạm trong khoảng 10 ngày. Nếu chưa thể nhận nuôi, một khoản ủng hộ nhỏ cũng giúp Sân có thức ăn, thuốc và chỗ ở cho các bé trong lúc chuyển nhà.\nĐể chăm hơn 1.400 bé, Sân luôn cần thức ăn khô cho chó mèo, gạo, thịt, cát vệ sinh, kim tiêm, dịch truyền, vitamin, chăn ấm và áo cho chó. Nếu ở Hà Nội, bạn có thể mang đồ đến các điểm nhận ghi trên trang của Sân.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Người nhận nuôi, người chăm tạm, và tiền thức ăn, thuốc men trong lúc chuyển chỗ."
    ],
    "en": [
     "More than 300 dogs and cats must leave the shelter in 10 days",
-    "Sân Nhà Nhiều Chó in Hà Nội cares for more than 1,400 dogs and cats that were abandoned, injured or saved from slaughter. Under its agreement with the commune, the Đoài Phương site must come down to 400 animals, so more than 300 dogs and cats need to move urgently.\nThe center is looking for adopters or fosters within about 10 days. If you can't take one in, a small gift helps with food, medicine and space while they move.",
+    "Sân Nhà Nhiều Chó in Hà Nội cares for more than 1,400 dogs and cats that were abandoned, injured or saved from slaughter. Under its agreement with the commune, the Đoài Phương site must come down to 400 animals, so more than 300 dogs and cats need to move urgently.\nThe center is looking for adopters or fosters within about 10 days. If you can't take one in, a small gift helps with food, medicine and space while they move.\nTo care for 1,400+ animals, the center always needs dry food, rice, meat, cat litter, syringes, IV fluids, vitamins, warm bedding and dog sweaters. In Hà Nội you can drop items at the collection points listed on its site.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Adopters, fosters, and money for food and medicine during the move."
    ],
    "w": [
@@ -1681,12 +1681,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Một ca cấp cứu và hy vọng mong manh",
-    "Một chú chó già, gầy yếu nằm ven đường Tân Dân, Thượng Cát, Hà Nội. Khối u trên người chú đã vỡ và nhiễm trùng, ruồi nhặng bu đầy.\nSân Nhà Nhiều Chó đưa chú đến bệnh viện thú y và chú được phẫu thuật cấp cứu ngay. Bác sĩ nói chú cần nhiều tháng để hồi phục và vẫn còn nhiều rủi ro. Sân mong chú khỏe lại và tìm được một gia đình cho những năm cuối đời.",
+    "Một chú chó già, gầy yếu nằm ven đường Tân Dân, Thượng Cát, Hà Nội. Khối u trên người chú đã vỡ và nhiễm trùng, ruồi nhặng bu đầy.\nSân Nhà Nhiều Chó đưa chú đến bệnh viện thú y và chú được phẫu thuật cấp cứu ngay. Bác sĩ nói chú cần nhiều tháng để hồi phục và vẫn còn nhiều rủi ro. Sân mong chú khỏe lại và tìm được một gia đình cho những năm cuối đời.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí phẫu thuật, thuốc và chăm sóc hậu phẫu."
    ],
    "en": [
     "An emergency, and a fragile hope",
-    "An old, thin dog lay by Tân Dân road in Thượng Cát, Hà Nội. A tumor on his body had burst and become infected, and flies covered him.\nSân Nhà Nhiều Chó took him to a vet hospital for emergency surgery. Vets say recovery will take months and carries real risk. The center hopes he heals and finds a family for his last years.",
+    "An old, thin dog lay by Tân Dân road in Thượng Cát, Hà Nội. A tumor on his body had burst and become infected, and flies covered him.\nSân Nhà Nhiều Chó took him to a vet hospital for emergency surgery. Vets say recovery will take months and carries real risk. The center hopes he heals and finds a family for his last years.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Surgery, medicine and after-care."
    ],
    "w": [
@@ -1740,12 +1740,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Thoi thóp bên đường, giờ đã qua cơn nguy",
-    "Chị Thu thấy một chú chó già nằm thoi thóp ven đường gần Chùa Thầy, Hà Nội. Máu loang khắp người chú, cổ có một vết thủng sâu, có lẽ do tai nạn.\nChú được đưa về phòng thú y của Sân Nhà Nhiều Chó và cấp cứu. Đã có lúc mọi người tưởng chú không qua khỏi, nhưng giờ chú tạm vượt qua giai đoạn khó nhất. Sân đang tìm cho chú một gia đình.",
+    "Chị Thu thấy một chú chó già nằm thoi thóp ven đường gần Chùa Thầy, Hà Nội. Máu loang khắp người chú, cổ có một vết thủng sâu, có lẽ do tai nạn.\nChú được đưa về phòng thú y của Sân Nhà Nhiều Chó và cấp cứu. Đã có lúc mọi người tưởng chú không qua khỏi, nhưng giờ chú tạm vượt qua giai đoạn khó nhất. Sân đang tìm cho chú một gia đình.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Thuốc, chăm sóc vết thương, và một gia đình nhận nuôi."
    ],
    "en": [
     "Near death by the road, now past the worst",
-    "Ms. Thu found an old dog barely breathing by the road near Chùa Thầy pagoda in Hà Nội, covered in blood with a deep wound in his neck, likely from an accident.\nHe was rushed to Sân Nhà Nhiều Chó's own vet room. At one point no one thought he would make it, but he is through the hardest stretch. The center is looking for a family for him.",
+    "Ms. Thu found an old dog barely breathing by the road near Chùa Thầy pagoda in Hà Nội, covered in blood with a deep wound in his neck, likely from an accident.\nHe was rushed to Sân Nhà Nhiều Chó's own vet room. At one point no one thought he would make it, but he is through the hardest stretch. The center is looking for a family for him.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Medicine, wound care, and an adopting family."
    ],
    "w": [
@@ -1799,12 +1799,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Ai đã để quên em ở bãi rác?",
-    "Trên đê Nguyễn Khoái, Hà Nội, một em mèo ốm bị bỏ lại ở bãi rác, bên cạnh chiếc balo và vài món đồ.\nEm rất yếu và được đưa đến bệnh viện thú y để cấp cứu. Em vẫn đang được điều trị, và Sân Nhà Nhiều Chó mong tìm được người nhận nuôi hoặc chăm tạm cho em.",
+    "Trên đê Nguyễn Khoái, Hà Nội, một em mèo ốm bị bỏ lại ở bãi rác, bên cạnh chiếc balo và vài món đồ.\nEm rất yếu và được đưa đến bệnh viện thú y để cấp cứu. Em vẫn đang được điều trị, và Sân Nhà Nhiều Chó mong tìm được người nhận nuôi hoặc chăm tạm cho em.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí điều trị, và người nhận nuôi hoặc chăm tạm."
    ],
    "en": [
     "Who left her at the dump?",
-    "On the Nguyễn Khoái embankment in Hà Nội, a sick cat was left at a rubbish dump beside a backpack and a few belongings.\nShe was very weak and taken to a vet hospital for emergency care. She is still being treated, and Sân Nhà Nhiều Chó hopes to find an adopter or foster for her.",
+    "On the Nguyễn Khoái embankment in Hà Nội, a sick cat was left at a rubbish dump beside a backpack and a few belongings.\nShe was very weak and taken to a vet hospital for emergency care. She is still being treated, and Sân Nhà Nhiều Chó hopes to find an adopter or foster for her.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Treatment costs, and an adopter or foster."
    ],
    "w": [
@@ -1858,12 +1858,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Ba chân, giữa trưa nắng phố Văn Tiến Dũng",
-    "Giữa trưa nắng gắt, người ta thấy một chú chó chỉ còn ba chân, bộ lông dày bết bẩn, lê lết trên phố Văn Tiến Dũng, Hà Nội. Có lúc chú nằm sát hàng rào sắt để tránh nắng.\nChị Hương tìm thấy chú và báo cho Sân Nhà Nhiều Chó. Chú được đưa đến bệnh viện thú y để khám và chăm sóc, và giờ đã là thành viên mới của Sân.",
+    "Giữa trưa nắng gắt, người ta thấy một chú chó chỉ còn ba chân, bộ lông dày bết bẩn, lê lết trên phố Văn Tiến Dũng, Hà Nội. Có lúc chú nằm sát hàng rào sắt để tránh nắng.\nChị Hương tìm thấy chú và báo cho Sân Nhà Nhiều Chó. Chú được đưa đến bệnh viện thú y để khám và chăm sóc, và giờ đã là thành viên mới của Sân.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Thức ăn, thuốc và chăm sóc lâu dài."
    ],
    "en": [
     "Three legs, under the midday sun on Văn Tiến Dũng street",
-    "In harsh midday heat, people saw a three-legged dog with a thick, filthy coat dragging himself along Văn Tiến Dũng street in Hà Nội, sometimes lying against an iron fence for shade.\nMs. Hương found him and called Sân Nhà Nhiều Chó. He was taken to a vet hospital and is now the center's newest member.",
+    "In harsh midday heat, people saw a three-legged dog with a thick, filthy coat dragging himself along Văn Tiến Dũng street in Hà Nội, sometimes lying against an iron fence for shade.\nMs. Hương found him and called Sân Nhà Nhiều Chó. He was taken to a vet hospital and is now the center's newest member.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Food, medicine and long-term care."
    ],
    "w": [
@@ -1917,12 +1917,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Ướt sũng giữa phố đông, em vẫn quấn người",
-    "Ngày 3/6/2026, “em bé Vàng” được thấy lạc trên đường Tô Hiệu, Hà Nội: gầy gò, mất nước, với nhiều vết thương hở ở nách, miệng và lưng.\nSân Nhà Nhiều Chó nhờ một phòng khám thú y đón và chăm em. Vàng thân thiện và rất quấn người. Nếu không ai nhận lại, Sân sẽ tìm cho em một gia đình mới, vì nhà chung và phòng khám đều đang quá tải.",
+    "Ngày 3/6/2026, “em bé Vàng” được thấy lạc trên đường Tô Hiệu, Hà Nội: gầy gò, mất nước, với nhiều vết thương hở ở nách, miệng và lưng.\nSân Nhà Nhiều Chó nhờ một phòng khám thú y đón và chăm em. Vàng thân thiện và rất quấn người. Nếu không ai nhận lại, Sân sẽ tìm cho em một gia đình mới, vì nhà chung và phòng khám đều đang quá tải.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chăm sóc vết thương, và một gia đình mới."
    ],
    "en": [
     "Soaked on a busy street, and still so friendly",
-    "On June 3, 2026, a small dog the center calls “little Vàng” was found lost on Tô Hiệu street in Hà Nội: thin, dehydrated, with open wounds on her armpit, mouth and back.\nSân Nhà Nhiều Chó had a vet clinic take her in. Vàng is friendly and loves people. If no one claims her, the center will find her a new family, as its shelter and partner clinics are full.",
+    "On June 3, 2026, a small dog the center calls “little Vàng” was found lost on Tô Hiệu street in Hà Nội: thin, dehydrated, with open wounds on her armpit, mouth and back.\nSân Nhà Nhiều Chó had a vet clinic take her in. Vàng is friendly and loves people. If no one claims her, the center will find her a new family, as its shelter and partner clinics are full.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Wound care, and a new family."
    ],
    "w": [
@@ -1976,12 +1976,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Bị ô tô đâm hai lần, chú vẫn cố lết đi",
-    "Ở khu Thành Công, Hà Nội, người chứng kiến kể một chú chó bị ô tô đâm hai lần liên tiếp. Hai chân sau không còn đứng được, chú tự lết đi trong đau đớn và hoảng sợ.\nHai người tốt bụng báo tin, và Sân Nhà Nhiều Chó đưa chú đi cấp cứu. Sân vẫn đang tìm chủ cũ của chú, và cần người góp chi phí điều trị.",
+    "Ở khu Thành Công, Hà Nội, người chứng kiến kể một chú chó bị ô tô đâm hai lần liên tiếp. Hai chân sau không còn đứng được, chú tự lết đi trong đau đớn và hoảng sợ.\nHai người tốt bụng báo tin, và Sân Nhà Nhiều Chó đưa chú đi cấp cứu. Sân vẫn đang tìm chủ cũ của chú, và cần người góp chi phí điều trị.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí cấp cứu và điều trị."
    ],
    "en": [
     "Hit by a car twice, still trying to crawl away",
-    "In Thành Công, Hà Nội, witnesses saw a dog hit by a car twice in a row. His hind legs gave way, and he dragged himself along in pain and fear.\nTwo kind strangers raised the alarm, and Sân Nhà Nhiều Chó took him for emergency care. The center is still looking for his family and needs help with treatment costs.",
+    "In Thành Công, Hà Nội, witnesses saw a dog hit by a car twice in a row. His hind legs gave way, and he dragged himself along in pain and fear.\nTwo kind strangers raised the alarm, and Sân Nhà Nhiều Chó took him for emergency care. The center is still looking for his family and needs help with treatment costs.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Emergency and treatment costs."
    ],
    "w": [
@@ -2035,12 +2035,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Những khối u vỡ và một mùa đông lạnh",
-    "Giữa ngày rét, một chú chó lạc vào một khách sạn trên đường Âu Cơ, Hà Nội. Trên người chú có nhiều khối u đã vỡ, lở loét và chảy dịch liên tục.\nChú được sơ cứu rồi chuyển đến bệnh viện thú y để điều trị, và sắp bắt đầu truyền hóa chất. Đây là một chặng điều trị dài và tốn kém.",
+    "Giữa ngày rét, một chú chó lạc vào một khách sạn trên đường Âu Cơ, Hà Nội. Trên người chú có nhiều khối u đã vỡ, lở loét và chảy dịch liên tục.\nChú được sơ cứu rồi chuyển đến bệnh viện thú y để điều trị, và sắp bắt đầu truyền hóa chất. Đây là một chặng điều trị dài và tốn kém.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí hóa trị và điều trị."
    ],
    "en": [
     "Burst tumors and a cold winter",
-    "On a freezing day, a dog wandered into a hotel on Âu Cơ road in Hà Nội. Several tumors on his body had burst, with open sores that kept weeping.\nHe was given first aid, then moved to a vet hospital, and is about to start chemotherapy. It is a long, costly course of treatment.",
+    "On a freezing day, a dog wandered into a hotel on Âu Cơ road in Hà Nội. Several tumors on his body had burst, with open sores that kept weeping.\nHe was given first aid, then moved to a vet hospital, and is about to start chemotherapy. It is a long, costly course of treatment.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Chemotherapy and treatment costs."
    ],
    "w": [
@@ -2094,12 +2094,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "26 sinh mạng, thêm một lần được sống",
-    "Ở một khu định cư tại Hòa Lạc, Hà Nội, một đàn chó, cả chó mẹ lẫn chó con, bị nuôi bằng cơm thừa để bán thịt và chưa từng được tiêm phòng. Dịch Parvo bùng lên, nhiều con đã chết.\nĐội thú y của Sân Nhà Nhiều Chó cùng bác sĩ tình nguyện đã đến cứu 26 con còn sống, trong đó 14 con dương tính với Parvo. Sau những ngày đầu điều trị, đàn chó đã ổn định hơn; một bé quá yếu đã không qua khỏi.",
+    "Ở một khu định cư tại Hòa Lạc, Hà Nội, một đàn chó, cả chó mẹ lẫn chó con, bị nuôi bằng cơm thừa để bán thịt và chưa từng được tiêm phòng. Dịch Parvo bùng lên, nhiều con đã chết.\nĐội thú y của Sân Nhà Nhiều Chó cùng bác sĩ tình nguyện đã đến cứu 26 con còn sống, trong đó 14 con dương tính với Parvo. Sau những ngày đầu điều trị, đàn chó đã ổn định hơn; một bé quá yếu đã không qua khỏi.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Dịch truyền, kim tiêm 3 ml, thuốc bổ và thuốc điều trị."
    ],
    "en": [
     "26 lives, and one more chance",
-    "At a settlement in Hòa Lạc, Hà Nội, a group of dogs, mothers and puppies, were fed scraps to be sold for meat and had never been vaccinated. Parvo broke out and many died.\nSân Nhà Nhiều Chó's vet team and volunteer vets rescued the 26 survivors; 14 tested positive for Parvo. After the first days of treatment the group has stabilized; one puppy was too weak and did not survive.",
+    "At a settlement in Hòa Lạc, Hà Nội, a group of dogs, mothers and puppies, were fed scraps to be sold for meat and had never been vaccinated. Parvo broke out and many died.\nSân Nhà Nhiều Chó's vet team and volunteer vets rescued the 26 survivors; 14 tested positive for Parvo. After the first days of treatment the group has stabilized; one puppy was too weak and did not survive.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "IV fluids, 3 ml syringes, supplements and medicine."
    ],
    "w": [
@@ -2153,12 +2153,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Ngày đầu năm mới, em không còn tự đi được",
-    "Sáng 1/1/2026, một em mèo được thấy nằm ở một góc Học viện Cảnh sát, Hà Nội. Em bụng to, có thể vừa sinh con, nhưng không tự đi được.\nEm bị liệt, rất yếu, xuất huyết vùng bụng, nghi tổn thương cột sống. Sân Nhà Nhiều Chó đang theo dõi sát và chờ em ổn định để khám thêm.",
+    "Sáng 1/1/2026, một em mèo được thấy nằm ở một góc Học viện Cảnh sát, Hà Nội. Em bụng to, có thể vừa sinh con, nhưng không tự đi được.\nEm bị liệt, rất yếu, xuất huyết vùng bụng, nghi tổn thương cột sống. Sân Nhà Nhiều Chó đang theo dõi sát và chờ em ổn định để khám thêm.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí khám, chụp chiếu và điều trị."
    ],
    "en": [
     "On New Year's Day, she could no longer walk",
-    "On the morning of January 1, 2026, a cat was found in a corner of the Police Academy in Hà Nội. Her belly was swollen, perhaps from just giving birth, and she could not walk.\nShe is paralysed, very weak, bleeding internally, with a suspected spinal injury. Sân Nhà Nhiều Chó is watching her closely until she is stable enough for more tests.",
+    "On the morning of January 1, 2026, a cat was found in a corner of the Police Academy in Hà Nội. Her belly was swollen, perhaps from just giving birth, and she could not walk.\nShe is paralysed, very weak, bleeding internally, with a suspected spinal injury. Sân Nhà Nhiều Chó is watching her closely until she is stable enough for more tests.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Exams, scans and treatment."
    ],
    "w": [
@@ -2212,12 +2212,12 @@ window.TV_DATA={
    "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
    "vi": [
     "Đi một mình bên hồ giữa trời rét",
-    "Đầu năm 2026, một chú chó nhỏ hiền lành đi lang thang một mình quanh bãi xe gần hồ Linh Đàm, Hà Nội, giữa trời rét buốt.\nKết quả xét nghiệm nhanh cho thấy chú mắc Parvo. Không ai biết chú bị lạc rồi mới ốm, hay bị bỏ lại vì ốm. Chú đang được điều trị tại bệnh viện thú y.",
+    "Đầu năm 2026, một chú chó nhỏ hiền lành đi lang thang một mình quanh bãi xe gần hồ Linh Đàm, Hà Nội, giữa trời rét buốt.\nKết quả xét nghiệm nhanh cho thấy chú mắc Parvo. Không ai biết chú bị lạc rồi mới ốm, hay bị bỏ lại vì ốm. Chú đang được điều trị tại bệnh viện thú y.\nSân Nhà Nhiều Chó bắt đầu năm 2019 từ việc anh Quang cứu vài chú chó khỏi đường đến lò mổ, nay là trung tâm cứu hộ trực thuộc Hội Bảo vệ Quyền lợi Động vật Việt Nam, đang chăm hơn 1.400 chó mèo. Mọi khoản ủng hộ đi vào quỹ chung để chữa trị, nuôi dưỡng và tìm nhà mới cho các bé.",
     "Chi phí điều trị Parvo, và một gia đình nhận nuôi."
    ],
    "en": [
     "Alone by the lake in the bitter cold",
-    "In early 2026, a small, gentle dog wandered alone around a parking area by Linh Đàm lake in Hà Nội, in freezing weather.\nA quick test showed he has Parvo. No one knows if he got lost and then fell ill, or was abandoned because he was ill. He is being treated at a vet hospital.",
+    "In early 2026, a small, gentle dog wandered alone around a parking area by Linh Đàm lake in Hà Nội, in freezing weather.\nA quick test showed he has Parvo. No one knows if he got lost and then fell ill, or was abandoned because he was ill. He is being treated at a vet hospital.\nSân Nhà Nhiều Chó began in 2019 when Mr. Quang rescued a few dogs on their way to slaughter; it is now a rescue center under the Vietnam Animal Welfare Association, caring for more than 1,400 dogs and cats. All gifts go to a shared fund for treatment, food and rehoming.",
     "Parvo treatment, and an adopting family."
    ],
    "w": [
