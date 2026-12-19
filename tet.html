@@ -126,7 +126,7 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
 .cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}.smap{margin-top:18px;padding-top:14px;border-top:1px solid #0002}.smap .btn{display:inline-block;margin-top:6px}#geos{display:block;min-height:1em;margin-top:4px}
 </style>
-</head>
+<style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style></head>
 <body>
 <header class="top"><a class="logo" href="./"><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="vertical-align:-9px;margin-right:8px"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/><g transform="translate(37 25.5) rotate(-14)"><rect width="10" height="7" rx=".8" fill="#fff8ea" stroke="#161513" stroke-width="1.3"/><path d="M.5 .7L5 4.1L9.5 .7" fill="none" stroke="#161513" stroke-width="1.2" stroke-linejoin="round"/></g></svg>Thương Về</a><a class="nl" href="./#stories" data-t="nav">Câu chuyện</a><a class="nl" href="about.html" data-t="nab">Về chúng tôi</a><button type="button" id="lang">English</button></header>
 
@@ -352,6 +352,7 @@ const drawOG=(c,k)=>{const w=1200,h=630,u=1.1,s=byK[k],d=D[0],tt=T.vi;bgDraw(c,w
 
 const fontsReady=async()=>{try{await Promise.all(['400 60px "Water Brush"','400 40px "Be Vietnam Pro"','600 40px "Be Vietnam Pro"','700 40px "Be Vietnam Pro"','700 40px "Playfair Display"','italic 700 40px "Playfair Display"','600 40px "Dancing Script"','700 40px "Dancing Script"'].map(f=>document.fonts.load(f,"Thương Lộc Bình an ĐđƯư")))}catch(e){}};
 const blob=(cv,type="image/png")=>new Promise(r=>cv.toBlob(r,type,.92));
+const showImg=b=>{const u=URL.createObjectURL(b),o=document.createElement("div");o.className="imgov";o.innerHTML=`<div><img src="${u}" alt=""><p>${lang==="vi"?"Nhấn giữ vào ảnh để lưu về máy.":"Press and hold the image to save it."}</p><button type="button" class="btn line">${lang==="vi"?"Đóng":"Close"}</button></div>`;o.onclick=e=>{if(e.target===o||e.target.tagName==="BUTTON"){o.remove();URL.revokeObjectURL(u)}};document.body.appendChild(o)};
 const save=(b,name)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)};
 /* timeline of the opening, in seconds */
 const at=s=>({env:cl((s-1.3)/1.1),grow:cl((s-1.6)/2.2),word:cl((s-2.2)/1.5),txt:cl((s-3.5)/1.1),foot:cl((s-4.5)/.8)});
@@ -513,9 +514,12 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
  const after=()=>{const a=$("aft"),here=new URL("./",location.href).href,story=s?`./#s=${encodeURIComponent(s.id)}`:"";
   a.innerHTML=(s?`<h2>${esc(tt.v_where)}</h2><p class="meta">${esc(s.m[L()])}</p><p><b>${esc(s.t[L()])}.</b> ${esc(s.x[L()])}</p><div class="row"><a class="btn" href="${story}">${esc(tt.v_read)}</a><a class="btn line" href="${story}">${esc(tt.v_help)}</a></div>`
    :`<div id="chz"></div>`)+
-   `<div class="chain"><b>${esc(tt.v_pass)}</b><p>${esc(tt.v_passd(p.c))}</p><div class="row"><a class="btn red" href="tet.html#tiep=${enc({c:p.c,r:p.r,d:p.d})}">🧧 ${esc(tt.v_pass)}</a><button type="button" class="btn line" id="vs">${esc(tt.v_save)}</button></div></div>`+(s?`<p class="note">${esc(tt.v_note)}</p>`:"");
+   `<div class="chain"><b>${esc(tt.v_pass)}</b><p>${esc(tt.v_passd(p.c))}</p><div class="row"><a class="btn red" href="tet.html?n=${Date.now()}#tiep=${enc({c:p.c,r:p.r,d:p.d})}" onclick="location.href=this.href;setTimeout(()=>location.reload(),60);return false">🧧 ${esc(tt.v_pass)}</a><button type="button" class="btn line" id="vs">${esc(tt.v_save)}</button></div></div>`+(s?`<p class="note">${esc(tt.v_note)}</p>`:"");
   if(!s)choose(p);
- $("vs").addEventListener("click",async()=>{const cv2=$("rc");cv2.width=1080;cv2.height=1920;drawCard(cv2.getContext("2d"),1080,1920,p);save(await blob(cv2),"thiep-tet-thuong-ve.png")});
+ $("vs").addEventListener("click",async()=>{const btn=$("vs"),lb=btn.textContent;btn.disabled=true;btn.textContent="…";try{const cv2=$("rc");cv2.width=1080;cv2.height=1920;drawCard(cv2.getContext("2d"),1080,1920,p);const b=await blob(cv2),name="thiep-tet-thuong-ve.png";
+  const mobi=/Android|iPhone|iPad/i.test(navigator.userAgent);let done=false;
+  if(mobi){try{const f=new File([b],name,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f]});done=true}}catch(e){if(e.name==="AbortError")done=true}}
+  if(!done){if(mobi)showImg(b);else save(b,name)}}catch(e){console.error(e)}finally{btn.disabled=false;btn.textContent=lb}});
   requestAnimationFrame(()=>a.classList.add("on"))};
  const open=()=>{if(go)return;go=true;$("tap").remove();t0=performance.now()-1300;const f=()=>{const x=(performance.now()-t0)/1000;drawCard(c,1080,1920,p,at(x));if(x<5.6)requestAnimationFrame(f);else after()};requestAnimationFrame(f)};
  $("stage").addEventListener("click",open);$("stage").tabIndex=0;$("stage").setAttribute("role","button");$("stage").setAttribute("aria-label",tt.tap);$("stage").addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();open()}});
