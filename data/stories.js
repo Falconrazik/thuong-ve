@@ -995,6 +995,11 @@ window.TV_DATA={
      "em K’ Lu Quách ở Đồng Nai",
      "K’ Lu Quách, a little boy in Đồng Nai"
     ]
+   },
+   "photo": {
+    "u": "https://givenow.vn/wp-content/uploads/2026/09/K-Lu-Quach-trong-vong-tay-me.jpg",
+    "by": "GiveNow",
+    "from": "https://givenow.vn/du-an/giup-cau-be-k-lu-quach-phau-thuat-ban-tay/"
    }
   },
   {
@@ -1132,7 +1137,12 @@ window.TV_DATA={
      "Mrs. Ngô Thị Thương in Đà Nẵng"
     ]
    },
-   "date": "2026-04-16"
+   "date": "2026-04-16",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/c914nD-k11O7NErmNSkJEPYR_x4=/zoom/1200_630/2026/04/17/anh-1-cropped-1776397410752.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/nguoi-phu-nu-khiem-thi-nuoi-me-gia-93-tuoi-lo-cho-tuong-lai-cua-con-trai-20260416160752133.htm"
+   }
   },
   {
    "key": "s-le-van-nuoc",
@@ -1162,7 +1172,12 @@ window.TV_DATA={
     "This appeal has closed. The story is here so you can see that help arrived."
    ],
    "province": "An Giang",
-   "date": "2026-10-17"
+   "date": "2026-10-17",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/z6cF7r5JDYuDPx24CjkfCaV52Bc=/zoom/1200_630/2026/10/17/nhanai-angiang-cropped-1792205075995.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/trao-gan-334-trieu-dong-toi-2-hoan-canh-o-an-giang-20261017100632586.htm"
+   }
   },
   {
    "key": "s-vi-thi-xuan",
@@ -1208,7 +1223,12 @@ window.TV_DATA={
      "Mrs. Vi Thị Xuân, 75, in Lâm Đồng"
     ]
    },
-   "date": "2026-12-09"
+   "date": "2026-12-09",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/1GThYaPmwUvIvt4bFO8TutSn_s8=/zoom/1200_630/2026/12/03/nhanailamdong-cropped-1796283329183.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/cu-ba-gong-ganh-ca-gia-dinh-va-uoc-vong-ngay-tet-20261203144444034.htm"
+   }
   },
   {
    "key": "s-chua-lam-quang",
@@ -1318,7 +1338,12 @@ window.TV_DATA={
      "a rescued pangolin at Cát Tiên"
     ]
    },
-   "date": "2026-08-01"
+   "date": "2026-08-01",
+   "photo": {
+    "u": "https://cdn.prod.website-files.com/682458348f94ca3e7bc1148e/6a9925199a2f67c2affcfb66_%E1%BA%A2nh%20ko%20ngang%20l%E1%BA%AFm%20%20(28).png",
+    "by": "Save Vietnam's Wildlife",
+    "from": "https://www.svw.vn/en/news/ban-tin-cuu-ho-thang-8-nguoi-dan-ban-giao-ca-the-te-te-java-tu-lam-dong"
+   }
   },
   {
    "key": "s-gau-chinh",
@@ -1368,7 +1393,12 @@ window.TV_DATA={
      "Chinh the rescued bear in Ninh Bình"
     ]
    },
-   "date": "2024-05-01"
+   "date": "2024-05-01",
+   "photo": {
+    "u": "https://media.4-paws.org/3/1/e/a/31eaa4d832b5797384b96dbaf1bbebac7ab3aa8d/VIER%20PFOTEN_2024-04-16_00024-3000x1569-1200x628.jpg",
+    "by": "FOUR PAWS",
+    "from": "https://www.four-paws.org/our-stories/rescues-success-stories/rescue-bear-chinh"
+   }
   },
   {
    "key": "s-nguyen-thi-van",
@@ -1615,7 +1645,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-05",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/fCcIPSQdkq8vsITSPVPEHYRNOTs=/zoom/1200_630/2026/10/29/be-trai-u-nao-can-tho-1-cropped-1793259807433.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/me-don-than-ban-tung-to-ve-so-mong-co-tien-cuu-con-trai-u-nao-20261029144951055.htm"
+   }
   },
   {
    "key": "s-doi-thi-hoa",
@@ -1658,7 +1693,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-08-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://phunuvietnam.mediacdn.vn/zoom/1200_630/179072216278405120/2026/8/18/elderly058-17870384422371018997282-1027-1867-2872-5391-crop-17870385286341140314023.jpg",
+    "by": "báo Phụ nữ Việt Nam",
+    "from": "https://phunuvietnam.vn/nhung-nguoi-me-chua-mot-ngay-ngoi-nghi-238260818143706101.htm"
+   }
   },
   {
    "key": "s-tran-thi-phan",
@@ -1785,7 +1825,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-12",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/0Tiwze3xiivNYUM7o4h91ze3SdQ=/zoom/1200_630/2026/12/05/nhan-ai-th-vd-huonghonga-1796429037043.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/me-67-tuoi-cam-co-so-do-3-nam-rong-chay-chua-cho-con-20261205070708922.htm"
+   }
   },
   {
    "key": "s-nguyen-thi-thuy",
@@ -1821,7 +1866,12 @@ window.TV_DATA={
    },
    "done": 1,
    "date": "2026-11-01",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/nKs3jFFI-qkKjEvnaIR9O77MQU8=/zoom/1200_630/2026/11/01/nhip-cau-nhan-ai-ma-so-6100-cropped-1793497363621.jpg",
+    "by": "báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/hon-234-trieu-dong-thap-len-hy-vong-cho-nguoi-ba-80-tuoi-cham-chau-bai-nao-20261031210401398.htm"
+   }
   },
   {
    "key": "s-bon-gau-bach-ma",
@@ -1976,7 +2026,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-07-08",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://mediaen.vietnamplus.vn/images/9XmmeM-ekIeVQXUgc8JgBUzJefrhu7_8p_t-SAXz_visfeND9FMILdp8_VgltRuQ/gau-odyssey.jpg.webp",
+    "by": "VietnamPlus",
+    "from": "https://en.vietnamplus.vn/rescued-asiatic-black-bear-finds-sanctuary-at-bach-ma-national-park-post352144.vnp"
+   }
   },
   {
    "key": "s-gau-lili-lulu-lac",
@@ -2027,7 +2082,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-05-01",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://media.4-paws.org/9/d/6/7/9d67daee321e2deceb4f93c5e235d6b8b49b4a2e/VIER%20PFOTEN_2019-05-30_011-4000x2093-1200x628.jpg",
+    "by": "FOUR PAWS",
+    "from": "https://www.four-paws.org/our-stories/rescues-success-stories/rescue-bears-lili-lulu-and-lac"
+   }
   },
   {
    "key": "s-te-te-bach-ma-4-2026",
