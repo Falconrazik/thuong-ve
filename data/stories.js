@@ -5,6 +5,10 @@ window.TV_DATA={
  "updated": "2026-12-19",
  "episodes": [
   {
+   "n": 217,
+   "y": "https://youtu.be/nA1vF9Meeiw"
+  },
+  {
    "n": 216,
    "y": "https://youtu.be/DPPhbE2xmgs"
   },
@@ -18,6 +22,120 @@ window.TV_DATA={
   }
  ],
  "stories": [
+  {
+   "key": "f-nguyen-quang-dung",
+   "type": "family",
+   "ep": 217,
+   "g": "boy",
+   "a": 14,
+   "p": "Ninh Bình",
+   "b": "Vietcombank",
+   "s": "nguyen-quang-dung",
+   "nm": "Nguyễn Quang Dũng",
+   "ph": "il-nguyen-quang-dung",
+   "art": "city",
+   "vi": [
+    "Người anh cả chở em đi học, làm hoa giả cùng mẹ",
+    "Dũng 14 tuổi, đang học lớp 9, sống ở phường Nam Định, Ninh Bình. Bố mẹ em ly hôn; bố rời đi khi em út mới hai ngày tuổi. Mẹ em, cô Nguyễn Thị Đào 39 tuổi, một mình nuôi ba con dù bị thoái hóa cột sống vì ngồi làm việc lâu. Hai em trai, An 11 tuổi và Phúc 7 tuổi, đều bị ngắn lưỡi nên nói chưa sõi.\nCô Đào phụ bán ở cửa hàng ống nước của người quen, được khoảng 7 triệu đồng mỗi tháng. Tối về cô nhận làm hoa giả, 200 đồng một bông, ngày nhiều nhất thêm được 30.000 đến 40.000 đồng; cô còn bán trái cây online và tự chạy xe đi giao. Bốn mẹ con không có nhà riêng, thuê một căn nhỏ chật 1 triệu đồng mỗi tháng, chưa kể điện nước. Có những bữa chỉ có cơm trắng với muối vừng.\nLà anh cả, sáng nào Dũng cũng chở An đến trường. Em cùng An nấu cơm, chia nhau việc nhà và đi lượm ve chai; buổi tối ba anh em vừa học bài vừa làm hoa giả với mẹ. Dũng muốn học thật giỏi để sau này kiếm tiền lo cho mẹ và các em, và mong bốn mẹ con có một mái nhà ấm, những bữa cơm đủ đầy.",
+    "Một chỗ ở ổn định cho bốn mẹ con và tiền học, tiền ăn cho ba anh em."
+   ],
+   "en": [
+    "The eldest brother who cycles his sibling to school and makes paper flowers with his mother",
+    "Dũng, 14, is in 9th grade and lives in Nam Định ward, Ninh Bình. His parents divorced; his father left when the youngest was two days old. His mother, Nguyễn Thị Đào, 39, raises three boys alone despite spinal degeneration from long hours sitting at work. His brothers, An, 11, and Phúc, 7, both have tongue-tie and struggle to speak clearly.\nShe works as a sales assistant at a friend's plumbing shop for about 7 million đồng a month. In the evenings she makes artificial flowers at 200 đồng each, earning at most 30,000 to 40,000 đồng more a day, and she sells fruit online, delivering it herself by motorbike. They have no home of their own and rent a cramped room for 1 million đồng a month plus utilities. Some meals are plain rice with sesame salt.\nAs the eldest, Dũng cycles An to school every morning. The two cook, split the chores and collect scrap; in the evenings all three study and make flowers with their mother. Dũng wants to do well at school so he can one day support his mother and brothers, and hopes the four of them will have a warm home and full meals.",
+    "A stable place to live for the four of them, and food and school costs for the three boys."
+   ],
+   "video": "nA1vF9Meeiw",
+   "account": {
+    "h": "Nguyễn Thị Đào",
+    "r": [
+     "mẹ của em",
+     "the child's mother"
+    ],
+    "n": "1072583512",
+    "b": "Vietcombank",
+    "src": [
+     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
+     "The show's official page (episode 217)"
+    ]
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "key": "f-bui-thi-minh-thuy",
+   "type": "family",
+   "ep": 217,
+   "g": "girl",
+   "a": 15,
+   "p": "Phú Thọ",
+   "b": "LPBank",
+   "s": "bui-thi-minh-thuy",
+   "nm": "Bùi Thị Minh Thúy",
+   "ph": "il-bui-thi-minh-thuy",
+   "art": "leak",
+   "vi": [
+    "Mồ côi mẹ, cô bé 15 tuổi chăm bố và chị đều bệnh",
+    "Thúy 15 tuổi, sống ở xã An Bình, Phú Thọ. Mẹ em mất cách đây ba năm vì suy thận và bệnh dạ dày. Khi còn sống, mẹ làm việc nặng nuôi con, và trước khi mất đã bán một mảnh đất nhỏ để xây cho nhà một nhà tắm, nhà vệ sinh. Bố em, ông Bùi Văn Kiêm 55 tuổi, bị bệnh tâm thần từ năm 40 tuổi và khó tự chăm sóc mình. Chị gái em, chị Bùi Thị Thảo 30 tuổi, mắc bệnh bẩm sinh ảnh hưởng đến tinh thần, gần đây bệnh nặng hơn.\nCả nhà chỉ có khoảng 750.000 đồng trợ cấp xã hội mỗi tháng dành cho bố và chị. Ngôi nhà đã xuống cấp, mưa lớn là dột nhiều chỗ. Có ngày ba bố con chỉ ăn cơm nguội với nước mắm hoặc muối; thỉnh thoảng họ hàng mang sang chút thức ăn.\nVừa đi học, Thúy vừa lo hết việc nhà và chăm sóc bố, chị. Em vẫn nhiều năm liền là học sinh giỏi và vừa vào lớp 10. Em mơ trở thành cô giáo dạy Ngữ văn hoặc Địa lý, có công việc ổn định để lo cho bố và chị.",
+    "Cái ăn hằng ngày, sửa lại mái nhà dột và giữ cho Thúy được đi học."
+   ],
+   "en": [
+    "Motherless at 15, she cares for her father and sister, both ill",
+    "Thúy, 15, lives in An Bình commune, Phú Thọ. Her mother died three years ago of kidney failure and stomach disease. While alive she did heavy labour to raise the children, and before she died she sold a small plot of land to build the family a bathroom and toilet. Her father, Bùi Văn Kiêm, 55, has had a mental illness since he was 40 and struggles to look after himself. Her sister, Bùi Thị Thảo, 30, has a congenital condition affecting her mind, which has recently worsened.\nThe household lives on about 750,000 đồng a month in social allowances for her father and sister. The house is run-down and leaks in many places when it rains hard. Some days they eat only cold rice with fish sauce or salt; now and then relatives bring food.\nAlongside school, Thúy does all the housework and cares for her father and sister. She has been a top student for years and has just started 10th grade. She dreams of teaching literature or geography, with a steady job so she can provide for her father and sister.",
+    "Daily food, fixing the leaking roof and keeping Thúy in school."
+   ],
+   "video": "nA1vF9Meeiw",
+   "account": {
+    "h": "Bùi Thị Minh Thuý",
+    "r": [
+     "chính em",
+     "the child"
+    ],
+    "n": "183326269868",
+    "b": "LPBank",
+    "src": [
+     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
+     "The show's official page (episode 217)"
+    ]
+   },
+   "date": "2026-12-18"
+  },
+  {
+   "key": "f-thach-thi-van-anh",
+   "type": "family",
+   "ep": 217,
+   "g": "girl",
+   "a": 14,
+   "p": "Ninh Bình",
+   "b": "Agribank",
+   "s": "thach-thi-van-anh",
+   "nm": "Thạch Thị Vân Anh",
+   "ph": "il-thach-thi-van-anh",
+   "art": "ward",
+   "vi": [
+    "Cô bé mơ làm bác sĩ để chữa bệnh cho mẹ và em trai",
+    "Vân Anh 14 tuổi, học lớp 9, sống ở xã Khánh Nhạc, Ninh Bình. Bố em, chú Thạch Văn Trắng 38 tuổi, là thợ sửa máy may và là nguồn thu nhập chính. Mẹ em, cô Phạm Thị Chiêm 39 tuổi, bị teo cơ mặt hơn 10 năm, một bên mặt biến dạng, thường đau nửa đầu và đau cổ. Cô từng được khuyên phẫu thuật nhưng không đủ tiền, chỉ uống thuốc giảm đau. Ở nhà, cô gia công dép, 120 đôi được 480.000 đồng, mất khoảng năm ngày.\nEm út Thạch Trung Hiếu mới 2 tuổi, mắc bệnh tim bẩm sinh nặng, đã mổ tim hai lần. Tim em vẫn to, em hay quấy khóc về đêm, sốt, và phải ra Hà Nội tái khám thường xuyên; bác sĩ nói có thể phải mổ thêm. Mỗi tháng tiền thuốc cho Hiếu khoảng 3 đến 4 triệu đồng, đi lại 1,5 triệu. Gia đình đang nợ 50 triệu đồng vay làm nước sạch, lãi khoảng 500.000 đồng mỗi tháng, và nợ người thân khoảng 40 triệu đồng tiền chữa bệnh cho Hiếu. Căn nhà dựng trên đất của ông ngoại đã xuống cấp, thấp và ẩm, mùa hè nóng hầm hập dưới mái tôn.\nVân Anh và em trai Đạt 9 tuổi phụ mẹ nấu cơm, rửa bát, quét nhà và thay nhau bế em út. Hộp bút cũ của Đạt đã quá nhỏ mà em không dám xin mua mới. Vân Anh nhiều năm liền là học sinh giỏi, nhắc đến bệnh của em trai là em khóc. Em mơ làm bác sĩ để chữa bệnh cho mẹ và em, và đi tiếp con đường học mà bố từng phải bỏ dở.",
+    "Tiền khám, thuốc và có thể mổ thêm cho bé Hiếu, chữa bệnh cho mẹ và trả bớt nợ."
+   ],
+   "en": [
+    "A girl who wants to become a doctor to treat her mother and brother",
+    "Vân Anh, 14, is in 9th grade and lives in Khánh Nhạc commune, Ninh Bình. Her father, Thạch Văn Trắng, 38, repairs sewing machines and is the main earner. Her mother, Phạm Thị Chiêm, 39, has had facial muscle atrophy for over ten years; one side of her face is deformed and she suffers migraines and neck pain. She was advised to have surgery but can't afford it and takes painkillers. At home she assembles sandals, 480,000 đồng for 120 pairs, about five days' work.\nHer youngest brother, Thạch Trung Hiếu, 2, has serious congenital heart disease and has had two heart operations. His heart is still enlarged; he cries at night, runs fevers and must go to Hà Nội for regular check-ups, and doctors say he may need more surgery. His medicine costs 3 to 4 million đồng a month, travel another 1.5 million. The family owes 50 million đồng borrowed for clean water, at about 500,000 đồng a month in interest, and about 40 million to relatives for Hiếu's care. Their house, on her grandfather's land, is low, damp and run-down, stifling under its tin roof in summer.\nVân Anh and her brother Đạt, 9, help cook, wash up, sweep and take turns holding the baby. Đạt's old pencil case is far too small, but he doesn't dare ask for a new one. Vân Anh has been a top student for years and cries when she talks about her brother's illness. She dreams of becoming a doctor to treat her mother and brother, and of finishing the education her father had to give up.",
+    "Check-ups, medicine and possible further surgery for baby Hiếu, treatment for their mother and paying down debts."
+   ],
+   "video": "nA1vF9Meeiw",
+   "account": {
+    "h": "Phạm Thị Chiêm",
+    "r": [
+     "mẹ của em",
+     "the child's mother"
+    ],
+    "n": "3306205353471",
+    "b": "Agribank",
+    "src": [
+     "Trang chính thức của chương trình Mái Ấm Gia Đình Việt (tập 217)",
+     "The show's official page (episode 217)"
+    ]
+   },
+   "date": "2026-12-18"
+  },
   {
    "key": "s-cao-thi-huyen-trang",
    "type": "story",
@@ -3026,6 +3144,27 @@ window.TV_DATA={
   "il-cao-thi-huyen-trang": [
    "giường bệnh bên ô cửa nhìn ra biển",
    "a hospital bed by a window looking out to sea",
+   "",
+   "IL",
+   ""
+  ],
+  "il-thach-thi-van-anh": [
+   "cô bé bế em trai, bên chồng dép mẹ làm",
+   "a girl holding her baby brother beside a pile of sandals",
+   "",
+   "IL",
+   ""
+  ],
+  "il-bui-thi-minh-thuy": [
+   "cô bé nấu cơm dưới mái nhà dột",
+   "a girl cooking under a leaking roof",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-quang-dung": [
+   "anh cả đạp xe chở em, giỏ hoa giả phía sau",
+   "an older brother cycling his little brother, paper flowers in the basket",
    "",
    "IL",
    ""
