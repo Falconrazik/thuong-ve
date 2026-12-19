@@ -49,6 +49,15 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}sv
 .lr-tray .env:hover{transform:translateY(-3px) rotate(-.6deg)}
 .lr-tray .env.on{background:#fff6ec;outline:2px solid #b8391f;outline-offset:2px;transform:none}
 .lr-tray .env.on::after{display:none}.lr-tray{padding-top:10px!important;padding-bottom:12px!important}.lr-tray .env span{padding-right:46px}
+.lm-tip{transform:translate(-50%,calc(-100% - 12px));border-radius:8px;padding:9px 13px 10px;text-align:center;transition:opacity .15s;font-size:13px}
+.lm-tip::after{content:"";position:absolute;left:calc(50% + var(--ax,0px));bottom:-6px;width:12px;height:12px;margin-left:-6px;background:inherit;transform:rotate(45deg)}
+.lm-tip b{font-family:"Playfair Display",Georgia,serif;font-size:15px}.lm-tip em{display:block;font-style:normal;font-size:11px;opacity:.65;margin-top:3px}
+.lm-ring{fill:none;stroke:var(--r);stroke-width:2;opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.6);transition:opacity .2s,transform .25s cubic-bezier(.3,1.4,.5,1)}
+.lm-pv.hov .lm-ring,.lm-pv:focus-visible .lm-ring{opacity:1;transform:scale(1)}
+.lm-pv.hov .lm-pd{fill:var(--r)!important}
+#lm_prov:has(.hov) .lm-pv:not(.hov){opacity:.55;transition:opacity .2s}
+.lm-pv:focus-visible .lm-hit{stroke:none}
+.lm-pu,.lm-pd,.lm-ring,.lm-pl{pointer-events:none}.lm-hit{pointer-events:all}
 </style>
 <style>
 .hero2{position:relative;overflow:hidden;background:var(--bg);color:var(--ink);border-bottom:1.5px solid var(--ink);min-height:min(820px,calc(100svh - 60px));display:grid;grid-template-rows:1fr auto auto;isolation:isolate}
@@ -1029,7 +1038,7 @@ const srcPt=(n,i)=>{const c=cityBy(n);if(!c)return ANCH.oth;if(c[4]==="vn")retur
 const drawMap=()=>{const svg=$("lm_svg");if(!svg)return;const i=I();
  const cnt={};Object.values(SPROV).forEach(p=>cnt[p]=(cnt[p]||0)+1);
  $("lm_isl").innerHTML=`<g class="lm-isl">${ISL.map(([x,y])=>`<circle cx="${x}" cy="${y}" r="1.9"/>`).join("")}</g><text class="lm-il" x="400" y="232">Quần đảo Hoàng Sa</text><text class="lm-il" x="470" y="575">Quần đảo Trường Sa</text>`;
- $("lm_prov").innerHTML=Object.entries(cnt).map(([p,c],k)=>{const [x,y]=PJ(...PROV[p]),r=4+c*1.4;return`<g class="lm-pv" data-p="${esc(p)}" tabindex="0" role="button" aria-label="${esc(p)}"><circle class="lm-pu" cx="${x}" cy="${y}" r="${r}" style="animation-delay:${k*.35}s"/><circle class="lm-pd" cx="${x}" cy="${y}" r="${r*.6}"/><circle class="lm-hit" cx="${x}" cy="${y}" r="${Math.max(16,r+8)}"/></g>`}).join("")+Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).slice(0,6).map(p=>{const o={"Thanh Hóa":[-16,5,"end"],"Ninh Bình":[16,-6,"start"],"Cần Thơ":[-16,5,"end"]}[p]||(PROV[p][0]>=106.9?[16,5,"start"]:[-16,5,"end"]);const [x,y]=PJ(...PROV[p]);return`<text class="lm-pl" x="${x+o[0]}" y="${y+o[1]}" text-anchor="${o[2]}">${p} <tspan>${cnt[p]||0}</tspan></text>`}).join("");
+ $("lm_prov").innerHTML=(()=>{const E=Object.entries(cnt).filter(([p])=>PROV[p]).map(([p,c])=>{const [x,y]=PJ(...PROV[p]);return{p,c,x,y,r:4+Math.sqrt(c)*2.2}});E.forEach(a=>{a.dn=Math.min(...E.filter(b=>b!==a).map(b=>Math.hypot(a.x-b.x,a.y-b.y)),99)});return E.sort((a,b)=>b.c-a.c).map((o,k)=>{const hit=Math.max(6,Math.min(o.r+9,o.dn/2-.5));return`<g class="lm-pv" data-p="${esc(o.p)}" tabindex="0" role="button" aria-label="${esc(o.p)}: ${esc(lt("pstory")(o.c))}"><circle class="lm-pu" cx="${o.x}" cy="${o.y}" r="${o.r}" style="animation-delay:${k*.35}s"/><circle class="lm-pd" cx="${o.x}" cy="${o.y}" r="${(o.r*.6).toFixed(1)}"/><circle class="lm-ring" cx="${o.x}" cy="${o.y}" r="${(o.r*.6+4).toFixed(1)}"/><circle class="lm-hit" cx="${o.x}" cy="${o.y}" r="${hit.toFixed(1)}"/></g>`}).join("")})()+Object.keys(cnt).sort((a,b)=>cnt[b]-cnt[a]).slice(0,6).map(p=>{const o={"Thanh Hóa":[-16,5,"end"],"Ninh Bình":[16,-6,"start"],"Cần Thơ":[-16,5,"end"]}[p]||(PROV[p][0]>=106.9?[16,5,"start"]:[-16,5,"end"]);const [x,y]=PJ(...PROV[p]);return`<text class="lm-pl" x="${x+o[0]}" y="${y+o[1]}" text-anchor="${o[2]}">${p} <tspan>${cnt[p]||0}</tspan></text>`}).join("");
  const rec=CI.filter(x=>SPROV[x.story]).slice(0,60);
  $("lm_arcs").innerHTML=rec.map((x,k)=>{const [sx,sy]=srcPt(x.city),[tx,ty]=PJ(...PROV[SPROV[x.story]]),c=cityBy(x.city),vn=c&&c[4]==="vn",mx=(sx+tx)/2+(vn?70:0),my=vn?(sy+ty)/2:Math.min(sy,ty)-100;const d=`M${sx.toFixed(1)},${sy.toFixed(1)} Q${mx.toFixed(1)},${my.toFixed(1)} ${tx.toFixed(1)},${ty.toFixed(1)}`;return`<path id="lma${k}" class="lm-arc ${vn?"vn":"ab"}" data-p="${esc(SPROV[x.story])}" data-c="${esc(x.city)}" d="${d}"/>`+(k<8?`<circle r="3" class="lm-pk"><animateMotion dur="${3.5+k*.4}s" repeatCount="indefinite" begin="${k*.5}s"><mpath href="#lma${k}"/></animateMotion></circle>`:"")}).join("");
  const ab={};CI.forEach(x=>{const c=cityBy(x.city);if(c&&c[4]!=="vn"){ab[x.city]=(ab[x.city]||0)+1}});
@@ -1054,10 +1063,14 @@ const drawMap=()=>{const svg=$("lm_svg");if(!svg)return;const i=I();
  let drag=null;svg.addEventListener("pointerdown",e=>{if(!fig.classList.contains("zoomed")||e.target.closest(".lm-pv,.lm-sc"))return;drag={x:e.clientX,y:e.clientY,v:[...V],m:0};svg.setPointerCapture(e.pointerId)});
  svg.addEventListener("pointermove",e=>{if(drag){const r=svg.getBoundingClientRect(),dx=(e.clientX-drag.x)/r.width*V[2],dy=(e.clientY-drag.y)/r.height*V[3];drag.m+=Math.abs(dx)+Math.abs(dy);setV(clampV([drag.v[0]-dx,drag.v[1]-dy,drag.v[2],drag.v[3]]));return}
   const t=e.target.closest(".lm-pv,.lm-sc");if(!t||e.pointerType==="touch"){tip.hidden=true;return}
-  const fr=fig.getBoundingClientRect();tip.innerHTML=t.dataset.p?tipP(t.dataset.p):tipC(t.dataset.c);tip.hidden=false;tip.style.left=(e.clientX-fr.left)+"px";tip.style.top=(e.clientY-fr.top)+"px"});
+  showTip(t)});
  svg.addEventListener("pointerup",()=>{setTimeout(()=>drag=null,0)});svg.addEventListener("pointerleave",()=>{tip.hidden=true});
+ let hv=null;const showTip=t=>{if(hv&&hv!==t)hv.classList.remove("hov");hv=t;t.classList.add("hov");const fr=fig.getBoundingClientRect(),dot=t.querySelector(".lm-pd,circle")||t,r=dot.getBoundingClientRect();tip.innerHTML=t.dataset.p?tipP(t.dataset.p):tipC(t.dataset.c);tip.hidden=false;const cx=r.left+r.width/2-fr.left,ty=r.top-fr.top;tip.style.left=Math.max(tip.offsetWidth/2+6,Math.min(fr.width-tip.offsetWidth/2-6,cx))+"px";tip.style.top=ty+"px";tip.style.setProperty("--ax",(cx-parseFloat(tip.style.left))+"px")};
+ const hideTip=()=>{tip.hidden=true;if(hv){hv.classList.remove("hov");hv=null}};
+ svg.addEventListener("pointerleave",hideTip);svg.addEventListener("pointermove",e=>{if(!e.target.closest(".lm-pv,.lm-sc"))hideTip()});
+ svg.addEventListener("focusin",e=>{const t=e.target.closest(".lm-pv");if(t)showTip(t)});svg.addEventListener("focusout",hideTip);
  const stat=f=>{const r=CI.filter(f);return{n:r.length,a:r.reduce((s,x)=>s+(+x.amount||0),0)}};
- const tipP=p=>{const ks=Object.keys(SPROV).filter(k=>SPROV[k]===p),h=stat(x=>SPROV[x.story]===p);return`<b>${esc(p)}</b><span>${esc(lt("pstory")(ks.length))} · ${esc(h.n?lt("phelp")(h.n):lt("pnone"))}</span>`};
+ const tipP=p=>{const ks=Object.keys(SPROV).filter(k=>SPROV[k]===p),h=stat(x=>SPROV[x.story]===p),v=S.lang==="vi";return`<b>${esc(p)}</b><span>${esc(lt("pstory")(ks.length))} · ${esc(h.n?lt("phelp")(h.n):lt("pnone"))}</span><em>${v?"Chạm để xem ai đang cần giúp":"Tap to see who needs help"}</em>`};
  const tipC=c=>{const h=stat(x=>x.city===c);return`<b>${esc(cname(c))}</b><span>${esc(lt("pfrom")(h.n))}</span>`};
  const close=()=>{pop.hidden=true;svg.classList.remove("focus");svg.querySelectorAll(".on").forEach(x=>x.classList.remove("on"))};
  const openP=(p,zoom=true)=>{if(!PROV[p])return;const ks=Object.keys(SPROV).filter(k=>SPROV[k]===p),i=I(),h=stat(x=>SPROV[x.story]===p),byId=k=>Object.values(X).find(o=>o.key===k);
