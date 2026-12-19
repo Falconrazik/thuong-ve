@@ -2,6 +2,8 @@
 
 Every story on thuongve.org lives in **`data/stories.js`**, one entry per person. The main page, the letters, the map, "Tôi đã giúp", the Tết card and the email alerts all read from it. Adding a story never needs any change in Supabase or to the short-link setup.
 
+**Only stories from Vietnam.** Every person or animal must be in Vietnam, with a Vietnamese province. Skip stories from other countries, even from Vietnamese charities' international partners.
+
 ## The weekly routine
 
 1. Find new stories (sources below). Only stories that a named, official source has published.

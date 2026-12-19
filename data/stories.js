@@ -1266,52 +1266,6 @@ window.TV_DATA={
    "checked": "2026-12-19"
   },
   {
-   "key": "s-gau-millie",
-   "type": "story",
-   "id": "gau-millie",
-   "cat": [
-    "animal"
-   ],
-   "art": "bear",
-   "n": "Gấu Millie",
-   "m": [
-    "Animals Asia, tháng 12/2026",
-    "Animals Asia, December 2026"
-   ],
-   "u": "https://www.youtube.com/watch?v=R5qB9LgpzRc",
-   "vi": [
-    "26 năm trong lồng, lần đầu bước ra ngoài",
-    "Hơn 9.000 buổi sáng, gấu ngựa Millie thức dậy trong cùng một chiếc lồng chật ở một trại nuôi gấu lấy mật.\nTháng 12/2026, Animals Asia đã đưa Millie ra khỏi trại. Trong video, lần đầu tiên sau 26 năm, Millie rụt rè bước lên cỏ, đào bới tìm đồ ăn và tự quyết mình muốn ở trong hay ra ngoài.",
-    "Ủng hộ để cứu những chú gấu cuối cùng còn bị nhốt ở Việt Nam."
-   ],
-   "en": [
-    "26 years in a cage, and her first steps outside",
-    "For more than 9,000 mornings, moon bear Millie woke up in the same tiny cage on a bear bile farm.\nIn December 2026 Animals Asia brought her out. In the video, for the first time in 26 years, she steps carefully onto grass, forages for food, and chooses for herself whether to stay in or go out.",
-    "Support to rescue the last bears still caged in Vietnam."
-   ],
-   "go": "https://www.animalsasia.org/",
-   "account": {
-    "no": [
-     "Animals Asia nhận ủng hộ qua trang web chính thức (animalsasia.org, nút Donate). Thương Về chưa xác minh được số tài khoản trong nước nên không ghi số ở đây.",
-     "Animals Asia takes gifts on its official site (animalsasia.org, Donate button). Thương Về could not verify a Vietnamese bank account, so none is listed here."
-    ]
-   },
-   "video": "R5qB9LgpzRc",
-   "vc": [
-    "Video của Animals Asia (kênh chính thức), tháng 12/2026.",
-    "Animals Asia's official video, December 2026."
-   ],
-   "tet": {
-    "sl": "s-gau-millie",
-    "w": [
-     "gấu Millie và những chú gấu còn bị nhốt",
-     "Millie and the bears still in cages"
-    ]
-   },
-   "date": "2026-12-14",
-   "checked": "2026-12-19"
-  },
-  {
    "key": "s-gau-oriole-cuckoo",
    "type": "story",
    "id": "gau-oriole-cuckoo",

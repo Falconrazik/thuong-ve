@@ -45,6 +45,7 @@ for x in D["stories"]:
         if not set(x.get("cat") or [])<= {"vendor","elder","animal","child"} or not x.get("cat"):err(k,"cat must use vendor, elder, animal or child")
         if not x.get("n"):err(k,"n (display name) missing")
         prov=x.get("province")
+        if not prov:err(k,"story must happen in Vietnam: set province to a Vietnamese province")
     else:
         err(k,"type must be family, fund or story");continue
     if not prov:warn(k,"no province, so it won't appear on the map or get a Tôi đã giúp button")
