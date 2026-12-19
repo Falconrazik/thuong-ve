@@ -386,6 +386,15 @@ textarea{min-height:96px;resize:vertical}
 @keyframes cue{0%,100%{transform:translateY(0);opacity:1}60%{transform:translateY(6px);opacity:.35}}
 @media (prefers-reduced-motion:reduce){.hero-go span[aria-hidden],.hero-cue::after{animation:none}}
 
+/* desktop preview: card and envelope side by side, same height, centred in the screen */
+@media (min-width:861px){
+#studio:not(.done) .grid{grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:48px}
+#studio:not(.done) .pv{position:sticky;top:calc(var(--hh,64px) + 8px);height:calc(100svh - var(--hh,64px) - 16px);display:flex;flex-direction:column;justify-content:center}
+#studio:not(.done) .pvs{align-items:center;justify-content:center;gap:28px}
+#studio:not(.done) .pvs .tilt{flex:0 0 auto;width:auto;max-width:none}
+#studio:not(.done) .pvs .tilt canvas{height:min(62svh,470px);width:auto}
+#studio:not(.done) .pvs .pe{flex:0 0 auto;height:min(62svh,470px);width:auto;margin:0;filter:drop-shadow(0 30px 40px #0004)}
+}
 /* ---------- phone layout: one screen per step ---------- */
 @media (max-width:860px){
 #maker .hero{padding:24px 6px 72px}
