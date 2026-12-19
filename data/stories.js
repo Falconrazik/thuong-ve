@@ -1044,6 +1044,11 @@ window.TV_DATA={
      "em Nguyễn Anh Hiếu ở Đắk Lắk",
      "Nguyễn Anh Hiếu, a boy in Đắk Lắk"
     ]
+   },
+   "photo": {
+    "u": "https://givenow.vn/wp-content/uploads/2026/11/1791436851694_4159073377248991855_4159073377248991855_be9a0b7782fc340c59437a4afd8b3c18-1.jpg",
+    "by": "GiveNow",
+    "from": "https://givenow.vn/du-an/chung-tay-ho-tro-kinh-phi-phau-thuat-cho-chau-nguyen-anh-hieu/"
    }
   },
   {
@@ -1446,7 +1451,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-06-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/6/16/ngay-nhat-ve-chai-dem-ban-chao-ba-u70-gong-ganh-nuoi-4-chau-mo-coi-2862.jpg?width=0&s=atKh3aRs8huSRgH4affKbg",
+    "by": "báo VietNamNet",
+    "from": "https://vietnamnet.vn/ngay-nhat-ve-chai-dem-ban-chao-ba-u70-gong-ganh-nuoi-4-chau-mo-coi-2519889.html"
+   }
   },
   {
    "key": "s-nguyen-thi-be",
@@ -1489,7 +1499,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-23",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/19/base64-17950673352581076214761-43-0-1293-2000-crop-1795067350120349475125.jpeg",
+    "by": "báo Thanh Niên",
+    "from": "https://thanhnien.vn/cu-ba-84-tuoi-di-bo-ban-banh-cam-nuoi-2-chau-co-song-sinh-mo-coi-me-185261119125650867.htm"
+   }
   },
   {
    "key": "s-ngo-thi-tan",
@@ -1603,7 +1618,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-05-21",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/5/16/thumb-165cu-ba-14-17789059683261755762314-17789262402801002286512.jpg",
+    "by": "báo Thanh Niên",
+    "from": "https://thanhnien.vn/cu-ba-83-tuoi-lung-cong-ban-banh-muu-sinh-uoc-duoc-gui-con-trai-xau-so-vao-chua-185260516120533065.htm"
+   }
   },
   {
    "key": "s-lam-thuy-loan",
@@ -1746,7 +1766,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-17",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/7/base64-179662337155223028616-290-0-1540-2000-crop-17966234287971684404494.jpeg",
+    "by": "báo Thanh Niên",
+    "from": "https://thanhnien.vn/ba-ngoai-84-tuoi-ban-nhang-nuoi-chau-tot-nghiep-dai-hoc-loai-xuat-sac-185261207132102785.htm"
+   }
   },
   {
    "key": "s-luong-thi-ngoc-bich",
@@ -1783,7 +1808,12 @@ window.TV_DATA={
    },
    "done": 1,
    "date": "2026-08-05",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://vcdn1-giadinh.vnecdn.net/2026/08/04/5e43cf0d92157-1785834654-1798-1785851902.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rmC8F0ASG563Tjcm-k5keA",
+    "by": "báo VnExpress",
+    "from": "https://vnexpress.net/mon-qua-cua-nhung-nguoi-dung-cho-co-be-mo-coi-ban-rau-5105158.html"
+   }
   },
   {
    "key": "s-vu-thi-loan",
@@ -1931,7 +1961,8 @@ window.TV_DATA={
     ]
    },
    "date": "2026-05-27",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "ph": "il-bon-gau-bach-ma"
   },
   {
    "key": "s-gau-oriole-cuckoo",
@@ -2159,7 +2190,8 @@ window.TV_DATA={
     ]
    },
    "date": "2026-04-22",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "ph": "il-te-te-bach-ma-4-2026"
   },
   {
    "key": "s-te-te-rai-ca-ha-tinh",
@@ -2226,7 +2258,13 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-05",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "ph": "il-te-te-rai-ca-ha-tinh",
+   "photo": {
+    "u": "https://image.sggp.org.vn/1200x630/Uploaded/2026/divycivo/2026_02_06/z7506727652699-ef702c333d68247201a65dfe2a6ea76b-9768-3033.jpg.webp",
+    "by": "báo Sài Gòn Giải Phóng",
+    "from": "https://www.sggp.org.vn/tha-nhieu-dong-vat-quy-hiem-ve-tu-nhien-post837430.html"
+   }
   },
   {
    "key": "s-te-te-cuc-phuong-6-2026",
@@ -2289,7 +2327,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-06-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://t.ex-cdn.com/nongnghiepmoitruong.vn/560w/files/huytd/2024/11/11/1858-z6007483400100_25fba979e0ea26a540319f8fd98906bf-091959_358-093152.jpg",
+    "by": "báo Nông nghiệp và Môi trường",
+    "from": "https://van.nongnghiepmoitruong.vn/releasing-8-rare-javan-pangolins-back-into-the-wild-d408375.html"
+   }
   },
   {
    "key": "s-te-te-tay-ninh",
@@ -2329,7 +2372,8 @@ window.TV_DATA={
    ],
    "done": 1,
    "date": "2026-06-06",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "ph": "il-te-te-tay-ninh"
   },
   {
    "key": "s-snnc-mai-am-tam-thoi",
@@ -2388,7 +2432,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-23",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-1-6e36a50c-882a-45e9-9e2a-a4e0eda60ce9.png?v=1795754043217",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/gap-lam-roi-mong-cac-ban-giup-cac-be-tai-san-co-duoc-mot-mai-am-dung-nghia-a"
+   }
   },
   {
    "key": "s-snnc-cho-gia-thuong-cat",
@@ -2447,7 +2496,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-26",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-a02bc2d5-916d-42ad-9d26-968d23d6e3d8.png?v=1795753349020",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/mot-em-cho-gia-mot-ca-cap-cuu-va-hy-vong-mong-manh"
+   }
   },
   {
    "key": "s-snnc-cho-chua-thay",
@@ -2506,7 +2560,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-23",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-1-417daa3d-a121-42df-811d-fa82ec64f432.png?v=1795755663707",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/em-cun-bi-bong"
+   }
   },
   {
    "key": "s-snnc-meo-bai-rac",
@@ -2565,7 +2624,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-07-31",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-4-0d5c30d9-c179-47a4-bba1-cab03602038d.png?v=1785486547120",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/ai-bo-quen-em-meo-bi-benh-o-bai-rac-the-nay"
+   }
   },
   {
    "key": "s-snnc-cho-ba-chan",
@@ -2624,7 +2688,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-05-27",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-11-b675b4e7-bef7-44be-a8ef-0c21d3b1087f.png?v=1780363336307",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/troi-nong-muon-ngop-tho-ma-nguoi-ta-nhin-thay-mot-em-cho-voi-bo-long-day-com-ban-thiu-chi-con-3-chan-le-let-tren-con-pho-van-tien-dung"
+   }
   },
   {
    "key": "s-snnc-be-vang",
@@ -2683,7 +2752,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-06-10",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-13-9a873257-9d30-44cd-85a0-e02965b3cd79.png?v=1781143432383",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/em-cho-nho-bi-thuong-uot-nhu-chuot-lot-giua-pho-dong-nguoi-mong-tim-lai-gia-dinh-hoac-mot-mai-am-moi-cho-em"
+   }
   },
   {
    "key": "s-snnc-cho-thanh-cong",
@@ -2742,7 +2816,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-25",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-7-1b594867-8e6d-49f4-970a-58bbcea9a470.png?v=1780297758833",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/cho-gap-tai-nan-tai-khu-vuc-thanh-cong-ha-noi-can-tim-lai-gia-dinh"
+   }
   },
   {
    "key": "s-snnc-cho-au-co",
@@ -2801,7 +2880,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-10",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-45-1c6ef6be-6a22-4e0f-869a-223616d3db6c.png?v=1768277558770",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/em-cho-toi-nghiep-mang-tren-minh-nhung-ton-thuong-lac-long-tren-con-duong-au-co"
+   }
   },
   {
    "key": "s-snnc-26-chu-cho-hoa-lac",
@@ -2860,7 +2944,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-02",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-3-56025f25-e4ff-402d-bf9d-8654564b4498.png?v=1785485997810",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/26-sinh-mang-va-co-hoi-duoc-song-them-mot-lan"
+   }
   },
   {
    "key": "s-snnc-meo-hoc-vien",
@@ -2919,7 +3008,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-01",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-986407ca-e7ea-421b-9fd2-462eb79c02e7.png?v=1785482011950",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/em-meo-toi-nghiep-duoc-phat-hien-tai-mot-goc-o-hoc-vien-canh-sat-vao-ngay-dau-tien-cua-nam-moi"
+   }
   },
   {
    "key": "s-snnc-cho-linh-dam",
@@ -2978,7 +3072,12 @@ window.TV_DATA={
     ]
    },
    "date": "2026-01-04",
-   "checked": "2026-12-19"
+   "checked": "2026-12-19",
+   "photo": {
+    "u": "https://bizweb.dktcdn.net/thumb/1024x1024/100/507/013/articles/bia-plus-slideshow-on-phone-5-9d2d3360-a1b0-4ee5-90a7-5edb155a930b.png?v=1785486947667",
+    "by": "Sân Nhà Nhiều Chó",
+    "from": "https://sannhanhieucho.com/chu-cho-toi-nghiep-lac-long-giua-thoi-tiet-gia-buot-gan-khu-vuc-ho-linh-dam"
+   }
   }
  ],
  "art": {
