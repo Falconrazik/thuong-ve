@@ -122,7 +122,7 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:560px){.bank{grid-template-columns:1fr}.bank img{margin:0 auto}.shr{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:860px){.grid{grid-template-columns:1fr;gap:24px}.pv{position:static;max-width:360px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}.top a.nl{display:none}}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
-.cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}#geos{display:block;min-height:1em;margin-top:4px}
+.cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}.smap{margin-top:18px;padding-top:14px;border-top:1px solid #0002}.smap .btn{display:inline-block;margin-top:6px}#geos{display:block;min-height:1em;margin-top:4px}
 </style>
 </head>
 <body>
@@ -252,7 +252,7 @@ pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",
 chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
 rmsg:(w,u)=>`Mình chọn ${w} 🧧 Mở để gửi lì xì nhé: ${u}`,
 s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuyển thẳng cho gia đình qua số tài khoản chính thức bên dưới.",s_acc:"Số tài khoản",s_amt:"Số tiền",s_memo:"Nội dung chuyển khoản",s_qr:"Quét bằng app ngân hàng: số tài khoản và số tiền đã điền sẵn.",s_chk:"Hãy kiểm tra tên chủ tài khoản trên app ngân hàng trước khi chuyển.",s_read:"Đọc câu chuyện",s_did:"Tôi đã chuyển xong",s_noacc:"Câu chuyện này không có số tài khoản riêng.",
-d_h:"Lì xì đã về đến nhà",d_d:"Đây là tấm ảnh để bạn đăng story. Số tiền được che đi.",d_share:"Đăng lên story",d_save:"Lưu ảnh",d_cap:(w)=>`Tết này nhà mình lì xì cho ${w} 🧧 Bạn cũng có thể chọn một người để giúp: `,
+d_h:"Lì xì đã về đến nhà",m_ok:c=>`✓ Đã thêm một chấm từ ${c} lên Bản đồ yêu thương.`,m_ask:"Thêm lì xì này lên Bản đồ yêu thương? Chỉ hiện tên thành phố.",m_go:"Thêm lên bản đồ",m_see:"Xem bản đồ",d_d:"Đây là tấm ảnh để bạn đăng story. Số tiền được che đi.",d_share:"Đăng lên story",d_save:"Lưu ảnh",d_cap:(w)=>`Tết này nhà mình lì xì cho ${w} 🧧 Bạn cũng có thể chọn một người để giúp: `,
 k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,k_to:"lì xì Tết cho",k_hide:"số tiền được giữ kín",k_note:"người gửi tự xác nhận · không phải biên lai ngân hàng"},
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
 mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(optional; we email you when they choose, then delete this address)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
@@ -261,7 +261,7 @@ pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Every fam
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
 rmsg:(w,u)=>`I chose ${w} 🧧 Open this to send the lì xì: ${u}`,
 s_h:to=>`${to} chose`,s_d:"Your lì xì goes here. Send it straight to the family using the official account below.",s_acc:"Account number",s_amt:"Amount",s_memo:"Transfer note",s_qr:"Scan with your banking app: the account and amount are filled in.",s_chk:"Check the account holder's name in your banking app before sending.",s_read:"Read the story",s_did:"I've sent it",s_noacc:"This story has no account of its own.",
-d_h:"The lì xì has arrived home",d_d:"Here's an image for your story. The amount is hidden.",d_share:"Post to story",d_save:"Save image",d_cap:(w)=>`This Tết our family's lì xì went to ${w} 🧧 You can choose a home too: `,
+d_h:"The lì xì has arrived home",m_ok:c=>`✓ Added a dot from ${c} to the Map of love.`,m_ask:"Add this lì xì to the Map of love? Only your city is shown.",m_go:"Add to the map",m_see:"See the map",d_d:"Here's an image for your story. The amount is hidden.",d_share:"Post to story",d_save:"Save image",d_cap:(w)=>`This Tết our family's lì xì went to ${w} 🧧 You can choose a home too: `,
 k_top:"THE LÌ XÌ HAS ARRIVED HOME",k_by:(to,fr)=>`${to} chose, ${fr} sent`,k_to:"a Tết lì xì for",k_hide:"amount kept private",k_note:"confirmed by the sender · not a bank receipt"}};
 const x2=()=>X2[lang];
 const mob=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
@@ -454,11 +454,25 @@ ${s.ac?`<div class="bank"><div><span class="k">${esc(z.s_acc)} · ${esc(s.ac.b)}
  $("samt")?.addEventListener("input",e=>{const v=num(e.target.value);e.target.value=v?v.toLocaleString("vi-VN"):"";upMine(r.id,{amt:v});clearTimeout(initSend.t);initSend.t=setTimeout(()=>{if($("sqr"))$("sqr").src=qr(s,v,memoOf(s,r))},400)});
  $("sdid").onclick=async()=>{upMine(r.id,{sent:Date.now()});const cv=$("rc");cv.width=1080;cv.height=1920;await fontsReady();drawDone(cv.getContext("2d"),1080,1920,{...r,to,fr},s);const bl=await blob(cv);const url=URL.createObjectURL(bl);
   const cap=z.d_cap(s.w[L()])+new URL("tet.html",location.href).href+" #LìXìThương #ThươngVề";
-  $("sdone").innerHTML=`<h2>${esc(z.d_h)}</h2><p class="note">${esc(z.d_d)}</p><img src="${url}" alt="${esc(z.d_h)}"><div class="row"><button type="button" class="btn red" id="dsh">${esc(z.d_share)}</button><button type="button" class="btn line" id="dsv">${esc(z.d_save)}</button><button type="button" class="btn line" id="dcp">${esc(t().cpc)}</button></div><textarea readonly>${esc(cap)}</textarea>`;
+  $("sdone").innerHTML=`<h2>${esc(z.d_h)}</h2><p class="note">${esc(z.d_d)}</p><img src="${url}" alt="${esc(z.d_h)}"><div class="row"><button type="button" class="btn red" id="dsh">${esc(z.d_share)}</button><button type="button" class="btn line" id="dsv">${esc(z.d_save)}</button><button type="button" class="btn line" id="dcp">${esc(t().cpc)}</button></div><textarea readonly>${esc(cap)}</textarea><div id="smap" class="smap"></div>`;mapLx(r,s);
   const f=new File([bl],"li-xi-thuong-ve.png",{type:"image/png"});
   $("dsh").onclick=()=>{if(mob&&navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f],text:cap}).catch(()=>{});else{save(bl,f.name);toast(z.cpi)}};
   $("dsv").onclick=()=>save(bl,f.name);$("dcp").onclick=async()=>{await copyQ(cap);toast(t().cpd)};
   $("sdone").scrollIntoView({behavior:"smooth",block:"start"})}};
+/* after "I've sent it": add a dot to the Map of love on the main page (city + amount only) */
+const mapLx=async(r,s)=>{const z=x2(),box=$("smap");if(!box)return;const me=MINE().find(y=>y.id===r.id)||{};
+ const see=`<a class="btn line" href="./#map" target="_blank" rel="noopener">${esc(z.m_see)} ↗</a>`;
+ if(me.mapped){box.innerHTML=`<p class="note">${esc(z.m_ok(me.mapped))}</p>${see}`;return}
+ const go=async c=>{c=String(c||"").trim().slice(0,60);if(c.length<2)return;try{localStorage.setItem("tv-city",c)}catch(e){}
+  const a=Math.min(num(($("samt")||{}).value||"")||0,100000000);
+  if(SBON){const post=b=>fetch(SBC.url+"/rest/v1/checkins",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify(b)});try{let res=await post(a?{story:r.s,city:c,amount:a}:{story:r.s,city:c});if(!res.ok&&a)res=await post({story:r.s,city:c});if(!res.ok)return}catch(e){return}}
+  upMine(r.id,{mapped:c});box.innerHTML=`<p class="note">${esc(z.m_ok(c))}</p>${see}`};
+ let c="";try{c=localStorage.getItem("tv-city")||""}catch(e){}
+ if(!c&&window.TVGEO&&await TVGEO.granted()){try{const q=await TVGEO.locate(),n=TVGEO.near(q.la,q.lo,150);if(n)c=n[0]}catch(e){}}
+ if(c&&!/^Nơi khác/.test(c)){go(c);return}
+ box.innerHTML=`<p class="note">${esc(z.m_ask)}</p><div class="cityr"><input type="text" id="mcity" maxlength="40" placeholder="Seattle, Hà Nội…"><button type="button" class="geob" id="mgeo">📍</button></div><div class="row"><button type="button" class="btn red" id="mgo">${esc(z.m_go)}</button></div>`;
+ $("mgeo").onclick=async()=>{try{const q=await TVGEO.locate(),n=TVGEO.near(q.la,q.lo,150);if(n)$("mcity").value=lang==="en"?n[1]:n[0]}catch(e){}};
+ $("mgo").onclick=()=>go($("mcity").value)};
 /* the story-sized "sent" card: no amount, no bank details, clearly not a receipt */
 const drawDone=(c,w,h,r,s)=>{const d=D[r.d|0]||D[0],z=X2[lang],u=w/1080,cx=w/2;c.save();bgDraw(c,w,h,d,u,r.d*11+5);
  branch(c,[[w+u*20,u*70],[w*.92,u*80],[w*.84,u*130],[w*.72,u*118]],u*.9,d,3);branch(c,[[-u*20,h-u*90],[w*.07,h-u*100],[w*.13,h-u*150],[w*.21,h-u*160]],u*.8,d,9);
