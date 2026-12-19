@@ -370,13 +370,29 @@ textarea{min-height:96px;resize:vertical}
 .shr i.ap-z svg{width:78%;height:78%}
 .shr i.ap-i{background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fdf497 5%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
 
+
+/* preview: card and its lì xì envelope side by side */
+.pvs{position:relative;z-index:1;display:flex;align-items:flex-end;justify-content:center;gap:14px;width:100%}
+.pvs .tilt{flex:0 1 62%;min-width:0}
+#maker .pvs .pe{flex:0 1 38%;min-width:0;width:38%;height:auto;display:block;box-shadow:none;border-radius:0;background:none;margin-bottom:2%}
+
+/* hero: exactly one screen tall under the header, nothing of the studio peeking in */
+#maker .hero{min-height:calc(100svh - var(--hh,64px));box-sizing:border-box;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 0 76px}
+.hero-go{margin-top:30px;gap:10px;padding:16px 30px!important;font-size:17px!important;background:linear-gradient(135deg,#c52a20,#8d150f)!important;border:0!important;color:#fff!important;box-shadow:0 16px 30px -14px #8d150f}
+.hero-go span[aria-hidden]{display:inline-block;animation:cue 1.8s ease-in-out infinite}
+.hero-cue{position:absolute;left:50%;bottom:22px;width:22px;height:34px;translate:-50% 0;border:1.5px solid color-mix(in srgb,var(--ink) 35%,transparent);border-radius:12px}
+.hero-cue::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;translate:-50% 0;border-radius:2px;background:var(--acc);animation:cue 1.8s ease-in-out infinite}
+#maker .grid{overflow-y:clip}
+@keyframes cue{0%,100%{transform:translateY(0);opacity:1}60%{transform:translateY(6px);opacity:.35}}
+@media (prefers-reduced-motion:reduce){.hero-go span[aria-hidden],.hero-cue::after{animation:none}}
+
 /* ---------- phone layout: one screen per step ---------- */
 @media (max-width:860px){
-#maker .hero{padding:14px 0 0}
-#maker .hero .kick{font-size:11px;margin-bottom:6px}
-#maker .hero h1{font-size:clamp(34px,10vw,46px);margin:0 0 8px}
-#maker .lead{font-size:14.5px;line-height:1.5}
-#maker .hl{display:none}
+#maker .hero{padding:24px 6px 72px}
+#maker .hero h1{font-size:clamp(44px,13vw,60px);margin:0 0 16px}
+#maker .lead{font-size:16px;line-height:1.6}
+#maker .hl{flex-direction:column;align-items:center;gap:8px;margin-top:22px}
+.hero-go{width:100%;max-width:340px;justify-content:center}
 #maker .grid{grid-template-columns:minmax(0,1fr);gap:0;padding:10px 0 32px}
 #maker .studio:not(.done) .pv,#studio:not(.done) .pv{position:sticky;top:0;z-index:6;padding:8px 0 10px;margin:0 -20px;background:linear-gradient(var(--bg) 82%,color-mix(in srgb,var(--bg) 0%,transparent));cursor:zoom-in}
 #studio:not(.done) .pv .tilt{width:auto}
@@ -409,7 +425,21 @@ textarea{min-height:96px;resize:vertical}
 .cv{margin-inline:-16px;padding-inline:16px;scroll-padding-inline:16px}
 #maker .sw{scroll-padding-inline:16px;padding-bottom:4px}
 #maker .sw button{flex-basis:84px}
-.st[data-st="4"] .sub{display:none}
+#studio:not(.done) .pvs{gap:8px;padding-inline:24px}
+#studio:not(.done) .pvs .tilt{flex:0 0 auto}
+#studio:not(.done) .pvs .pe{flex:0 0 auto;width:auto;height:min(25dvh,210px);margin-bottom:6px}
+#studio.done .pv canvas#pc{height:min(38dvh,330px)}
+#studio.done .pvs{gap:10px;padding-inline:12px}
+#studio.done .pvs .pe{width:auto;height:min(27dvh,235px)!important;flex:0 0 auto;max-width:44%}
+#studio.done .pvs .tilt{flex:0 0 auto}
+#studio .pv.big .pvs{height:100%;align-items:center;padding:0 12px}
+#studio .pv.big .pvs .tilt{flex:0 1 auto;min-width:0}
+#studio .pv.big .pvs .pe{height:min(60dvh,calc(35vw*1080/680))!important;width:auto}
+#studio .pv.big canvas#pc{height:min(80dvh,calc(58vw*16/9))!important}
+#studio:not(.done) .pv::after{right:16px}
+
+
+.st[data-st="0"] .sub{display:none}
 .cvh{margin-top:4px}
 #maker .amts{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
 #studio.done .pv{padding-top:10px}
@@ -439,6 +469,8 @@ textarea{min-height:96px;resize:vertical}
 <h1><span data-t="h1a">Lì xì một</span> <em data-t="h1b">điều tốt</em></h1>
 <p class="lead" data-t="lead"></p>
 <ul class="hl"><li data-n="hl1">1 phút để làm</li><li data-n="hl2">Không cần đăng ký</li><li data-n="hl3">Tiền đi thẳng đến người nhận</li></ul>
+<button type="button" class="btn red hero-go" id="go0"><span data-n="go0">Làm thiệp ngay</span><span aria-hidden="true">↓</span></button>
+<i class="hero-cue" aria-hidden="true"></i>
 </section>
 <div class="grid">
 <form id="f" novalidate>
@@ -453,6 +485,14 @@ textarea{min-height:96px;resize:vertical}
 <div class="steps" id="steps">
 
 <section class="st" data-st="0">
+<h2 data-n="q4">Chọn mẫu thiệp</h2>
+<p class="sub" data-n="p4">Mỗi mẫu là một tấm thiệp thật, đã có tên và lời chúc của bạn.</p>
+<div class="sw" id="sw"></div>
+<h3 class="cvh" data-n="q5e">Phong bao</h3>
+<div class="cv" id="cv" role="group"></div>
+</section>
+
+<section class="st" data-st="1" hidden>
 <h2 data-n="q0">Tấm thiệp này gửi đến ai?</h2>
 <p class="sub" data-n="p0">Viết như trên một phong bao thật. Tên sẽ hiện trên thiệp.</p>
 <div class="env-f">
@@ -463,13 +503,13 @@ textarea{min-height:96px;resize:vertical}
 </div>
 </section>
 
-<section class="st" data-st="1" hidden>
+<section class="st" data-st="2" hidden>
 <h2 data-n="q1">Chọn một chữ thư pháp</h2>
 <p class="sub" data-n="p1">Chữ lớn ở giữa thiệp, viết bằng nét bút lông.</p>
 <div class="chips words" id="wd"></div>
 </section>
 
-<section class="st" data-st="2" hidden>
+<section class="st" data-st="3" hidden>
 <h2 data-n="q2">Viết một lời chúc</h2>
 <p class="sub" data-n="p2">Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.</p>
 <label for="ws" class="vh" data-t="wsl">Lời chúc</label><select id="ws" class="vh" tabindex="-1"></select>
@@ -477,7 +517,7 @@ textarea{min-height:96px;resize:vertical}
 <div class="paper"><textarea id="m" maxlength="160" aria-label="Lời chúc"></textarea><small id="mc">0/160</small></div>
 </section>
 
-<section class="st" data-st="3" hidden>
+<section class="st" data-st="4" hidden>
 <h2 data-n="q3">Bạn định lì xì bao nhiêu?</h2>
 <p class="sub" data-t="amth"></p>
 <label for="amt" class="vh"><span data-t="amt">Số tiền lì xì bạn sẽ gửi</span></label>
@@ -488,17 +528,11 @@ textarea{min-height:96px;resize:vertical}
 <input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com" required aria-required="true" aria-describedby="emm"><p class="err" id="emm" role="alert"></p></div>
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
 <div class="cityr"><input type="text" id="city" maxlength="24" autocomplete="off"><button type="button" class="geob" id="geo">📍</button></div><small class="hint" id="geos" role="status"></small>
-</section>
-
-<section class="st" data-st="4" hidden>
-<h2 data-n="q4">Chọn mẫu thiệp</h2>
-<p class="sub" data-n="p4">Mỗi mẫu là một tấm thiệp thật, đã có tên và lời chúc của bạn.</p>
-<div class="sw" id="sw"></div>
-<h3 class="cvh" data-n="q5e">Phong bao</h3>
-<div class="cv" id="cv" role="group"></div>
 <p class="err" id="err" role="alert"></p>
 <button type="submit" class="btn red seal-btn"><span class="sb-ic" aria-hidden="true">🧧</span><span data-t="mk">Tạo thiệp</span></button>
 </section>
+
+
 
 </div>
 <div class="nav" id="nav"><button type="button" class="btn line" id="nb" data-n="back">← Quay lại</button><button type="button" class="btn" id="nx"><span id="nxl">Tiếp</span> →</button></div>
@@ -524,7 +558,7 @@ textarea{min-height:96px;resize:vertical}
 <fieldset id="mine" hidden><legend><span data-t="mine">Lì xì bạn đã gửi</span></legend><p class="note" data-t="mined"></p><button type="button" class="btn line" id="notif" hidden data-t="notif">Báo cho tôi khi có người chọn</button><div class="pick" id="minel"></div></fieldset>
 <p class="fine" data-t="fine"></p>
 </form>
-<div class="pv" id="pv"><div class="halo"></div><div class="tilt" id="tilt"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><i class="sheen"></i><i class="stampfx" aria-hidden="true">Thương<br>Về</i></div><p data-t="pvn"></p></div>
+<div class="pv" id="pv"><div class="halo"></div><div class="pvs"><div class="tilt" id="tilt"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><i class="sheen"></i><i class="stampfx" aria-hidden="true">Thương<br>Về</i></div><canvas id="pe" class="pe" width="680" height="1080" aria-label="Phong bao lì xì"></canvas></div><p data-t="pvn"></p></div>
 </div>
 </div>
 </main>
@@ -670,7 +704,7 @@ const bal=(c,t,mw)=>{const n=wrap(c,t,mw).length;if(n<2)return wrap(c,t,mw);let 
 const IMG={},img=src=>{if(!IMG[src]){const i=new Image();i.decoding="async";i.src=src;IMG[src]=i;i.onload=()=>dispatchEvent(new Event("tvimg"))}return IMG[src]};
 const okImg=i=>i&&i.complete&&i.naturalWidth>0;
 const need=p=>{const d=D[p.d],e=byE[p.e||d.e],a=[];if(d.art)a.push(artSrc(d.k));if(e&&e.k!=="tt")a.push(envSrc(e.k));return Promise.race([Promise.all(a.map(x=>{const i=img(x);return okImg(i)?1:new Promise(r=>{i.addEventListener("load",r,{once:true});i.addEventListener("error",r,{once:true})})})),new Promise(r=>setTimeout(r,6000))])};
-const ENV=[{k:"tt",n:["Truyền thống","Traditional"],bg:"#a8201a"},
+const ENV=[{k:"tt",n:["Truyền thống","Traditional"],bg:"#a8201a",flap:"#b3241b",flapE:"#f2c14e",back:"#6b0f0a",lab:["#fbf6ea","#fbf6ea","#c8321f"],toc:"#2a0d08",seal:["#f2c14e","#8d150f"],ring:"#8d150f"},
  {k:"tn",n:["Thư nhà","Airmail"],bg:"#f3ecdd",flap:"#ece3cf",flapE:"#d3c6a8",back:"#d9ccb0",lab:["#fffdf7","#fffdf7","#24508a"],toc:"#1f2a44",seal:["#b3261e","#fbe9c9"],ring:"#7e1a12"},
  {k:"gc",n:["Giấy cắt","Paper-cut"],bg:"#7d170f",flap:"#9d1f14",flapE:"#c23a22",back:"#5a0d08",lab:["#ffe7c2","#fff3df","#c23a22"],toc:"#5a0d08",seal:["#f3a15a","#7d170f"],ring:"#e0683a"},
  {k:"td",n:["Trống đồng","Bronze drum"],bg:"#16302a",flap:"#1d3d35",flapE:"#d9ad6c",back:"#0c1a17",lab:["#efe3c8","#f6ecd6","#b07a3c"],toc:"#1a2a26",seal:["#e7b877","#2a1a08"],ring:"#8a5a26"},
@@ -788,7 +822,8 @@ const record=async(p,onp)=>{await need(p);const cv=$("rc");cv.width=1080;cv.heig
 let CID=rid(),P0={c:1,r:[]},word=0,des=D0,cov="",cur=null,link="";
 const val=()=>norm({id:CID,a:$("sha").checked?num($("amt").value):0,s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,e:cov||D[des].e,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
 const pcx=$("pc").getContext("2d");
-let raf=0;const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p)})};
+let raf=0;let pet=0;setTimeout(()=>ENV.forEach(x=>img(envSrc(x.k))),600);const drawEnv=()=>{const cv=document.getElementById("pe");if(!cv)return;const c=cv.getContext("2d"),p=val(),e=byE[p.e||D[p.d].e],prev=lang;lang=p.l;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,680,1080);c.save();c.textBaseline="alphabetic";try{if(!(e&&envArt(c,680,1080,1,p,0,0,e))){envelope(c,680,1080,.95,p,0,0);if(e&&(drawEnv.n=(drawEnv.n||0)+1)<40)setTimeout(drawEnv,250)}else drawEnv.n=0}catch(x){}c.restore();c.setTransform(1,0,0,1,0,0);lang=prev};
+const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p);drawEnv()})};
 const fillMaker=()=>{const tt=t();
  $("wd").innerHTML=W.map((x,i)=>`<button type="button" data-w="${i}" aria-pressed="${i===word}"><b>${x[0]}</b><span>${lang==="vi"?"":x[1]}</span></button>`).join("");
  $("sw").innerHTML=DART.map(i=>[D[i],i]).map(([x,i])=>`<button type="button" data-d="${i}" aria-pressed="${i===des}" aria-label="${esc(x.n[L()])}" style="background:linear-gradient(160deg,${x.bg},${x.bg2})"><span>${esc(x.n[L()])}</span></button>`).join("");
@@ -839,11 +874,11 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
  $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}fillMaker();text();preview();if(cur){cur=val();make(new Event("submit"))}});
  preview();studio()};
 /* ---------- card studio: one step at a time, live card, small celebrations ---------- */
-const NT={vi:{hl1:"Chỉ mất một phút",hl2:"Không cần đăng ký",hl3:"Tiền đi thẳng đến người nhận",r0:"Người nhận",r1:"Chữ",r2:"Lời chúc",r3:"Lì xì",r4:"Mẫu thiệp",
-q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",q5e:"Phong bao lì xì",p4:"Mỗi mẫu là tấm thiệp thật, đã có tên và lời chúc của bạn.",
+const NT={vi:{hl1:"Chỉ mất một phút",hl2:"Không cần đăng ký",hl3:"Tiền đi thẳng đến người nhận",r0:"Mẫu thiệp",r1:"Người nhận",r2:"Chữ",r3:"Lời chúc",r4:"Lì xì",
+q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",q5e:"Phong bao lì xì",go0:"Làm thiệp ngay",p4:"Chọn kiểu thiệp và phong bao. Tên và lời chúc bạn sẽ viết ở bước sau.",
 back:"← Quay lại",next:"Tiếp",emReq:"Hãy nhập email để chúng tôi báo cho bạn khi người nhận chọn người cần giúp.",emBad:"Email này chưa đúng. Bạn kiểm tra lại giúp nhé.",dk:"Đã niêm phong",dh:"Thiệp của bạn đã sẵn sàng!",edit:"← Sửa thiệp",who:["Mẹ","Ba","Ông","Bà","Anh","Chị","Em","Thầy","Cô","Bạn thân"],mean:["tình thương","bình yên","phúc lành","may mắn","sức khỏe","an lành"]},
-en:{hl1:"Takes one minute",hl2:"No sign-up",hl3:"Money goes straight to the family",r0:"To",r1:"Word",r2:"Wish",r3:"Lì xì",r4:"Design",
-q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",q5e:"Envelope",p4:"Each one is your real card, with your names and wish.",
+en:{hl1:"Takes one minute",hl2:"No sign-up",hl3:"Money goes straight to the family",r0:"Design",r1:"To",r2:"Word",r3:"Wish",r4:"Lì xì",
+q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",q5e:"Envelope",go0:"Make a card",p4:"Pick a card and an envelope. You will add the names and wish next.",
 back:"← Back",next:"Next",emReq:"Please enter your email so we can tell you when they choose someone to help.",emBad:"That email doesn't look right. Please check it.",dk:"Sealed",dh:"Your card is ready!",edit:"← Edit the card",who:["Mom","Dad","Grandpa","Grandma","Brother","Sister","My love","Teacher","Best friend"],mean:null}};
 const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const N=()=>NT[lang],steps=[...document.querySelectorAll("#steps .st")],rail=[...document.querySelectorAll("#rail li")],mk=$("maker");let S=-1;
@@ -856,22 +891,25 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  const covers=()=>{const cur=cov||D[des].e;$("cv").innerHTML=ENV.map(x=>`<button type="button" data-e="${x.k}" aria-pressed="${x.k===cur}" aria-label="${esc(x.n[L()])}"><i style="background-image:url(${x.k==="tt"?"img/tet/e-tt.jpg":envSrc(x.k)})"></i><span>${esc(x.n[L()])}</span></button>`).join("")};
  $("sw").addEventListener("click",()=>setTimeout(covers));
  $("cv").addEventListener("click",e=>{const b=e.target.closest("[data-e]");if(!b)return;cov=b.dataset.e===D[des].e?"":b.dataset.e;covers();preview()});
+
  addEventListener("tvimg",()=>{clearTimeout(window.__ti);window.__ti=setTimeout(()=>{thumbs();preview()},60)});
  let tt=0;const thumbs=()=>{covers();clearTimeout(tt);tt=setTimeout(()=>{const p=val();$("sw").querySelectorAll("[data-d]").forEach(b=>{let c=b.querySelector("canvas");if(!c){c=document.createElement("canvas");c.width=216;c.height=384;b.prepend(c)}drawCard(c.getContext("2d"),216,384,{...p,d:+b.dataset.d})})},180)};
  const labels=()=>{document.querySelectorAll("[data-n]").forEach(e=>{const v=N()[e.dataset.n];if(typeof v==="string")e.textContent=v});nav()};
  const MQ=matchMedia("(max-width:860px)");const nav=()=>{const L=S===steps.length-1;$("nb").hidden=S===0;$("nx").hidden=L&&!MQ.matches;$("nav").classList.toggle("last",L);$("nxl").textContent=!L?N().next+": "+N()["r"+(S+1)]:"🧧 "+document.querySelector(".seal-btn [data-t=mk]").textContent};MQ.addEventListener("change",nav);
- const go=(n,focus=true)=>{n=Math.max(0,Math.min(steps.length-1,n));if(n===S&&!steps[n].hidden)return;const back=n<S;steps.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle("back",back)});S=n;
-  rail.forEach((l,i)=>{l.classList.toggle("on",i===n);l.classList.toggle("dn",i<n)});nav();if(n===4)thumbs();
-  const pn=R.querySelector(".panel"),top=pn.getBoundingClientRect().top;if(MQ.matches){const pvh=$("pv").offsetHeight;if(Math.abs(top-pvh)>4)scrollTo({top:scrollY+top-pvh,behavior:"instant"})}else if(top<0||top>innerHeight*.6)pn.scrollIntoView({behavior:quiet?"auto":"smooth",block:"start"});
+ const go=(n,focus=true)=>{n=Math.max(0,Math.min(steps.length-1,n));if(n===S&&!steps[n].hidden)return;const first=S<0;const back=n<S;steps.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle("back",back)});S=n;
+  rail.forEach((l,i)=>{l.classList.toggle("on",i===n);l.classList.toggle("dn",i<n)});nav();if(n===0)thumbs();
+  const pn=R.querySelector(".panel"),top=pn.getBoundingClientRect().top;if(first){}else if(MQ.matches){const pvh=$("pv").offsetHeight;if(Math.abs(top-pvh)>4)scrollTo({top:scrollY+top-pvh,behavior:"instant"})}else if(top<0||top>innerHeight*.6)pn.scrollIntoView({behavior:quiet?"auto":"smooth",block:"start"});
   if(focus&&!MQ.matches){const f=steps[n].querySelector("input:not([type=checkbox]):not(.vh),textarea,button[aria-pressed=true],button");f&&f.focus({preventScroll:true})}};
  $("rail").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+ {const hh=()=>document.documentElement.style.setProperty("--hh",(document.querySelector(".top")?.offsetHeight||0)+"px");hh();addEventListener("resize",hh);}
+ $("go0").onclick=()=>{const g=R.querySelector(".grid");scrollTo({top:g.getBoundingClientRect().top+scrollY-(MQ.matches?0:16),behavior:quiet?"auto":"smooth"})};
  $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>S===steps.length-1?$("f").requestSubmit():go(S+1);
  $("pv").addEventListener("click",()=>{if(!MQ.matches||$("studio").classList.contains("done"))return;$("pv").classList.toggle("big")});addEventListener("keydown",e=>{if(e.key==="Escape")$("pv").classList.remove("big")});
  $("f").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"&&S<steps.length-1){e.preventDefault();go(S+1)}});
  $("who").addEventListener("click",e=>{const b=e.target.closest("[data-who]");if(!b)return;$("to").value=b.dataset.who;$("to").dispatchEvent(new Event("input",{bubbles:true}));$("fr").focus()});
  $("wsc").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(!b)return;const ws=$("ws");ws.selectedIndex=+b.dataset.wi;ws.dispatchEvent(new Event("change",{bubbles:true}));$("wsc").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));count();if(b.classList.contains("own"))$("m").focus()});
  $("m").addEventListener("input",count);
- $("f").addEventListener("input",()=>{if(S===4)thumbs()});$("f").addEventListener("click",e=>{if(e.target.closest("[data-d]"))acc();if(e.target.closest("[data-w]"))thumbs()});
+ $("f").addEventListener("input",()=>{if(S===0)thumbs()});$("f").addEventListener("click",e=>{if(e.target.closest("[data-d]"))acc();if(e.target.closest("[data-w]"))thumbs()});
  /* language switch re-renders the chips: put our parts back */
  new MutationObserver(()=>{labels();words();wishes();who();count();acc();thumbs()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
  /* card tilts toward the pointer */
@@ -883,8 +921,8 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  $("edit").onclick=()=>{$("out").hidden=true;go(4,false);R.querySelector(".panel").scrollIntoView({behavior:"smooth",block:"start"})};
  /* the email is required: it is how the sender learns who was chosen */
  const emOK=()=>{const w=$("emw");if(!w||w.hidden)return true;const v=$("em").value.trim(),m=$("emm");if(v&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent="";$("em").removeAttribute("aria-invalid");return true}m.textContent=v?N().emBad:N().emReq;$("em").setAttribute("aria-invalid","true");return false};
- document.addEventListener("submit",e=>{if(e.target!==$("f")||emOK())return;e.preventDefault();e.stopImmediatePropagation();go(3,false);$("em").focus()},true);
- $("nx").addEventListener("click",e=>{if(S===3&&!emOK()){e.stopImmediatePropagation();$("em").focus()}},true);
+ document.addEventListener("submit",e=>{if(e.target!==$("f")||emOK())return;e.preventDefault();e.stopImmediatePropagation();go(4,false);$("em").focus()},true);
+ $("nx").addEventListener("click",e=>{if(S===4&&!emOK()){e.stopImmediatePropagation();$("em").focus()}},true);
  $("em").addEventListener("input",()=>{if($("emm").textContent)emOK()});
  labels();words();wishes();who();count();acc();go(0,false);steps.forEach((s,i)=>s.hidden=i!==0)};
 
