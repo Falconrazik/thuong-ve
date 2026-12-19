@@ -418,6 +418,19 @@ svg.focus .lm-arc{opacity:.12!important}svg.focus .lm-arc.on{opacity:1!important
 .lr-nav .btn:disabled{opacity:.3;pointer-events:none}
 @media (max-width:860px){.pm{width:72px;height:72px;font-size:8px}.pm b{font-size:15px}.letter{padding:22px 16px 20px;border-width:9px}.lr-nav [data-step="-1"] span{display:none}.lr-nav [data-step="-1"]{flex:none;width:56px;padding:0}.lr-nav [data-step="1"]{flex:1}.lr-c{font-size:14px;white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.lr-track{scroll-behavior:auto;transition:none}}
+/* Opened letter: plain paper, so the airmail stripes belong to the envelopes only */
+#cards .letter{--pp:light-dark(#fffdf6,#1f1c19);--pe:light-dark(#e6dfd1,#34302b);background:var(--pp);border:1px solid var(--pe);border-image:none;box-shadow:0 3px 0 -1px var(--pp),0 3px 0 0 var(--pe),0 6px 0 -2px var(--pp),0 6px 0 -1px var(--pe),0 16px 22px -10px #0000003a}
+#cards .letter::before{content:"";position:absolute;top:0;bottom:0;left:clamp(9px,2vw,28px);width:1px;background:light-dark(#e7b4a6,#6b3a30);opacity:.8;pointer-events:none}
+#cards .letter::after{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(-45deg,#c9492f 0 7px,transparent 7px 11px,#2f5f8f 11px 18px,transparent 18px 22px);opacity:.35;pointer-events:none}
+@media (max-width:860px){#cards .letter{border-width:1px}#cards .letter::before{left:7px}}
+/* Envelopes: fade the ones not being read, point the open one at its letter */
+.lr-tray .env{transition:transform .2s,filter .2s,opacity .2s}
+.lr-tray .env:not(.on){filter:saturate(.35);opacity:.72}
+.lr-tray .env:not(.on):hover,.lr-tray .env:not(.on):focus-visible{filter:none;opacity:1}
+.lr-tray .env.on{transform:translateY(-4px);box-shadow:0 12px 18px -8px #0006}
+.lr-tray .env.on::after{display:block;content:"";position:absolute;left:50%;top:auto;right:auto;bottom:-12px;width:0;height:0;translate:-50% 0;background:none;opacity:1;-webkit-mask:none;mask:none;border:7px solid transparent;border-top-color:#b8391f;border-bottom:0}
+.lr-tray{padding-bottom:18px!important}
+@media (prefers-reduced-motion:reduce){.lr-tray .env{transition:none}}
 </style>
 <style id="navfit">.top .logo span{white-space:nowrap}.top .logo svg{flex:none}@media (min-width:861px) and (max-width:1560px){nav.top{gap:0 18px!important;flex-wrap:nowrap!important}nav.top a:not(.btn,.logo){font-size:13.5px!important;letter-spacing:.03em!important;white-space:nowrap}nav.top .btn{white-space:nowrap;padding:8px 14px}}</style>
 <style id="givecss">
@@ -924,7 +937,7 @@ const mark=(k,smooth=true)=>{window.hcUpd&&hcUpd();const c=$("cards"),tr=c.query
  const on=tr.querySelectorAll(".env")[k];if(on)tr.scrollTo({left:on.offsetLeft-tr.clientWidth/2+on.offsetWidth/2,behavior:smooth?"smooth":"auto"});
  $("lr_n").textContent=k+1;c.querySelector('[data-step="-1"]').disabled=k===0;c.querySelector('[data-step="1"]').disabled=k===RD.length-1;
  [k-1,k,k+1].forEach(j=>tk.children[j]?.querySelectorAll("iframe[data-src]").forEach(f=>{f.src=f.dataset.src;f.removeAttribute("data-src")}));
- const L=tk.children[k];if(L){tk.style.height=L.offsetHeight+"px";if(window.ResizeObserver){(mark.ro||=new ResizeObserver(()=>{const x=tk.children[S.li||0];if(x)tk.style.height=x.offsetHeight+"px"})).disconnect();mark.ro.observe(L)}}};
+ const L=tk.children[k];if(L){tk.style.height=L.offsetHeight+10+"px";if(window.ResizeObserver){(mark.ro||=new ResizeObserver(()=>{const x=tk.children[S.li||0];if(x)tk.style.height=x.offsetHeight+10+"px"})).disconnect();mark.ro.observe(L)}}};
 const goL=j=>{const tk=$("cards").querySelector(".lr-track");if(!tk||j<0||j>=RD.length)return;tk.scrollTo({left:j*tk.clientWidth,behavior:Math.abs(j-(S.li||0))>1?"instant":"smooth"});const r=tk.getBoundingClientRect();if(r.top<0)window.scrollBy({top:r.top-80,behavior:"smooth"})};
 $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-li],[data-step]");if(!b)return;b.dataset.li!=null?goL(+b.dataset.li):goL((S.li||0)+ +b.dataset.step)});
 $("cards").addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();goL((S.li||0)+1)}if(e.key==="ArrowLeft"){e.preventDefault();goL((S.li||0)-1)}});
