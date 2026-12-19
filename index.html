@@ -428,7 +428,9 @@ svg.focus .lm-arc{opacity:.12!important}svg.focus .lm-arc.on{opacity:1!important
 .lr-tray .env:not(.on):hover,.lr-tray .env:not(.on):focus-visible{filter:none;opacity:1}
 .lr-tray .env.on{transform:translateY(-4px);box-shadow:0 12px 18px -8px #0006}
 .lr-tray .env.on::after{display:block;content:"";position:absolute;left:50%;top:auto;right:auto;bottom:-12px;width:0;height:0;translate:-50% 0;background:none;opacity:1;-webkit-mask:none;mask:none;border:7px solid transparent;border-top-color:#b8391f;border-bottom:0}
-.lr-tray{padding-bottom:18px!important}
+.lr-tray{padding-bottom:18px!important;scroll-snap-type:none;cursor:grab}
+.lr-tray img{-webkit-user-drag:none;user-select:none}
+.lr-tray.drag,.lr-tray.drag *{cursor:grabbing;user-select:none}
 @media (prefers-reduced-motion:reduce){.lr-tray .env{transition:none}}
 </style>
 <style id="navfit">.top .logo span{white-space:nowrap}.top .logo svg{flex:none}@media (min-width:861px) and (max-width:1560px){nav.top{gap:0 18px!important;flex-wrap:nowrap!important}nav.top a:not(.btn,.logo){font-size:13.5px!important;letter-spacing:.03em!important;white-space:nowrap}nav.top .btn{white-space:nowrap;padding:8px 14px}}</style>
@@ -942,6 +944,13 @@ $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-li],[dat
 $("cards").addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();goL((S.li||0)+1)}if(e.key==="ArrowLeft"){e.preventDefault();goL((S.li||0)-1)}});
 {let to=0;$("cards").addEventListener("scroll",e=>{const tk=e.target;if(!tk.classList?.contains("lr-track"))return;const k=Math.round(tk.scrollLeft/tk.clientWidth);if(k!==S.li){S.li=k;mark(k)}clearTimeout(to);to=setTimeout(()=>mark(S.li),120)},true);
 addEventListener("resize",()=>{const tk=$("cards").querySelector(".lr-track");if(tk){tk.scrollLeft=(S.li||0)*tk.clientWidth;mark(S.li||0,false)}})}
+/* Envelope tray: the mouse wheel scrolls it sideways, and the mouse can drag it */
+{const C=$("cards");let dr=null,skip=0;
+C.addEventListener("wheel",e=>{const t=e.target.closest(".lr-tray");if(!t||e.ctrlKey||Math.abs(e.deltaX)>=Math.abs(e.deltaY))return;const max=t.scrollWidth-t.clientWidth,d=e.deltaY*(e.deltaMode===1?16:1);if((d<0&&t.scrollLeft<=0)||(d>0&&t.scrollLeft>=max-1))return;e.preventDefault();t.scrollLeft+=d},{passive:false});
+C.addEventListener("pointerdown",e=>{const t=e.target.closest(".lr-tray");if(!t||e.pointerType!=="mouse"||e.button!==0)return;dr={t,x:e.clientX,s:t.scrollLeft,m:false}});
+addEventListener("pointermove",e=>{if(!dr)return;const dx=e.clientX-dr.x;if(!dr.m&&Math.abs(dx)>5){dr.m=true;dr.t.classList.add("drag")}if(dr.m){e.preventDefault();dr.t.scrollLeft=dr.s-dx}});
+addEventListener("pointerup",()=>{if(!dr)return;if(dr.m)skip=Date.now();dr.t.classList.remove("drag");dr=null});
+C.addEventListener("click",e=>{if(Date.now()-skip<300&&e.target.closest(".lr-tray")){e.preventDefault();e.stopPropagation()}},true)}
 const journal=()=>{
  const t=T[S.lang],i=I(),won=ST.filter(s=>s[3](J)).length;
  $("s_h").textContent=t.sh(won,ST.length);$("where").textContent=DB?t.w1:t.w0;
