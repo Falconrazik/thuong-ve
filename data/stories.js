@@ -956,6 +956,11 @@ window.TV_DATA={
      "em Nguyễn Ngọc Bảo Quyên",
      "Nguyễn Ngọc Bảo Quyên, a young girl having knee surgery"
     ]
+   },
+   "photo": {
+    "u": "https://givenow.vn/wp-content/uploads/2026/11/Be-Nguyen-Ngoc-Bao-Quyen.jpg",
+    "by": "GiveNow",
+    "from": "https://givenow.vn/du-an/chung-tay-giup-be-bao-quyen-dieu-tri-khop-goi/"
    }
   },
   {
