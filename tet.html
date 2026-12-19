@@ -125,6 +125,131 @@ textarea{min-height:96px;resize:vertical}
 @media (max-width:860px){.grid{grid-template-columns:1fr;gap:24px}.pv{position:static;max-width:360px;margin:0 auto;order:-1}.two{grid-template-columns:1fr}.top a.nl{display:none}}
 @media (max-width:520px){.mode{grid-template-columns:1fr}.dl{grid-template-columns:1fr}}
 .cityr{display:flex;gap:8px;align-items:stretch}.cityr input{flex:1;min-width:0}.geob{font:inherit;font-size:14px;font-weight:600;white-space:nowrap;padding:0 14px;border:1.5px solid #a8201a;color:#a8201a;background:transparent;cursor:pointer}.geob:hover{background:#a8201a;color:#fff4dc}.smap{margin-top:18px;padding-top:14px;border-top:1px solid #0002}.smap .btn{display:inline-block;margin-top:6px}#geos{display:block;min-height:1em;margin-top:4px}
+/* ---------- card studio (maker) ---------- */
+#maker{--acc:#a8201a;--acc2:#6f110d;--pet:#ffd36b;position:relative;overflow-x:clip}
+.vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.studio{max-width:1240px;margin:0 auto;padding:0 20px;position:relative}
+.amb{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+.amb i{position:absolute;top:-6vh;width:12px;height:12px;border-radius:60% 0 60% 0;background:var(--pet);opacity:.0;animation:fall 14s linear infinite;transition:background .6s}
+.amb i:nth-child(1){left:4%;animation-delay:0s}.amb i:nth-child(2){left:14%;animation-delay:-3s;animation-duration:17s}.amb i:nth-child(3){left:23%;animation-delay:-8s;width:9px;height:9px}.amb i:nth-child(4){left:33%;animation-delay:-5s;animation-duration:19s}.amb i:nth-child(5){left:47%;animation-delay:-11s}.amb i:nth-child(6){left:56%;animation-delay:-2s;width:8px;height:8px;animation-duration:16s}.amb i:nth-child(7){left:64%;animation-delay:-7s}.amb i:nth-child(8){left:72%;animation-delay:-13s;animation-duration:20s}.amb i:nth-child(9){left:81%;animation-delay:-4s;width:10px;height:10px}.amb i:nth-child(10){left:89%;animation-delay:-9s;animation-duration:15s}.amb i:nth-child(11){left:95%;animation-delay:-1s;width:7px;height:7px}.amb i:nth-child(12){left:40%;animation-delay:-15s;animation-duration:22s}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:0}8%{opacity:.55}100%{transform:translate(-14vw,112vh) rotate(540deg);opacity:0}}
+#maker .hero{position:relative;z-index:1;padding:56px 0 8px;border:0;text-align:center}
+#maker .hero h1{font-size:clamp(44px,7vw,92px);margin:0 0 14px}
+#maker .hero h1 em{display:inline-block;clip-path:inset(0 100% 0 0);animation:ink 1.6s .3s cubic-bezier(.6,.1,.2,1) forwards}
+@keyframes ink{to{clip-path:inset(0 -10% 0 0)}}
+#maker .lead{margin:0 auto;max-width:620px;opacity:0;animation:up .8s .9s ease forwards}
+.hl{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:20px 0 0;padding:0;font-size:13px;font-weight:600;color:var(--soft);opacity:0;animation:up .8s 1.1s ease forwards}
+.hl li::before{content:"✦";color:var(--acc);margin-right:7px}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#maker .grid{position:relative;z-index:1;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:56px;padding:36px 0 80px}
+.panel{background:light-dark(#fffdf8,#1b1817);border:1px solid var(--line);box-shadow:0 30px 60px -40px #0006;padding:26px clamp(18px,3vw,38px) 22px;position:relative}
+.panel::before{content:"";position:absolute;inset:-1px -1px auto;height:5px;background:repeating-linear-gradient(-45deg,#c9492f 0 9px,transparent 9px 14px,#2f5f8f 14px 23px,transparent 23px 28px)}
+.rail{display:flex;list-style:none;margin:0 0 26px;padding:0;gap:4px;position:relative}
+.rail li{flex:1;position:relative}
+.rail li+li::before{content:"";position:absolute;left:-50%;right:50%;top:15px;height:2px;background:var(--line);z-index:0}
+.rail li.dn+li::before,.rail li.dn::after{background:var(--acc)}
+.rail li.dn+li::before{background:linear-gradient(90deg,var(--acc),var(--acc))}
+.rail button{position:relative;z-index:1;display:grid;justify-items:center;gap:6px;width:100%;background:none;border:0;cursor:pointer;padding:0;color:var(--soft);font-size:12px;font-weight:600;letter-spacing:.02em}
+.rail b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:light-dark(#fffdf8,#1b1817);border:2px solid var(--line);font-size:13px;transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .35s}
+.rail li.dn b{background:var(--acc);border-color:var(--acc);color:#fff}
+.rail li.on b{border-color:var(--acc);color:var(--acc);transform:scale(1.18);box-shadow:0 0 0 6px color-mix(in srgb,var(--acc) 16%,transparent)}
+.rail li.on button{color:var(--ink)}
+@media(max-width:560px){.rail span{display:none}.rail li.on span{display:block;position:absolute;top:38px;white-space:nowrap}.rail{margin-bottom:38px}}
+.steps{position:relative;min-height:330px}
+.st{animation:stIn .5s cubic-bezier(.2,.8,.2,1)}
+.st.back{animation-name:stBack}
+@keyframes stIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
+@keyframes stBack{from{opacity:0;transform:translateX(-36px)}to{opacity:1;transform:none}}
+.st h2{font-family:var(--serif);font-size:clamp(26px,3vw,34px);line-height:1.12;margin:0 0 6px;letter-spacing:-.01em}
+.st .sub{color:var(--soft);font-size:14.5px;margin:0 0 22px}
+/* step 1: written on an envelope */
+.env-f{position:relative;background:light-dark(#fbf6ea,#221e1c);padding:22px 22px 16px;border:1px solid var(--line)}
+.env-f::after{content:"";position:absolute;right:18px;top:16px;width:40px;height:48px;background:var(--acc);border:4px solid light-dark(#fbf6ea,#221e1c);outline:1px dashed color-mix(in srgb,var(--acc) 60%,transparent);outline-offset:1px;transform:rotate(4deg);box-shadow:0 2px 4px #0002;opacity:.85}
+#maker .hand{display:flex;align-items:baseline;gap:14px;margin:0 70px 6px 0;font-weight:600}
+#maker .hand>span:first-child{flex:none;width:76px;white-space:nowrap;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+#maker .hand input{flex:1;min-width:0;border:0;border-bottom:1.5px dashed light-dark(#17131355,#efe9df44);background:transparent;padding:2px 4px 4px;font:400 clamp(34px,4.2vw,46px)/1.15 "Water Brush",cursive;color:var(--ink);outline:none;transition:border-color .2s}
+#maker .hand input:focus{border-bottom-color:var(--acc);border-bottom-style:solid}
+#maker .hand input::placeholder{color:light-dark(#17131333,#efe9df33)}
+.who{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 16px 90px}@media(max-width:560px){.who{margin-left:0}#maker .hand{margin-right:52px}}
+.who button{border:1px solid var(--line);background:light-dark(#fff,#151311);border-radius:99px;padding:4px 12px;font-size:13px;cursor:pointer;transition:transform .15s,border-color .15s}
+.who button:hover{transform:translateY(-2px);border-color:var(--acc)}
+.env-f .hint{display:block;margin-top:6px}
+/* step 2: words */
+#maker .words{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+#maker .words button{position:relative;padding:18px 8px 12px;border:1.5px solid var(--line);background:light-dark(#fffdf8,#1b1817);transition:transform .25s cubic-bezier(.3,1.6,.5,1),border-color .2s,box-shadow .2s;overflow:hidden}
+#maker .words button b{font-size:clamp(40px,4.6vw,56px);line-height:1;transition:transform .3s}
+#maker .words button span{font-size:12px;margin-top:6px;color:var(--soft)}
+#maker .words button:hover{transform:translateY(-3px)}#maker .words button:hover b{transform:scale(1.06) rotate(-2deg)}
+#maker .words button[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 8%,light-dark(#fffdf8,#1b1817));box-shadow:0 14px 26px -16px var(--acc)}
+#maker .words button[aria-pressed=true] b{color:var(--acc)}
+#maker .words button[aria-pressed=true]::after{content:"";position:absolute;right:8px;top:8px;width:16px;height:16px;border-radius:3px;background:var(--acc);box-shadow:inset 0 0 0 2px light-dark(#fffdf8,#1b1817),inset 0 0 0 3px var(--acc)}
+@media(max-width:560px){#maker .words{grid-template-columns:repeat(2,1fr)}}
+/* step 3: wishes */
+.wishes{display:grid;gap:8px;margin-bottom:14px}
+.wishes button{text-align:left;border:1.5px solid var(--line);background:transparent;padding:10px 14px 10px 40px;cursor:pointer;font-size:14px;line-height:1.45;position:relative;transition:border-color .2s,background .2s}
+.wishes button::before{content:"";position:absolute;left:14px;top:13px;width:14px;height:14px;border-radius:50%;border:1.5px solid var(--line)}
+.wishes button[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 6%,transparent)}
+.wishes button[aria-pressed=true]::before{border-color:var(--acc);background:radial-gradient(var(--acc) 0 4px,transparent 4.5px)}
+.wishes button.own{font-weight:600;color:var(--acc)}
+.paper{position:relative}
+#maker .paper textarea{min-height:120px;border:1px solid var(--line);background:light-dark(#fffdf6,#1f1c19) repeating-linear-gradient(transparent 0 33px,light-dark(#c9d3e077,#33404d) 33px 34px);background-attachment:local;padding:6px 14px 12px;font:600 21px/34px "Dancing Script",cursive;color:var(--ink)}
+.paper small{position:absolute;right:10px;bottom:8px;font-size:11px;color:var(--soft)}
+/* step 4: money */
+#maker .amts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+#maker .amts button{position:relative;aspect-ratio:3/4;border:0;padding:0 4px 12px;display:flex;align-items:flex-end;justify-content:center;background:linear-gradient(170deg,#c52a20,#8d150f);color:#fff4dc;font-weight:700;font-size:clamp(12px,1.4vw,15px);box-shadow:0 10px 18px -12px #6f110d;transition:transform .3s cubic-bezier(.3,1.6,.5,1),box-shadow .3s}
+#maker .amts button::before{content:"";position:absolute;left:0;right:0;top:0;height:38%;background:linear-gradient(170deg,#b3241b,#9b1b13);clip-path:polygon(0 0,100% 0,50% 100%)}
+#maker .amts button::after{content:"福";position:absolute;left:50%;top:38%;translate:-50% -50%;width:30%;aspect-ratio:1;border-radius:50%;background:#f2c14e;color:#8d150f;font:600 clamp(11px,1.3vw,15px)/1 serif;display:grid;place-items:center}
+#maker .amts button:hover{transform:translateY(-4px) rotate(-1.5deg)}
+#maker .amts button[aria-pressed=true]{transform:translateY(-6px);box-shadow:0 0 0 3px light-dark(#fffdf8,#1b1817),0 0 0 5px #f2c14e,0 18px 26px -12px #6f110d}
+.amtw{position:relative;margin:14px 0 4px}.amtw input{font-size:20px!important;font-weight:600;padding-right:34px!important}.amtw span{position:absolute;right:14px;top:50%;translate:0 -50%;color:var(--soft);font-weight:600}
+#maker .tg{cursor:pointer;align-items:center;background:none;padding:10px 0;margin:6px 0 0}
+#maker .tg input{position:absolute;opacity:0}
+#maker .tg i{flex:none;width:42px;height:24px;border-radius:99px;background:var(--line);position:relative;transition:background .25s}
+#maker .tg i::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 1px 3px #0004;transition:transform .3s cubic-bezier(.3,1.6,.5,1)}
+#maker .tg input:checked+i{background:var(--acc)}#maker .tg input:checked+i::after{transform:translateX(18px)}
+#maker .tg input:focus-visible+i{outline:2px solid var(--acc);outline-offset:2px}
+#maker .req>span:first-child::after{content:" *";color:var(--acc)}#maker #emm{min-height:0;margin:6px 0 0}#maker input[aria-invalid=true]{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:-1px}
+#maker input[type=email]{width:100%;background:var(--bg);border:1.5px solid var(--line);padding:11px 12px}
+.cityr{display:flex;gap:8px}.cityr input{flex:1}
+/* step 5: designs */
+#maker .sw{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:16px;margin-bottom:8px}
+#maker .sw button{width:auto;height:auto;aspect-ratio:9/16;border:0;padding:0;background-size:cover!important;box-shadow:0 12px 22px -14px #0008;transition:transform .35s cubic-bezier(.3,1.5,.5,1),box-shadow .3s;margin-bottom:26px}
+#maker .sw button canvas{width:100%;height:100%;display:block}
+#maker .sw button span{inset:auto 0 -24px;font-weight:600;color:var(--ink)}
+#maker .sw button:hover{transform:translateY(-5px) rotate(-1deg)}
+#maker .sw button[aria-pressed=true]{outline:none;transform:translateY(-6px) scale(1.03);box-shadow:0 0 0 3px light-dark(#fffdf8,#1b1817),0 0 0 5px var(--acc),0 24px 30px -16px #0009}
+.seal-btn{width:100%;padding:18px 20px!important;font-size:18px!important;margin-top:4px;position:relative;overflow:hidden;background:linear-gradient(135deg,#c52a20,#8d150f)!important;border:0!important;color:#fff!important;box-shadow:0 16px 30px -14px #8d150f;transition:transform .2s,box-shadow .2s}
+.seal-btn:hover{transform:translateY(-2px);box-shadow:0 22px 34px -14px #8d150f}
+.seal-btn::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,#fff5 50%,transparent 65%);transform:translateX(-100%);animation:shine 3.2s 1s infinite}
+@keyframes shine{40%,100%{transform:translateX(100%)}}
+.sb-ic{font-size:22px}
+#maker button:focus-visible,#maker input:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+/* bottom nav */
+.nav{display:flex;justify-content:space-between;gap:10px;margin-top:24px;padding-top:18px;border-top:1px solid var(--line)}
+.nav .btn{min-width:120px}.nav #nx{background:var(--ink);color:var(--bg)}
+.nav [hidden]{display:inline-flex!important;visibility:hidden}
+/* stage */
+#maker .pv{position:sticky;top:20px;display:grid;justify-items:center}
+#maker .halo{position:absolute;left:50%;top:44%;width:130%;aspect-ratio:1;translate:-50% -50%;border-radius:50%;background:radial-gradient(closest-side,color-mix(in srgb,var(--acc) 34%,transparent),transparent);filter:blur(10px);z-index:0;transition:background .6s;animation:breathe 6s ease-in-out infinite}
+@keyframes breathe{50%{scale:1.06;opacity:.85}}
+.tilt{position:relative;z-index:1;width:100%;max-width:400px;transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s cubic-bezier(.2,.8,.2,1);border-radius:4px;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{translate:0 -8px}}
+.tilt.move{transition:transform .08s linear}
+#maker .pv canvas{border-radius:4px;box-shadow:0 40px 70px -30px #000a,0 10px 20px -10px #0005}
+.sheen{position:absolute;inset:0;border-radius:4px;pointer-events:none;background:linear-gradient(115deg,transparent 30%,#ffffff2e calc(var(--sx,50%) - 8%),transparent calc(var(--sx,50%) + 10%));mix-blend-mode:soft-light}
+.stampfx{position:absolute;right:12%;bottom:18%;width:30%;aspect-ratio:1;display:grid;place-items:center;text-align:center;font:400 clamp(20px,2.6vw,30px)/.95 "Water Brush",cursive;color:#fff4dc;background:#b3261e;border-radius:8px;box-shadow:inset 0 0 0 4px #b3261e,inset 0 0 0 6px #fff4dc;opacity:0;transform:scale(2.4) rotate(-18deg);pointer-events:none}
+.studio.done .stampfx{animation:stamp .7s .15s cubic-bezier(.5,0,.3,1.4) forwards}
+@keyframes stamp{0%{opacity:0;transform:scale(2.4) rotate(-18deg)}60%{opacity:1;transform:scale(.92) rotate(-10deg)}100%{opacity:.95;transform:scale(1) rotate(-10deg)}}
+#maker .pv p{position:relative;z-index:1;text-align:center}
+/* done */
+.studio.done .panel{display:none}
+#maker #out{border:0;padding:30px clamp(18px,3vw,38px);background:light-dark(#fffdf8,#1b1817);border:1px solid var(--line);box-shadow:0 30px 60px -40px #0006;animation:up .6s ease}
+.done-h{text-align:center;margin-bottom:12px}.done-h h2{font-family:var(--serif);font-size:clamp(28px,3.4vw,40px);margin:0 0 8px;line-height:1.1}
+.lnk{background:none;border:0;padding:0;color:var(--acc);font-weight:600;text-decoration:underline;cursor:pointer;font-size:14px}
+.burst{position:fixed;width:10px;height:10px;border-radius:60% 0 60% 0;pointer-events:none;z-index:50;animation:burst 1.4s cubic-bezier(.1,.8,.3,1) forwards}
+@keyframes burst{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
+@media(max-width:900px){#maker .grid{grid-template-columns:1fr;gap:28px}#maker .pv{position:relative;top:0;order:-1}.tilt{max-width:min(300px,62vw)}#maker .hero{padding-top:34px}}
+@media(prefers-reduced-motion:reduce){.amb,.halo{display:none}.tilt{animation:none}.st{animation:none}#maker .hero h1 em{animation:none;clip-path:none}#maker .lead,.hl{animation:none;opacity:1}}
 </style>
 <style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
 .stage canvas.lxhide{opacity:0}
@@ -221,40 +346,79 @@ textarea{min-height:96px;resize:vertical}
 <body>
 <header class="top"><a class="logo" href="./"><svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true" style="vertical-align:-9px;margin-right:8px"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/><g transform="translate(37 25.5) rotate(-14)"><rect width="10" height="7" rx=".8" fill="#fff8ea" stroke="#161513" stroke-width="1.3"/><path d="M.5 .7L5 4.1L9.5 .7" fill="none" stroke="#161513" stroke-width="1.2" stroke-linejoin="round"/></g></svg>Thương Về</a><a class="nl" href="./#stories" data-t="nav">Câu chuyện</a><a class="nl" href="about.html" data-t="nab">Về chúng tôi</a><button type="button" id="lang">English</button></header>
 
-<main id="maker"><script>if(/^#k=/.test(location.hash))document.getElementById("maker").style.visibility="hidden"</script>
-<div class="wrap">
+<main id="maker">
+<script>if(/^#k=/.test(location.hash))document.getElementById("maker").style.visibility="hidden"</script>
+<div class="studio" id="studio">
+<div class="amb" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <section class="hero">
 <p class="kick" data-t="kick">Tết Đinh Mùi 2027</p>
 <h1><span data-t="h1a">Lì xì một</span> <em data-t="h1b">điều tốt</em></h1>
 <p class="lead" data-t="lead"></p>
+<ul class="hl"><li data-n="hl1">1 phút để làm</li><li data-n="hl2">Không cần đăng ký</li><li data-n="hl3">Tiền đi thẳng đến người nhận</li></ul>
 </section>
 <div class="grid">
 <form id="f" novalidate>
-<fieldset><legend><b>1</b><span data-t="s3">Viết thiệp</span></legend>
-<div class="two">
-<div><label for="to"><span data-t="to">Gửi đến</span> <span class="hint" data-t="toh"></span></label><input type="text" id="to" maxlength="28" autocomplete="off"></div>
-<div><label for="fr"><span data-t="fr">Từ</span> <span class="hint" data-t="frh"></span></label><input type="text" id="fr" maxlength="28" autocomplete="off"></div>
+<div class="panel">
+<ol class="rail" id="rail">
+<li><button type="button" data-go="0"><b>1</b><span data-n="r0">Người nhận</span></button></li>
+<li><button type="button" data-go="1"><b>2</b><span data-n="r1">Chữ</span></button></li>
+<li><button type="button" data-go="2"><b>3</b><span data-n="r2">Lời chúc</span></button></li>
+<li><button type="button" data-go="3"><b>4</b><span data-n="r3">Lì xì</span></button></li>
+<li><button type="button" data-go="4"><b>5</b><span data-n="r4">Mẫu thiệp</span></button></li>
+</ol>
+<div class="steps" id="steps">
+
+<section class="st" data-st="0">
+<h2 data-n="q0">Tấm thiệp này gửi đến ai?</h2>
+<p class="sub" data-n="p0">Viết như trên một phong bao thật. Tên sẽ hiện trên thiệp.</p>
+<div class="env-f">
+<label for="to" class="hand"><span data-t="to">Gửi đến</span><input type="text" id="to" maxlength="28" autocomplete="off"></label>
+<div class="who" id="who"></div>
+<label for="fr" class="hand"><span data-t="fr">Từ</span><input type="text" id="fr" maxlength="28" autocomplete="off"></label>
+<small class="hint vh"><span data-t="toh"></span> <span data-t="frh"></span></small>
 </div>
-<label data-t="wd">Chữ thư pháp</label>
-<div class="chips" id="wd"></div>
-<label for="ws" data-t="wsl">Lời chúc</label>
-<select id="ws"></select>
-<textarea id="m" maxlength="160" style="margin-top:8px"></textarea>
-<label for="amt"><span data-t="amt">Số tiền lì xì bạn sẽ gửi</span> <span class="hint" data-t="amth"></span></label>
+</section>
+
+<section class="st" data-st="1" hidden>
+<h2 data-n="q1">Chọn một chữ thư pháp</h2>
+<p class="sub" data-n="p1">Chữ lớn ở giữa thiệp, viết bằng nét bút lông.</p>
+<div class="chips words" id="wd"></div>
+</section>
+
+<section class="st" data-st="2" hidden>
+<h2 data-n="q2">Viết một lời chúc</h2>
+<p class="sub" data-n="p2">Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.</p>
+<label for="ws" class="vh" data-t="wsl">Lời chúc</label><select id="ws" class="vh" tabindex="-1"></select>
+<div class="wishes" id="wsc"></div>
+<div class="paper"><textarea id="m" maxlength="160" aria-label="Lời chúc"></textarea><small id="mc">0/160</small></div>
+</section>
+
+<section class="st" data-st="3" hidden>
+<h2 data-n="q3">Bạn định lì xì bao nhiêu?</h2>
+<p class="sub" data-t="amth"></p>
+<label for="amt" class="vh"><span data-t="amt">Số tiền lì xì bạn sẽ gửi</span></label>
 <div class="chips amts" id="amts"><button type="button" data-a="100000">100.000đ</button><button type="button" data-a="200000">200.000đ</button><button type="button" data-a="500000">500.000đ</button><button type="button" data-a="1000000">1.000.000đ</button></div>
-<input type="text" id="amt" inputmode="numeric" autocomplete="off" placeholder="200.000" style="margin-top:8px">
-<label class="ok"><input type="checkbox" id="sha"> <span data-t="sha">Ghi số tiền trên thiệp</span></label>
-<div id="emw" hidden><label for="em"><span data-t="em">Email để nhận thông báo</span> <span class="hint" data-t="emh"></span></label>
-<input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com"></div>
+<div class="amtw"><input type="text" id="amt" inputmode="numeric" autocomplete="off" placeholder="200.000"><span>đ</span></div>
+<label class="ok tg"><input type="checkbox" id="sha"><i></i><span data-t="sha">Ghi số tiền trên thiệp</span></label>
+<div id="emw" hidden><label for="em" class="req"><span data-t="em">Email để nhận thông báo</span> <span class="hint" data-t="emh"></span></label>
+<input type="email" id="em" maxlength="120" autocomplete="email" placeholder="ban@gmail.com" required aria-required="true" aria-describedby="emm"><p class="err" id="emm" role="alert"></p></div>
 <label for="city"><span data-t="city">Thành phố của bạn</span> <span class="hint" data-t="cityh"></span></label>
 <div class="cityr"><input type="text" id="city" maxlength="24" autocomplete="off"><button type="button" class="geob" id="geo">📍</button></div><small class="hint" id="geos" role="status"></small>
-</fieldset>
-<fieldset><legend><b>2</b><span data-t="s4">Chọn mẫu thiệp</span></legend>
+</section>
+
+<section class="st" data-st="4" hidden>
+<h2 data-n="q4">Chọn mẫu thiệp</h2>
+<p class="sub" data-n="p4">Mỗi mẫu là một tấm thiệp thật, đã có tên và lời chúc của bạn.</p>
 <div class="sw" id="sw"></div>
 <p class="err" id="err" role="alert"></p>
-<button type="submit" class="btn red" data-t="mk">Tạo thiệp</button>
-</fieldset>
-<fieldset id="out" hidden><legend><b>3</b><span data-t="s5">Chia sẻ</span></legend>
+<button type="submit" class="btn red seal-btn"><span class="sb-ic" aria-hidden="true">🧧</span><span data-t="mk">Tạo thiệp</span></button>
+</section>
+
+</div>
+<div class="nav" id="nav"><button type="button" class="btn line" id="nb" data-n="back">← Quay lại</button><button type="button" class="btn" id="nx"><span id="nxl">Tiếp</span> →</button></div>
+</div>
+
+<fieldset id="out" hidden><div class="done-h"><p class="kick" data-n="dk">Đã niêm phong</p><h2 data-n="dh">Thiệp của bạn đã sẵn sàng!</h2><button type="button" class="lnk" id="edit" data-n="edit">← Sửa thiệp</button></div><legend class="vh"><span data-t="s5">Chia sẻ</span></legend>
 <label for="ln" data-t="lnl">Liên kết thiệp</label>
 <div class="link"><input type="text" id="ln" readonly><button type="button" class="btn" id="cpl" data-t="cp">Chép</button></div>
 <div class="shr" id="shr"></div>
@@ -274,7 +438,7 @@ textarea{min-height:96px;resize:vertical}
 <fieldset id="mine" hidden><legend><span data-t="mine">Lì xì bạn đã gửi</span></legend><p class="note" data-t="mined"></p><button type="button" class="btn line" id="notif" hidden data-t="notif">Báo cho tôi khi có người chọn</button><div class="pick" id="minel"></div></fieldset>
 <p class="fine" data-t="fine"></p>
 </form>
-<div class="pv"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><p data-t="pvn"></p></div>
+<div class="pv" id="pv"><div class="halo"></div><div class="tilt" id="tilt"><canvas id="pc" width="1080" height="1920" aria-label="Xem trước thiệp"></canvas><i class="sheen"></i><i class="stampfx" aria-hidden="true">Thương<br>Về</i></div><p data-t="pvn"></p></div>
 </div>
 </div>
 </main>
@@ -339,7 +503,7 @@ v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} p
 cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose someone in need and help them directly.",shT:"A lì xì of love, for you 🧧"}};
 const t=()=>T[lang];
 const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
-mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(không bắt buộc; chúng tôi email cho bạn khi người nhận chọn xong, rồi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
+mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(để biết ngay khi người nhận chọn người cần giúp; gửi xong chúng tôi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"Khác",cpz:"Đã chép liên kết. Hãy dán vào khung chat Zalo.",cpm:"Đã chép liên kết. Hãy dán vào Messenger.",cpi:"Đã lưu ảnh story và chép liên kết. Đăng ảnh lên story Instagram, rồi thêm sticker liên kết.",
 pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Bấm vào từng người để đọc câu chuyện. Khi đã chắc chắn, bấm “Chọn giúp người này” để xác nhận. Mỗi người đều có số tài khoản chính thức, và người gửi sẽ chuyển thẳng đến họ.",
 chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
@@ -348,7 +512,7 @@ s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuy�
 d_h:"Lì xì đã về đến nhà",m_ok:c=>`✓ Đã thêm một chấm từ ${c} lên Bản đồ yêu thương.`,m_ask:"Thêm lì xì này lên Bản đồ yêu thương? Chỉ hiện tên thành phố.",m_go:"Thêm lên bản đồ",m_see:"Xem bản đồ",d_d:"Đây là tấm ảnh để bạn đăng story. Số tiền được che đi.",d_share:"Đăng lên story",d_save:"Lưu ảnh",d_cap:(w)=>`Tết này nhà mình lì xì cho ${w} 🧧 Bạn cũng có thể chọn một người để giúp: `,
 k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,k_to:"lì xì Tết cho",k_hide:"số tiền được giữ kín",k_note:"người gửi tự xác nhận · không phải biên lai ngân hàng"},
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
-mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(optional; we email you when they choose, then delete this address)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
+mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(so you know the moment they choose; we delete it after sending)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
 pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Tap a person to read their story. When you are sure, tap “Choose this person” to confirm. Everyone here has an official account, and the sender transfers straight to them.",
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
@@ -507,7 +671,51 @@ $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.va
   const r=await record(cur,x=>$("pg").firstElementChild.style.width=Math.min(100,x*100)+"%");b.disabled=false;$("pg").hidden=true;
   if(!r){$("vn").textContent=tt.vno;return}$("vn").textContent=r.ext==="webm"?tt.vwebm:tt.vok;fileShare(r.b,"thiep-tet-thuong-ve."+r.ext)});
  $("lang").addEventListener("click",()=>{lang=lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",lang)}catch(e){}fillMaker();text();preview();if(cur){cur=val();make(new Event("submit"))}});
- preview()};
+ preview();studio()};
+/* ---------- card studio: one step at a time, live card, small celebrations ---------- */
+const NT={vi:{hl1:"Chỉ mất một phút",hl2:"Không cần đăng ký",hl3:"Tiền đi thẳng đến người nhận",r0:"Người nhận",r1:"Chữ",r2:"Lời chúc",r3:"Lì xì",r4:"Mẫu thiệp",
+q0:"Tấm thiệp này gửi đến ai?",p0:"Viết như trên một phong bao thật. Tên sẽ hiện ngay trên thiệp bên cạnh.",q1:"Chọn một chữ thư pháp",p1:"Chữ lớn ở giữa thiệp, viết bằng nét bút lông.",q2:"Viết một lời chúc",p2:"Chọn một lời có sẵn, hoặc tự viết bằng giọng của bạn.",q3:"Bạn định lì xì bao nhiêu?",q4:"Chọn mẫu thiệp",p4:"Mỗi mẫu là tấm thiệp thật, đã có tên và lời chúc của bạn.",
+back:"← Quay lại",next:"Tiếp",emReq:"Hãy nhập email để chúng tôi báo cho bạn khi người nhận chọn người cần giúp.",emBad:"Email này chưa đúng. Bạn kiểm tra lại giúp nhé.",dk:"Đã niêm phong",dh:"Thiệp của bạn đã sẵn sàng!",edit:"← Sửa thiệp",who:["Mẹ","Ba","Ông","Bà","Anh","Chị","Em","Thầy","Cô","Bạn thân"],mean:["tình thương","bình yên","phúc lành","may mắn","sức khỏe","an lành"]},
+en:{hl1:"Takes one minute",hl2:"No sign-up",hl3:"Money goes straight to the family",r0:"To",r1:"Word",r2:"Wish",r3:"Lì xì",r4:"Design",
+q0:"Who is this card for?",p0:"Write it like on a real envelope. The names appear on the card right away.",q1:"Choose a calligraphy word",p1:"The big brush word in the middle of the card.",q2:"Write a wish",p2:"Pick one of ours, or write your own.",q3:"How much will your lì xì be?",q4:"Choose a design",p4:"Each one is your real card, with your names and wish.",
+back:"← Back",next:"Next",emReq:"Please enter your email so we can tell you when they choose someone to help.",emBad:"That email doesn't look right. Please check it.",dk:"Sealed",dh:"Your card is ready!",edit:"← Edit the card",who:["Mom","Dad","Grandpa","Grandma","Brother","Sister","My love","Teacher","Best friend"],mean:null}};
+const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
+ const N=()=>NT[lang],steps=[...document.querySelectorAll("#steps .st")],rail=[...document.querySelectorAll("#rail li")],mk=$("maker");let S=-1;
+ const quiet=matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const acc=()=>{const d=D[des]||D[0],h=d.bg.replace("#",""),lum=(parseInt(h.slice(0,2),16)*.3+parseInt(h.slice(2,4),16)*.59+parseInt(h.slice(4,6),16)*.11)/255;mk.style.setProperty("--acc",lum<.45?d.bg:d.seal);mk.style.setProperty("--pet",d.fl[0])};
+ const words=()=>{const m=N().mean;if(m)$("wd").querySelectorAll("button span").forEach((s,i)=>s.textContent=m[i]||"")};
+ const wishes=()=>{const ws=$("ws"),a=WISH[lang];$("wsc").innerHTML=a.map((x,i)=>`<button type="button" data-wi="${i}" class="${i===a.length-1?"own":""}" aria-pressed="${i===ws.selectedIndex}">${esc(x)}</button>`).join("")};
+ const count=()=>{$("mc").textContent=$("m").value.length+"/160"};
+ const who=()=>{$("who").innerHTML=N().who.map(x=>`<button type="button" data-who="${esc(x)}">${esc(x)}</button>`).join("")};
+ let tt=0;const thumbs=()=>{clearTimeout(tt);tt=setTimeout(()=>{const p=val();$("sw").querySelectorAll("[data-d]").forEach(b=>{let c=b.querySelector("canvas");if(!c){c=document.createElement("canvas");c.width=216;c.height=384;b.prepend(c)}drawCard(c.getContext("2d"),216,384,{...p,d:+b.dataset.d})})},180)};
+ const labels=()=>{document.querySelectorAll("[data-n]").forEach(e=>{const v=N()[e.dataset.n];if(typeof v==="string")e.textContent=v});nav()};
+ const nav=()=>{$("nb").hidden=S===0;$("nx").hidden=S===steps.length-1;$("nxl").textContent=S<steps.length-1?N().next+": "+N()["r"+(S+1)]:""};
+ const go=(n,focus=true)=>{n=Math.max(0,Math.min(steps.length-1,n));if(n===S&&!steps[n].hidden)return;const back=n<S;steps.forEach((s,i)=>{s.hidden=i!==n;s.classList.toggle("back",back)});S=n;
+  rail.forEach((l,i)=>{l.classList.toggle("on",i===n);l.classList.toggle("dn",i<n)});nav();if(n===4)thumbs();
+  const top=R.querySelector(".panel").getBoundingClientRect().top;if(top<0||top>innerHeight*.6)R.querySelector(".panel").scrollIntoView({behavior:quiet?"auto":"smooth",block:"start"});
+  if(focus){const f=steps[n].querySelector("input:not([type=checkbox]):not(.vh),textarea,button[aria-pressed=true],button");f&&f.focus({preventScroll:true})}};
+ $("rail").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
+ $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>go(S+1);
+ $("f").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"&&S<steps.length-1){e.preventDefault();go(S+1)}});
+ $("who").addEventListener("click",e=>{const b=e.target.closest("[data-who]");if(!b)return;$("to").value=b.dataset.who;$("to").dispatchEvent(new Event("input",{bubbles:true}));$("fr").focus()});
+ $("wsc").addEventListener("click",e=>{const b=e.target.closest("[data-wi]");if(!b)return;const ws=$("ws");ws.selectedIndex=+b.dataset.wi;ws.dispatchEvent(new Event("change",{bubbles:true}));$("wsc").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));count();if(b.classList.contains("own"))$("m").focus()});
+ $("m").addEventListener("input",count);
+ $("f").addEventListener("input",()=>{if(S===4)thumbs()});$("f").addEventListener("click",e=>{if(e.target.closest("[data-d]"))acc();if(e.target.closest("[data-w]"))thumbs()});
+ /* language switch re-renders the chips: put our parts back */
+ new MutationObserver(()=>{labels();words();wishes();who();count();acc();thumbs()}).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});
+ /* card tilts toward the pointer */
+ const pv=$("pv"),tl=$("tilt");if(!quiet)pv.addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return;const r=tl.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;tl.classList.add("move");tl.style.setProperty("--ry",((x-.5)*12).toFixed(2)+"deg");tl.style.setProperty("--rx",((.5-y)*9).toFixed(2)+"deg");tl.style.setProperty("--sx",(x*100).toFixed(1)+"%")});
+ pv.addEventListener("pointerleave",()=>{tl.classList.remove("move");tl.style.setProperty("--rx","0deg");tl.style.setProperty("--ry","0deg")});
+ /* sealed: stamp the card, scatter petals, show sharing */
+ const burst=()=>{if(quiet)return;const r=tl.getBoundingClientRect(),d=D[des]||D[0],cs=[...d.fl,"#f2c14e",d.seal];for(let i=0;i<46;i++){const p=document.createElement("i"),a=Math.random()*Math.PI*2,v=120+Math.random()*320;p.className="burst";p.style.left=r.left+r.width/2+"px";p.style.top=r.top+r.height*.45+"px";p.style.background=cs[i%cs.length];p.style.setProperty("--dx",Math.cos(a)*v+"px");p.style.setProperty("--dy",Math.sin(a)*v+160+"px");p.style.setProperty("--r",(Math.random()*720-360)+"deg");document.body.appendChild(p);setTimeout(()=>p.remove(),1500)}};
+ new MutationObserver(()=>{const on=!$("out").hidden;if(on&&!R.classList.contains("done")){R.classList.add("done");burst()}else if(!on)R.classList.remove("done")}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
+ $("edit").onclick=()=>{$("out").hidden=true;go(4,false);R.querySelector(".panel").scrollIntoView({behavior:"smooth",block:"start"})};
+ /* the email is required: it is how the sender learns who was chosen */
+ const emOK=()=>{const w=$("emw");if(!w||w.hidden)return true;const v=$("em").value.trim(),m=$("emm");if(v&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent="";$("em").removeAttribute("aria-invalid");return true}m.textContent=v?N().emBad:N().emReq;$("em").setAttribute("aria-invalid","true");return false};
+ document.addEventListener("submit",e=>{if(e.target!==$("f")||emOK())return;e.preventDefault();e.stopImmediatePropagation();go(3,false);$("em").focus()},true);
+ $("nx").addEventListener("click",e=>{if(S===3&&!emOK()){e.stopImmediatePropagation();$("em").focus()}},true);
+ $("em").addEventListener("input",()=>{if($("emm").textContent)emOK()});
+ labels();words();wishes();who();count();acc();go(0,false);steps.forEach((s,i)=>s.hidden=i!==0)};
 
 
 /* ---------- recipient chooses a home ---------- */
