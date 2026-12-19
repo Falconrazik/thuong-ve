@@ -19,6 +19,114 @@ window.TV_DATA={
  ],
  "stories": [
   {
+   "key": "s-cao-thi-huyen-trang",
+   "type": "story",
+   "id": "cao-thi-huyen-trang",
+   "cat": [
+    "child"
+   ],
+   "art": "ward",
+   "n": "Em Cao Thị Huyền Trang",
+   "m": [
+    "14 tuổi, Nghệ An · Sài Gòn Giải Phóng, HCCG 26-53, 7/12/2026",
+    "14, Nghệ An · Sài Gòn Giải Phóng, HCCG 26-53, December 7, 2026"
+   ],
+   "u": "https://www.sggp.org.vn/nu-sinh-bi-di-dang-mach-mau-nao-gia-dinh-can-tien-chua-tri-post885515.html",
+   "vi": [
+    "Nữ sinh bất tỉnh vì dị dạng mạch máu não, gia đình cạn tiền",
+    "Cao Thị Huyền Trang sinh năm 2012, học lớp 8, nhà ở xã Quỳnh Phú, Nghệ An. Ngày 13/11, Trang bất tỉnh tại nhà. Em được cấp cứu ở Quỳnh Lưu, chuyển lên Nghệ An rồi ra Bệnh viện Nhi Trung ương ở Hà Nội. Bác sĩ chẩn đoán ban đầu tai biến, xuất huyết não do dị dạng mạch máu não bẩm sinh; em cần điều trị và theo dõi lâu dài.\nBố em, anh Cao Xuân Đức, trước đi biển, từ năm 2019 buôn bán hải sản nhỏ, thu nhập không ổn định. Mẹ em, chị Hoàng Thị Hiền, sức yếu nên ở nhà. Nhà có bốn con; các em đang gửi nhờ người thân, và em út sinh năm 2025 cũng đang nằm viện vì viêm phổi.\nGia đình đã gom góp và vay mượn khoảng 60 triệu đồng cho những ngày đầu điều trị.",
+    "Chi phí điều trị lâu dài cho Trang."
+   ],
+   "en": [
+    "A schoolgirl collapsed from a brain blood-vessel malformation",
+    "Cao Thị Huyền Trang, born in 2012, is in 8th grade and lives in Quỳnh Phú commune, Nghệ An. On November 13 she collapsed at home. She was treated in Quỳnh Lưu, moved to Nghệ An, then to the National Children's Hospital in Hà Nội. Doctors' first diagnosis was a stroke and brain haemorrhage from a congenital vascular malformation; she will need long treatment and follow-up.\nHer father, Cao Xuân Đức, used to fish at sea and since 2019 has sold seafood in small amounts, with an unsteady income. Her mother, Hoàng Thị Hiền, is in poor health and stays home. There are four children; the younger ones are staying with relatives, and the youngest, born in 2025, is also in hospital with pneumonia.\nThe family has scraped together and borrowed about 60 million đồng for the first days of treatment.",
+    "Long-term treatment for Trang."
+   ],
+   "ph": "il-cao-thi-huyen-trang",
+   "province": "Nghệ An",
+   "account": {
+    "h": "Báo Sài Gòn Giải Phóng",
+    "r": [
+     "tài khoản của báo; báo chuyển lại cho gia đình",
+     "the newspaper's account; it passes gifts on"
+    ],
+    "n": "3100231438",
+    "b": "BIDV",
+    "memo": [
+     "HCCG: 26-53",
+     "HCCG: 26-53"
+    ],
+    "src": [
+     "Số tài khoản in cuối bài báo Sài Gòn Giải Phóng (BIDV, chi nhánh TP.HCM). Ghi đúng nội dung chuyển khoản để báo chuyển đúng người.",
+     "Copied from the end of the Sài Gòn Giải Phóng article (BIDV, Ho Chi Minh City branch). Use the exact transfer note so the paper can pass it to the right family."
+    ],
+    "u": "https://www.sggp.org.vn/nu-sinh-bi-di-dang-mach-mau-nao-gia-dinh-can-tien-chua-tri-post885515.html"
+   },
+   "tet": {
+    "sl": "s-cao-thi-huyen-trang",
+    "w": [
+     "em Cao Thị Huyền Trang ở Nghệ An",
+     "Cao Thị Huyền Trang in Nghệ An"
+    ]
+   },
+   "date": "2026-12-07",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-le-huynh-anh-thu",
+   "type": "story",
+   "id": "le-huynh-anh-thu",
+   "cat": [
+    "child"
+   ],
+   "art": "mount",
+   "n": "Em Lê Huỳnh Anh Thư",
+   "m": [
+    "học sinh lớp 9, TP.HCM · Sài Gòn Giải Phóng, HCCG 26-54, 11/12/2026",
+    "9th grader, Ho Chi Minh City · Sài Gòn Giải Phóng, HCCG 26-54, December 11, 2026"
+   ],
+   "u": "https://www.sggp.org.vn/cha-gap-nan-con-chong-choi-benh-hiem-ngheo-post886216.html",
+   "vi": [
+    "Cha gặp nạn, con gái chống chọi ung thư máu",
+    "Lê Huỳnh Anh Thư đang học lớp 9, nhà ở xã Châu Đức, TP.HCM. Từ năm 2023 em mắc bạch cầu cấp dòng tủy. Em thường đau nhức xương, nhất là khi trở trời; có đợt bệnh nặng em gầy rộc và phải ngồi xe lăn.\nCả nhà đang ở nhờ căn nhà một người họ hàng cho mượn. Bố em, ông Lê Văn Hân, làm công nhân nhà máy chế biến mủ cao su; mẹ đi làm thuê. Mới đây, khi đi cưa cây thuê, ông Hân bị máy cưa cắt đứt gân cổ tay trái và phải mổ cấp cứu. Anh trai em đã nghỉ việc ở xưởng giày để chuẩn bị đi nghĩa vụ quân sự.\nThu nhập ít ỏi không đủ trả viện phí, gia đình đã vay ngân hàng và vay ngoài với lãi cao.",
+    "Chi phí chữa bệnh cho Thư và trả bớt các khoản vay lãi cao."
+   ],
+   "en": [
+    "Her father injured, a girl fights leukaemia",
+    "Lê Huỳnh Anh Thư is in 9th grade and lives in Châu Đức commune, Ho Chi Minh City. Since 2023 she has had acute myeloid leukaemia. Her bones ache, worst when the weather turns; at times she has grown so thin she needed a wheelchair.\nThe family lives in a house a relative lends them. Her father, Lê Văn Hân, works at a rubber-processing plant; her mother does casual labour. Recently, cutting trees for hire, Mr. Hân severed a tendon in his left wrist with a saw and needed emergency surgery. Her brother has left his job at a shoe factory to prepare for military service.\nTheir small income cannot cover hospital bills, and the family has borrowed from the bank and from lenders at high interest.",
+    "Treatment for Thư and paying down high-interest debts."
+   ],
+   "ph": "il-le-huynh-anh-thu",
+   "province": "TP.HCM",
+   "account": {
+    "h": "Báo Sài Gòn Giải Phóng",
+    "r": [
+     "tài khoản của báo; báo chuyển lại cho gia đình",
+     "the newspaper's account; it passes gifts on"
+    ],
+    "n": "3100231438",
+    "b": "BIDV",
+    "memo": [
+     "HCCG: 26-54",
+     "HCCG: 26-54"
+    ],
+    "src": [
+     "Số tài khoản in cuối bài báo Sài Gòn Giải Phóng (BIDV, chi nhánh TP.HCM). Ghi đúng nội dung chuyển khoản để báo chuyển đúng người.",
+     "Copied from the end of the Sài Gòn Giải Phóng article (BIDV, Ho Chi Minh City branch). Use the exact transfer note so the paper can pass it to the right family."
+    ],
+    "u": "https://www.sggp.org.vn/cha-gap-nan-con-chong-choi-benh-hiem-ngheo-post886216.html"
+   },
+   "tet": {
+    "sl": "s-le-huynh-anh-thu",
+    "w": [
+     "em Lê Huỳnh Anh Thư ở TP.HCM",
+     "Lê Huỳnh Anh Thư in Ho Chi Minh City"
+    ]
+   },
+   "date": "2026-12-11",
+   "checked": "2026-12-19"
+  },
+  {
    "key": "s-vang-ngoc-hoa",
    "type": "story",
    "id": "vang-ngoc-hoa",
@@ -2904,6 +3012,20 @@ window.TV_DATA={
   "il-vang-ngoc-hoa": [
    "núi cao, mẹ và bé gái bên chiếc bánh chưng",
    "high mountains, a mother and small girl beside a bánh chưng",
+   "",
+   "IL",
+   ""
+  ],
+  "il-le-huynh-anh-thu": [
+   "cô bé trên xe lăn, người cha băng cổ tay đứng bên",
+   "a girl in a wheelchair, her father with a bandaged wrist beside her",
+   "",
+   "IL",
+   ""
+  ],
+  "il-cao-thi-huyen-trang": [
+   "giường bệnh bên ô cửa nhìn ra biển",
+   "a hospital bed by a window looking out to sea",
    "",
    "IL",
    ""
