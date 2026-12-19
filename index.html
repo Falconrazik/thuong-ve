@@ -800,7 +800,7 @@ const text=()=>{
  $("chips").innerHTML=C.map(c=>`<button type="button" data-c="${c}">${t[c]}</button>`).join("");
  $("tips").innerHTML=t.tips.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join("");
  const fam=E.flatMap(e=>e.f.map(x=>({...x,e})));
- $("facts").innerHTML=[[fam.length,t.hf1],[fam.length+O.length+A.length,t.hf2],["0",t.hf3]].map(([n,l])=>`<div><dt>${n}</dt><dd>${esc(l)}</dd></div>`).join("");
+ window.factsUpd&&factsUpd();
  const nm=[...fam.map(x=>x.nm),...O.map(x=>x.nm),...A.map(x=>x.n)].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("");$("names").innerHTML=nm+nm;
  stories();
  const nw=E[0].f.find(x=>x.art);
@@ -902,7 +902,7 @@ const drawMap=()=>{const svg=$("lm_svg");if(!svg)return;const i=I();
  const tot=CI.reduce((a,x)=>a+(+x.amount||0),0);$("lm_stats").innerHTML=[[CI.length,lt("s1")],[cities,lt("s2")],[stories,lt("s3")],[fmtM(tot),lt("s4")]].map(([n,l])=>`<div><b>${n}</b>${esc(l)}</div>`).join("");
  $("lm_feed").innerHTML=CI.length?CI.slice(0,6).map(x=>`<li data-p="${esc(SPROV[x.story]||"")}" tabindex="0"><b>${esc(lt("someone")(cname(x.city)))}</b> ${esc(lt("helped"))} ${esc(P[x.story]?.n[i]||"")}<small>${esc(ago(x.created_at))}</small></li>`).join(""):`<li>${esc(lt("none"))}</li>`;
  $("lm_note").textContent=SBON()?lt("live"):lt("local");
- window.hcUpd&&hcUpd();
+ window.hcUpd&&hcUpd();window.factsUpd&&factsUpd();
 };
 /* ---------- map interaction: zoom, pan, province cards ---------- */
 (()=>{const svg=$("lm_svg"),fig=svg.closest("figure"),tip=$("lm_tip"),pop=$("lm_pop");const VD=[-135,-50,890,720],VM=[-60,-50,700,720];let V0=MOBM()?VM:VD,V=[...V0],anim=0;
@@ -940,6 +940,10 @@ const cityOpts=sel=>`<option value="">—</option><optgroup label="${esc(lt("vnG
 const HD=k=>{try{return JSON.parse(localStorage.getItem("tv-did")||"[]").includes(k)}catch(e){return false}};
 const pAmt=v=>{v=String(v||"").toLowerCase().replace(/\s/g,"");if(!v)return 0;const m=v.match(/[\d.,]+/);if(!m)return 0;let n=m[0];const mul=/tỷ|ty|b/.test(v)?1e9:/tr|triệu|trieu|m/.test(v)?1e6:/k|nghìn|ngan|nghin/.test(v)?1e3:1;n=mul>1?parseFloat(n.replace(",", ".")):parseFloat(n.replace(/[.,]/g,""));return isFinite(n)?Math.round(n*mul):0};
 const fmtM=n=>{const v=S.lang==="vi";if(n>=1e9)return(n/1e9).toLocaleString(v?"vi-VN":"en-US",{maximumFractionDigits:1})+(v?" tỷ":"B ₫");if(n>=1e6)return(n/1e6).toLocaleString(v?"vi-VN":"en-US",{maximumFractionDigits:1})+(v?" triệu":"M ₫");return n.toLocaleString(v?"vi-VN":"en-US")+(v?"đ":" ₫")};
+window.factsUpd=()=>{const el=$("facts");if(!el)return;const v=S.lang==="vi",wait=E.reduce((a,e)=>a+e.f.length,0)+O.length+A.filter(x=>!x.done).length,n=CI.length,tot=CI.reduce((a,x)=>a+(+x.amount||0),0),wk=Object.values(SDATE).filter(d=>Date.now()-new Date(d+"T12:00:00")<14*864e5).length;
+ const f=[[wait,v?"người đang chờ được giúp":"people waiting for help"],wk?[wk,v?"câu chuyện mới trong 2 tuần qua":"new stories in the last 2 weeks"]:[n,v?"lượt giúp đã được đánh dấu":"gifts marked so far"],tot?[fmtM(tot),v?"đã gửi về, theo lời người giúp":"sent home, as helpers report"]:[n,v?"lượt giúp đã được đánh dấu":"gifts marked so far"]];
+ if(wk&&!tot)f[2]=[n,v?"lượt giúp đã được đánh dấu":"gifts marked so far"];
+ el.innerHTML=f.map(([a,l])=>`<div><dt>${esc(String(a))}</dt><dd>${esc(l)}</dd></div>`).join("")};
 window.hcUpd=()=>{const v=S.lang==="vi",by={};CI.forEach(x=>{const b=by[x.story]=by[x.story]||{n:0,a:0};b.n++;b.a+=+x.amount||0});document.querySelectorAll("[data-hc]").forEach(e=>{const b=by[e.dataset.hc];e.innerHTML=b?`<b>${b.n}</b> ${v?"người đã giúp":b.n>1?"people helped":"person helped"}${b.a?` · <b>${esc(fmtM(b.a))}</b> ${v?"đã gửi về":"sent home"}`:""}`:esc(v?"Chưa ai đánh dấu. Bạn có thể là người đầu tiên.":"No one has marked this yet. You could be the first.")});document.querySelectorAll("[data-help]").forEach(b=>{const t=T[S.lang];b.textContent=(HD(b.dataset.help)?"✓ ":"♡ ")+t.did;b.classList.toggle("on",HD(b.dataset.help))})};
 let HK="";
 document.addEventListener("click",e=>{const b=e.target.closest("[data-help]");if(b){HK=b.dataset.help;const d=$("hdlg"),i=I(),nm=(P[HK]?.n[i]||"").split(",")[0];$("hd_h").textContent=(S.lang==="vi"?"Cảm ơn bạn đã giúp ":"Thank you for helping ")+nm;const sel=(()=>{try{return localStorage.getItem("tv-city")||""}catch(e){return""}})();$("hd_city").innerHTML=cityOpts(sel);const box=b.closest(".tx")||document,gi=box.querySelector(".gin"),ch=box.querySelector("[data-ga][aria-pressed=true]");const a=pAmt(gi&&gi.value)||(ch?+ch.dataset.ga:0);$("hd_amt").value=a?a.toLocaleString("vi-VN"):"";$("hd_amt").placeholder=S.lang==="vi"?"Ví dụ 200.000":"e.g. 200,000";d.showModal();$("hd_gs").textContent="";if(!$("hd_city").value&&window.TVGEO)geoFill(false);return}if(e.target.closest("[data-hshut]"))$("hdlg").close()});
