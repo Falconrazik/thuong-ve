@@ -312,6 +312,7 @@ const envelope=(c,w,h,u,p,k,bob)=>{if(k>=1)return;const tt=t(),ew=u*620,eh=u*880
  c.fillStyle="#fff4dc";c.textAlign="center";c.textBaseline="alphabetic";font(c,`600 ${u*30}px "Be Vietnam Pro"`);c.fillText(tt.c_env.toUpperCase(),cx,cy+eh*.2);font(c,`italic 700 ${u*52}px "Playfair Display"`);c.fillText(tt.c_from(p.fr||tt.dfr),cx,cy+eh*.2+u*70);
  c.restore()};
 /* st: env, word, txt, foot (0..1 each); full = finished card */
+const bal=(c,t,mw)=>{const n=wrap(c,t,mw).length;if(n<2)return wrap(c,t,mw);let lo=mw*.5,hi=mw;for(let i=0;i<14;i++){const m=(lo+hi)/2;wrap(c,t,m).length>n?lo=m:hi=m}return wrap(c,t,hi)};
 const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],tt=T[p.l]||T.vi,s=byK[p.s],u=w/1080,story=h/w>1.5;
  const prev=lang;lang=p.l;
  c.save();c.textBaseline="alphabetic";bgDraw(c,w,h,d,u,p.d*11+5);
@@ -321,15 +322,15 @@ const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],
  for(const k in Y)Y[k]*=u;
  c.textAlign="center";const cx=w/2;
  c.globalAlpha=cl(st.txt*3);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);c.letterSpacing=u*7+"px";c.fillText(tt.c_top,cx,Y.top);c.letterSpacing="0px";
- c.fillStyle=d.ink;font(c,`italic 700 ${u*62}px "Playfair Display"`);c.fillText(tt.c_to(p.to||tt.dto),cx,Y.to);c.globalAlpha=1;
+ c.fillStyle=d.ink;font(c,`400 ${u*84}px "Water Brush"`);c.fillText(tt.c_to(p.to||tt.dto),cx,Y.to+u*8);c.globalAlpha=1;
  if(st.word>0){const wd=W[p.w][0],sz=Y.ws*(wd.length>4?.74:1);font(c,`400 ${sz}px "Water Brush"`);const mw=c.measureText(wd).width;c.save();c.beginPath();c.rect(cx-mw/2-u*60,Y.word-sz,(mw+u*120)*ease(st.word),sz*1.5);c.clip();c.fillStyle=d.ink;c.fillText(wd,cx,Y.word);c.restore();
   if(st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);seal(c,Math.min(w-u*110,cx+mw/2+u*70),Y.word-sz*.62,u*100,d,.1);c.globalAlpha=1}
   if(p.l==="en"){c.globalAlpha=st.word;c.fillStyle=d.soft;font(c,`italic 700 ${u*30}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,cx,Y.mean);c.globalAlpha=1}}
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*u*30);
-  c.fillStyle=d.ink;font(c,`400 ${u*(story?44:40)}px "Be Vietnam Pro"`);const lh=u*(story?66:58);wrap(c,p.m,u*840).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
+  c.fillStyle=d.ink;font(c,`400 ${u*(story?60:54)}px "Water Brush"`);const lh=u*(story?76:68);bal(c,p.m,u*900).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
   const gy=Y.gift;c.strokeStyle=d.gold;c.lineWidth=u*2;c.beginPath();c.moveTo(cx-u*60,gy-u*76);c.lineTo(cx+u*60,gy-u*76);c.stroke();
-  c.fillStyle=d.soft;font(c,`400 ${u*36}px "Be Vietnam Pro"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),cx,gy);
-  c.fillStyle=d.ink;font(c,`700 ${u*(story?50:44)}px "Playfair Display"`);(s?wrap(c,s.w[p.l==="en"?1:0]+".",u*860):wrap(c,tt.c_chw,u*860)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*70+i*u*(story?62:56)));
+  c.fillStyle=d.soft;font(c,`400 ${u*52}px "Water Brush"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),cx,gy);
+  c.fillStyle=d.ink;font(c,`400 ${u*(story?72:64)}px "Water Brush"`);(s?bal(c,s.w[p.l==="en"?1:0]+".",u*880):bal(c,tt.c_chw,u*880)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*82+i*u*(story?80:72)));
   c.restore()}
  if(st.foot>0){c.globalAlpha=ease(st.foot);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);
   if(p.c>1||p.r.length>1){c.fillText(tt.c_n(p.c).toUpperCase(),cx,Y.chain);if(p.r.length){c.fillStyle=d.ink;font(c,`italic 700 ${u*34}px "Playfair Display"`);c.fillText(p.r.join("  →  "),cx,Y.chain+u*52)}}
