@@ -39,7 +39,7 @@ async function storyName(key: string, en: boolean): Promise<string> {
     const s = list.find((x: { k: string }) => x.k === key);
     if (s) return s.w[en ? 1 : 0];
   } catch { /* fall through */ }
-  return en ? "a family who is waiting" : "một mái nhà đang chờ";
+  return en ? "someone in need" : "một người đang cần giúp";
 }
 
 Deno.serve(async (req) => {

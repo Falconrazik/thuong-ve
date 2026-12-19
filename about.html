@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Về Thương Về</title>
+<meta name="description" content="Thương Về là dự án phi lợi nhuận giúp người Việt ở khắp nơi đọc câu chuyện thật và gửi giúp đỡ thẳng đến tay người đang cần, qua tài khoản chính thức.">
+<meta property="og:title" content="Về Thương Về · Gần hay xa, thương vẫn về đến nhà">
+<meta property="og:description" content="Một dự án phi lợi nhuận: câu chuyện thật, tài khoản chính thức, không một đồng qua tay chúng tôi.">
+<meta property="og:image" content="https://thuongve.org/t/chon.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23a8201a'/%3E%3Cpath d='M16 24s-7-4.4-7-9a4 4 0 0 1 7-2.6A4 4 0 0 1 23 15c0 4.6-7 9-7 9z' fill='%23fff4dc'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts.css">
+<script>try{const m=localStorage.getItem("tv-theme");if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141212);--ink:light-dark(#171313,#efe9df);--soft:light-dark(#5d5650,#aaa298);--line:light-dark(#17131326,#efe9df26);--panel:light-dark(#ebe5da,#1d1a19);--paper:light-dark(#fffdf6,#1b1917);--red:#a8201a;--red2:light-dark(#a8201a,#e0604c);--blue:#2f5f8f;--gold:#e2a33c;--serif:"Playfair Display",Georgia,serif}
+html[data-theme=light]{color-scheme:light}html[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 "Be Vietnam Pro",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;gap:18px;padding:14px max(16px,calc((100vw - 1160px)/2));border-bottom:1.5px solid var(--ink);background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px)}
+.logo{font-family:var(--serif);font-weight:700;font-size:20px;text-decoration:none;margin-right:auto}
+.top a.nl{font-size:14px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none}
+#lang{background:none;border:1.5px solid var(--ink);padding:4px 12px;cursor:pointer;font:inherit;font-size:14px;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+.kick{color:var(--red2);font-weight:600;font-size:13px;letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px}
+h1{font-family:var(--serif);font-size:clamp(40px,6.4vw,78px);line-height:1.04;margin:0 0 20px;letter-spacing:-.01em;text-wrap:balance}
+h1 em{font-family:"Water Brush",var(--serif);font-style:normal;font-weight:400;color:var(--red2)}
+h2{font-family:var(--serif);font-size:clamp(28px,3.6vw,42px);line-height:1.12;margin:0 0 18px;text-wrap:balance}
+h3{font-family:var(--serif);font-size:21px;line-height:1.25;margin:0 0 8px}
+p{margin:0 0 16px}
+.hero{padding:64px 0 48px;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px;align-items:center}
+.lead{font-size:20px;color:var(--soft);max-width:36em}
+.stamp{position:relative;background:var(--paper);padding:34px 32px 28px;border:11px solid;border-image:repeating-linear-gradient(-45deg,#c9492f 0 13px,var(--paper) 13px 22px,var(--blue) 22px 35px,var(--paper) 35px 44px) 11;box-shadow:0 18px 34px #00000022;transform:rotate(1.2deg)}
+.stamp .q{font-family:"Water Brush",cursive;font-size:clamp(30px,3.4vw,42px);line-height:1.25;color:var(--red2);margin:0 0 16px}
+.stamp .s{font-size:15px;color:var(--soft);margin:0}
+.pm{position:absolute;top:-22px;right:18px;width:84px;height:84px;border-radius:50%;border:1.5px solid var(--soft);display:grid;place-content:center;text-align:center;font-size:9px;letter-spacing:.12em;color:var(--soft);transform:rotate(-12deg);background:var(--paper)}
+.pm b{font-family:var(--serif);font-size:18px;letter-spacing:0;color:var(--ink)}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px}
+.me{display:flex;flex-direction:column;gap:14px}
+.av{width:128px;height:128px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6d9a8,#e2a33c 55%,#a8201a);display:grid;place-items:center;font-family:"Water Brush",cursive;font-size:60px;color:#fff4dc;box-shadow:0 10px 24px #a8201a33}
+.me small{font-size:14px;color:var(--soft);line-height:1.5}
+.sig{font-family:"Water Brush",cursive;font-size:40px;color:var(--red2);margin:6px 0 0;line-height:1}
+.letter p{font-size:18px}
+.mission{background:var(--ink);color:var(--bg);padding:64px 0;border:0}
+.mission h2{color:var(--bg)}
+.mission .big{font-family:var(--serif);font-size:clamp(24px,3vw,34px);line-height:1.35;max-width:30em;margin:0}
+.mission .big em{font-style:italic;color:var(--gold)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:8px}
+.card{background:var(--paper);border:1.5px solid var(--line);padding:22px 20px;border-top:4px solid var(--red)}
+.card:nth-child(2){border-top-color:var(--blue)}.card:nth-child(3){border-top-color:var(--gold)}.card:nth-child(4){border-top-color:#4f7d3a}
+.card .n{font-family:var(--serif);font-size:40px;line-height:1;margin:0 0 10px;color:var(--red2)}
+.card p{font-size:15px;color:var(--soft);margin:0}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:s;border:1.5px solid var(--ink)}
+.steps li{list-style:none;padding:26px 24px;border-right:1.5px solid var(--ink);counter-increment:s}
+.steps li:last-child{border-right:0}
+.steps li::before{content:"0" counter(s);display:block;font-family:var(--serif);font-size:15px;font-weight:700;color:var(--red2);letter-spacing:.1em;margin-bottom:10px}
+.steps p{font-size:15px;color:var(--soft);margin:0}
+.steps{padding:0;margin:0}
+.note{background:var(--panel);padding:22px 24px;border-left:4px solid var(--gold);font-size:15px}
+.note p{margin:0}
+.contact{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 22px;background:var(--red);color:#fff;font-weight:600;text-decoration:none;border:0}
+.btn.line{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.acts{display:flex;gap:10px;flex-wrap:wrap}
+footer{padding:28px 0 48px;border-top:1.5px solid var(--ink);font-size:14px;color:var(--soft)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:900px){.hero,.two,.contact{grid-template-columns:minmax(0,1fr)}.hero{gap:40px;padding-top:40px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:minmax(0,1fr)}.steps li{border-right:0;border-bottom:1.5px solid var(--ink)}.steps li:last-child{border-bottom:0}.top a.nl{display:none}}
+@media (max-width:520px){.cards{grid-template-columns:minmax(0,1fr)}body{font-size:16px}.letter p{font-size:17px}}
+</style>
+</head>
+<body>
+<header class="top">
+ <a class="logo" href="./">Thương Về</a>
+ <a class="nl" href="./#stories" data-vi="Câu chuyện" data-en="Stories">Câu chuyện</a>
+ <a class="nl" href="./#map" data-vi="Bản đồ" data-en="Map">Bản đồ</a>
+ <a class="nl" href="tet.html" data-vi="Thiệp Tết" data-en="Tết cards">Thiệp Tết</a>
+ <button id="lang" type="button">English</button>
+</header>
+
+<main class="wrap">
+ <div class="hero">
+  <div>
+   <p class="kick" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</p>
+   <h1 data-vi-html="Gần hay xa, <em>thương</em> vẫn về đến nhà." data-en-html="Near or far, <em>love</em> finds its way home.">Gần hay xa, <em>thương</em> vẫn về đến nhà.</h1>
+   <p class="lead" data-vi="Thương Về là một dự án nhỏ, phi lợi nhuận, giúp người Việt ở khắp nơi đọc câu chuyện thật của những người đang khó khăn, rồi gửi giúp đỡ thẳng đến tay họ, qua tài khoản chính thức." data-en="Thương Về is a small, non-profit project that helps Vietnamese people everywhere read the real stories of people going through hard times, then send help straight to them, through their official accounts.">Thương Về là một dự án nhỏ, phi lợi nhuận, giúp người Việt ở khắp nơi đọc câu chuyện thật của những người đang khó khăn, rồi gửi giúp đỡ thẳng đến tay họ, qua tài khoản chính thức.</p>
+  </div>
+  <div class="stamp" aria-hidden="true">
+   <div class="pm"><span>THƯƠNG VỀ</span><b>2026</b><span>SEATTLE</span></div>
+   <p class="q" data-vi="Ở xa, nhưng lòng vẫn hướng về." data-en="Far away, but the heart still turns home.">Ở xa, nhưng lòng vẫn hướng về.</p>
+   <p class="s" data-vi="Một lá thư gửi từ Seattle về Việt Nam" data-en="A letter from Seattle to Vietnam">Một lá thư gửi từ Seattle về Việt Nam</p>
+  </div>
+ </div>
+
+ <section class="two">
+  <div class="me">
+   <div class="av" aria-hidden="true">H</div>
+   <h2 data-vi="Người làm Thương Về" data-en="Who makes Thương Về">Người làm Thương Về</h2>
+   <small data-vi="Huy Vũ · kỹ sư phần mềm người Việt, đang sống và làm việc ở Seattle, Mỹ." data-en="Huy Vũ · a Vietnamese software engineer living and working in Seattle, USA.">Huy Vũ · kỹ sư phần mềm người Việt, đang sống và làm việc ở Seattle, Mỹ.</small>
+  </div>
+  <div class="letter">
+   <p data-vi="Chào bạn, mình là Huy." data-en="Hi, I'm Huy.">Chào bạn, mình là Huy.</p>
+   <p data-vi="Sống xa nhà, mình hay xem chương trình Mái Ấm Gia Đình Việt và đọc những bài báo về các em nhỏ, các cụ già, những người bán hàng rong đang vất vả từng ngày. Lần nào mình cũng muốn giúp, nhưng lại loay hoay: số tài khoản nằm cuối video hay cuối bài báo, có khi đã cũ, và từ nước ngoài rất khó biết đâu là kênh chính thức." data-en="Living far from home, I often watch Mái Ấm Gia Đình Việt and read news stories about children, elders and street vendors struggling day to day. Every time, I wanted to help, and every time I got stuck: the bank details were buried at the end of a video or an article, sometimes out of date, and from abroad it was hard to tell which channel was official.">Sống xa nhà, mình hay xem chương trình Mái Ấm Gia Đình Việt và đọc những bài báo về các em nhỏ, các cụ già, những người bán hàng rong đang vất vả từng ngày. Lần nào mình cũng muốn giúp, nhưng lại loay hoay: số tài khoản nằm cuối video hay cuối bài báo, có khi đã cũ, và từ nước ngoài rất khó biết đâu là kênh chính thức.</p>
+   <p data-vi="Thương Về ra đời từ đó. Mình gom các câu chuyện thật về một chỗ, kể lại ngắn gọn, chép đúng số tài khoản từ nguồn chính thức và ghi rõ nguồn. Bạn chỉ cần đọc, chọn người mình muốn giúp, rồi chuyển khoản thẳng cho họ, dù bạn ở Hà Nội, Sài Gòn hay ở bên kia đại dương." data-en="That's how Thương Về began. I gather real stories in one place, retell them briefly, copy the bank details exactly from the official source and always cite it. All you need to do is read, choose who you'd like to help, and transfer straight to them, whether you're in Hà Nội, Sài Gòn or across the ocean.">Thương Về ra đời từ đó. Mình gom các câu chuyện thật về một chỗ, kể lại ngắn gọn, chép đúng số tài khoản từ nguồn chính thức và ghi rõ nguồn. Bạn chỉ cần đọc, chọn người mình muốn giúp, rồi chuyển khoản thẳng cho họ, dù bạn ở Hà Nội, Sài Gòn hay ở bên kia đại dương.</p>
+   <p data-vi="Mình làm trang này vào buổi tối và cuối tuần, tự chi trả mọi chi phí. Trang không có quảng cáo, không thu phí, và sẽ không bao giờ nhận tiền thay cho ai." data-en="I build this site in the evenings and on weekends and pay for it myself. There are no ads, no fees, and it will never take money on anyone's behalf.">Mình làm trang này vào buổi tối và cuối tuần, tự chi trả mọi chi phí. Trang không có quảng cáo, không thu phí, và sẽ không bao giờ nhận tiền thay cho ai.</p>
+   <p data-vi="Cảm ơn bạn đã ghé qua. Mong rằng một câu chuyện ở đây sẽ chạm đến bạn." data-en="Thank you for stopping by. I hope one of these stories reaches you.">Cảm ơn bạn đã ghé qua. Mong rằng một câu chuyện ở đây sẽ chạm đến bạn.</p>
+   <p class="sig">Huy</p>
+  </div>
+ </section>
+</main>
+
+<section class="mission">
+ <div class="wrap">
+  <p class="kick" style="color:var(--gold)" data-vi="Sứ mệnh" data-en="Our mission">Sứ mệnh</p>
+  <p class="big" data-vi-html="Để mỗi người Việt, dù ở <em>gần hay xa</em>, đều có thể gửi giúp đỡ thẳng đến tay người đang cần, một cách <em>minh bạch</em> và <em>tử tế</em>." data-en-html="So that every Vietnamese person, <em>near or far</em>, can send help straight to someone in need, <em>transparently</em> and <em>with dignity</em>.">Để mỗi người Việt, dù ở <em>gần hay xa</em>, đều có thể gửi giúp đỡ thẳng đến tay người đang cần, một cách <em>minh bạch</em> và <em>tử tế</em>.</p>
+ </div>
+</section>
+
+<main class="wrap">
+ <section>
+  <h2 data-vi="Bốn điều chúng tôi giữ" data-en="Four promises we keep">Bốn điều chúng tôi giữ</h2>
+  <div class="cards">
+   <div class="card"><p class="n">0đ</p><h3 data-vi="Không nhận tiền" data-en="We never take money">Không nhận tiền</h3><p data-vi="Không một đồng nào đi qua tay chúng tôi. Mọi khoản giúp đỡ đi thẳng vào tài khoản của người cần." data-en="Not a single đồng passes through us. Every gift goes straight into the account of the person in need.">Không một đồng nào đi qua tay chúng tôi. Mọi khoản giúp đỡ đi thẳng vào tài khoản của người cần.</p></div>
+   <div class="card"><p class="n">↗</p><h3 data-vi="Luôn có nguồn" data-en="Always sourced">Luôn có nguồn</h3><p data-vi="Mỗi câu chuyện và số tài khoản đều ghi nguồn chính thức và ngày đối chiếu, để bạn tự kiểm tra." data-en="Every story and account number lists its official source and the date we checked it, so you can verify it yourself.">Mỗi câu chuyện và số tài khoản đều ghi nguồn chính thức và ngày đối chiếu, để bạn tự kiểm tra.</p></div>
+   <div class="card"><p class="n">♡</p><h3 data-vi="Tôn trọng người được giúp" data-en="Dignity first">Tôn trọng người được giúp</h3><p data-vi="Nêu tên như trang gốc, không đăng trường học hay địa chỉ nhà, và kể chuyện bằng sự trân trọng, không bi lụy." data-en="Names are shown as on the original page, never schools or home addresses, and stories are told with respect, not pity.">Nêu tên như trang gốc, không đăng trường học hay địa chỉ nhà, và kể chuyện bằng sự trân trọng, không bi lụy.</p></div>
+   <div class="card"><p class="n">∞</p><h3 data-vi="Miễn phí, mãi mãi" data-en="Free, always">Miễn phí, mãi mãi</h3><p data-vi="Không quảng cáo, không thu phí, không bán dữ liệu. Thương Về là một việc làm vì cộng đồng." data-en="No ads, no fees, no selling data. Thương Về is a labour of love for the community.">Không quảng cáo, không thu phí, không bán dữ liệu. Thương Về là một việc làm vì cộng đồng.</p></div>
+  </div>
+ </section>
+
+ <section>
+  <h2 data-vi="Cách Thương Về hoạt động" data-en="How it works">Cách Thương Về hoạt động</h2>
+  <ol class="steps">
+   <li><h3 data-vi="Đọc câu chuyện thật" data-en="Read a real story">Đọc câu chuyện thật</h3><p data-vi="Câu chuyện từ chương trình truyền hình, báo chí và các quỹ uy tín, được kể lại ngắn gọn kèm video hoặc tranh minh họa." data-en="Stories from TV programmes, newspapers and trusted funds, retold briefly with a video or an illustration.">Câu chuyện từ chương trình truyền hình, báo chí và các quỹ uy tín, được kể lại ngắn gọn kèm video hoặc tranh minh họa.</p></li>
+   <li><h3 data-vi="Gửi thẳng đến người cần" data-en="Give directly">Gửi thẳng đến người cần</h3><p data-vi="Chọn số tiền, quét mã QR bằng app ngân hàng. Tiền đi thẳng đến tài khoản chính thức của gia đình." data-en="Choose an amount and scan the QR code with your banking app. The money goes straight to the family's official account.">Chọn số tiền, quét mã QR bằng app ngân hàng. Tiền đi thẳng đến tài khoản chính thức của gia đình.</p></li>
+   <li><h3 data-vi="Lan tỏa yêu thương" data-en="Pass it on">Lan tỏa yêu thương</h3><p data-vi="Đánh dấu lên Bản đồ yêu thương, hoặc gửi một tấm thiệp Tết để người bạn thương tự chọn người để giúp." data-en="Add a mark to the love map, or send a Tết card so someone you love can choose who to help.">Đánh dấu lên Bản đồ yêu thương, hoặc gửi một tấm thiệp Tết để người bạn thương tự chọn người để giúp.</p></li>
+  </ol>
+ </section>
+
+ <section>
+  <div class="note"><p data-vi="Thương Về là dự án cá nhân, độc lập. Chúng tôi không thuộc và không đại diện cho chương trình Mái Ấm Gia Đình Việt, các tờ báo hay các quỹ được nhắc đến. Chúng tôi chỉ kể lại và dẫn về nguồn chính thức. Hãy luôn kiểm tra tên chủ tài khoản trong app ngân hàng trước khi chuyển." data-en="Thương Về is an independent, personal project. We are not part of, and do not represent, Mái Ấm Gia Đình Việt, the newspapers or the funds mentioned. We only retell their stories and link back to the official source. Always check the account holder's name in your banking app before sending.">Thương Về là dự án cá nhân, độc lập. Chúng tôi không thuộc và không đại diện cho chương trình Mái Ấm Gia Đình Việt, các tờ báo hay các quỹ được nhắc đến. Chúng tôi chỉ kể lại và dẫn về nguồn chính thức. Hãy luôn kiểm tra tên chủ tài khoản trong app ngân hàng trước khi chuyển.</p></div>
+ </section>
+
+ <section class="contact">
+  <div>
+   <h2 data-vi="Cùng làm với chúng tôi" data-en="Get involved">Cùng làm với chúng tôi</h2>
+   <p data-vi="Bạn biết một hoàn cảnh cần được giúp, muốn góp sức dịch thuật, thiết kế, hay muốn hợp tác cùng lan tỏa? Hãy viết cho chúng tôi." data-en="Know someone who needs help, want to help with translation or design, or want to partner with us to spread the word? Write to us.">Bạn biết một hoàn cảnh cần được giúp, muốn góp sức dịch thuật, thiết kế, hay muốn hợp tác cùng lan tỏa? Hãy viết cho chúng tôi.</p>
+   <p><a href="mailto:lienhe@thuongve.org">lienhe@thuongve.org</a></p>
+  </div>
+  <div class="acts">
+   <a class="btn" href="./#stories" data-vi="Đọc câu chuyện" data-en="Read the stories">Đọc câu chuyện</a>
+   <a class="btn line" href="mailto:lienhe@thuongve.org" data-vi="Gửi email" data-en="Email us">Gửi email</a>
+  </div>
+ </section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Thương Về · thuongve.org</span><span data-vi="Không một đồng qua tay chúng tôi." data-en="Not a single đồng passes through us.">Không một đồng qua tay chúng tôi.</span></div></footer>
+
+<script>
+(()=>{let L="vi";try{L=localStorage.getItem("gdn-lang")==="en"?"en":"vi"}catch(e){}
+const apply=()=>{document.documentElement.lang=L;document.querySelectorAll("[data-vi]").forEach(e=>e.textContent=e.dataset[L]);document.querySelectorAll("[data-vi-html]").forEach(e=>e.innerHTML=L==="en"?e.dataset.enHtml:e.dataset.viHtml);document.getElementById("lang").textContent=L==="en"?"Tiếng Việt":"English";document.title=L==="en"?"About · Thương Về":"Về Thương Về"};
+document.getElementById("lang").onclick=()=>{L=L==="en"?"vi":"en";try{localStorage.setItem("gdn-lang",L)}catch(e){}apply()};apply()})();
+</script>
+</body>
+</html>

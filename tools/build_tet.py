@@ -18,7 +18,7 @@ async def main():
         for s in [{"k":"","sl":"chon","w":None}]:
             o=await b.new_page();await o.goto(f"file://{ROOT}/tet.html?og={s['k']}");await o.wait_for_function("window.OG");d=await o.evaluate("window.OG");await o.close()
             open(f"{ROOT}/t/{s['sl']}.jpg","wb").write(base64.b64decode(d.split(",")[1]))
-            desc=f"Ai đó đã giúp {s['w'][0]} thay cho bạn. Mở thiệp để đọc lời chúc Tết." if s["w"] else "Mở thiệp để đọc lời chúc Tết và chọn một mái nhà đang chờ để gửi thương về."
+            desc=f"Ai đó đã giúp {s['w'][0]} thay cho bạn. Mở thiệp để đọc lời chúc Tết." if s["w"] else "Mở thiệp để đọc lời chúc Tết và chọn một người đang cần giúp để gửi thương về."
             dest="../tet.html"+(f"?s={s['k']}" if s["k"] else "")
             e=html.escape
             open(f"{ROOT}/t/{s['sl']}.html","w").write(f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
