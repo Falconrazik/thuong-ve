@@ -2,18 +2,16 @@
 import json,sys
 d=json.load(open(sys.argv[1] if len(sys.argv)>1 else "/tmp/st.json"))
 en={o["key"]:o for o in d["en"]}
-WHO={
- "o-chung-tay-giup-be-bao-quyen-dieu-tri-khop-goi":("o-bao-quyen","em Nguyễn Ngọc Bảo Quyên","Nguyễn Ngọc Bảo Quyên, a young girl having knee surgery"),
- "o-giup-cau-be-k-lu-quach-phau-thuat-ban-tay":("o-k-lu-quach","em K’ Lu Quách ở Đồng Nai","K’ Lu Quách, a little boy in Đồng Nai"),
- "o-chung-tay-ho-tro-kinh-phi-phau-thuat-cho-chau-nguyen-anh-hieu":("o-anh-hieu","em Nguyễn Anh Hiếu ở Đắk Lắk","Nguyễn Anh Hiếu, a boy in Đắk Lắk"),
- "s-le-thi-huong":("s-le-thi-huong","bà Lê Thị Hường ở Cần Thơ","Mrs. Lê Thị Hường in Cần Thơ"),
- "s-ngo-thi-thuong":("s-ngo-thi-thuong","bà Ngô Thị Thương ở Đà Nẵng","Mrs. Ngô Thị Thương in Đà Nẵng"),
- "s-vi-thi-xuan":("s-vi-thi-xuan","cụ Vi Thị Xuân ở Lâm Đồng","Mrs. Vi Thị Xuân, 75, in Lâm Đồng"),
- "s-chua-lam-quang":("s-chua-lam-quang","các cụ ở chùa Lâm Quang","the elders at Lâm Quang pagoda"),
- "s-te-te-cat-tien":("s-te-te-cat-tien","một chú tê tê được cứu ở Cát Tiên","a rescued pangolin at Cát Tiên"),
- "s-gau-chinh":("s-gau-chinh","gấu Chinh ở Ninh Bình","Chinh the rescued bear in Ninh Bình"),
-}
-SKIP={"s-le-van-nuoc"}  # already helped
+import os
+_src=open(os.path.join(os.path.dirname(__file__),"..","data","stories.js")).read()
+DATA=json.loads(_src[_src.index("window.TV_DATA=")+len("window.TV_DATA="):].strip().rstrip(";"))
+BYK={x["key"]:x for x in DATA["stories"]}
+def who(k):
+    x=BYK.get(k,{})
+    if x.get("tet"): return (x["tet"].get("sl",k),x["tet"]["w"][0],x["tet"]["w"][1])
+    nm=x.get("nm") or x.get("n") or k;pr=x.get("province") or x.get("p") or ""
+    return (k,f"{nm} ở {pr}" if pr else nm,f"{nm} in {pr}" if pr else nm)
+SKIP={k for k,x in BYK.items() if x.get("done")}  # already helped
 out=[]
 for o in d["vi"]:
     k=o["key"]
@@ -23,7 +21,7 @@ for o in d["vi"]:
         nm,p=o["n"][0].rsplit(", ",1)
         sl,wv,we=k,f"gia đình em {nm} ở {p}",f"{nm}'s family in {p}"
     else:
-        sl,wv,we=WHO[k]
+        sl,wv,we=who(k)
     rec={"k":k,"id":o["id"],"sl":sl,"w":[wv,we],"t":[o["t"],e["t"]],"x":[o["x"],e["x"]],"m":[o["m"],e["m"]]}
     a=(d.get("ac") or {}).get(o["id"]) or (d.get("ac") or {}).get(k[2:])
     if a and a.get("n"):
