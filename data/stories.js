@@ -2,7 +2,7 @@
    Edit this file to add, update or retire a story, then run:  python3 tools/check_stories.py && python3 tools/build_tet.py
    Field guide: see STORIES.md */
 window.TV_DATA={
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "episodes": [
   {
    "n": 216,
@@ -769,6 +769,887 @@ window.TV_DATA={
     ]
    },
    "date": "2024-05-01"
+  },
+  {
+   "key": "s-nguyen-thi-van",
+   "type": "story",
+   "id": "nguyen-thi-van",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "meal",
+   "n": "Bà Nguyễn Thị Vân",
+   "m": [
+    "66 tuổi, Quảng Trị · VietNamNet, MS 2026.158, 17/6/2026",
+    "66, Quảng Trị · VietNamNet, case 2026.158, June 17, 2026"
+   ],
+   "u": "https://vietnamnet.vn/ngay-nhat-ve-chai-dem-ban-chao-ba-u70-gong-ganh-nuoi-4-chau-mo-coi-2519889.html",
+   "vi": [
+    "Ban ngày nhặt ve chai, ban đêm bán cháo nuôi bốn cháu",
+    "Bà Nguyễn Thị Vân 66 tuổi, ở Quảng Trị. Bốn đứa cháu của bà mồ côi, và giờ chỉ còn bà là chỗ dựa.\nBan ngày bà đi nhặt ve chai, tối đến lại nấu một nồi cháo mang đi bán tới khuya. Mỗi đồng kiếm được đều dành cho cơm ăn và việc học của các cháu.\nTuổi đã cao, sức đã yếu, bà chỉ mong mình còn khỏe đủ lâu để các cháu lớn lên và được đi học đến nơi đến chốn.",
+    "Tiền ăn học cho bốn cháu và chi phí sinh hoạt hằng ngày."
+   ],
+   "en": [
+    "Scrap by day, porridge by night, for four orphaned grandchildren",
+    "Mrs. Nguyễn Thị Vân, 66, lives in Quảng Trị. Her four grandchildren are orphans, and she is now all they have.\nBy day she collects scrap; at night she cooks a pot of porridge and sells it until late. Every đồng goes to their food and schooling.\nShe is old and tired, and her one wish is to stay well long enough for the children to grow up and finish school.",
+    "Food and schooling for four grandchildren, and daily living costs."
+   ],
+   "ph": "il-nguyen-thi-van",
+   "province": "Quảng Trị",
+   "account": {
+    "no": [
+     "Báo VietNamNet in trong bài hai tài khoản nhận ủng hộ: Vietcombank 0011002643148 hoặc VietinBank 114000161718, nội dung \"Ủng hộ MS 2026.158 (4 cháu bé mồ côi)\". Bài không ghi tên chủ tài khoản, nên hãy mở bài gốc để đối chiếu trước khi chuyển: ",
+     "VietNamNet prints two accounts in the article: Vietcombank 0011002643148 or VietinBank 114000161718, note \"Ủng hộ MS 2026.158 (4 cháu bé mồ côi)\". The holder is not named, so open the original to check before sending: "
+    ]
+   },
+   "tet": {
+    "sl": "s-nguyen-thi-van",
+    "w": [
+     "bà Nguyễn Thị Vân ở Quảng Trị",
+     "Mrs. Nguyễn Thị Vân in Quảng Trị"
+    ]
+   },
+   "date": "2026-06-17",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-nguyen-thi-be",
+   "type": "story",
+   "id": "nguyen-thi-be",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "meal",
+   "n": "Cụ Nguyễn Thị Bê",
+   "m": [
+    "84 tuổi, TP.HCM · Thanh Niên, 23/11/2026",
+    "84, Ho Chi Minh City · Thanh Niên, November 23, 2026"
+   ],
+   "u": "https://thanhnien.vn/cu-ba-84-tuoi-di-bo-ban-banh-cam-nuoi-2-chau-co-song-sinh-mo-coi-me-185261119125650867.htm",
+   "vi": [
+    "84 tuổi, đi bộ bán bánh cam nuôi hai chắt mồ côi",
+    "Cụ Nguyễn Thị Bê 84 tuổi, sống ở phường Tân Hưng, TP.HCM. Mỗi ngày cụ đi bộ bán bánh cam, kiếm được khoảng 70.000 đồng.\nSố tiền ấy nuôi hai đứa chắt sinh đôi đã mồ côi mẹ. Ở cái tuổi người khác được con cháu phụng dưỡng, cụ vẫn phải tự đi từng con hẻm để các cháu có bữa cơm.",
+    "Tiền ăn, sữa và học hành cho hai chắt."
+   ],
+   "en": [
+    "At 84, she walks the streets selling bánh cam for twin great-grandsons",
+    "Mrs. Nguyễn Thị Bê, 84, lives in Tân Hưng ward, Ho Chi Minh City. Each day she walks the streets selling bánh cam and earns about 70,000 đồng.\nThat money feeds her twin great-grandsons, whose mother has died. At an age when others are cared for, she still walks alley after alley so the boys have a meal.",
+    "Food, milk and schooling for the twins."
+   ],
+   "ph": "il-nguyen-thi-be",
+   "province": "TP.HCM",
+   "account": {
+    "no": [
+     "Bài báo không nêu cách ủng hộ. Bạn có thể mở bài gốc và liên hệ báo Thanh Niên để hỏi: ",
+     "The article gives no way to donate. Open the original and contact Thanh Niên to ask: "
+    ]
+   },
+   "tet": {
+    "sl": "s-nguyen-thi-be",
+    "w": [
+     "cụ Nguyễn Thị Bê ở TP.HCM",
+     "Mrs. Nguyễn Thị Bê in Ho Chi Minh City"
+    ]
+   },
+   "date": "2026-11-23",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-ngo-thi-tan",
+   "type": "story",
+   "id": "ngo-thi-tan",
+   "cat": [
+    "elder"
+   ],
+   "art": "lamp",
+   "n": "Cụ Ngô Thị Tần",
+   "m": [
+    "78 tuổi, Nghệ An · Thanh Niên, 10/11/2026",
+    "78, Nghệ An · Thanh Niên, November 10, 2026"
+   ],
+   "u": "https://thanhnien.vn/xot-long-canh-ba-cu-nuoi-3-chau-ngoai-185261109232410295.htm",
+   "vi": [
+    "78 tuổi, một mình nuôi ba cháu ngoại",
+    "Cụ Ngô Thị Tần 78 tuổi, ở Nghệ An, đang một mình nuôi ba đứa cháu ngoại.\nTuổi già, sức yếu, nhưng ba đứa trẻ chỉ còn trông vào bà. Mỗi bữa cơm, mỗi cuốn vở của các cháu đều là nỗi lo của cụ.",
+    "Tiền ăn và học cho ba cháu."
+   ],
+   "en": [
+    "At 78, raising three grandchildren alone",
+    "Mrs. Ngô Thị Tần, 78, lives in Nghệ An and is raising her three grandchildren on her own.\nShe is old and frail, but the children have no one else. Every meal and every school notebook is her worry.",
+    "Food and schooling for three grandchildren."
+   ],
+   "ph": "il-ngo-thi-tan",
+   "province": "Nghệ An",
+   "account": {
+    "h": "Báo Thanh Niên",
+    "r": [
+     "tài khoản của báo; báo chuyển lại cho cụ",
+     "the newspaper's account; it passes gifts on"
+    ],
+    "n": "6868866868",
+    "b": "Vietcombank",
+    "memo": [
+     "Giúp đỡ cụ Ngô Thị Tần",
+     "Giúp đỡ cụ Ngô Thị Tần"
+    ],
+    "src": [
+     "Số tài khoản in cuối bài báo Thanh Niên (chi nhánh Tân Định).",
+     "Copied from the end of the Thanh Niên article (Tân Định branch)."
+    ],
+    "u": "https://thanhnien.vn/xot-long-canh-ba-cu-nuoi-3-chau-ngoai-185261109232410295.htm"
+   },
+   "tet": {
+    "sl": "s-ngo-thi-tan",
+    "w": [
+     "cụ Ngô Thị Tần ở Nghệ An",
+     "Mrs. Ngô Thị Tần in Nghệ An"
+    ]
+   },
+   "date": "2026-11-10",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-dang-thi-hoa",
+   "type": "story",
+   "id": "dang-thi-hoa",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "meal",
+   "n": "Cụ Đặng Thị Hoa",
+   "m": [
+    "83 tuổi, TP.HCM · Thanh Niên, 21/5/2026",
+    "83, Ho Chi Minh City · Thanh Niên, May 21, 2026"
+   ],
+   "u": "https://thanhnien.vn/cu-ba-83-tuoi-lung-cong-ban-banh-muu-sinh-uoc-duoc-gui-con-trai-xau-so-vao-chua-185260516120533065.htm",
+   "vi": [
+    "Lưng còng bán bánh, mong gửi tro cốt con trai vào chùa",
+    "Cụ Đặng Thị Hoa 83 tuổi, lưng đã còng, vẫn đi bán bánh tai yến, bánh xếp ở khu Khánh Hội, TP.HCM.\nCon trai cụ mất, để lại khoản nợ tiền lo tang. Điều cụ mong nhất bây giờ là trả xong nợ và gửi được tro cốt của con vào chùa cho yên lòng.",
+    "Trả nợ tiền tang lễ và gửi tro cốt con trai vào chùa."
+   ],
+   "en": [
+    "Bent with age, she sells cakes to lay her son to rest",
+    "Mrs. Đặng Thị Hoa, 83, is bent with age but still sells bánh tai yến and bánh xếp around Khánh Hội, Ho Chi Minh City.\nHer son died and left a funeral debt. Her greatest wish is to pay it off and place his ashes in a pagoda.",
+    "Paying the funeral debt and placing her son's ashes in a pagoda."
+   ],
+   "ph": "il-dang-thi-hoa",
+   "province": "TP.HCM",
+   "account": {
+    "h": "Báo Thanh Niên",
+    "r": [
+     "tài khoản của báo; báo chuyển lại cho cụ",
+     "the newspaper's account; it passes gifts on"
+    ],
+    "n": "6868866868",
+    "b": "Vietcombank",
+    "memo": [
+     "Giúp đỡ bà Đặng Thị Hoa",
+     "Giúp đỡ bà Đặng Thị Hoa"
+    ],
+    "src": [
+     "Số tài khoản in cuối bài báo Thanh Niên (chi nhánh Tân Định).",
+     "Copied from the end of the Thanh Niên article (Tân Định branch)."
+    ],
+    "u": "https://thanhnien.vn/cu-ba-83-tuoi-lung-cong-ban-banh-muu-sinh-uoc-duoc-gui-con-trai-xau-so-vao-chua-185260516120533065.htm"
+   },
+   "tet": {
+    "sl": "s-dang-thi-hoa",
+    "w": [
+     "cụ Đặng Thị Hoa ở TP.HCM",
+     "Mrs. Đặng Thị Hoa in Ho Chi Minh City"
+    ]
+   },
+   "date": "2026-05-21",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-lam-thuy-loan",
+   "type": "story",
+   "id": "lam-thuy-loan",
+   "cat": [
+    "vendor"
+   ],
+   "art": "ticket",
+   "n": "Chị Lâm Thúy Loan",
+   "m": [
+    "sinh năm 1980, Cần Thơ · Dân trí, mã số 6145, 5/11/2026",
+    "born 1980, Cần Thơ · Dân trí, case 6145, November 5, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/me-don-than-ban-tung-to-ve-so-mong-co-tien-cuu-con-trai-u-nao-20261029144951055.htm",
+   "vi": [
+    "Bán từng tờ vé số, mong đủ tiền mổ cho con",
+    "Chị Lâm Thúy Loan sinh năm 1980, một mình nuôi con ở Cần Thơ bằng nghề bán vé số.\nCon trai chị, bé Hưng sinh năm 2024, bị u não và cần mổ lần thứ hai. Mỗi tờ vé số bán được chỉ lời vài nghìn đồng, quá xa so với chi phí điều trị.",
+    "Chi phí phẫu thuật lần hai và điều trị cho bé Hưng."
+   ],
+   "en": [
+    "Selling lottery tickets one by one for her son's surgery",
+    "Ms. Lâm Thúy Loan, born 1980, raises her son alone in Cần Thơ by selling lottery tickets.\nHer son Hưng, born in 2024, has a brain tumor and needs a second operation. Each ticket earns her a few thousand đồng, far from what treatment costs.",
+    "Costs of Hưng's second surgery and treatment."
+   ],
+   "ph": "il-lam-thuy-loan",
+   "w": [
+    "Hãy gọi báo Dân trí (0973 567 567) và đọc mã số 6145 để hỏi cách gửi.",
+    "Call Dân trí (0973 567 567) with case number 6145 to ask how to give."
+   ],
+   "province": "Cần Thơ",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6145: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6145: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-lam-thuy-loan",
+    "w": [
+     "chị Lâm Thúy Loan và bé Hưng ở Cần Thơ",
+     "Ms. Lâm Thúy Loan and little Hưng in Cần Thơ"
+    ]
+   },
+   "date": "2026-11-05",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-doi-thi-hoa",
+   "type": "story",
+   "id": "doi-thi-hoa",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "pole",
+   "n": "Bà Đới Thị Hòa",
+   "m": [
+    "68 tuổi, bán hàng rong ở Hà Nội · Phụ nữ Việt Nam, 22/8/2026",
+    "68, street vendor in Hà Nội · Phụ nữ Việt Nam, August 22, 2026"
+   ],
+   "u": "https://phunuvietnam.vn/nhung-nguoi-me-chua-mot-ngay-ngoi-nghi-238260818143706101.htm",
+   "vi": [
+    "Gánh hàng giữa phố, lo cho đứa cháu bị ung thư",
+    "Bà Đới Thị Hòa 68 tuổi, quê Thanh Hóa, ra Hà Nội bán hàng rong. Mỗi ngày bà kiếm khoảng 200.000 đồng, trong khi tiền thuê trọ ở chung đã hơn 2 triệu đồng mỗi tháng.\nĐứa cháu nội mới khoảng một tuổi của bà bị ung thư. Bà vẫn gánh hàng đi mỗi ngày, vì nghỉ một hôm là thiếu một phần tiền chữa bệnh cho cháu.",
+    "Tiền chữa bệnh cho cháu và tiền trọ."
+   ],
+   "en": [
+    "Carrying her pole through Hà Nội for a grandson with cancer",
+    "Mrs. Đới Thị Hòa, 68, from Thanh Hóa, sells goods on the streets of Hà Nội. She earns about 200,000 đồng a day, while her shared room costs over 2 million a month.\nHer grandson, about a year old, has cancer. She carries her pole every day, because a day off means less for his treatment.",
+    "Treatment for her grandson, and rent."
+   ],
+   "ph": "il-doi-thi-hoa",
+   "province": "Hà Nội",
+   "account": {
+    "no": [
+     "Bài báo không nêu cách ủng hộ. Hãy mở bài gốc và liên hệ báo Phụ nữ Việt Nam để hỏi: ",
+     "The article gives no way to donate. Open the original and contact Phụ nữ Việt Nam to ask: "
+    ]
+   },
+   "tet": {
+    "sl": "s-doi-thi-hoa",
+    "w": [
+     "bà Đới Thị Hòa ở Hà Nội",
+     "Mrs. Đới Thị Hòa in Hà Nội"
+    ]
+   },
+   "date": "2026-08-22",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-tran-thi-phan",
+   "type": "story",
+   "id": "tran-thi-phan",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "temple",
+   "n": "Bà Trần Thị Phận",
+   "m": [
+    "84 tuổi, TP.HCM · Thanh Niên, 17/12/2026",
+    "84, Ho Chi Minh City · Thanh Niên, December 17, 2026"
+   ],
+   "u": "https://thanhnien.vn/ba-ngoai-84-tuoi-ban-nhang-nuoi-chau-tot-nghiep-dai-hoc-loai-xuat-sac-185261207132102785.htm",
+   "vi": [
+    "Bán nhang nuôi cháu tốt nghiệp xuất sắc",
+    "Bà Trần Thị Phận 84 tuổi tự tay làm nhang và bán gần chợ Bình Điền, TP.HCM. Bằng những bó nhang ấy, bà nuôi đứa cháu ngoại khôn lớn.\nNăm nay cháu tốt nghiệp đại học loại xuất sắc. Đây là một câu chuyện vui: không cần quyên góp, nhưng nếu đi ngang chợ Bình Điền, ghé mua một bó nhang của bà là một cách nói lời cảm ơn.",
+    "Không kêu gọi quyên góp. Mua nhang ủng hộ bà là đủ."
+   ],
+   "en": [
+    "Selling incense, she raised a grandson to graduate with honors",
+    "Mrs. Trần Thị Phận, 84, makes incense by hand and sells it near Bình Điền market in Ho Chi Minh City. With those bundles she raised her grandson.\nThis year he graduated from university with honors. It is a happy story: no appeal, but if you pass Bình Điền market, buying a bundle from her is a way to say thank you.",
+    "No appeal. Buying her incense is enough."
+   ],
+   "ph": "il-tran-thi-phan",
+   "province": "TP.HCM",
+   "account": {
+    "no": [
+     "Bài báo không kêu gọi quyên góp. Cách giúp tốt nhất là mua nhang của bà gần chợ Bình Điền. Đọc thêm: ",
+     "The article makes no appeal. The best way to help is to buy her incense near Bình Điền market. Read more: "
+    ]
+   },
+   "tet": {
+    "sl": "s-tran-thi-phan",
+    "w": [
+     "bà Trần Thị Phận ở TP.HCM",
+     "Mrs. Trần Thị Phận in Ho Chi Minh City"
+    ]
+   },
+   "date": "2026-12-17",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-luong-thi-ngoc-bich",
+   "type": "story",
+   "id": "luong-thi-ngoc-bich",
+   "cat": [
+    "vendor",
+    "elder"
+   ],
+   "art": "pole",
+   "n": "Bà cháu Ngọc Bích",
+   "m": [
+    "Sầm Sơn, Thanh Hóa · VnExpress, 5/8/2026",
+    "Sầm Sơn, Thanh Hóa · VnExpress, August 5, 2026"
+   ],
+   "u": "https://vnexpress.net/mon-qua-cua-nhung-nguoi-dung-cho-co-be-mo-coi-ban-rau-5105158.html",
+   "vi": [
+    "Cô bé bán rau cùng bà đã được giúp",
+    "Lường Thị Ngọc Bích 14 tuổi mồ côi, cùng bà ngoại Cao Thị Nguyệt 74 tuổi bán trứng và măng ở Sầm Sơn, Thanh Hóa.\nSau khi câu chuyện được đăng, nhiều người đã gửi giúp khoảng 40 triệu đồng, kèm một chiếc xe đạp và bàn học cho Bích. Thương Về giữ câu chuyện ở đây như một lời cảm ơn những người đã cho đi.",
+    "Đã được giúp, không cần gửi thêm."
+   ],
+   "en": [
+    "The girl who sells vegetables with her grandmother has been helped",
+    "Lường Thị Ngọc Bích, 14 and orphaned, sells eggs and bamboo shoots with her grandmother Cao Thị Nguyệt, 74, in Sầm Sơn, Thanh Hóa.\nAfter the story ran, readers sent about 40 million đồng, plus a bicycle and a study desk. Thương Về keeps it here as a thank-you to those who gave.",
+    "Already helped; no need to send more."
+   ],
+   "ph": "il-luong-thi-ngoc-bich",
+   "province": "Thanh Hóa",
+   "account": {
+    "no": [
+     "Câu chuyện đã khép lại: Bích đã nhận được giúp đỡ. Đọc bài gốc: ",
+     "This story is complete: Bích has been helped. Read the original: "
+    ]
+   },
+   "done": 1,
+   "date": "2026-08-05",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-vu-thi-loan",
+   "type": "story",
+   "id": "vu-thi-loan",
+   "cat": [
+    "elder"
+   ],
+   "art": "lamp",
+   "n": "Bà Vũ Thị Loan",
+   "m": [
+    "67 tuổi, Thanh Hóa · Dân trí, mã số 6176, 5/12/2026",
+    "67, Thanh Hóa · Dân trí, case 6176, December 5, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/me-67-tuoi-cam-co-so-do-3-nam-rong-chay-chua-cho-con-20261205070708922.htm",
+   "vi": [
+    "Mẹ 67 tuổi cầm cố nhà, ba năm chạy chữa cho con",
+    "Bà Vũ Thị Loan 67 tuổi, ở Thanh Hóa. Con trai bà, anh Nguyễn Văn Bính sinh năm 1986, bị liệt sau một tai nạn năm 2023.\nBa năm qua, bà đã chi khoảng 400 triệu đồng để chữa trị cho con và phải cầm cố cả sổ đỏ. Giờ bà vẫn ngày ngày chăm con, lo từng bữa ăn, từng lần thuốc.",
+    "Chi phí điều trị, phục hồi và sinh hoạt cho hai mẹ con."
+   ],
+   "en": [
+    "At 67, she mortgaged her home to care for her son",
+    "Mrs. Vũ Thị Loan, 67, lives in Thanh Hóa. Her son Nguyễn Văn Bính, born 1986, has been paralysed since an accident in 2023.\nOver three years she has spent about 400 million đồng on his care and had to mortgage the family home. She still looks after him every day, every meal and every dose.",
+    "Treatment, rehabilitation and living costs for mother and son."
+   ],
+   "ph": "il-vu-thi-loan",
+   "w": [
+    "Hãy gọi báo Dân trí (0973 567 567) và đọc mã số 6176 để hỏi cách gửi.",
+    "Call Dân trí (0973 567 567) with case number 6176 to ask how to give."
+   ],
+   "province": "Thanh Hóa",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 6176: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 6176: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-vu-thi-loan",
+    "w": [
+     "bà Vũ Thị Loan ở Thanh Hóa",
+     "Mrs. Vũ Thị Loan in Thanh Hóa"
+    ]
+   },
+   "date": "2026-12-05",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-nguyen-thi-thuy",
+   "type": "story",
+   "id": "nguyen-thi-thuy",
+   "cat": [
+    "elder"
+   ],
+   "art": "heart",
+   "n": "Bà Nguyễn Thị Thủy",
+   "m": [
+    "sinh năm 1946, Bắc Ninh · Dân trí, mã số 6100, 1/11/2026",
+    "born 1946, Bắc Ninh · Dân trí, case 6100, November 1, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/hon-234-trieu-dong-thap-len-hy-vong-cho-nguoi-ba-80-tuoi-cham-chau-bai-nao-20261031210401398.htm",
+   "vi": [
+    "Hơn 234 triệu đồng đến với bà và cháu",
+    "Bà Nguyễn Thị Thủy sinh năm 1946, ở Bắc Ninh, ngày đêm chăm cháu nội Ngô Duy Hiếu sinh năm 2024 bị bại não.\nBạn đọc báo Dân trí đã gửi 234.554.124 đồng, và số tiền đã được trao tận tay bà. Thương Về giữ câu chuyện ở đây như một lời cảm ơn.",
+    "Đã được giúp, không cần gửi thêm."
+   ],
+   "en": [
+    "More than 234 million đồng reached her and her grandson",
+    "Mrs. Nguyễn Thị Thủy, born 1946, in Bắc Ninh, cares day and night for her grandson Ngô Duy Hiếu, born 2024, who has cerebral palsy.\nDân trí readers gave 234,554,124 đồng, which was handed to her. Thương Về keeps the story here as a thank-you.",
+    "Already helped; no need to send more."
+   ],
+   "ph": "il-nguyen-thi-thuy",
+   "province": "Bắc Ninh",
+   "account": {
+    "no": [
+     "Câu chuyện đã khép lại. Đọc bài gốc: ",
+     "This story is complete. Read the original: "
+    ]
+   },
+   "done": 1,
+   "date": "2026-11-01",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-bon-gau-bach-ma",
+   "type": "story",
+   "id": "bon-gau-bach-ma",
+   "cat": [
+    "animal"
+   ],
+   "art": "bear",
+   "n": "Bốn chú gấu ở Bạch Mã",
+   "m": [
+    "Huế · Animals Asia, 27/5/2026",
+    "Huế · Animals Asia, May 27, 2026"
+   ],
+   "u": "https://www.animalsasia.org/four-bears-rescued-after-voluntary-transfer-from-ho-chi-minh-city/",
+   "vi": [
+    "Sầu Riêng, Măng Cụt, Mít và Bòn Bon đã về rừng Bạch Mã",
+    "Bốn chú gấu, hai gấu ngựa và hai gấu chó, đều đã hơn 20 tuổi, được một cơ sở ở TP.HCM tự nguyện giao lại. Animals Asia đặt tên các chú theo bốn loại trái cây: Durian, Mangosteen, Jackfruit và Langsat.\nCác chú được đưa ra trung tâm cứu hộ ở Vườn quốc gia Bạch Mã, Huế. Langsat đã mất thị lực một bên mắt, Mangosteen bị mất một phần bàn chân trước. Sau hơn hai mươi năm, giờ các chú mới được chạm chân lên cỏ.",
+    "Thức ăn, chăm sóc thú y và nơi ở bán hoang dã cho gấu già."
+   ],
+   "en": [
+    "Durian, Mangosteen, Jackfruit and Langsat reach Bạch Mã",
+    "Four bears, two moon bears and two sun bears, all over 20, were voluntarily handed over by a business in Ho Chi Minh City. Animals Asia named them after fruits: Durian, Mangosteen, Jackfruit and Langsat.\nThey were taken to the sanctuary at Bạch Mã National Park in Huế. Langsat has lost sight in one eye, and Mangosteen is missing part of a forepaw. After two decades, they can finally feel grass underfoot.",
+    "Food, veterinary care and a semi-wild home for elderly bears."
+   ],
+   "go": "https://www.animalsasia.org/",
+   "province": "Huế",
+   "account": {
+    "no": [
+     "Animals Asia nhận ủng hộ qua trang web chính thức (animalsasia.org, nút Donate). Thương Về chưa xác minh được số tài khoản trong nước nên không ghi số ở đây.",
+     "Animals Asia takes gifts on its official site (animalsasia.org, Donate button). Thương Về could not verify a Vietnamese bank account, so none is listed here."
+    ]
+   },
+   "video": "_xMP-8LBNK8",
+   "vc": [
+    "Video của Animals Asia (kênh chính thức) về những chú gấu đầu tiên đến khu bảo tồn mới ở Bạch Mã.",
+    "Animals Asia's official video of the first bears arriving at the new Bạch Mã sanctuary."
+   ],
+   "tet": {
+    "sl": "s-bon-gau-bach-ma",
+    "w": [
+     "bốn chú gấu ở Bạch Mã",
+     "four rescued bears at Bạch Mã"
+    ]
+   },
+   "date": "2026-05-27",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-gau-millie",
+   "type": "story",
+   "id": "gau-millie",
+   "cat": [
+    "animal"
+   ],
+   "art": "bear",
+   "n": "Gấu Millie",
+   "m": [
+    "Animals Asia, tháng 12/2026",
+    "Animals Asia, December 2026"
+   ],
+   "u": "https://www.youtube.com/watch?v=R5qB9LgpzRc",
+   "vi": [
+    "26 năm trong lồng, lần đầu bước ra ngoài",
+    "Hơn 9.000 buổi sáng, gấu ngựa Millie thức dậy trong cùng một chiếc lồng chật ở một trại nuôi gấu lấy mật.\nTháng 12/2026, Animals Asia đã đưa Millie ra khỏi trại. Trong video, lần đầu tiên sau 26 năm, Millie rụt rè bước lên cỏ, đào bới tìm đồ ăn và tự quyết mình muốn ở trong hay ra ngoài.",
+    "Ủng hộ để cứu những chú gấu cuối cùng còn bị nhốt ở Việt Nam."
+   ],
+   "en": [
+    "26 years in a cage, and her first steps outside",
+    "For more than 9,000 mornings, moon bear Millie woke up in the same tiny cage on a bear bile farm.\nIn December 2026 Animals Asia brought her out. In the video, for the first time in 26 years, she steps carefully onto grass, forages for food, and chooses for herself whether to stay in or go out.",
+    "Support to rescue the last bears still caged in Vietnam."
+   ],
+   "go": "https://www.animalsasia.org/",
+   "account": {
+    "no": [
+     "Animals Asia nhận ủng hộ qua trang web chính thức (animalsasia.org, nút Donate). Thương Về chưa xác minh được số tài khoản trong nước nên không ghi số ở đây.",
+     "Animals Asia takes gifts on its official site (animalsasia.org, Donate button). Thương Về could not verify a Vietnamese bank account, so none is listed here."
+    ]
+   },
+   "video": "R5qB9LgpzRc",
+   "vc": [
+    "Video của Animals Asia (kênh chính thức), tháng 12/2026.",
+    "Animals Asia's official video, December 2026."
+   ],
+   "tet": {
+    "sl": "s-gau-millie",
+    "w": [
+     "gấu Millie và những chú gấu còn bị nhốt",
+     "Millie and the bears still in cages"
+    ]
+   },
+   "date": "2026-12-14",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-gau-oriole-cuckoo",
+   "type": "story",
+   "id": "gau-oriole-cuckoo",
+   "cat": [
+    "animal"
+   ],
+   "art": "bear",
+   "n": "Gấu Oriole và Cuckoo",
+   "m": [
+    "Nghệ An → Bạch Mã · dtinews, 22/4/2026",
+    "Nghệ An → Bạch Mã · dtinews, April 22, 2026"
+   ],
+   "u": "https://dtinews.dantri.com.vn/vietnam-today/two-captive-bears-handed-over-after-20-years-in-nghe-an-20260422214644953.htm",
+   "vi": [
+    "Hai mươi năm trong lồng ở Nghệ An",
+    "Oriole và Cuckoo là hai gấu cái, mỗi chú nặng khoảng 90 kg, đã sống hơn 20 năm trong lồng ở xã Quang Đồng, Nghệ An.\nTháng 4/2026, hai chú được giao lại và đưa vào Vườn quốc gia Bạch Mã. Lần đầu sau hai thập kỷ, hai chú có cỏ, có cây và có nhau ngoài song sắt.",
+    "Chăm sóc lâu dài cho gấu được cứu."
+   ],
+   "en": [
+    "Twenty years in a cage in Nghệ An",
+    "Oriole and Cuckoo are two female bears of about 90 kg each, kept in cages for more than 20 years in Quang Đồng commune, Nghệ An.\nIn April 2026 they were handed over and taken to Bạch Mã National Park. For the first time in two decades, they have grass, trees and each other beyond the bars.",
+    "Long-term care for rescued bears."
+   ],
+   "ph": "il-gau-oriole-cuckoo",
+   "province": "Huế",
+   "account": {
+    "no": [
+     "Bài báo không kêu gọi quyên góp cho riêng các chú gấu này. Nếu muốn giúp những chú gấu còn bị nhốt, hãy ủng hộ qua trang chính thức của Animals Asia hoặc FOUR PAWS.",
+     "The article makes no appeal for these bears. To help bears still in cages, give through the official sites of Animals Asia or FOUR PAWS."
+    ]
+   },
+   "tet": {
+    "sl": "s-gau-oriole-cuckoo",
+    "w": [
+     "gấu Oriole và Cuckoo",
+     "bears Oriole and Cuckoo"
+    ]
+   },
+   "date": "2026-04-22",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-gau-odyssey",
+   "type": "story",
+   "id": "gau-odyssey",
+   "cat": [
+    "animal"
+   ],
+   "art": "bear",
+   "n": "Gấu Odyssey",
+   "m": [
+    "Hà Nội → Bạch Mã · VietnamPlus, 8/7/2026",
+    "Hà Nội → Bạch Mã · VietnamPlus, July 8, 2026"
+   ],
+   "u": "https://en.vietnamplus.vn/rescued-asiatic-black-bear-finds-sanctuary-at-bach-ma-national-park-post352144.vnp",
+   "vi": [
+    "Từ năm 2010 đến nay, lần đầu có một khoảng trời",
+    "Odyssey là gấu ngựa cái khoảng 20 tuổi, nặng 80 đến 90 kg, bị nuôi nhốt ở Phúc Thọ, Hà Nội từ năm 2010.\nTháng 7/2026, Odyssey được chuyển đến khu bảo tồn ở Vườn quốc gia Bạch Mã. Cái tên Odyssey, chuyến hành trình dài, rất hợp với một chú gấu đã chờ mười sáu năm để được về.",
+    "Chăm sóc lâu dài cho gấu được cứu."
+   ],
+   "en": [
+    "Caged since 2010, now under open sky",
+    "Odyssey is a female moon bear of about 20, weighing 80 to 90 kg, kept captive in Phúc Thọ, Hà Nội since 2010.\nIn July 2026 she was moved to the sanctuary at Bạch Mã National Park. Her name, a long journey, suits a bear who waited sixteen years to come home.",
+    "Long-term care for rescued bears."
+   ],
+   "ph": "il-gau-odyssey",
+   "province": "Huế",
+   "account": {
+    "no": [
+     "Bài báo không kêu gọi quyên góp cho riêng các chú gấu này. Nếu muốn giúp những chú gấu còn bị nhốt, hãy ủng hộ qua trang chính thức của Animals Asia hoặc FOUR PAWS.",
+     "The article makes no appeal for these bears. To help bears still in cages, give through the official sites of Animals Asia or FOUR PAWS."
+    ]
+   },
+   "tet": {
+    "sl": "s-gau-odyssey",
+    "w": [
+     "gấu Odyssey ở Bạch Mã",
+     "Odyssey the bear at Bạch Mã"
+    ]
+   },
+   "date": "2026-07-08",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-gau-lili-lulu-lac",
+   "type": "story",
+   "id": "gau-lili-lulu-lac",
+   "cat": [
+    "animal"
+   ],
+   "art": "bear",
+   "n": "Gấu Lili, Lulu và Lạc",
+   "m": [
+    "Ninh Bình · FOUR PAWS, cập nhật tháng 5/2026",
+    "Ninh Bình · FOUR PAWS, update May 2026"
+   ],
+   "u": "https://www.four-paws.org/our-stories/rescues-success-stories/rescue-bears-lili-lulu-and-lac",
+   "vi": [
+    "Ba chú gấu từ Nghệ An, giờ đã quen nhà mới",
+    "Lili, Lulu và Lạc được FOUR PAWS cứu ở Nghệ An năm 2019 và đưa về Khu bảo tồn gấu BEAR SANCTUARY Ninh Bình.\nBản tin tháng 5/2026 của tổ chức kể ba chú đã quen với hồ nước, cây cối và những người chăm sóc như chị Vũ Thị Bích Liên. Khu bảo tồn vẫn cần người góp để nuôi các chú suốt đời.",
+    "Thức ăn và chăm sóc suốt đời ở khu bảo tồn Ninh Bình."
+   ],
+   "en": [
+    "Three bears from Nghệ An, settled in their new home",
+    "Lili, Lulu and Lạc were rescued by FOUR PAWS in Nghệ An in 2019 and brought to BEAR SANCTUARY Ninh Bình.\nThe group's May 2026 update says all three have settled in with pools, trees and caretakers such as Vũ Thị Bích Liên. The sanctuary still needs support to care for them for life.",
+    "Food and lifelong care at the Ninh Bình sanctuary."
+   ],
+   "ph": "il-gau-lili-lulu-lac",
+   "go": "https://donate.four-paws.org/s/bearsanctuary-vietnam",
+   "province": "Ninh Bình",
+   "account": {
+    "no": [
+     "FOUR PAWS nhận ủng hộ qua trang quyên góp chính thức cho khu bảo tồn gấu ở Việt Nam. Thương Về không ghi số tài khoản vì đây là trang thanh toán quốc tế.",
+     "FOUR PAWS takes gifts through its official donate page for the Vietnam bear sanctuary. No bank account is listed because it is an international payment page."
+    ]
+   },
+   "tet": {
+    "sl": "s-gau-lili-lulu-lac",
+    "w": [
+     "ba chú gấu ở Ninh Bình",
+     "three bears in Ninh Bình"
+    ]
+   },
+   "date": "2026-05-01",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-te-te-bach-ma-4-2026",
+   "type": "story",
+   "id": "te-te-bach-ma-4-2026",
+   "cat": [
+    "animal"
+   ],
+   "art": "pangolin",
+   "n": "9 chú tê tê về rừng Bạch Mã",
+   "m": [
+    "Huế · tháng 4/2026",
+    "Huế · April 2026"
+   ],
+   "u": "https://www.vietnam.vn/hue-dua-9-con-te-te-java-ve-moi-truong-tu-nhien",
+   "vi": [
+    "Chín “chiến binh nhỏ” trở về rừng",
+    "Ngày 22/4/2026, Vườn quốc gia Bạch Mã cùng Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả chín chú tê tê Java về rừng.\nCác chú đều được cứu từ những vụ săn bắt, buôn bán trái phép. Trước khi thả, từng chú được kiểm dịch, chăm sóc và theo dõi kỹ để đủ sức tự sống giữa rừng.",
+    "Chi phí cứu hộ, phục hồi và tái thả tê tê."
+   ],
+   "en": [
+    "Nine “little warriors” go back to the forest",
+    "On April 22, 2026, Bạch Mã National Park, Save Vietnam's Wildlife and Cúc Phương National Park released nine Sunda pangolins into the forest.\nAll were rescued from poaching and trafficking. Before release, each was quarantined, cared for and closely watched until strong enough to live wild.",
+    "Rescue, rehabilitation and release costs."
+   ],
+   "go": "https://www.svw.vn/donate",
+   "province": "Huế",
+   "account": {
+    "h": "Save Vietnam's Wildlife",
+    "r": [
+     "tổ chức cứu hộ và tái thả",
+     "the group that rescued and released them"
+    ],
+    "n": "1211315555",
+    "b": "Vietcombank",
+    "memo": [
+     "Họ tên – Đóng góp ủng hộ SVW – Email/SĐT",
+     "Your name – Đóng góp ủng hộ SVW – email/phone"
+    ],
+    "src": [
+     "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
+     "SVW's official donate page. Gifts go to the group's general fund."
+    ],
+    "u": "https://www.svw.vn/donate"
+   },
+   "video": "UaefUoKFwOU",
+   "vc": [
+    "Phóng sự VTV2 “Khát Vọng Xanh – Bước đệm về rừng” về công việc của SVW, đăng trên kênh chính thức của SVW.",
+    "VTV2's “Khát Vọng Xanh – a step back to the forest” on SVW's work, posted on SVW's official channel."
+   ],
+   "tet": {
+    "sl": "s-te-te-bach-ma-4-2026",
+    "w": [
+     "những chú tê tê vừa về rừng Bạch Mã",
+     "pangolins just released at Bạch Mã"
+    ]
+   },
+   "date": "2026-04-22",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-te-te-rai-ca-ha-tinh",
+   "type": "story",
+   "id": "te-te-rai-ca-ha-tinh",
+   "cat": [
+    "animal"
+   ],
+   "art": "pangolin",
+   "n": "12 tê tê và 5 rái cá",
+   "m": [
+    "Hà Tĩnh · Save Vietnam's Wildlife, 5/1/2026",
+    "Hà Tĩnh · Save Vietnam's Wildlife, January 5, 2026"
+   ],
+   "u": "https://svw.vn/?p=36988",
+   "vi": [
+    "Mười bảy cá thể quý hiếm về rừng Vũ Quang",
+    "Ngày 5/1/2026, Save Vietnam's Wildlife cùng Vườn quốc gia Cúc Phương và Vũ Quang thả 12 tê tê Java và 5 rái cá vuốt bé về tự nhiên ở Hà Tĩnh.\nCả hai loài đều ở mức Cực kỳ nguy cấp. Đến nay SVW đã cứu gần 5.000 động vật hoang dã, trong đó hơn 1.800 cá thể tê tê.",
+    "Chi phí cứu hộ, phục hồi và tái thả."
+   ],
+   "en": [
+    "Seventeen rare animals return to Vũ Quang",
+    "On January 5, 2026, Save Vietnam's Wildlife with Cúc Phương and Vũ Quang national parks released 12 Sunda pangolins and 5 Asian small-clawed otters in Hà Tĩnh.\nBoth species are Critically Endangered. SVW has now rescued nearly 5,000 wild animals, more than 1,800 of them pangolins.",
+    "Rescue, rehabilitation and release costs."
+   ],
+   "go": "https://www.svw.vn/donate",
+   "province": "Hà Tĩnh",
+   "account": {
+    "h": "Save Vietnam's Wildlife",
+    "r": [
+     "tổ chức cứu hộ và tái thả",
+     "the group that rescued and released them"
+    ],
+    "n": "1211315555",
+    "b": "Vietcombank",
+    "memo": [
+     "Họ tên – Đóng góp ủng hộ SVW – Email/SĐT",
+     "Your name – Đóng góp ủng hộ SVW – email/phone"
+    ],
+    "src": [
+     "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
+     "SVW's official donate page. Gifts go to the group's general fund."
+    ],
+    "u": "https://www.svw.vn/donate"
+   },
+   "video": "DgxS0UTylKY",
+   "vc": [
+    "Video của Save Vietnam's Wildlife (kênh chính thức): rái cá từ cứu hộ đến ngày về rừng.",
+    "Save Vietnam's Wildlife's official video: otters from rescue to release."
+   ],
+   "tet": {
+    "sl": "s-te-te-rai-ca-ha-tinh",
+    "w": [
+     "tê tê và rái cá về rừng Vũ Quang",
+     "pangolins and otters back in Vũ Quang"
+    ]
+   },
+   "date": "2026-01-05",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-te-te-cuc-phuong-6-2026",
+   "type": "story",
+   "id": "te-te-cuc-phuong-6-2026",
+   "cat": [
+    "animal"
+   ],
+   "art": "pangolin",
+   "n": "8 chú tê tê, một chú sinh ra ở trung tâm",
+   "m": [
+    "Cúc Phương, Ninh Bình · Nông nghiệp và Môi trường, 4/6/2026",
+    "Cúc Phương, Ninh Bình · VAN, June 4, 2026"
+   ],
+   "u": "https://van.nongnghiepmoitruong.vn/releasing-8-rare-javan-pangolins-back-into-the-wild-d408375.html",
+   "vi": [
+    "Có một chú chưa từng biết rừng",
+    "Đầu tháng 6/2026, Save Vietnam's Wildlife và Vườn quốc gia Cúc Phương thả tám chú tê tê Java về tự nhiên. Một trong số đó được sinh ra ngay tại trung tâm cứu hộ.\nTrước mỗi lần thả, đội ngũ khảo sát kỹ nơi thả, và từng chú phải khỏe, không bệnh, biết tự vệ và tự kiếm ăn.",
+    "Chi phí cứu hộ, phục hồi và tái thả tê tê."
+   ],
+   "en": [
+    "One of them had never known the forest",
+    "In early June 2026, Save Vietnam's Wildlife and Cúc Phương National Park released eight Sunda pangolins. One was born at the rescue center itself.\nBefore each release the team surveys the site, and every pangolin must be healthy, disease-free, and able to defend itself and forage.",
+    "Rescue, rehabilitation and release costs."
+   ],
+   "ph": "il-te-te-cuc-phuong-6-2026",
+   "go": "https://www.svw.vn/donate",
+   "province": "Ninh Bình",
+   "account": {
+    "h": "Save Vietnam's Wildlife",
+    "r": [
+     "tổ chức cứu hộ và tái thả",
+     "the group that rescued and released them"
+    ],
+    "n": "1211315555",
+    "b": "Vietcombank",
+    "memo": [
+     "Họ tên – Đóng góp ủng hộ SVW – Email/SĐT",
+     "Your name – Đóng góp ủng hộ SVW – email/phone"
+    ],
+    "src": [
+     "Trang quyên góp chính thức của SVW. Tiền đến quỹ chung của tổ chức.",
+     "SVW's official donate page. Gifts go to the group's general fund."
+    ],
+    "u": "https://www.svw.vn/donate"
+   },
+   "tet": {
+    "sl": "s-te-te-cuc-phuong-6-2026",
+    "w": [
+     "tê tê ở Cúc Phương",
+     "pangolins at Cúc Phương"
+    ]
+   },
+   "date": "2026-06-04",
+   "checked": "2026-12-19"
+  },
+  {
+   "key": "s-te-te-tay-ninh",
+   "type": "story",
+   "id": "te-te-tay-ninh",
+   "cat": [
+    "animal"
+   ],
+   "art": "pangolin",
+   "n": "Chú tê tê trong rẫy",
+   "m": [
+    "Dương Minh Châu, Tây Ninh · tháng 6/2026",
+    "Dương Minh Châu, Tây Ninh · June 2026"
+   ],
+   "u": "https://baomoi.com/tay-ninh-tha-ca-the-te-te-java-quy-hiem-ve-lai-moi-truong-tu-nhien-c55502036.epi",
+   "vi": [
+    "Một người nông dân đã trả chú về rừng",
+    "Ngày 6/6/2026, một người dân ở xã Dương Minh Châu, Tây Ninh phát hiện một chú tê tê Java trong rẫy nhà mình. Thay vì giữ lại, ông báo cho chính quyền, và chú đã được thả về rừng.\nĐây là một tin vui: không cần quyên góp. Câu chuyện nhắc rằng chỉ một cuộc gọi cũng có thể cứu một con vật đang bị săn đến bờ tuyệt chủng.",
+    "Không kêu gọi quyên góp."
+   ],
+   "en": [
+    "A farmer sent it back to the forest",
+    "On June 6, 2026, a man in Dương Minh Châu commune, Tây Ninh found a Sunda pangolin on his farmland. Instead of keeping it, he called the authorities, and it was released into the forest.\nIt is good news with no appeal. It is a reminder that one phone call can save an animal hunted to the edge of extinction.",
+    "No appeal."
+   ],
+   "province": "Tây Ninh",
+   "account": {
+    "no": [
+     "Không cần quyên góp. Nếu bạn gặp tê tê hay động vật hoang dã, hãy gọi đường dây nóng 1800 1522 của ENV. Đọc bài gốc: ",
+     "No donation needed. If you find a pangolin or other wild animal, call ENV's hotline 1800 1522. Read the original: "
+    ]
+   },
+   "video": "b1DFEsfmYZI",
+   "vc": [
+    "Video của Save Vietnam's Wildlife (kênh chính thức): tê tê là con gì?",
+    "Save Vietnam's Wildlife's official video: what is a pangolin?"
+   ],
+   "done": 1,
+   "date": "2026-06-06",
+   "checked": "2026-12-19"
   }
  ],
  "art": {
@@ -876,6 +1757,104 @@ window.TV_DATA={
    "Mrfly911",
    "CC BY-SA 4.0",
    "Cổng bệnh viện Chợ Rẫy 2016.jpg"
+  ],
+  "il-nguyen-thi-van": [
+   "nồi cháo đêm và bốn đứa cháu ngủ say",
+   "the night porridge pot and four sleeping grandchildren",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-thi-be": [
+   "khay bánh cam và hai đứa chắt nhỏ",
+   "a tray of bánh cam and two small great-grandsons",
+   "",
+   "IL",
+   ""
+  ],
+  "il-ngo-thi-tan": [
+   "ngọn đèn, bà và ba đứa cháu quanh mâm cơm",
+   "a lamp, a grandmother and three children at a low table",
+   "",
+   "IL",
+   ""
+  ],
+  "il-dang-thi-hoa": [
+   "khay bánh và mái chùa xa xa",
+   "a tray of cakes and a pagoda roof far away",
+   "",
+   "IL",
+   ""
+  ],
+  "il-lam-thuy-loan": [
+   "xấp vé số và đứa con trong tay mẹ",
+   "a fan of lottery tickets and a child in her arm",
+   "",
+   "IL",
+   ""
+  ],
+  "il-doi-thi-hoa": [
+   "đôi quang gánh giữa phố đông",
+   "a shoulder pole among the city's buildings",
+   "",
+   "IL",
+   ""
+  ],
+  "il-tran-thi-phan": [
+   "những que nhang phơi như nan quạt",
+   "incense sticks drying like a fan",
+   "",
+   "IL",
+   ""
+  ],
+  "il-luong-thi-ngoc-bich": [
+   "giỏ trứng, bó măng và hai bà cháu bên đường",
+   "eggs, bamboo shoots and a grandmother and girl by the road",
+   "",
+   "IL",
+   ""
+  ],
+  "il-vu-thi-loan": [
+   "người mẹ ngồi bên giường con",
+   "a mother sitting beside her son's bed",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-thi-thuy": [
+   "bà ôm cháu bên khung cửa sáng",
+   "a grandmother holding her grandson by a bright window",
+   "",
+   "IL",
+   ""
+  ],
+  "il-gau-oriole-cuckoo": [
+   "hai chú gấu trên cỏ, núi mờ phía sau",
+   "two bears on grass, misty hills behind",
+   "",
+   "IL",
+   ""
+  ],
+  "il-gau-odyssey": [
+   "chú gấu ngồi dưới vầng trăng, song sắt đã ở lại phía sau",
+   "a bear beneath the moon, the bars left behind",
+   "",
+   "IL",
+   ""
+  ],
+  "il-gau-lili-lulu-lac": [
+   "ba chú gấu giữa núi đá Ninh Bình",
+   "three bears among Ninh Bình's limestone hills",
+   "",
+   "IL",
+   ""
+  ],
+  "il-te-te-cuc-phuong-6-2026": [
+   "những vòng vảy tê tê cuộn tròn trong sương xanh",
+   "pangolin scales curled in green mist",
+   "",
+   "IL",
+   ""
   ]
  }
 };
