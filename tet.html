@@ -15,6 +15,7 @@
 <link rel="stylesheet" href="fonts.css">
 <script src="config.js?v=2"></script>
 <script src="geo.js?v=1"></script>
+<script src="bankapp.js?v=1"></script>
 <script>try{const m=localStorage.getItem("tv-theme");if(m)document.documentElement.dataset.theme=m}catch(e){}</script>
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#141212);--ink:light-dark(#171313,#efe9df);--soft:light-dark(#5d5650,#aaa298);--line:light-dark(#17131326,#efe9df26);--panel:light-dark(#ebe5da,#1d1a19);--red:#a8201a;--red2:light-dark(#a8201a,#e0604c);--gold:#e2a33c;--serif:"Playfair Display",Georgia,serif}
@@ -444,12 +445,13 @@ const initSend=r=>{$("maker").hidden=true;$("view").hidden=true;$("send").hidden
  $("send").innerHTML=`<p class="kick">🧧 ${esc(t().kick)}</p><h1>${esc(z.s_h(to))}</h1><p class="lead">${esc(z.s_d)}</p>
 <div class="chosen"><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(z.s_read)} ↗</a></div>
 ${s.ac?`<div class="bank"><div><span class="k">${esc(z.s_acc)} · ${esc(s.ac.b)}</span><div class="n" translate="no">${esc(s.ac.n)}</div><div>${esc(s.ac.h)}${s.ac.r?` <i class="note">(${esc(s.ac.r[L()])})</i>`:""}</div>
-<div class="row"><button type="button" class="btn line" data-cp="${esc(s.ac.n)}">${esc(t().cp)}</button></div>
+<div class="row"><button type="button" class="btn line" data-cp="${esc(s.ac.n)}">${esc(t().cp)}</button><button type="button" class="btn red tvbk-btn" id="sbk">📱 ${lang==="en"?"Open bank app":"Mở app ngân hàng"}</button></div>
 <label for="samt">${esc(z.s_amt)}</label><input type="text" id="samt" inputmode="numeric" value="${amt0?Number(amt0).toLocaleString("vi-VN"):""}" placeholder="${lang==="en"?"Enter amount":"Nhập số tiền"}">
 <label>${esc(z.s_memo)}</label><div class="note" translate="no" id="smemo">${esc(memoOf(s,r))}</div><div class="row"><button type="button" class="btn line" data-cp="${esc(memoOf(s,r))}">${esc(t().cp)}</button></div></div>
 <div>${s.ac.bin?`<img id="sqr" alt="VietQR" width="190" height="230" src="${esc(qr(s,amt0,memoOf(s,r)))}"><p class="note">${esc(z.s_qr)}</p>`:""}</div></div><p class="note">⚠ ${esc(z.s_chk)}</p>`
  :`<p class="sum">${esc(z.s_noacc)} ${esc((s.how||[""])[L()])}</p>`}
 <button type="button" class="btn red" id="sdid">${esc(z.s_did)}</button><div id="sdone" class="done"></div>`;
+ $("sbk")?.addEventListener("click",()=>window.TVBank&&TVBank.open({n:s.ac.n,b:s.ac.b,h:s.ac.h,am:num(($("samt")||{}).value||"")||0,tn:memoOf(s,r)}));
  $("send").onclick=async e=>{const b=e.target.closest("[data-cp]");if(b){await copyQ(b.dataset.cp);toast(t().cpd)}};
  $("samt")?.addEventListener("input",e=>{const v=num(e.target.value);e.target.value=v?v.toLocaleString("vi-VN"):"";upMine(r.id,{amt:v});clearTimeout(initSend.t);initSend.t=setTimeout(()=>{if($("sqr"))$("sqr").src=qr(s,v,memoOf(s,r))},400)});
  $("sdid").onclick=async()=>{upMine(r.id,{sent:Date.now()});const cv=$("rc");cv.width=1080;cv.height=1920;await fontsReady();drawDone(cv.getContext("2d"),1080,1920,{...r,to,fr},s);const bl=await blob(cv);const url=URL.createObjectURL(bl);
