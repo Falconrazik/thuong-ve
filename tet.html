@@ -133,7 +133,7 @@ textarea{min-height:96px;resize:vertical}
 .lx-bg:after{content:"";position:absolute;inset:0;background:radial-gradient(40% 25% at 50% 40%,#f2c14e1f,transparent 70%);animation:lxbreath 5s ease-in-out infinite}
 @keyframes lxbreath{50%{opacity:.4}}
 .lx-fx{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
-.lx-env{position:absolute;left:15%;width:70%;top:19%;aspect-ratio:100/156;perspective:1200px;transform:translateY(calc(var(--pull)*20%));transition:opacity .8s ease,transform .9s cubic-bezier(.3,.7,.2,1);z-index:2}
+.lx-env{position:absolute;left:15%;width:70%;top:19%;aspect-ratio:100/156;perspective:1200px;transform:translateY(calc(var(--pull)*58%));transition:opacity .8s ease,transform .9s cubic-bezier(.3,.7,.2,1);z-index:2}
 .lx-in{position:absolute;inset:0;perspective:900px;transform:rotateX(var(--rx)) rotateY(var(--ry));transition:transform .4s cubic-bezier(.2,.7,.3,1);animation:lxfloat 6s ease-in-out infinite}
 @keyframes lxfloat{0%,100%{translate:0 0}50%{translate:0 -8px}}
 .lx.open .lx-in{animation:none}
@@ -159,15 +159,16 @@ textarea{min-height:96px;resize:vertical}
 .lx-seal:focus-visible{outline:2px solid #f3d27a;outline-offset:4px;border-radius:50%}
 @keyframes lxbeat{0%,100%{scale:1}50%{scale:1.05}}
 .lx.open .lx-seal{transform:translateY(-30%) scale(1.5) rotate(-18deg);opacity:0;pointer-events:none;animation:none}
-.lx-hint{position:absolute;left:0;right:0;bottom:3.5%;margin:0;text-align:center;pointer-events:none;z-index:6;display:grid;justify-items:center;gap:10px}
+.lx-hint{position:absolute;left:0;right:0;bottom:3.5%;margin:0;opacity:calc(1 - var(--pull)*4);text-align:center;pointer-events:none;z-index:6;display:grid;justify-items:center;gap:10px}
 .lx-hint em{font-style:normal;font-family:"Be Vietnam Pro",sans-serif;font-size:11px;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:#f3d27a;opacity:.9;transition:opacity .4s}
 .lx-line{display:block;width:1px;height:28px;background:linear-gradient(#f3d27a00,#f3d27a);opacity:0}
 .lx.pullme .lx-line{opacity:1;animation:lxline 1.8s ease-in-out infinite;transform-origin:50% 100%}
 @keyframes lxline{0%{transform:scaleY(0);opacity:0}40%{opacity:1}100%{transform:scaleY(1) translateY(-14px);opacity:0}}
 .lx.pullme .lx-card{animation:lxpeek 2.2s ease-in-out infinite}
 @keyframes lxpeek{50%{translate:0 -3%}}
-.lx.done .lx-env{opacity:0;transform:translateY(55%) scale(.92)}
-.lx.done .lx-bg{opacity:0}
+.lx.done .lx-env{opacity:0;transform:translateY(70%);transition:opacity .9s ease .15s,transform 1.25s cubic-bezier(.45,0,.15,1)}
+.lx.done .lx-bg{opacity:0;transition:opacity 1.3s ease .1s}
+.lx.done .lx-fx{opacity:0;transition:opacity .8s}
 .lx.done{pointer-events:none}
 .lx-sweep{position:absolute;inset:0;z-index:7;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#fff7dd88 50%,transparent 65%);translate:-120% 0;opacity:0}
 .lx-sweep.go{animation:lxsweep 1.6s .55s cubic-bezier(.5,0,.3,1) forwards}
@@ -585,14 +586,13 @@ const LX=(p,cv,S0,done)=>{const st=$("stage"),vi=p.l!=="en",tt=T[p.l]||T.vi;
  const unseal=()=>{if(ph)return;ph=1;buzz(18);o.classList.add("open");const r=at0(o.querySelector(".lx-seal"));burst(r.x,r.y+r.h*DPR/2,26,false);
   setTimeout(()=>{hint.textContent=vi?"Vuốt lên để rút thiệp":"Swipe up for your card";o.classList.add("pullme")},520)};
  /* phase 2: pull the card out */
- const finish=()=>{if(ph===3)return;ph=3;clearInterval(dust);o.querySelector(".lx-sweep").classList.add("go");buzz([12,40,22]);o.classList.remove("pullme");o.classList.add("done");
-  const r=at0(env);burst(r.x,r.y,46,true);burst(r.x,r.y,30,false);
+ const finish=()=>{if(ph===3)return;ph=3;clearInterval(dust);buzz(10);o.classList.remove("pullme");const li=o.querySelector(".lx-in");li.style.transition="none";tilt(0,0);li.getBoundingClientRect();
   const a=card.getBoundingClientRect(),b=st.getBoundingClientRect();
-  cv.style.transformOrigin="0 0";cv.style.transition="none";cv.style.transform=`translate(${a.left-b.left}px,${a.top-b.top}px) scale(${a.width/b.width})`;cv.classList.remove("lxhide");cv.getBoundingClientRect();
+  cv.style.position="relative";cv.style.zIndex="8";cv.style.transformOrigin="0 0";cv.style.transition="none";cv.style.transform=`translate(${a.left-b.left}px,${a.top-b.top}px) scale(${a.width/b.width})`;cv.classList.remove("lxhide");cv.getBoundingClientRect();
   card.style.visibility="hidden";
-  requestAnimationFrame(()=>{cv.style.transition="transform .9s cubic-bezier(.2,.8,.2,1),box-shadow .9s";cv.style.transform="none"});
-  setTimeout(()=>{st.removeEventListener("pointermove",pm);removeEventListener("deviceorientation",dor);removeEventListener("resize",size);done()},650);
-  setTimeout(()=>{o.querySelector(".lx-env").remove();o.querySelector(".lx-hint").remove()},1000);
+  requestAnimationFrame(()=>{o.classList.add("done");cv.style.transition="transform 1.25s cubic-bezier(.45,0,.15,1)";cv.style.transform="none"});
+  setTimeout(()=>{st.removeEventListener("pointermove",pm);removeEventListener("deviceorientation",dor);removeEventListener("resize",size);done()},1150);
+  setTimeout(()=>{o.querySelector(".lx-env").remove();o.querySelector(".lx-hint").remove()},1400);
   setTimeout(()=>{if(!P.length)o.remove();else{const w=setInterval(()=>{if(!P.length){clearInterval(w);o.remove()}},300)}},2600)};
  const autoPull=()=>{if(ph!==1)return;ph=2;const t0=performance.now(),from=pull;const f=()=>{const k=Math.min(1,(performance.now()-t0)/700),e=1-Math.pow(1-k,3);setPull(from+(1-from)*e);if(k<1)requestAnimationFrame(f);else finish()};requestAnimationFrame(f)};
  o.addEventListener("pointerdown",e=>{if(ph===0){unseal();return}if(ph!==1)return;drag={y:e.clientY,p:pull,t:performance.now(),moved:false};o.setPointerCapture(e.pointerId)});
