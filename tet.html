@@ -118,6 +118,7 @@ textarea{min-height:96px;resize:vertical}
 .chosen b{font-family:var(--serif);font-size:20px;display:block;margin-bottom:4px}
 .pick button{display:block;width:100%;text-align:left;border:1.5px solid var(--line);padding:12px 14px;background:none;cursor:pointer;font:inherit;color:var(--ink)}
 .pick button:hover,.pick button[aria-pressed=true]{border-color:var(--red2)}
+.pdet{border:1.5px solid var(--red2);border-top:0;margin-top:-10px;padding:12px 14px 14px;background:color-mix(in srgb,var(--red2) 5%,transparent)}.pdet p{margin:6px 0 10px;line-height:1.6;font-size:15px}.pdet a{font-size:14px}.pdet .note{font-size:13px;color:var(--soft)}.pdet .prow{display:flex;gap:8px;flex-wrap:wrap}.pdet .meta{font-size:12px;color:var(--soft)}
 .pick button b{display:block;font-family:var(--serif);font-size:17px}.pick button span{font-size:13px;color:var(--soft)}
 .done img{width:100%;max-width:360px;display:block;margin:12px auto;box-shadow:0 14px 30px #0003}
 @media (max-width:560px){.bank{grid-template-columns:1fr}.bank img{margin:0 auto}.shr{grid-template-columns:repeat(2,1fr)}}
@@ -249,7 +250,7 @@ const t=()=>T[lang];
 const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
 mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(không bắt buộc; chúng tôi email cho bạn khi người nhận chọn xong, rồi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"Khác",cpz:"Đã chép liên kết. Hãy dán vào khung chat Zalo.",cpm:"Đã chép liên kết. Hãy dán vào Messenger.",cpi:"Đã lưu ảnh story và chép liên kết. Đăng ảnh lên story Instagram, rồi thêm sticker liên kết.",
-pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Mỗi gia đình dưới đây có số tài khoản chính thức. Khi bạn chọn, người gửi sẽ chuyển thẳng đến gia đình đó.",
+pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Bấm vào từng người để đọc câu chuyện. Khi đã chắc chắn, bấm “Chọn giúp người này” để xác nhận. Mỗi người đều có số tài khoản chính thức, và người gửi sẽ chuyển thẳng đến họ.",
 chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
 rmsg:(w,u)=>`Mình chọn ${w} 🧧 Mở để gửi lì xì nhé: ${u}`,
 s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuyển thẳng cho gia đình qua số tài khoản chính thức bên dưới.",s_acc:"Số tài khoản",s_amt:"Số tiền",s_memo:"Nội dung chuyển khoản",s_qr:"Quét bằng app ngân hàng: số tài khoản và số tiền đã điền sẵn.",s_chk:"Hãy kiểm tra tên chủ tài khoản trên app ngân hàng trước khi chuyển.",s_read:"Đọc câu chuyện",s_did:"Tôi đã chuyển xong",s_noacc:"Câu chuyện này không có số tài khoản riêng.",
@@ -258,7 +259,7 @@ k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
 mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(optional; we email you when they choose, then delete this address)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
-pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Every family below has an official account number. When you choose, the sender transfers straight to that family.",
+pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Tap a person to read their story. When you are sure, tap “Choose this person” to confirm. Everyone here has an official account, and the sender transfers straight to them.",
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
 rmsg:(w,u)=>`I chose ${w} 🧧 Open this to send the lì xì: ${u}`,
 s_h:to=>`${to} chose`,s_d:"Your lì xì goes here. Send it straight to the family using the official account below.",s_acc:"Account number",s_amt:"Amount",s_memo:"Transfer note",s_qr:"Scan with your banking app: the account and amount are filled in.",s_chk:"Check the account holder's name in your banking app before sending.",s_read:"Read the story",s_did:"I've sent it",s_noacc:"This story has no account of its own.",
@@ -423,9 +424,18 @@ const replyLink=(p,k)=>new URL("tet.html",location.href).href+"#r="+enc({id:p.id
 const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localStorage.getItem(chosenKey(p.id))||""}catch(e){}
  if(k&&byK[k])return chosenUI(p,k);
  box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="pick">${ACS.map(x=>`<button type="button" data-k="${esc(x.k)}"><b>${esc(x.t[L()])}</b><span>${esc(x.w[L()].replace(/^./,y=>y.toUpperCase()))}</span></button>`).join("")}</div>`;
- box.onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;const k=b.dataset.k;try{localStorage.setItem(chosenKey(p.id),k)}catch(e){}
-  if(SBON&&p.id)fetch(SBC.url+"/rest/v1/lixi",{method:"POST",headers:{...sbh,Prefer:"return=minimal,resolution=ignore-duplicates"},body:JSON.stringify({id:p.id,story:k})}).then(r=>{if(r.ok)$("autok")?.removeAttribute("hidden")}).catch(()=>{});
-  chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"})}};
+ const fr0=p.fr||t().dfr;
+ box.onclick=e=>{const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]"),b=e.target.closest("[data-k]");
+  if(no){box.querySelectorAll(".pdet").forEach(d=>d.remove());box.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed","false"));return}
+  if(ok){const k=ok.dataset.ok;try{localStorage.setItem(chosenKey(p.id),k)}catch(e){}
+   if(SBON&&p.id)fetch(SBC.url+"/rest/v1/lixi",{method:"POST",headers:{...sbh,Prefer:"return=minimal,resolution=ignore-duplicates"},body:JSON.stringify({id:p.id,story:k})}).then(r=>{if(r.ok)$("autok")?.removeAttribute("hidden")}).catch(()=>{});
+   chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"});return}
+  if(!b)return;const k=b.dataset.k,s=byK[k],open=b.getAttribute("aria-pressed")==="true";
+  box.querySelectorAll(".pdet").forEach(d=>d.remove());box.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed","false"));
+  if(open||!s)return;b.setAttribute("aria-pressed","true");
+  const d=document.createElement("div");d.className="pdet";
+  d.innerHTML=`${s.m?`<span class="meta">${esc(s.m[L()])}</span>`:""}<p>${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(L()?"Read the full story":"Đọc toàn bộ câu chuyện")} ↗</a><p class="note">${esc(L()?`When you confirm, ${fr0} will get a message and send the money straight to them.`:`Khi bạn xác nhận, ${fr0} sẽ nhận được tin và chuyển tiền thẳng đến người này.`)}</p><div class="prow"><button type="button" class="btn red" data-ok="${esc(k)}">${esc(z.pick)}</button><button type="button" class="btn line" data-no>${esc(L()?"See others":"Xem người khác")}</button></div>`;
+  b.after(d);d.scrollIntoView({behavior:"smooth",block:"nearest"})}};
 const chosenUI=(p,k)=>{const z=x2(),s=byK[k],box=$("chz"),fr=p.fr||t().dfr,rl=replyLink(p,k),msg=z.rmsg(s.w[L()],rl);
  box.innerHTML=`<div class="chosen"><span class="meta">${esc(z.chosen)}</span><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}">${esc(t().v_read)} ↗</a></div>
 <h2>${esc(z.tell(fr))}</h2><p class="meta">${esc(z.telld(fr))}</p><p class="note" id="autok" hidden>✓ ${esc(z.auto(fr))}</p>
