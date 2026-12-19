@@ -327,10 +327,10 @@ const drawCard=(c,w,h,p,st={env:1,word:1,txt:1,foot:1,grow:1})=>{const d=D[p.d],
   if(st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);seal(c,Math.min(w-u*110,cx+mw/2+u*70),Y.word-sz*.62,u*100,d,.1);c.globalAlpha=1}
   if(p.l==="en"){c.globalAlpha=st.word;c.fillStyle=d.soft;font(c,`italic 700 ${u*30}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,cx,Y.mean);c.globalAlpha=1}}
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*u*30);
-  c.fillStyle=d.ink;font(c,`400 ${u*(story?60:54)}px "Water Brush"`);const lh=u*(story?76:68);bal(c,p.m,u*900).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
+  c.fillStyle=d.ink;font(c,`600 ${u*(story?52:47)}px "Dancing Script"`);const lh=u*(story?70:63);bal(c,p.m,u*900).slice(0,story?4:3).forEach((l,i)=>c.fillText(l,cx,Y.wish+i*lh));
   const gy=Y.gift;c.strokeStyle=d.gold;c.lineWidth=u*2;c.beginPath();c.moveTo(cx-u*60,gy-u*76);c.lineTo(cx+u*60,gy-u*76);c.stroke();
-  c.fillStyle=d.soft;font(c,`400 ${u*52}px "Water Brush"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),cx,gy);
-  c.fillStyle=d.ink;font(c,`400 ${u*(story?72:64)}px "Water Brush"`);(s?bal(c,s.w[p.l==="en"?1:0]+".",u*880):bal(c,tt.c_chw,u*880)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*82+i*u*(story?80:72)));
+  c.fillStyle=d.soft;font(c,`600 ${u*40}px "Dancing Script"`);c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),cx,gy);
+  c.fillStyle=d.ink;font(c,`700 ${u*(story?58:52)}px "Dancing Script"`);(s?bal(c,s.w[p.l==="en"?1:0]+".",u*880):bal(c,tt.c_chw,u*880)).slice(0,3).forEach((l,i)=>c.fillText(l,cx,gy+u*78+i*u*(story?72:64)));
   c.restore()}
  if(st.foot>0){c.globalAlpha=ease(st.foot);c.fillStyle=d.gold;font(c,`600 ${u*28}px "Be Vietnam Pro"`);
   if(p.c>1||p.r.length>1){c.fillText(tt.c_n(p.c).toUpperCase(),cx,Y.chain);if(p.r.length){c.fillStyle=d.ink;font(c,`italic 700 ${u*34}px "Playfair Display"`);c.fillText(p.r.join("  →  "),cx,Y.chain+u*52)}}
@@ -346,7 +346,7 @@ const drawOG=(c,k)=>{const w=1200,h=630,u=1.1,s=byK[k],d=D[0],tt=T.vi;bgDraw(c,w
  c.fillStyle=d.soft;font(c,`400 26px "Be Vietnam Pro"`);wrap(c,s?`Ai đó đã giúp ${s.w[0]} thay cho bạn.`:"Hãy chọn một người đang cần giúp để gửi thương về.",520).slice(0,3).forEach((l,i)=>c.fillText(l,620,440+i*38));
  c.fillStyle=d.ink;font(c,`600 22px "Be Vietnam Pro"`);c.fillText("#LìXìThương · "+SITE,620,h-70)};
 
-const fontsReady=async()=>{try{await Promise.all(['400 60px "Water Brush"','400 40px "Be Vietnam Pro"','600 40px "Be Vietnam Pro"','700 40px "Be Vietnam Pro"','700 40px "Playfair Display"','italic 700 40px "Playfair Display"'].map(f=>document.fonts.load(f,"Thương Lộc Bình an ĐđƯư")))}catch(e){}};
+const fontsReady=async()=>{try{await Promise.all(['400 60px "Water Brush"','400 40px "Be Vietnam Pro"','600 40px "Be Vietnam Pro"','700 40px "Be Vietnam Pro"','700 40px "Playfair Display"','italic 700 40px "Playfair Display"','600 40px "Dancing Script"','700 40px "Dancing Script"'].map(f=>document.fonts.load(f,"Thương Lộc Bình an ĐđƯư")))}catch(e){}};
 const blob=(cv,type="image/png")=>new Promise(r=>cv.toBlob(r,type,.92));
 const save=(b,name)=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000)};
 /* timeline of the opening, in seconds */
