@@ -5,8 +5,8 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23f4f1ea%22/%3E%3Cpath%20d%3D%22M25%2027%20C21.5%2019.5%2017%2014.5%209.5%2011.5%20C13.5%2017.5%2016.5%2022.5%2019%2028%20Z%22%20fill%3D%22%237d2414%22/%3E%3Cpath%20d%3D%22M2.5%2034L16.5%2028.2%20C19%2026.6%2021%2025.8%2023%2025.6%20C26.5%2017.5%2031.5%2011.5%2042%207%20C37%2014.5%2034%2019.5%2032.3%2024.4%20C35.4%2023.3%2038.2%2023.4%2040.6%2025%20C38.4%2026.8%2035.8%2028.2%2032.6%2029.4%20C28.6%2031.2%2024.3%2032%2020.2%2032%20L5%2041%20L15.4%2030.8%20Z%22%20fill%3D%22%23b8391f%22/%3E%3Cg%20transform%3D%22translate%2837%2025.5%29%20rotate%28-14%29%22%3E%3Crect%20width%3D%2210%22%20height%3D%227%22%20rx%3D%22.8%22%20fill%3D%22%23fff8ea%22%20stroke%3D%22%23161513%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M.5%20.7L5%204.1L9.5%20.7%22%20fill%3D%22none%22%20stroke%3D%22%23161513%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Thiệp Tết · Thương Về</title>
-<meta name="description" content="Tết này, lì xì một điều tốt: gửi người bạn thương một tấm thiệp, để họ tự chọn một người đang cần giúp để gửi thương về.">
-<meta property="og:title" content="Lì xì một điều tốt · Thương Về">
+<meta name="description" content="Lì xì Thương: Tết này, gửi người bạn thương một tấm thiệp, để họ tự chọn một người đang cần giúp để gửi thương về.">
+<meta property="og:title" content="Lì xì Thương · Thương Về">
 <meta property="og:description" content="Gửi người bạn thương một tấm thiệp Tết, để họ tự chọn một người đang cần giúp để gửi thương về.">
 <meta property="og:image" content="https://thuongve.org/t/chon.jpg">
 <meta property="og:type" content="website">
@@ -629,7 +629,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 <div class="br" id="stBr" aria-hidden="true"></div>
 <div class="st-head">
 <p class="kick" data-t="kick">Tết Đinh Mùi 2027</p>
-<h1><span data-t="h1a">Lì xì một</span> <em data-t="h1b">điều tốt</em></h1>
+<h1><span data-t="h1a">Lì xì</span> <em data-t="h1b">Thương</em></h1>
 <p class="lead" data-t="lead"></p>
 <p class="st-count" id="stCount" hidden></p>
 <button type="button" class="btn red hero-go" id="go0"><span data-n="go0">Làm thiệp ngay</span><span aria-hidden="true">↓</span></button>
@@ -773,7 +773,7 @@ const D=[{n:["Phong bao đỏ","Red envelope"],bg:"#a8201a",bg2:"#6f110d",ink:"#
 {k:"lu",art:1,e:"m1",n:["Lụa & dập nổi","Silk & emboss"],bg:"#efe6d4",bg2:"#e8dcc4",ink:"#4a3a22",soft:"#5c4b33",gold:"#c9a24f",seal:"#b3261e",sealT:"#fff4dc",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
 {k:"mc",art:1,e:"m1",n:["Mận chín","Ripe plum"],bg:"#8e2250",bg2:"#4f0e2c",ink:"#fff1e6",soft:"#f3d3dc",gold:"#f0cf7a",seal:"#f0cf7a",sealT:"#5e1234",fl:["#fbe1ea","#f0b9cb"],fc:"#c99a32",br:"#2c0a18"}];
 const DART=D.map((x,i)=>i).filter(i=>D[i].art),D0=D.findIndex(x=>x.k==="tt");
-const T={vi:{nav:"Câu chuyện",nab:"Về chúng tôi",lang:"English",kick:"Tết Đinh Mùi 2027",h1a:"Lì xì một",h1b:"điều tốt",
+const T={vi:{nav:"Câu chuyện",nab:"Về chúng tôi",lang:"English",kick:"Tết Đinh Mùi 2027",h1a:"Lì xì",h1b:"Thương",
 lead:"Gửi người bạn thương một tấm thiệp Tết. Khi mở phong bao, họ đọc những câu chuyện thật và tự chọn một người đang cần giúp để gửi thương về. Không cần đăng ký, và chúng tôi không bao giờ nhận tiền.",
 s1:"Chọn cách lì xì",m1:"Tôi đã giúp thay cho họ",m1d:"Bạn đã chuyển giúp một gia đình qua kênh chính thức, và tặng điều tốt ấy cho người nhận.",m0:"Lì xì để họ tự chọn",m0d:"Người nhận mở thiệp, đọc các câu chuyện và tự chọn một người để giúp.",
 s2:"Gia đình bạn đã giúp",stl:"Câu chuyện",cf:"Tôi đã tự chuyển giúp gia đình này qua số tài khoản hoặc kênh chính thức trong câu chuyện. Thiệp sẽ ghi là người gửi tự xác nhận.",see:"Xem số tài khoản và câu chuyện ↗",
@@ -785,12 +785,12 @@ fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên
 sh:"Chia sẻ",fb:"Facebook",ms:"Messenger",shf:"Gửi video",
 e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã tự chuyển giúp qua kênh chính thức.",
 dto:"bạn",dfr:"Một người thương bạn",
-c_top:"LÌ XÌ MỘT ĐIỀU TỐT",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a}, để bạn gửi về:`,c_chw:"hãy chọn một người đang cần giúp để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
+c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a}, để bạn gửi về:`,c_chw:"hãy chọn một người đang cần giúp để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
 og1:"Một lì xì thương gửi bạn",og2:w=>`Ai đó đã giúp ${w} thay cho bạn. Mở thiệp để đọc lời chúc.`,og3:"Mở thiệp để chọn một người đang cần giúp và đọc lời chúc.",
 tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Bạn muốn giúp ai? Hãy chọn một người",v_chd:"Bấm vào từng người để đọc câu chuyện. Chọn xong, người gửi thiệp sẽ chuyển tiền thẳng đến gia đình đó. Bạn không cần làm gì thêm.",
 v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
-cap:(s,u)=>`Tết này mình lì xì một điều tốt 🧧 ${s} Mở thiệp và cùng gửi thương về: ${u}\n#LìXìThương #ThươngVề #Tết2027`,capd:w=>`Mình đã giúp ${w}.`,capc:"Chọn một người đang cần giúp và gửi thẳng đến tay họ.",shT:"Một lì xì thương gửi bạn 🧧"},
-en:{nav:"Stories",nab:"About us",lang:"Tiếng Việt",kick:"Lunar New Year 2027",h1a:"Give a",h1b:"good deed",
+cap:(s,u)=>`Tết này mình gửi Lì xì Thương 🧧 ${s} Mở thiệp và cùng gửi thương về: ${u}\n#LìXìThương #ThươngVề #Tết2027`,capd:w=>`Mình đã giúp ${w}.`,capc:"Chọn một người đang cần giúp và gửi thẳng đến tay họ.",shT:"Một lì xì thương gửi bạn 🧧"},
+en:{nav:"Stories",nab:"About us",lang:"Tiếng Việt",kick:"Lunar New Year 2027",h1a:"Lì xì",h1b:"Thương",
 lead:"Send someone you love a Tết card. When they open the envelope, they read real stories and choose someone in need to send love to. No sign-up needed, and we never handle the money.",
 s1:"How to give",m1:"I helped in their name",m1d:"You sent help to a family through the official channel, and you're giving that good deed to the person you love.",m0:"Let them choose",m0d:"They open the card, read the stories and choose a home to help themselves.",
 s2:"The family you helped",stl:"Story",cf:"I sent help to this family myself, using the account number or official channel in the story. The card will say this was confirmed by the sender.",see:"See the account number and story ↗",
@@ -802,11 +802,11 @@ fine:"Thương Về never receives money and doesn't check transfers. Names and 
 sh:"Share",fb:"Facebook",ms:"Messenger",shf:"Send video",
 e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself through the official channel.",
 dto:"you",dfr:"Someone who loves you",
-c_top:"A GOOD DEED AS LÌ XÌ",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"choose someone in need and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
+c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"choose someone in need and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
 og1:"A lì xì of love, for you",og2:w=>`Someone helped ${w} in your name. Open the card to read their wish.`,og3:"Open the card to choose someone in need, and read the wish.",
 tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Who would you like to help? Choose one person",v_chd:"Tap each person to read their story. Once you choose, the person who sent you this card will send the money straight to that family. You don't need to do anything else.",
 v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} people. Send a good deed on to someone you love.`:"Send a good deed on to someone you love.",v_save:"Save the card",v_own:"Make my own card",v_note:"The sender confirmed they helped. Thương Về never receives money and doesn't check transfers.",
-cap:(s,u)=>`This Tết my lì xì is a good deed 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose someone in need and help them directly.",shT:"A lì xì of love, for you 🧧"}};
+cap:(s,u)=>`This Tết I'm sending Lì xì Thương 🧧 ${s} Open the card and send some love home: ${u}\n#LìXìThương #ThươngVề #LunarNewYear`,capd:w=>`I helped ${w}.`,capc:"Choose someone in need and help them directly.",shT:"A lì xì of love, for you 🧧"}};
 const t=()=>T[lang];
 const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
 mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(để biết ngay khi người nhận chọn người cần giúp; gửi xong chúng tôi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
