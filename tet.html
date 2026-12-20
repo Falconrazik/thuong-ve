@@ -519,10 +519,11 @@ body{max-width:100%;overscroll-behavior-x:none}
 @media (max-width:860px){#studio:not(.done) .pv{background:linear-gradient(var(--bg) 92%,transparent)}}
 
 /* ---------- the stage: a mai branch hung with envelopes, one envelope that opens as you scroll, the cards fanning out ---------- */
-#maker .hero.stage{display:block;min-height:0;height:250svh;padding:0;text-align:center}
+#maker .hero.stage{display:block;min-height:0;height:230svh;padding:0;text-align:center}
 #maker .hero.stage.still{height:calc(100svh - var(--hh,64px))}
 #maker .hero>.st-pin{position:sticky;top:var(--hh,64px);height:calc(100svh - var(--hh,64px));width:100vw;margin-left:calc(50% - 50vw);overflow:hidden}
 .st-pin .hdeco{top:0;left:0;width:100%;translate:none}
+.st-pin .hd-goat{translate:calc(var(--p3,0)*-220%) calc(var(--p3,0)*60%)}
 .br{position:absolute;left:0;right:0;top:0;aspect-ratio:1512/250;z-index:2;pointer-events:none}
 .br>svg{position:absolute;left:0;top:0;width:100%;height:auto;overflow:visible}
 .be{position:absolute;width:3.2%;translate:-50% 0;transform-origin:50% 0;rotate:var(--r);animation:besway var(--t,4s) ease-in-out var(--dl,0s) infinite alternate}
@@ -541,16 +542,33 @@ body{max-width:100%;overscroll-behavior-x:none}
 .st-pick{position:absolute;z-index:3;left:0;right:0;top:calc(100vw*250/1512 - 6px);opacity:var(--p3,0);transform:translateY(calc((1 - var(--p3,0))*24px));pointer-events:none}
 .st-pick h2{font:800 clamp(34px,3.6vw,52px)/1.1 "Playfair Display";margin:0 0 6px}
 .st-pick p{margin:0;color:var(--soft);font-size:16px}
-.st-env{position:absolute;z-index:4;left:50%;bottom:0;width:min(21vw,300px,38svh);aspect-ratio:320/500;translate:-50% calc(var(--e0,60%) - var(--p2,0)*8% + var(--p3,0)*var(--d3,14%));transform:rotate(calc(-2deg + var(--p3,0)*2deg))}
-.st-front{position:absolute;inset:0;z-index:3;border-radius:6px;background:var(--ei,url(img/tet/e2-tt.jpg)) center/cover;box-shadow:0 40px 60px -30px #6e0d0899}
-.st-flap{position:absolute;left:0;top:0;width:100%;height:34%;z-index:4;transform-origin:50% 0;transform:scaleY(calc(1 - var(--p2,0)*2));filter:drop-shadow(0 4px 5px #0004)}
+.st-env{position:absolute;z-index:4;left:50%;bottom:0;width:min(21vw,300px,38svh);aspect-ratio:320/500;translate:-50% calc(var(--e0,60%) - var(--p2,0)*8%);transform:rotate(calc(-2deg + var(--p3,0)*2deg))}
+.st-front{position:absolute;inset:0;z-index:3;transform:translateY(calc(var(--p3,0)*90%));opacity:calc(1 - var(--p3,0)*1.5);pointer-events:none;border-radius:6px;background:var(--ei,url(img/tet/e2-tt.jpg)) center/cover;box-shadow:0 40px 60px -30px #6e0d0899}
+.st-flap{position:absolute;left:0;top:0;width:100%;height:34%;z-index:4;transform-origin:50% 0;transform:translateY(calc(var(--p3,0)*265%)) scaleY(calc(1 - var(--p2,0)*2));opacity:calc(1 - var(--p3,0)*1.5);filter:drop-shadow(0 4px 5px #0004)}
 .st-env.open .st-flap{z-index:1;filter:none}
 .st-seal{position:absolute;z-index:5;left:50%;top:34%;width:20%;aspect-ratio:1;translate:-50% -55%;rotate:-6deg;border:0;padding:0;background:#f2c14e;color:#8d150f;font:400 clamp(12px,1.3vw,20px) "Water Brush";cursor:pointer;box-shadow:0 4px 8px #0004;opacity:calc(1 - var(--p2,0)*3)}
+.st-env.open .st-seal{pointer-events:none}
 .st-fan{position:absolute;z-index:2;left:7%;right:7%;top:5%;height:86%}
-.fc{position:absolute;inset:0;border:0;padding:0;background:none;cursor:pointer;transform-origin:50% 118%;transform:translateY(calc(10% - var(--p3,0)*var(--ri,72)*1%)) rotate(calc(var(--a)*var(--p3,0)*var(--fa,1)*1deg));transition:translate .25s,filter .25s}
-.fc canvas{display:block;width:100%;height:100%;border-radius:5px;box-shadow:0 16px 26px -14px #0009}
-.st-env.fanned .fc:hover,.st-env.fanned .fc:focus-visible{translate:0 -7%;filter:brightness(1.05)}
-.st-env:not(.fanned) .fc{pointer-events:none}
+.st-fan{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.fc{position:absolute;inset:0;border:0;padding:0;background:none;cursor:pointer;transform-origin:50% 50%;
+ transform:translateX(calc(var(--d,0)*var(--sx,74)*var(--p3,0)*1%)) translateY(calc(10% - var(--p3,0)*var(--ri,80)*1%)) rotate(calc((1 - var(--p3,0))*var(--a,0)*1.2deg)) scale(calc((1 + var(--p3,0)*var(--cs,-.32))*(1 - var(--p3,0)*var(--ad,0)*var(--st,.13))));
+ opacity:calc(1 - var(--p3,0)*max(0,var(--ad,0) - var(--vis,3.1))*2)}
+.fc canvas{display:block;width:100%;height:100%;border-radius:5px;box-shadow:0 16px 26px -14px #0009;transition:box-shadow .3s}
+.fc .ck{position:absolute;left:50%;top:0;width:44px;height:44px;translate:-50% -52%;filter:drop-shadow(0 3px 5px #6e0d0866);opacity:0;scale:.2;rotate:-40deg;transition:opacity .25s,scale .45s cubic-bezier(.3,1.6,.5,1),rotate .45s}.fc .ck svg{display:block;width:100%;height:100%}
+.st-env.snap .fc{transition:transform .45s cubic-bezier(.2,.85,.25,1),opacity .3s}
+.st-env.drag .fc{transition:none}
+.st-env.live .fc.on canvas{box-shadow:0 0 0 1.5px #f2c14e,0 0 0 5px #fbeedb,0 0 0 6.5px #c9a24a,0 0 30px 6px #f2c14e66,0 24px 32px -14px #0009}
+.st-env.live .fc.on .ck{opacity:1;scale:1;rotate:0deg}
+.st-env:not(.live) .fc{pointer-events:none}
+.st-ui{position:absolute;z-index:6;left:0;right:0;bottom:22px;display:grid;justify-items:center;gap:10px;opacity:clamp(0,calc((var(--p3,0) - .6)*2.5),1);transform:translateY(calc((1 - var(--p3,0))*20px));pointer-events:none}
+.st-env.live~.st-ui{pointer-events:auto}
+.st-now{margin:0;font:700 19px "Playfair Display";color:var(--acc,#a8201a)}.st-now small{font:600 12.5px "Be Vietnam Pro";color:var(--soft);letter-spacing:.08em;margin-left:8px}
+.st-nav{display:flex;align-items:center;gap:14px}
+.st-ar{width:38px;height:38px;border-radius:50%;border:1.5px solid #c9a24a;background:#fffaf0;color:#8d150f;font:400 24px/1 "Be Vietnam Pro";cursor:pointer;padding:0 0 3px}
+.st-ar:hover{background:#fbeedb}
+.st-dots{display:flex;gap:7px}.st-dots button{width:8px;height:8px;border-radius:99px;border:0;padding:0;background:#d9c7a6;cursor:pointer;transition:width .3s,background .3s}
+.st-dots button[aria-current="true"]{width:24px;background:#a8201a}
+.st-use{min-width:240px}
 .st-cue{white-space:nowrap;position:absolute;z-index:6;left:50%;bottom:16px;translate:-50% 0;border:0;padding:9px 16px;background:#8d150f;color:#fbeedb;font:600 12.5px "Be Vietnam Pro";letter-spacing:.22em;text-transform:uppercase;cursor:pointer;opacity:calc(1 - var(--p2,0)*3)}
 .br-done{position:relative;left:-25%;width:150%;margin:-6px 0 56px}
 .br-note{margin:0 0 10px;font-weight:600;color:#8a5a2a;font-size:14.5px}.br-note b{font:700 20px "Playfair Display";color:var(--acc,#a8201a)}
@@ -560,8 +578,13 @@ body{max-width:100%;overscroll-behavior-x:none}
  .st-head,.st-pick{top:calc(200vw*250/1512 + 22px)}
  .st-head .lead{display:none}
  #maker .stage h1{font-size:clamp(40px,12vw,56px)}
- .st-env{width:min(50vw,38svh);--e0:-24%;--d3:46%}
- .fc{--ri:96;--fa:.5}
+ .st-env{width:min(50vw,38svh);--e0:-24%}
+ .fc .ck{width:38px;height:38px}
+ .fc{--st:.16;--sx:120;--vis:1.6}
+ .st-pick h2{font-size:clamp(26px,7.6vw,32px)}
+ .st-pick p{display:none}
+ .st-ui{bottom:14px;gap:8px}
+ .st-use{min-width:0;width:calc(100% - 40px);max-width:360px}
  .st-pin .hd-goat{width:17vw;left:3vw;bottom:96px}
  .st-pin .hd-mai2{width:34vw;right:-12vw;bottom:70px}
  .st-cue{bottom:12px;padding:8px 14px;font-size:11.5px}
@@ -589,12 +612,17 @@ body{max-width:100%;overscroll-behavior-x:none}
 <p class="st-count" id="stCount" hidden></p>
 <button type="button" class="btn red hero-go" id="go0"><span data-n="go0">Làm thiệp ngay</span><span aria-hidden="true">↓</span></button>
 </div>
-<div class="st-pick"><h2 id="stPickH">Rút một lá</h2><p id="stPickP">Tám mẫu thiệp bung ra từ phong bao. Chạm vào lá bạn thích.</p></div>
+<div class="st-pick"><h2 id="stPickH">Vuốt để chọn mẫu thiệp</h2><p id="stPickP">Mẫu ở giữa là mẫu bạn chọn.</p></div>
 <div class="st-env" id="stEnv">
-<div class="st-fan" id="stFan"></div>
+<div class="st-fan" id="stFan" role="listbox" aria-labelledby="stPickH"></div>
 <div class="st-front"></div>
 <svg class="st-flap" viewBox="0 0 320 170" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H320L160 170Z" fill="#b3241b"/><path d="M0 0L160 170L320 0" fill="none" stroke="#f2c14e" stroke-width="2"/></svg>
 <button type="button" class="st-seal" id="stSeal"><span>Thương</span></button>
+</div>
+<div class="st-ui" id="stUi">
+<p class="st-now" id="stNow" aria-live="polite"></p>
+<div class="st-nav"><button type="button" class="st-ar" id="stPrev" aria-label="Mẫu trước">‹</button><div class="st-dots" id="stDots"></div><button type="button" class="st-ar" id="stNext" aria-label="Mẫu sau">›</button></div>
+<button type="button" class="btn red st-use" id="stUse"><span id="stUseT">Dùng mẫu này</span><span aria-hidden="true">↓</span></button>
 </div>
 <button type="button" class="st-cue" id="stCue">Kéo xuống để mở ↓</button>
 </div>
@@ -1062,24 +1090,55 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
     brDraw($("stBr"),BL);cnt()}).catch(()=>{});
    fetch(SBC.url+"/rest/v1/lixi?select=id&limit=1",{headers:h}).then(r=>{if(r.ok){NL=n(r);cnt()}}).catch(()=>{})}
   /* the eight cards, drawn with the sender's own text */
-  fan.innerHTML=DART.map((d,j)=>`<button type="button" class="fc" data-fd="${d}" style="--a:${(j-(DART.length-1)/2)*11}" aria-label="${esc(D[d].n[L()])}"><canvas width="324" height="576"></canvas></button>`).join("");
-  let fr=0;const drawFan=()=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{const p0=val();fan.querySelectorAll(".fc").forEach(b=>{const d=+b.dataset.fd,c=b.firstChild;try{drawCard(c.getContext("2d"),c.width,c.height,{...p0,d,e:D[d].e})}catch(e){}})})};
+  const N=DART.length,MAI=`<svg viewBox="-50 -50 100 100">${[0,72,144,216,288].map(a=>`<path d="M0 -6C-15 -14 -19 -36 0 -46C19 -36 15 -14 0 -6Z" fill="#f2c14e" stroke="#c98d1e" stroke-width="2" transform="rotate(${a})"/>`).join("")}${[36,108,180,252,324].map(a=>`<path d="M0 -8V-22" stroke="#a8201a" stroke-width="2" stroke-linecap="round" transform="rotate(${a})"/><circle cy="-23" r="2.6" fill="#a8201a" transform="rotate(${a})"/>`).join("")}<circle r="8" fill="#c8321f"/><circle r="3.4" fill="#f7d77a"/></svg>`;
+  fan.innerHTML=DART.map((d,j)=>`<button type="button" class="fc" role="option" data-fd="${d}" data-j="${j}" style="--a:${(j-(N-1)/2)*4}" aria-label="${esc(D[d].n[L()])}"><canvas width="324" height="576"></canvas><span class="ck" aria-hidden="true">${MAI}</span></button>`).join("");
+  $("stDots").innerHTML=DART.map((d,j)=>`<button type="button" data-j="${j}" aria-label="${j+1}"></button>`).join("");
+  let fr=0;const drawFan=()=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{const p0=val();fan.querySelectorAll(".fc").forEach(b=>{const d=+b.dataset.fd,c=b.querySelector("canvas");try{drawCard(c.getContext("2d"),c.width,c.height,{...p0,d,e:D[d].e})}catch(e){}})})};
   drawFan();addEventListener("tvimg",drawFan);$("f").addEventListener("input",drawFan);
+  /* the carousel: cur is the card in the middle (fractional while dragging); it wraps around */
+  const on0=$("sw").querySelector('[aria-pressed="true"]');let cur=Math.max(0,DART.indexOf(on0?+on0.dataset.d:DART[0])),sel=-1;
+  const wrap=x=>((x%N)+N)%N;
+  const lay=()=>{fan.querySelectorAll(".fc").forEach(b=>{const j=+b.dataset.j;let d=wrap(j-cur+N/2)-N/2;const ad=Math.abs(d);
+    b.style.setProperty("--d",d.toFixed(3));b.style.setProperty("--ad",Math.min(ad,3).toFixed(3));b.style.zIndex=String(20-Math.round(ad*4))})};
+  const pick=(j,user)=>{j=wrap(Math.round(j));cur=j;env.classList.add("snap");clearTimeout(pick.t);pick.t=setTimeout(()=>env.classList.remove("snap"),520);lay();
+   fan.querySelectorAll(".fc").forEach(b=>{const o=+b.dataset.j===j;b.classList.toggle("on",o);b.setAttribute("aria-selected",String(o))});
+   $("stDots").querySelectorAll("button").forEach(b=>b.setAttribute("aria-current",String(+b.dataset.j===j)));
+   const d=DART[j];$("stNow").innerHTML=`${esc(D[d].n[L()])}<small>${j+1}/${N}</small>`;
+   if(user&&j!==sel){const sb=$("sw").querySelector(`[data-d="${d}"]`);if(sb)sb.click()}sel=j};
   const pin=st.querySelector(".st-pin");
   if(quiet)st.classList.add("still");
   const upd=()=>{const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;let p=quiet?1:tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;
-   const p2=Math.min(1,p/.38),p3=Math.min(1,Math.max(0,(p-.3)/.5));st.style.setProperty("--p2",p2.toFixed(3));st.style.setProperty("--p3",p3.toFixed(3));
-   env.classList.toggle("open",p2>.5);env.classList.toggle("fanned",p3>.85)};
-  let ur=0;addEventListener("scroll",()=>{cancelAnimationFrame(ur);ur=requestAnimationFrame(upd)},{passive:true});addEventListener("resize",upd);upd();
-  const openUp=()=>{const r=st.getBoundingClientRect();scrollTo({top:r.top+scrollY+(r.height-pin.offsetHeight)*.85,behavior:quiet?"auto":"smooth"})};
+   const p2=Math.min(1,p/.3),p3=Math.min(1,Math.max(0,(p-.25)/.45));st.style.setProperty("--p2",p2.toFixed(3));st.style.setProperty("--p3",p3.toFixed(3));
+   env.classList.toggle("open",p2>.5);env.classList.toggle("live",p3>.9);env.classList.toggle("fanned",p3>.9)};
+  let ur=0;addEventListener("scroll",()=>{cancelAnimationFrame(ur);ur=requestAnimationFrame(upd)},{passive:true});addEventListener("resize",upd);
+  /* size and place the middle card to fill the space between the heading and the controls */
+  const fit=()=>{const pk=st.querySelector(".st-pick"),ui=$("stUi"),ph=pin.offsetHeight,H=env.offsetHeight,h=fan.offsetHeight,w=fan.offsetWidth;if(!h)return;
+   const e0=(parseFloat(getComputedStyle(env).getPropertyValue("--e0"))||60)/100,top=pk.offsetTop+pk.offsetHeight+30,bot=ui.offsetTop+(ui.querySelector(".st-now").offsetTop)-12;
+   const sc=Math.max(.4,Math.min(1.5,(bot-top)/h,innerWidth*.62/w)),cu=(ph-H)+H*(e0-.08)+fan.offsetTop+h*.6,tg=(top+bot)/2;
+   fan.style.setProperty("--cs",(sc-1).toFixed(3));fan.style.setProperty("--ri",((cu-tg)/h*100).toFixed(2))};
+  pick(cur,false);fit();upd();addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);addEventListener("load",fit);
+  const openUp=()=>{const r=st.getBoundingClientRect();scrollTo({top:r.top+scrollY+(r.height-pin.offsetHeight)*.74,behavior:quiet?"auto":"smooth"})};
   $("stSeal").onclick=openUp;$("stCue").onclick=openUp;
-  fan.addEventListener("click",e=>{const b=e.target.closest(".fc");if(!b)return;if(!env.classList.contains("fanned")){openUp();return}
-   const sb=$("sw").querySelector(`[data-d="${b.dataset.fd}"]`);if(sb)sb.click();go(0,false);$("go0").onclick()});
+  $("stPrev").onclick=()=>pick(cur-1,true);$("stNext").onclick=()=>pick(cur+1,true);
+  $("stDots").addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(b)pick(+b.dataset.j,true)});
+  const useIt=()=>{pick(cur,true);go(0,false);$("go0").onclick()};
+  $("stUse").onclick=useIt;
+  /* swipe: drag sideways to move through the cards; a tap on a side card brings it to the middle */
+  let px=null,c0=0,moved=0;
+  fan.addEventListener("pointerdown",e=>{if(!env.classList.contains("live"))return;px=e.clientX;c0=cur;moved=0});
+  addEventListener("pointermove",e=>{if(px==null)return;const dx=e.clientX-px;if(Math.abs(dx)>6&&!moved){moved=1;env.classList.add("drag")}
+   if(moved){const w=fan.querySelector(".fc").offsetWidth*(parseFloat(getComputedStyle(fan.querySelector(".fc")).getPropertyValue("--sx"))||74)/100;cur=c0-dx/w;lay()}});
+  const up=()=>{if(px==null)return;px=null;env.classList.remove("drag");if(moved)pick(cur,true)};
+  addEventListener("pointerup",up);addEventListener("pointercancel",up);
+  fan.addEventListener("click",e=>{const b=e.target.closest(".fc");if(!b)return;if(!env.classList.contains("live")){openUp();return}if(moved){moved=0;return}
+   const j=+b.dataset.j;if(j===wrap(Math.round(cur)))useIt();else pick(j,true)});
+  fan.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();pick(cur+1,true)}if(e.key==="ArrowLeft"){e.preventDefault();pick(cur-1,true)}});
+  $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const j=DART.indexOf(+b.dataset.d);if(j>=0&&j!==sel){sel=j;pick(j,false)}});
   /* after sending: hang the sender's envelope on the branch */
   window.stHang=p=>{const z=lang==="vi";brDraw($("brDone"),BL||[],p.e||D[p.d].e);NC=Math.max(NC,0)+1;
    $("brNote").innerHTML=NC>=20?(z?`Phong bao của bạn đã lên cành · <b>${NC.toLocaleString("vi-VN")}</b> phong bao`:`Your envelope is on the branch · <b>${NC.toLocaleString("en-US")}</b> envelopes`):(z?"Phong bao của bạn đã lên cành mai.":"Your envelope is now on the mai branch.");$("brNote").hidden=false;
    if(BL){BL.unshift({e:p.e||D[p.d].e,ok:0});BL=BL.slice(0,14);brDraw($("stBr"),BL)}};
-  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Rút một lá":"Draw a card";$("stPickP").textContent=z?"Tám mẫu thiệp bung ra từ phong bao. Chạm vào lá bạn thích.":"Eight designs fan out of the envelope. Tap the one you like.";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));drawFan()};
+  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Vuốt để chọn mẫu thiệp":"Swipe to pick a design";$("stPickP").textContent=z?"Có 8 mẫu. Mẫu ở giữa là mẫu bạn chọn.":"There are 8 designs. The one in the middle is your pick.";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);drawFan()};
   stText()}
  $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>S===steps.length-1?$("f").requestSubmit():go(S+1);
  $("pv").addEventListener("click",()=>{if(!MQ.matches||$("studio").classList.contains("done"))return;$("pv").classList.toggle("big")});addEventListener("keydown",e=>{if(e.key==="Escape")$("pv").classList.remove("big")});
