@@ -693,7 +693,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 <p class="st-count" id="stCount" hidden></p>
 <button type="button" class="btn red hero-go" id="go0"><span data-n="go0">Làm thiệp ngay</span><span aria-hidden="true">↓</span></button>
 </div>
-<div class="st-pick"><h2 id="stPickH">Chọn mẫu thiệp</h2><p class="st-hint" id="stPickP"><i aria-hidden="true"><b></b></i><span>Vuốt để xem · 8 mẫu</span></p></div>
+<div class="st-pick"><h2 id="stPickH">Chọn mẫu thiệp</h2><p class="st-hint" id="stPickP" aria-hidden="true"><i><b></b></i></p></div>
 <div class="st-env" id="stEnv">
 <div class="st-fan" id="stFan" role="listbox" aria-labelledby="stPickH"></div>
 <div class="st-front"></div>
@@ -1254,7 +1254,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
     pe.style.visibility="hidden";
     const dx=r1.left+r1.width/2-(r0.left+r0.width/2),dy=r1.top+r1.height/2-(r0.top+r0.height/2),sc=r1.width/r0.width;
     im.animate([{transform:"none"},{transform:`translate(${(dx*.18).toFixed(1)}px,${(-30).toFixed(1)}px) rotate(-8deg) scale(1.04)`,offset:.18},{transform:`translate(${(dx*.6).toFixed(1)}px,${(dy*.62-50).toFixed(1)}px) rotate(10deg) scale(${((1+sc)/2.2).toFixed(3)})`,offset:.62},{transform:`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) rotate(-3deg) scale(${sc.toFixed(3)})`}],{duration:1250,easing:"cubic-bezier(.45,0,.25,1)"}).onfinish=()=>{im.remove();pe.style.visibility="";land()}},700)};
-  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Chọn mẫu thiệp":"Pick your card";$("stPickP").querySelector("span").textContent=z?"Vuốt để xem · 8 mẫu":"Swipe to browse · 8 designs";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);if(filling)fillTitle();drawFan()};
+  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Chọn mẫu thiệp":"Pick your card";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);if(filling)fillTitle();drawFan()};
   stText()}
  $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>S===steps.length-1?$("f").requestSubmit():go(S+1);
  $("pv").addEventListener("click",()=>{if(!MQ.matches||$("studio").classList.contains("done"))return;$("pv").classList.toggle("big")});addEventListener("keydown",e=>{if(e.key==="Escape")$("pv").classList.remove("big")});
