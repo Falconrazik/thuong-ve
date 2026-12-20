@@ -1273,7 +1273,7 @@ new MutationObserver(m=>{if(LC)fill()}).observe(document.body,{childList:true,su
   document.querySelectorAll(".top a[href^='#']").forEach(a=>{const k=a.getAttribute("href").slice(1);a.toggleAttribute("aria-current",k===v||(v==="home"&&k==="stories"))});
   const j=document.getElementById("journal"),x=document.getElementById("xpj");if(x&&j)x.hidden=j.hasAttribute("hidden");
   if(was!==v)dispatchEvent(new Event("resize"));
-  if(jump){if(V[h]||!h)scrollTo(0,0);else if(el)requestAnimationFrame(()=>el.scrollIntoView())}};
+  if(jump){if(V[h]||!h)scrollTo(0,0);else if(el){const go=()=>el.scrollIntoView();requestAnimationFrame(go);setTimeout(go,350);setTimeout(go,900)}}};
  addEventListener("hashchange",()=>route(true));route(!!V[decodeURIComponent(location.hash.slice(1))])})();
 </script>
 </body>
