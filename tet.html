@@ -577,6 +577,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 .st-ui{position:absolute;z-index:6;left:0;right:0;bottom:22px;display:grid;justify-items:center;gap:10px;opacity:clamp(0,calc((var(--p3,0) - .6)*2.5),1);transform:translateY(calc((1 - var(--p3,0))*20px));pointer-events:none}
 .st-env.live~.st-ui{pointer-events:auto}
 .stage.opened .st-head,.stage.opened .st-cue{visibility:hidden;pointer-events:none}
+@media (min-width:861px) and (max-height:800px){#maker .hero.stage h1{font-size:min(7vw,11svh);margin-bottom:6px}.st-head .lead{font-size:15.5px;margin-bottom:2px}.st-count .sc-s{display:none}.st-head .hero-go{margin-top:12px}.st-head .kick{margin-bottom:0}}
 @media (max-width:860px) and (max-height:720px){.st-count .sc-s{display:none}.st-head .hero-go{margin-top:10px}.st-head .kick{margin-bottom:2px}}
 .st-nav{display:flex;align-items:center;justify-content:center;gap:6px}
 .st-now{margin:0;min-width:200px;display:grid;justify-items:center;gap:3px;text-align:center}
@@ -1198,7 +1199,11 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    env.classList.toggle("open",p2>.5);st.classList.toggle("opened",p2>.65);env.classList.toggle("live",p3>.9);env.classList.toggle("fanned",p3>.9)};
   let ur=0;addEventListener("scroll",()=>{cancelAnimationFrame(ur);ur=requestAnimationFrame(upd)},{passive:true});addEventListener("resize",upd);
   /* size and place the middle card to fill the space between the heading and the controls */
-  const fitEnv=()=>{if(!MQ.matches){env.style.width="";env.style.removeProperty("--e0");return}
+  const fitEnv=()=>{if(!MQ.matches){env.style.width="";env.style.removeProperty("--e0");
+   /* desktop: the envelope peeks up from the bottom; keep its top below the button however tall the heading is */
+   const hd=st.querySelector(".st-head"),g=$("go0"),ph=pin.offsetHeight,H=env.offsetHeight;if(!ph||!H||!g.offsetHeight)return;
+   const e0=(parseFloat(getComputedStyle(env).getPropertyValue("--e0"))||60)/100,T=hd.offsetTop+g.offsetTop+g.offsetHeight+28,need=(T-ph+H)/H;
+   if(need>e0)env.style.setProperty("--e0",(Math.min(need,.86)*100).toFixed(2)+"%");return}
    const hd=st.querySelector(".st-head"),g=$("go0"),cu=$("stCue"),ph=pin.offsetHeight;if(!ph||!g.offsetHeight)return;
    const T=hd.offsetTop+g.offsetTop+g.offsetHeight+22,B=cu.offsetTop-14,w=Math.max(96,Math.min(innerWidth*.5,(B-T)*320/500)),H=w*500/320;
    env.style.width=w+"px";env.style.setProperty("--e0",((T-ph+H)/H*100).toFixed(2)+"%")};
