@@ -1287,7 +1287,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const j=DART.indexOf(+b.dataset.d);if(j>=0&&j!==sel){sel=j;pick(j,false)}});
   /* after sending: hang the sender's envelope on the branch */
   window.stHang=p=>{const z=lang==="vi",e=p.e||D[p.d].e;NC=Math.max(NC,0)+1;
-   $("brNote").innerHTML=NC>=20?(z?`Phong bao của bạn đã lên cành · <b>${NC.toLocaleString("vi-VN")}</b> phong bao`:`Your envelope is on the branch · <b>${NC.toLocaleString("en-US")}</b> envelopes`):(z?`Phong bao của bạn là phong bao thứ <b>${NC.toLocaleString("vi-VN")}</b> trên cành mai.`:`Yours is envelope no. <b>${NC.toLocaleString("en-US")}</b> on the mai branch.`);$("brNote").hidden=false;LT=new Date().toISOString();cnt(1);
+   $("brNote").innerHTML=z?`Bạn vừa gửi tấm thiệp thứ <b>${NC.toLocaleString("vi-VN")}</b>.`:`You just sent card no. <b>${NC.toLocaleString("en-US")}</b>.`;$("brNote").hidden=false;LT=new Date().toISOString();cnt(1);
    brDraw($("stBr"),BL||[],e);if(BL){BL.unshift({e,ok:0});BL=BL.slice(0,14)}
    const tg=$("stBr").querySelectorAll(".be")[6];if(!tg)return;tg.classList.remove("bdrop");const tb=tg.querySelector("b");
    const land=()=>{tb.style.opacity="";$("studio").classList.add("flown");window.brKick&&brKick(6,260)};
