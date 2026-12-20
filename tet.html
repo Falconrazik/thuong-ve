@@ -670,6 +670,20 @@ body{max-width:100%;overscroll-behavior-x:none}
 .st-count .sc-r:first-child::after{right:-3px}.st-count .sc-r:last-child::after{left:-3px}
 .st-count .sc-c{display:grid;grid-template-columns:auto auto;align-items:center;column-gap:10px;text-align:left}
 .st-count .sc-n{font:600 italic clamp(34px,3.4vw,46px)/1 "Playfair Display",serif;color:var(--acc,#a8201a);letter-spacing:-.01em;font-variant-numeric:lining-nums tabular-nums;text-shadow:0 1px 0 #fff8}
+.st-count .sc-n{position:relative;display:inline-flex;align-items:flex-end;line-height:1}
+.st-count .od{display:inline-block;height:1em;overflow:hidden;clip-path:inset(0 -.25em);vertical-align:top}
+.st-count .os{display:flex;flex-direction:column;translate:0 calc(var(--d,0)*-1em);transition:translate 1.5s cubic-bezier(.16,.9,.2,1) calc(var(--i,0)*90ms)}
+.st-count .os i{display:block;height:1em;line-height:1;font-style:inherit}
+.st-count .og{display:inline-block}
+.st-count .sc-c.bump .sc-n{animation:scBump .9s cubic-bezier(.3,1.6,.5,1)}
+@keyframes scBump{0%{scale:1}30%{scale:1.18;text-shadow:0 0 18px #f2c14ecc}100%{scale:1}}
+.st-count .sc-plus{position:absolute;left:100%;top:-.2em;margin-left:2px;z-index:2;font:700 italic 16px "Playfair Display",serif;color:#b88a2e;text-shadow:0 0 8px #fbeedb;animation:scPlus 1.8s ease-out forwards;pointer-events:none}
+@keyframes scPlus{0%{opacity:0;translate:0 8px}20%{opacity:1}100%{opacity:0;translate:0 -22px}}
+.st-count .sc-live{display:flex;align-items:center;gap:6px;margin-bottom:3px;font:600 9.5px "Be Vietnam Pro";letter-spacing:.18em;color:#a8201a;text-transform:uppercase}
+.st-count .sc-live i{position:relative;width:7px;height:7px;border-radius:50%;background:#d23a2a;flex:none}
+.st-count .sc-live i::after{content:"";position:absolute;inset:0;border-radius:50%;background:#d23a2a;animation:scPing 2s cubic-bezier(0,0,.2,1) infinite}
+@keyframes scPing{0%{scale:1;opacity:.6}80%,100%{scale:3;opacity:0}}
+@media (prefers-reduced-motion:reduce){.st-count .os{transition:none}.st-count .sc-live i::after{animation:none}}
 .st-count .sc-t{font:600 11.5px/1.35 "Be Vietnam Pro";letter-spacing:.16em;text-transform:uppercase;color:#8a5a2a}
 .st-count .sc-s{grid-column:1/-1;margin-top:6px;font:400 13.5px "Be Vietnam Pro";color:var(--soft);text-align:center}
 @media (max-width:860px){.st-count{gap:10px;margin:2px auto 0}.st-count .sc-r{max-width:44px}.st-count .sc-t{font-size:10.5px}.st-count .sc-s{font-size:12.5px}}
@@ -1160,22 +1174,54 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   const BRS=`<svg viewBox="0 0 1512 250" aria-hidden="true"><path d="M-20 150C200 120 420 96 640 110C860 124 1080 96 1300 70C1400 58 1480 60 1540 70M300 120C320 80 360 54 410 44M760 118C790 160 830 186 880 196M1080 98C1110 70 1150 56 1200 54" stroke="#3b1a0e" stroke-width="11" fill="none" stroke-linecap="round"/>${[[410,44,16],[380,70,12],[640,110,15],[880,196,14],[1200,54,15],[1300,70,13],[200,128,14],[1000,104,12],[520,100,11],[1420,60,12],[120,140,11],[760,118,12]].map(([x,y,r])=>`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse cy="${-r*.58}" rx="${r*.42}" ry="${r*.6}" fill="#f2c14e" transform="rotate(${a})"/>`).join("")}<circle r="${r*.2}" fill="#c8321f"/></g>`).join("")}</svg>`;
   const MIX=["tt","gc","td","mn","pd","m1","b2","tn"];
   let BL=null,NC=0,NL=0;
+  /* spread the real envelopes along the branch and fill the gaps with other colours, so no two neighbours look alike */
+  const TONE={tt:"r",gc:"r",tn:"c",td:"g",mn:"p",pd:"k",m1:"y",b2:"b"},DECO=["td","pd","m1","tn","b2","mn","gc"];
+  const brMix=(list,mine)=>{const S=BX.length,out=Array(S).fill(null),tn=e=>TONE[byE[e]?e:"tt"]||"r";
+   if(mine)out[6]={e:mine,me:1};
+   const free=[...Array(S).keys()].filter(i=>!out[i]),pool=list.slice(0,Math.ceil(free.length/2)).map(x=>({...x}));
+   const n=pool.length,slots=n?[...new Set([...Array(n).keys()].map(k=>free[Math.min(free.length-1,Math.round((k+.5)*free.length/n-.5))]))]:[];
+   for(const i of slots){const L=out[i-1];let k=pool.findIndex(x=>!L||tn(x.e)!==tn(L.e));if(k<0)k=0;const it=pool.splice(k,1)[0];if(it)out[i]=it}
+   pool.forEach(it=>{const i=out.findIndex(x=>!x);if(i>=0)out[i]=it});
+   let d=0;for(let i=0;i<S;i++){if(out[i])continue;const ban=new Set([out[i-1],out[i+1]].filter(Boolean).map(x=>tn(x.e)));
+    let e=DECO[d%DECO.length],t=0;while(ban.has(tn(e))&&t<DECO.length){d++;e=DECO[d%DECO.length];t++}d++;out[i]={e,deco:1}}
+   return out};
   const brDraw=(el,list,mine)=>{if(!el)return;const rnd=(i,k)=>((Math.sin(i*12.9898+k*78.233)*43758.5453)%1+1)%1;
-   el.innerHTML=BRS+BX.map(([x,y],i)=>{const it=mine&&i===6?{e:mine,me:1}:list[i]||{e:MIX[i%8],deco:1};
+   el.innerHTML=BRS+brMix(list,mine).map((it,i)=>{const [x,y]=BX[i];
     return `<span class="be${it.ok?" bok":""}${it.me?" bme bdrop":""}" style="left:${x/15.12}%;top:${y/2.5}%;--r:${(rnd(i,1)*12-6).toFixed(1)}deg;--L:${Math.round(18+rnd(i,2)*42)}px;--t:${(3.4+rnd(i,3)*2).toFixed(1)}s;--dl:-${(rnd(i,4)*3).toFixed(1)}s"><span class="bw"><i></i><b style="background-image:url(${envSrc(byE[it.e]?it.e:"tt")})"></b></span></span>`}).join("")};
-  /* the counter: how many Lì xì Thương hang on the branch, counted up like a seal being pressed */
-  let shown=-1;const cnt=()=>{const z=lang==="vi",el=$("stCount");if(!el||NC<1)return;const fmt=n=>n.toLocaleString(z?"vi-VN":"en-US");
-   el.innerHTML=`<span class="sc-r" aria-hidden="true"></span><span class="sc-c"><b class="sc-n" data-n="${NC}">${fmt(shown<0?0:NC)}</b><span class="sc-t">${z?"phong bao Lì xì Thương<br>đã treo lên cành":"Lì xì Thương envelopes<br>on the branch"}</span>${NL>0?`<span class="sc-s">${z?`${fmt(NL)} lần người nhận chọn giúp một gia đình`:`${fmt(NL)} times a family was chosen`}</span>`:""}</span><span class="sc-r" aria-hidden="true"></span>`;
-   el.hidden=false;el.setAttribute("aria-label",z?`${NC} phong bao Lì xì Thương đã treo lên cành`:`${NC} Lì xì Thương envelopes on the branch`);
-   if(shown<0&&!quiet){shown=NC;const n=el.querySelector(".sc-n"),t0=performance.now(),D0=1400;const f=t=>{const k=Math.min(1,(t-t0)/D0),e=1-Math.pow(1-k,3);n.textContent=fmt(Math.round(NC*e));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}else shown=NC};
+  /* the live counter: rolling digits, "latest x minutes ago", and a quiet poll for new cards */
+  let LT=null,built=0;
+  const ago=t=>{const z=lang==="vi",sec=Math.max(0,(Date.now()-new Date(t))/1000),rt=new Intl.RelativeTimeFormat(z?"vi":"en",{numeric:"auto"});
+   if(sec<60)return z?"vừa xong":"just now";if(sec<3600)return rt.format(-Math.round(sec/60),"minute");if(sec<86400)return rt.format(-Math.round(sec/3600),"hour");return rt.format(-Math.round(sec/86400),"day")};
+  const odo=(n,v,fmt)=>{const str=fmt(v),digs=[...str];
+   if(n.dataset.len!==String(digs.length)){n.innerHTML=digs.map((c,i)=>/\d/.test(c)?`<span class="od"><span class="os" style="--i:${i}">${[...Array(10)].map((_,d)=>`<i>${d}</i>`).join("")}</span></span>`:`<span class="og">${c}</span>`).join("");n.dataset.len=digs.length;void n.offsetWidth}
+   const cols=n.querySelectorAll(".os");let k=0;digs.forEach(c=>{if(/\d/.test(c))cols[k++].style.setProperty("--d",c)})};
+  const cnt=(bump)=>{const z=lang==="vi",el=$("stCount");if(!el||NC<1)return;const fmt=n=>n.toLocaleString(z?"vi-VN":"en-US");
+   if(!built||el.dataset.lang!==lang){built=1;el.dataset.lang=lang;
+    el.innerHTML=`<span class="sc-r" aria-hidden="true"></span><span class="sc-c"><b class="sc-n" aria-hidden="true"></b><span class="sc-t"><span class="sc-live"><i aria-hidden="true"></i><span class="sc-ago"></span></span>${z?"tấm thiệp<br>Lì xì Thương đã gửi đi":"Lì xì Thương<br>cards sent"}</span><span class="sc-s"></span></span><span class="sc-r" aria-hidden="true"></span>`}
+   el.hidden=false;el.setAttribute("aria-label",z?`${NC} tấm thiệp Lì xì Thương đã gửi đi`:`${NC} Lì xì Thương cards sent`);
+   const n=el.querySelector(".sc-n");
+   if(!n.dataset.len&&!quiet){odo(n,0,fmt);requestAnimationFrame(()=>requestAnimationFrame(()=>odo(n,NC,fmt)))}else odo(n,NC,fmt);
+   el.querySelector(".sc-s").textContent=NL>0?(z?`${fmt(NL)} lần người nhận chọn giúp một gia đình`:`${fmt(NL)} times a family was chosen`):"";
+   const ag=el.querySelector(".sc-ago");ag.textContent=LT?(z?"Mới nhất · ":"Latest · ")+ago(LT):(z?"Trực tiếp":"Live");
+   if(bump>0&&!quiet){const c=el.querySelector(".sc-c");c.classList.remove("bump");void c.offsetWidth;c.classList.add("bump");
+    const pl=document.createElement("span");pl.className="sc-plus";pl.setAttribute("aria-hidden","true");pl.textContent="+"+bump;n.append(pl);setTimeout(()=>pl.remove(),1800)}};
   brDraw($("stBr"),[]);
   if(SBON){const h={...sbh,Prefer:"count=exact"},n=r=>+((r.headers.get("content-range")||"").split("/")[1])||0;
-   fetch(SBC.url+"/rest/v1/cards?select=e:p->>e,d:p->>d,i:p->>id&order=created_at.desc&limit=14",{headers:h}).then(async r=>{if(!r.ok)return;NC=n(r);const rows=await r.json();
-    BL=rows.map(x=>({e:x.e||(D[+x.d]||D[0]).e,id:x.i}));
-    const ids=BL.map(x=>x.id).filter(x=>x&&/^[a-z0-9-]{3,40}$/i.test(x));
-    if(ids.length){try{const q=await fetch(SBC.url+"/rest/v1/lixi?select=id&id=in.("+ids.join(",")+")",{headers:sbh});if(q.ok){const ok=new Set((await q.json()).map(y=>y.id));BL.forEach(x=>x.ok=ok.has(x.id))}}catch(e){}}
-    brDraw($("stBr"),BL);cnt()}).catch(()=>{});
-   fetch(SBC.url+"/rest/v1/lixi?select=id&limit=1",{headers:h}).then(r=>{if(r.ok){NL=n(r);cnt()}}).catch(()=>{})}
+   const load=(poll)=>{
+    fetch(SBC.url+"/rest/v1/cards?select=e:p->>e,d:p->>d,i:p->>id,c:created_at&order=created_at.desc&limit=14",{headers:h}).then(async r=>{if(!r.ok)return;const nc=n(r),rows=await r.json();
+     const up=poll&&NC>0&&nc>NC?nc-NC:0;if(poll&&nc<=NC&&!rows.length)return;
+     NC=Math.max(NC,nc);LT=rows[0]?.c||LT;
+     if(!poll||up){BL=rows.map(x=>({e:x.e||(D[+x.d]||D[0]).e,id:x.i}));
+      const ids=BL.map(x=>x.id).filter(x=>x&&/^[a-z0-9-]{3,40}$/i.test(x));
+      if(ids.length){try{const q=await fetch(SBC.url+"/rest/v1/lixi?select=id&id=in.("+ids.join(",")+")",{headers:sbh});if(q.ok){const ok=new Set((await q.json()).map(y=>y.id));BL.forEach(x=>x.ok=ok.has(x.id))}}catch(e){}}
+      if(!$("studio").classList.contains("flown")){brDraw($("stBr"),BL);if(up&&window.brKick)setTimeout(()=>brKick(0,200),60)}}
+     cnt(up)}).catch(()=>{});
+    fetch(SBC.url+"/rest/v1/lixi?select=id&limit=1",{headers:h}).then(r=>{if(r.ok){NL=n(r);cnt()}}).catch(()=>{})};
+   load(false);
+   /* check for new cards every 30 s while the tab is in view; refresh "x minutes ago" in between */
+   setInterval(()=>{if(!document.hidden)load(true)},30000);
+   setInterval(()=>{if(!document.hidden&&NC>0)cnt()},15000);
+   document.addEventListener("visibilitychange",()=>{if(!document.hidden)load(true)})}
   /* the eight cards, drawn with the sender's own text */
   const N=DART.length,MAI=`<svg viewBox="-50 -50 100 100">${[0,72,144,216,288].map(a=>`<path d="M0 -6C-15 -14 -19 -36 0 -46C19 -36 15 -14 0 -6Z" fill="#f2c14e" stroke="#c98d1e" stroke-width="2" transform="rotate(${a})"/>`).join("")}${[36,108,180,252,324].map(a=>`<path d="M0 -8V-22" stroke="#a8201a" stroke-width="2" stroke-linecap="round" transform="rotate(${a})"/><circle cy="-23" r="2.6" fill="#a8201a" transform="rotate(${a})"/>`).join("")}<circle r="8" fill="#c8321f"/><circle r="3.4" fill="#f7d77a"/></svg>`;
   fan.innerHTML=DART.map((d,j)=>`<button type="button" class="fc" role="option" data-fd="${d}" data-j="${j}" style="--a:${(j-(N-1)/2)*4}" aria-label="${esc(D[d].n[L()])}"><canvas width="324" height="576"></canvas><span class="ck" aria-hidden="true">${MAI}</span></button>`).join("");
@@ -1246,7 +1292,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   $("sw").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;const j=DART.indexOf(+b.dataset.d);if(j>=0&&j!==sel){sel=j;pick(j,false)}});
   /* after sending: hang the sender's envelope on the branch */
   window.stHang=p=>{const z=lang==="vi",e=p.e||D[p.d].e;NC=Math.max(NC,0)+1;
-   $("brNote").innerHTML=NC>=20?(z?`Phong bao của bạn đã lên cành · <b>${NC.toLocaleString("vi-VN")}</b> phong bao`:`Your envelope is on the branch · <b>${NC.toLocaleString("en-US")}</b> envelopes`):(z?`Phong bao của bạn là phong bao thứ <b>${NC.toLocaleString("vi-VN")}</b> trên cành mai.`:`Yours is envelope no. <b>${NC.toLocaleString("en-US")}</b> on the mai branch.`);$("brNote").hidden=false;cnt();
+   $("brNote").innerHTML=NC>=20?(z?`Phong bao của bạn đã lên cành · <b>${NC.toLocaleString("vi-VN")}</b> phong bao`:`Your envelope is on the branch · <b>${NC.toLocaleString("en-US")}</b> envelopes`):(z?`Phong bao của bạn là phong bao thứ <b>${NC.toLocaleString("vi-VN")}</b> trên cành mai.`:`Yours is envelope no. <b>${NC.toLocaleString("en-US")}</b> on the mai branch.`);$("brNote").hidden=false;LT=new Date().toISOString();cnt(1);
    brDraw($("stBr"),BL||[],e);if(BL){BL.unshift({e,ok:0});BL=BL.slice(0,14)}
    const tg=$("stBr").querySelectorAll(".be")[6];if(!tg)return;tg.classList.remove("bdrop");const tb=tg.querySelector("b");
    const land=()=>{tb.style.opacity="";$("studio").classList.add("flown");window.brKick&&brKick(6,260)};
