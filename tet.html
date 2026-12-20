@@ -1174,8 +1174,19 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   const BRS=`<svg viewBox="0 0 1512 250" aria-hidden="true"><path d="M-20 150C200 120 420 96 640 110C860 124 1080 96 1300 70C1400 58 1480 60 1540 70M300 120C320 80 360 54 410 44M760 118C790 160 830 186 880 196M1080 98C1110 70 1150 56 1200 54" stroke="#3b1a0e" stroke-width="11" fill="none" stroke-linecap="round"/>${[[410,44,16],[380,70,12],[640,110,15],[880,196,14],[1200,54,15],[1300,70,13],[200,128,14],[1000,104,12],[520,100,11],[1420,60,12],[120,140,11],[760,118,12]].map(([x,y,r])=>`<g transform="translate(${x} ${y})">${[0,72,144,216,288].map(a=>`<ellipse cy="${-r*.58}" rx="${r*.42}" ry="${r*.6}" fill="#f2c14e" transform="rotate(${a})"/>`).join("")}<circle r="${r*.2}" fill="#c8321f"/></g>`).join("")}</svg>`;
   const MIX=["tt","gc","td","mn","pd","m1","b2","tn"];
   let BL=null,NC=0,NL=0;
+  /* spread the real envelopes along the branch and fill the gaps with other colours, so no two neighbours look alike */
+  const TONE={tt:"r",gc:"r",tn:"c",td:"g",mn:"p",pd:"k",m1:"y",b2:"b"},DECO=["td","pd","m1","tn","b2","mn","gc"];
+  const brMix=(list,mine)=>{const S=BX.length,out=Array(S).fill(null),tn=e=>TONE[byE[e]?e:"tt"]||"r";
+   if(mine)out[6]={e:mine,me:1};
+   const free=[...Array(S).keys()].filter(i=>!out[i]),pool=list.slice(0,Math.ceil(free.length/2)).map(x=>({...x}));
+   const n=pool.length,slots=n?[...new Set([...Array(n).keys()].map(k=>free[Math.min(free.length-1,Math.round((k+.5)*free.length/n-.5))]))]:[];
+   for(const i of slots){const L=out[i-1];let k=pool.findIndex(x=>!L||tn(x.e)!==tn(L.e));if(k<0)k=0;const it=pool.splice(k,1)[0];if(it)out[i]=it}
+   pool.forEach(it=>{const i=out.findIndex(x=>!x);if(i>=0)out[i]=it});
+   let d=0;for(let i=0;i<S;i++){if(out[i])continue;const ban=new Set([out[i-1],out[i+1]].filter(Boolean).map(x=>tn(x.e)));
+    let e=DECO[d%DECO.length],t=0;while(ban.has(tn(e))&&t<DECO.length){d++;e=DECO[d%DECO.length];t++}d++;out[i]={e,deco:1}}
+   return out};
   const brDraw=(el,list,mine)=>{if(!el)return;const rnd=(i,k)=>((Math.sin(i*12.9898+k*78.233)*43758.5453)%1+1)%1;
-   el.innerHTML=BRS+BX.map(([x,y],i)=>{const it=mine&&i===6?{e:mine,me:1}:list[i]||{e:MIX[i%8],deco:1};
+   el.innerHTML=BRS+brMix(list,mine).map((it,i)=>{const [x,y]=BX[i];
     return `<span class="be${it.ok?" bok":""}${it.me?" bme bdrop":""}" style="left:${x/15.12}%;top:${y/2.5}%;--r:${(rnd(i,1)*12-6).toFixed(1)}deg;--L:${Math.round(18+rnd(i,2)*42)}px;--t:${(3.4+rnd(i,3)*2).toFixed(1)}s;--dl:-${(rnd(i,4)*3).toFixed(1)}s"><span class="bw"><i></i><b style="background-image:url(${envSrc(byE[it.e]?it.e:"tt")})"></b></span></span>`}).join("")};
   /* the live counter: rolling digits, "latest x minutes ago", and a quiet poll for new cards */
   let LT=null,built=0;
