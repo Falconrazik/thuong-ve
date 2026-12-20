@@ -104,3 +104,18 @@ create policy "anyone can read a card" on public.cards for select using (true);
 drop policy if exists "anyone can save a card" on public.cards;
 create policy "anyone can save a card" on public.cards for insert with check (true);
 grant select, insert on public.cards to anon, authenticated;
+
+-- ============ Weekly letter: sign-up requests (safe to run again) ============
+-- The browser can only add a row; nobody can read it from the site. The function
+-- "newsletter" emails a confirmation link, then deletes the row. Confirmed readers
+-- live only in the Brevo list, not here.
+create table if not exists public.newsletter_signup (
+  id uuid primary key default gen_random_uuid(),
+  email text not null check (email ~* '^[^@\s]+@[^@\s]+\.[^@\s]+$' and length(email) <= 120),
+  l text not null default 'vi' check (l in ('vi','en')),
+  created_at timestamptz not null default now()
+);
+alter table public.newsletter_signup enable row level security;
+drop policy if exists "anyone can ask to subscribe" on public.newsletter_signup;
+create policy "anyone can ask to subscribe" on public.newsletter_signup for insert to anon with check (true);
+grant insert on public.newsletter_signup to anon, authenticated;
