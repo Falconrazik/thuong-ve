@@ -1069,7 +1069,8 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   if(focus&&!MQ.matches){const f=steps[n].querySelector("input:not([type=checkbox]):not(.vh),textarea,button[aria-pressed=true],button");f&&f.focus({preventScroll:true})}};
  $("rail").addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b)go(+b.dataset.go)});
  {const hh=()=>document.documentElement.style.setProperty("--hh",(document.querySelector(".top")?.offsetHeight||0)+"px");hh();addEventListener("resize",hh);}
- $("go0").onclick=()=>{const g=R.querySelector(".grid");scrollTo({top:g.getBoundingClientRect().top+scrollY-(MQ.matches?0:16),behavior:quiet?"auto":"smooth"})};
+ const toForm=()=>{const g=R.querySelector(".grid");scrollTo({top:g.getBoundingClientRect().top+scrollY-(MQ.matches?0:16),behavior:quiet?"auto":"smooth"})};
+ $("go0").onclick=toForm;
 
  /* ---------- stage ---------- */
  {const st=$("stage"),env=$("stEnv"),fan=$("stFan");
@@ -1118,10 +1119,10 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    fan.style.setProperty("--cs",(sc-1).toFixed(3));fan.style.setProperty("--ri",((cu-tg)/h*100).toFixed(2))};
   pick(cur,false);fit();upd();addEventListener("resize",fit);document.fonts&&document.fonts.ready.then(fit);addEventListener("load",fit);
   const openUp=()=>{const r=st.getBoundingClientRect();scrollTo({top:r.top+scrollY+(r.height-pin.offsetHeight)*.74,behavior:quiet?"auto":"smooth"})};
-  $("stSeal").onclick=openUp;$("stCue").onclick=openUp;
+  $("stSeal").onclick=openUp;$("stCue").onclick=openUp;$("go0").onclick=openUp;
   $("stPrev").onclick=()=>pick(cur-1,true);$("stNext").onclick=()=>pick(cur+1,true);
   $("stDots").addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(b)pick(+b.dataset.j,true)});
-  const useIt=()=>{pick(cur,true);go(0,false);$("go0").onclick()};
+  const useIt=()=>{pick(cur,true);go(0,false);toForm()};
   $("stUse").onclick=useIt;
   /* swipe: drag sideways to move through the cards; a tap on a side card brings it to the middle */
   let px=null,c0=0,moved=0;
