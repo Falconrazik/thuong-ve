@@ -67,12 +67,20 @@ body:not([data-view="home"]) .band[data-v]:first-of-type{padding-top:48px}
 @media (min-width:900px){.tb-art{width:min(500px,100%)}}
 @media (max-width:860px){.tb-art{width:min(330px,86%)}}
 @media (max-width:760px){.hero2 .h2-art{height:380px}.h2-in{padding-top:370px}}
-.xp{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:14px;margin:40px 0 0}
-.xp a{display:block;padding:18px 20px;border:1.5px solid var(--ink);background:var(--card,#fffdf6);color:var(--ink);text-decoration:none;font:600 17px var(--serif,"Playfair Display")}
-.xp a span{display:block;font:500 13.5px "Be Vietnam Pro";color:var(--soft);margin-top:4px}
-.xp a:hover{background:var(--accent);color:#fff}.xp a:hover span{color:#fbe3c0}
-@media (max-width:760px){.xp{grid-auto-flow:row;gap:10px}}
-.xp a[hidden]{display:none}
+.xpw{padding-top:56px;padding-bottom:56px}
+.xp-k{display:flex;align-items:center;gap:14px;margin:0 0 18px;font:600 13px "Be Vietnam Pro";letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}.xp-k::before{content:"";width:28px;height:1.5px;background:var(--accent)}
+.xp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.xp-c{--xa:var(--accent);position:relative;display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 20px;align-items:start;padding:28px 28px 24px;background:var(--card);border:1px solid var(--line);border-radius:4px;color:var(--ink);text-decoration:none;overflow:hidden;transition:translate .25s,box-shadow .25s}
+.xp-c::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:repeating-linear-gradient(-45deg,var(--accent) 0 10px,transparent 10px 16px,#2b4f8c 16px 26px,transparent 26px 32px)}
+.xp-c:hover{translate:0 -3px;box-shadow:0 16px 30px -18px #0005}
+.xp-ic{width:56px;height:56px;color:var(--ink)}
+.xp-c small{display:block;font:600 12px "Be Vietnam Pro";letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.xp-c h3{margin:2px 0 8px;font-size:clamp(21px,2.2vw,26px);line-height:1.2}
+.xp-c p{margin:0 0 14px;font-size:15.5px;line-height:1.55;color:var(--soft)}
+.xp-go{font-weight:600;font-size:15px;color:var(--accent);border-bottom:1.5px solid currentColor;padding-bottom:1px}
+.xp-j{grid-template-columns:minmax(0,1fr)}.xp-c[hidden]{display:none}
+@media (max-width:560px){.xp-c{grid-template-columns:44px minmax(0,1fr);gap:4px 14px;padding:24px 20px 20px}.xp-ic{width:44px;height:44px}}
+.xp-next{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-top:40px;padding:22px 26px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);text-decoration:none}.xp-next small{font:600 12px "Be Vietnam Pro";letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}.xp-next b{font:600 20px var(--serif,"Playfair Display")}.xp-next span{color:var(--soft);font-size:15px}.xp-next:hover b{color:var(--accent)}
 
 .tb-why{list-style:none;padding:0;margin:0 0 28px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px 22px;counter-reset:w}
 .tb-why li{padding-top:12px;border-top:1px solid #f2c14e66;counter-increment:w}
@@ -676,11 +684,13 @@ dialog .pic img{aspect-ratio:16/9}dialog figcaption{padding:0 clamp(18px,5vw,48p
 .mail img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover}.mail>div{padding:20px 24px 24px}.mail h3{font-size:22px;line-height:1.25;margin-bottom:10px}.mail .read{color:#b8391f}
 @media(max-width:820px){.lt{grid-template-columns:minmax(0,1fr)}}
 </style>
-<nav class="band xpw" data-v="home" aria-label="Khám phá"><div class="xp">
-<a href="#projects"><b data-vi="Dự án cộng đồng →" data-en="Community projects →">Dự án cộng đồng →</b><span data-vi="Mua một món, giữ một gánh hàng" data-en="Buy something, keep a stall going">Mua một món, giữ một gánh hàng</span></a>
-<a href="#places"><b data-vi="Nơi ủng hộ chính thức →" data-en="Official places to give →">Nơi ủng hộ chính thức →</b><span data-vi="Quỹ và bệnh viện đã kiểm tra" data-en="Funds and hospitals we checked">Quỹ và bệnh viện đã kiểm tra</span></a>
-<a href="#journal" id="xpj" hidden><b data-vi="Nhật ký cho đi →" data-en="Your giving journal →">Nhật ký cho đi →</b><span data-vi="Những lần bạn đã giúp" data-en="The times you helped">Những lần bạn đã giúp</span></a>
-</div></nav>
+<section class="band xpw" data-v="home" aria-labelledby="xp_h">
+<p class="xp-k" id="xp_h" data-vi="Thêm cách để giúp" data-en="More ways to help">Thêm cách để giúp</p>
+<div class="xp">
+<a class="xp-c" href="#projects"><svg class="xp-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M20 28q0-16 12-16t12 16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M8 28h48l-6 24H14z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M12 36h40M14 44h36" stroke="currentColor" stroke-width="1.6" opacity=".5"/><circle cx="24" cy="24" r="5" fill="var(--xa)"/><circle cx="36" cy="22" r="4" fill="#e2a33c"/></svg><div><h3 data-vi="Dự án cộng đồng" data-en="Community projects">Dự án cộng đồng</h3><p data-vi="Gánh Mưu Sinh, KOTO, Noir, Reaching Out, Kymviet và Craft Link. Bạn giúp bằng cách mua hàng, ăn một bữa hay đặt quà Tết." data-en="Gánh Mưu Sinh, KOTO, Noir, Reaching Out, Kymviet and Craft Link. You help by buying, eating out or ordering Tết gifts.">Gánh Mưu Sinh, KOTO, Noir, Reaching Out, Kymviet và Craft Link. Bạn giúp bằng cách mua hàng, ăn một bữa hay đặt quà Tết.</p><span class="xp-go" data-vi="Xem 6 dự án →" data-en="See the 6 projects →">Xem 6 dự án →</span></div></a>
+<a class="xp-c" href="#places"><svg class="xp-ic" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 54C14 42 8 32 8 23a12 12 0 0 1 24-4 12 12 0 0 1 24 4c0 9-6 19-24 31z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M32 26v14M25 33h14" stroke="var(--xa)" stroke-width="4" stroke-linecap="round"/></svg><div><h3 data-vi="Nơi ủng hộ chính thức" data-en="Official places to give">Nơi ủng hộ chính thức</h3><p data-vi="Bệnh viện, quỹ và tổ chức, nền tảng gây quỹ, chương trình truyền hình, đều có trang chính thức. Tìm theo tên, thành phố hoặc nhu cầu." data-en="Hospitals, funds and organisations, fundraising platforms and TV programmes, all with official pages. Search by name, city or need.">Bệnh viện, quỹ và tổ chức, nền tảng gây quỹ, chương trình truyền hình, đều có trang chính thức. Tìm theo tên, thành phố hoặc nhu cầu.</p><span class="xp-go" data-vi="Xem danh sách →" data-en="See the list →">Xem danh sách →</span></div></a>
+<a class="xp-c xp-j" href="#journal" id="xpj" hidden><div><small data-vi="Nhật ký cho đi" data-en="Your giving journal">Nhật ký cho đi</small><h3 data-vi="Những lần bạn đã giúp" data-en="The times you helped">Những lần bạn đã giúp</h3><span class="xp-go" data-vi="Mở nhật ký →" data-en="Open the journal →">Mở nhật ký →</span></div></a>
+</div></section>
 <section class="band lm" id="map" data-v="home" aria-labelledby="lm_h">
 <div class="lm-g"><div class="lm-t">
 <p class="lm-k" data-ct="k"></p><h2 id="lm_h" data-ct="h"></h2><p class="lm-p" data-ct="p"></p>
@@ -718,8 +728,11 @@ article .acts{margin-top:auto}
 <div class="tools"><input id="q" type="search" autocomplete="off"><div class="chips" id="chips"></div></div>
 <p id="count" aria-live="polite"></p>
 <div id="list"></div>
+<a class="xp-next" href="#projects"><small data-vi="Xem thêm" data-en="See also">Xem thêm</small><b data-vi="Dự án cộng đồng →" data-en="Community projects →">Dự án cộng đồng →</b><span data-vi="Gánh Mưu Sinh, KOTO, Noir và các dự án khác" data-en="Gánh Mưu Sinh, KOTO, Noir and more">Gánh Mưu Sinh, KOTO, Noir và các dự án khác</span></a>
 </main>
-<section class="band" id="projects" data-v="places">
+<section class="band" id="projects" data-v="projects">
+<h2 data-vi="Dự án cộng đồng" data-en="Community projects">Dự án cộng đồng</h2>
+<p class="lead" data-vi="Những dự án giúp người khác bằng cách bạn mua hàng, ăn một bữa hay đặt quà, chứ không phải cho tiền." data-en="Projects where you help by buying, eating out or ordering a gift, rather than giving money.">Những dự án giúp người khác bằng cách bạn mua hàng, ăn một bữa hay đặt quà, chứ không phải cho tiền.</p>
 <div class="vend" id="vend">
 <div class="vs-top"><p class="vd-k" data-vi="Mua để giúp · Dự án cộng đồng" data-en="Buy to help · Community projects">Mua để giúp · Dự án cộng đồng</p><div class="vs-nav"><button type="button" class="vs-b" data-vs="-1" aria-label="Trước">←</button><span class="vs-c" id="vs_c">1 / 6</span><button type="button" class="vs-b" data-vs="1" aria-label="Sau">→</button></div></div>
 <div class="vs-track" id="vs_t">
@@ -752,6 +765,7 @@ let dn=false;t.addEventListener("touchstart",()=>{dn=true;clearTimeout(t._u)},{p
 t.addEventListener("scroll",()=>{clearTimeout(t._u);if(!dn)t._u=setTimeout(upd,"onscrollend" in window?500:180)},{passive:true});t.addEventListener("scrollend",()=>{if(!dn){clearTimeout(t._u);upd()}});
 b.forEach(x=>x.addEventListener("click",()=>go(i+ +x.dataset.vs)));d.forEach((x,k)=>x.addEventListener("click",()=>go(k)));
 t.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(i+1);if(e.key==="ArrowLeft")go(i-1)});t.tabIndex=0;addEventListener("resize",()=>{t.style.height="";fit()});upd()})()</script>
+<a class="xp-next" href="#places"><small data-vi="Xem thêm" data-en="See also">Xem thêm</small><b data-vi="Nơi ủng hộ chính thức →" data-en="Official places to give →">Nơi ủng hộ chính thức →</b><span data-vi="Bệnh viện, quỹ và nền tảng gây quỹ có trang chính thức" data-en="Hospitals, funds and fundraising platforms with official pages">Bệnh viện, quỹ và nền tảng gây quỹ có trang chính thức</span></a>
 </section>
 
 <style>
@@ -808,7 +822,7 @@ footer{background:#08222a;color:#dfe9ea;font-size:15px}.ft{display:grid;grid-tem
 </style>
 <section class="band how" data-v="faq"><h2 data-t="h_h">Cách chúng tôi kiểm tra</h2><ol id="how"></ol></section>
 <section class="band safe" data-v="faq"><h2 data-t="safe">Trước khi chuyển tiền</h2><ul id="tips"></ul></section>
-<footer class="band"><div class="ft"><div><b>Thương Về</b><p data-t="foot1"></p><p data-t="foot2"></p></div><nav><a href="#stories" data-t="n1"></a><a href="#places" data-t="n2"></a><a href="#letter" data-t="n4"></a><a href="#faq" data-t="n3"></a><a href="letters.html" data-vi="Lời thương" data-en="Letters">Lời thương</a><a href="about.html" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a></nav></div><details><summary data-t="cr_h"></summary><p data-t="cr_p"></p><ul id="credits"></ul></details></footer>
+<footer class="band"><div class="ft"><div><b>Thương Về</b><p data-t="foot1"></p><p data-t="foot2"></p></div><nav><a href="#stories" data-t="n1"></a><a href="#places" data-t="n2"></a><a href="#projects" data-vi="Dự án cộng đồng" data-en="Community projects">Dự án cộng đồng</a><a href="#letter" data-t="n4"></a><a href="#faq" data-t="n3"></a><a href="letters.html" data-vi="Lời thương" data-en="Letters">Lời thương</a><a href="about.html" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a></nav></div><details><summary data-t="cr_h"></summary><p data-t="cr_p"></p><ul id="credits"></ul></details></footer>
 
 <script>
 {
@@ -1266,7 +1280,7 @@ new MutationObserver(m=>{if(LC)fill()}).observe(document.body,{childList:true,su
 
 <script>
 /* one page per topic: #map, #places, #faq, #journal, #letter open on their own; anything else is the home page */
-(()=>{const V={places:1,faq:1,journal:1,letter:1};const B=[...document.querySelectorAll("[data-v]")];
+(()=>{const V={places:1,projects:1,faq:1,journal:1,letter:1};const B=[...document.querySelectorAll("[data-v]")];
  const route=jump=>{const h=decodeURIComponent(location.hash.slice(1));let v="home",el=null;
   if(V[h])v=h;else if(h&&!h.includes("=")){el=document.getElementById(h);const b=el&&el.closest("[data-v]");if(b)v=b.dataset.v}
   const was=document.body.dataset.view;document.body.dataset.view=v;B.forEach(b=>b.classList.toggle("vhide",b.dataset.v!==v));
