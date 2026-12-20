@@ -90,8 +90,8 @@ async function request(req: Request): Promise<Response> {
   const link = `${fn}?e=${encodeURIComponent(email)}&l=${l}&ts=${ts}&t=${await sign(`${email}|${l}|${ts}`)}`;
   const subject = en ? "Confirm your weekly letter from Thương Về" : "Xác nhận nhận thư hằng tuần từ Thương Về";
   const lead = en
-    ? "Each week we send one short letter about one person who needs help, with the official link to give."
-    : "Mỗi tuần, chúng tôi gửi một bức thư ngắn kể về một người đang cần giúp, kèm đường dẫn chính thức để ủng hộ.";
+    ? "Each week we send one short letter about three people who need help, each with the official link to give."
+    : "Mỗi tuần, chúng tôi gửi một bức thư ngắn kể về ba người đang cần giúp, mỗi người kèm đường dẫn chính thức để ủng hộ.";
   const ask = en ? "Click the button to confirm this is your email." : "Bấm nút bên dưới để xác nhận đây là email của bạn.";
   const btn = en ? "Yes, send me the letter" : "Vâng, gửi thư cho tôi";
   const foot = en
@@ -101,7 +101,7 @@ async function request(req: Request): Promise<Response> {
 <div style="max-width:520px;margin:0 auto;padding:24px">
 <div style="background:#fbf8f1;padding:28px 24px;border-top:6px solid #b8391f;box-shadow:0 2px 0 #1d3f8a">
 <p style="margin:0 0 6px;color:#b8391f;letter-spacing:3px;font-size:12px;font-weight:bold">THƯƠNG VỀ · ${en ? "WEEKLY LETTER" : "THƯ HẰNG TUẦN"}</p>
-<h1 style="margin:0 0 14px;font-family:Georgia,serif;font-size:26px;line-height:1.25;font-weight:normal">${en ? "One story, every week" : "Mỗi tuần, một câu chuyện"}</h1>
+<h1 style="margin:0 0 14px;font-family:Georgia,serif;font-size:26px;line-height:1.25;font-weight:normal">${en ? "Three stories, every week" : "Mỗi tuần, ba câu chuyện"}</h1>
 <p style="margin:0 0 10px;font-size:16px;line-height:1.55">${lead}</p>
 <p style="margin:0 0 22px;font-size:15px;line-height:1.55;color:#5d5650">${ask}</p>
 <a href="${link}" style="display:inline-block;background:#b8391f;color:#fff;text-decoration:none;font-weight:bold;padding:13px 22px">${btn} →</a>

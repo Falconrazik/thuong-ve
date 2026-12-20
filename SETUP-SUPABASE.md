@@ -44,7 +44,7 @@ The only things to send are the **Project URL** and the **publishable key**
     The email should arrive within a minute (check Spam the first time).
 
 ## C. Weekly letter sign-up (about 10 minutes)
-Readers type their email on the "Mỗi tuần, một câu chuyện" section. They get one
+Readers type their email on the "Mỗi tuần, ba câu chuyện" section. They get one
 confirmation email, and only after they click it are they added to your Brevo list.
 Supabase never keeps the address: the row is deleted once the email is sent.
 
