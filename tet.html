@@ -591,6 +591,28 @@ body{max-width:100%;overscroll-behavior-x:none}
  .st-pick p{font-size:14.5px;padding:0 24px}
  .br-done{left:-50%;width:200%;margin-bottom:40px}
 }
+
+/* ---------- fill in place: after "Dùng mẫu này" the chosen card stays and the questions come one by one beside it ---------- */
+#maker .hero.stage.fill{height:auto}
+#maker .hero.stage.fill>.st-pin{position:relative;top:auto;height:auto;overflow:clip;padding:calc(100vw*250/1512 + 4px) 20px 48px}
+.stage.fill .st-head,.stage.fill .st-ui,.stage.fill .st-cue,.stage.fill .hd-goat,.stage.fill .st-pick p{display:none}
+.stage.fill .st-pick{position:relative;top:auto;opacity:1;transform:none;margin:0 0 20px}
+.st-fill{position:relative;z-index:3;display:grid;grid-template-columns:minmax(0,300px) minmax(0,560px);gap:44px;justify-content:center;align-items:start;text-align:left}
+.stage.fill .st-env{position:sticky;top:calc(var(--hh,64px) + 24px);left:auto;bottom:auto;width:100%;translate:none;transform:none}
+.stage.fill .st-front,.stage.fill .st-flap,.stage.fill .st-seal{display:none}
+.stage.fill .fc{transform:none!important;opacity:1!important;transition:none!important;pointer-events:none}
+.stage.fill .fc:not(.on){display:none}
+.st-fill #rail{display:none}
+.st-fill .panel{margin:0}
+.st-fill #nx,.st-fill .seal-btn{background:#a8201a;border-color:#a8201a;color:#fff7e6}
+.st-fdots{display:flex;gap:6px;margin:0 0 14px}.st-fdots b{width:8px;height:8px;border-radius:99px;background:#d9c7a6;transition:width .3s,background .3s}.st-fdots b.on{width:24px;background:#a8201a}.st-fdots b.dn{background:#c9a24a}
+#studio.filling .grid{position:fixed;left:-300vw;top:0;width:900px;visibility:hidden;pointer-events:none}
+@media (max-width:860px){
+ #maker .hero.stage.fill>.st-pin{padding:calc(200vw*250/1512 + 10px) 14px 32px}
+ .st-fill{grid-template-columns:minmax(0,1fr);gap:16px}
+ .stage.fill .st-env{position:relative;top:auto;width:38vw;margin:0 auto}
+ .stage.fill .st-pick{margin-bottom:12px}
+}
 @media (prefers-reduced-motion:reduce){.be,.be.bdrop{animation:none}}
 
 </style></head>
@@ -1108,7 +1130,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    if(user&&j!==sel){const sb=$("sw").querySelector(`[data-d="${d}"]`);if(sb)sb.click()}sel=j};
   const pin=st.querySelector(".st-pin");
   if(quiet)st.classList.add("still");
-  const upd=()=>{const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;let p=quiet?1:tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;
+  const upd=()=>{if(st.classList.contains("fill"))return;const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;let p=quiet?1:tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;
    const p2=Math.min(1,p/.3),p3=Math.min(1,Math.max(0,(p-.25)/.45));st.style.setProperty("--p2",p2.toFixed(3));st.style.setProperty("--p3",p3.toFixed(3));
    env.classList.toggle("open",p2>.5);env.classList.toggle("live",p3>.9);env.classList.toggle("fanned",p3>.9)};
   let ur=0;addEventListener("scroll",()=>{cancelAnimationFrame(ur);ur=requestAnimationFrame(upd)},{passive:true});addEventListener("resize",upd);
@@ -1122,11 +1144,26 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   $("stSeal").onclick=openUp;$("stCue").onclick=openUp;$("go0").onclick=openUp;
   $("stPrev").onclick=()=>pick(cur-1,true);$("stNext").onclick=()=>pick(cur+1,true);
   $("stDots").addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(b)pick(+b.dataset.j,true)});
-  const useIt=()=>{pick(cur,true);go(0,false);toForm()};
+  /* fill in place: the form moves up beside the chosen card and starts at "who is it for" */
+  const F=$("f"),fHome=[F.parentNode,F.nextSibling],eHome=[env.parentNode,env.nextSibling],fw=document.createElement("div"),fdots=document.createElement("div");
+  fw.className="st-fill";fdots.className="st-fdots";fdots.setAttribute("aria-hidden","true");fdots.innerHTML="<b></b><b></b><b></b><b></b>";
+  let filling=false;
+  const fillTop=()=>{const r=st.querySelector(".st-pick").getBoundingClientRect();scrollTo({top:r.top+scrollY-(MQ.matches?6:20),behavior:"instant"})};
+  const syncF=()=>{if(!filling)return;fdots.querySelectorAll("b").forEach((b,i)=>{b.classList.toggle("on",i===S-1);b.classList.toggle("dn",i<S-1)});requestAnimationFrame(fillTop)};
+  new MutationObserver(syncF).observe($("steps"),{subtree:true,attributes:true,attributeFilter:["hidden"]});
+  new MutationObserver(()=>{if(filling)setTimeout(fillTop,90)}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
+  const fillTitle=()=>{$("stPickH").textContent=lang==="vi"?"Viết lì xì của bạn":"Write your lì xì"};
+  const useIt=()=>{if(filling)return;pick(cur,true);filling=true;
+   st.querySelector(".st-pick").after(fw);fw.append(env,F);F.querySelector(".panel").prepend(fdots);
+   st.classList.add("fill");$("studio").classList.add("filling");fillTitle();
+   go(1,false);syncF();requestAnimationFrame(fillTop)};
+  const exitFill=()=>{filling=false;st.classList.remove("fill");$("studio").classList.remove("filling");
+   eHome[0].insertBefore(env,eHome[1]);fHome[0].insertBefore(F,fHome[1]);fw.remove();fdots.remove();go(0,false);stText();fit();lay();upd();openUp()};
+  $("nb").addEventListener("click",e=>{if(filling&&S<=1){e.stopImmediatePropagation();exitFill()}},true);
   $("stUse").onclick=useIt;
   /* swipe: drag sideways to move through the cards; a tap on a side card brings it to the middle */
   let px=null,c0=0,moved=0;
-  fan.addEventListener("pointerdown",e=>{if(!env.classList.contains("live"))return;px=e.clientX;c0=cur;moved=0});
+  fan.addEventListener("pointerdown",e=>{if(filling||!env.classList.contains("live"))return;px=e.clientX;c0=cur;moved=0});
   addEventListener("pointermove",e=>{if(px==null)return;const dx=e.clientX-px;if(Math.abs(dx)>6&&!moved){moved=1;env.classList.add("drag")}
    if(moved){const w=fan.querySelector(".fc").offsetWidth*(parseFloat(getComputedStyle(fan.querySelector(".fc")).getPropertyValue("--sx"))||74)/100;cur=c0-dx/w;lay()}});
   const up=()=>{if(px==null)return;px=null;env.classList.remove("drag");if(moved)pick(cur,true)};
@@ -1139,7 +1176,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   window.stHang=p=>{const z=lang==="vi";brDraw($("brDone"),BL||[],p.e||D[p.d].e);NC=Math.max(NC,0)+1;
    $("brNote").innerHTML=NC>=20?(z?`Phong bao của bạn đã lên cành · <b>${NC.toLocaleString("vi-VN")}</b> phong bao`:`Your envelope is on the branch · <b>${NC.toLocaleString("en-US")}</b> envelopes`):(z?"Phong bao của bạn đã lên cành mai.":"Your envelope is now on the mai branch.");$("brNote").hidden=false;
    if(BL){BL.unshift({e:p.e||D[p.d].e,ok:0});BL=BL.slice(0,14);brDraw($("stBr"),BL)}};
-  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Vuốt để chọn mẫu thiệp":"Swipe to pick a design";$("stPickP").textContent=z?"Có 8 mẫu. Mẫu ở giữa là mẫu bạn chọn.":"There are 8 designs. The one in the middle is your pick.";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);drawFan()};
+  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Vuốt để chọn mẫu thiệp":"Swipe to pick a design";$("stPickP").textContent=z?"Có 8 mẫu. Mẫu ở giữa là mẫu bạn chọn.":"There are 8 designs. The one in the middle is your pick.";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);if(filling)fillTitle();drawFan()};
   stText()}
  $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>S===steps.length-1?$("f").requestSubmit():go(S+1);
  $("pv").addEventListener("click",()=>{if(!MQ.matches||$("studio").classList.contains("done"))return;$("pv").classList.toggle("big")});addEventListener("keydown",e=>{if(e.key==="Escape")$("pv").classList.remove("big")});
