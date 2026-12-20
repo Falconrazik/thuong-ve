@@ -1126,6 +1126,7 @@ const initMaker=()=>{$("maker").hidden=false;$("maker").style.visibility="";$("v
  const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1));
  const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=D[tiep.d|0]&&D[tiep.d|0].art?tiep.d|0:D0}
  fillMaker();text();
+ if(tiep)setTimeout(()=>window.stOpen&&window.stOpen(1),150);
  $("f").addEventListener("input",e=>{if(e.target.id==="m")$("m").dataset.own=1;preview()});
 $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
  $("wd").addEventListener("click",e=>{const b=e.target.closest("[data-w]");if(!b)return;word=+b.dataset.w;$("wd").querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));preview()});
@@ -1270,7 +1271,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    const sc=Math.max(.4,Math.min(1.5,(bot-top)/h,innerWidth*.62/w)),cu=(ph-H)+H*(e0-.08)+fan.offsetTop+h*.6,tg=(top+bot)/2;
    fan.style.setProperty("--cs",(sc-1).toFixed(3));fan.style.setProperty("--ri",((cu-tg)/h*100).toFixed(2))};
   pick(cur,false);fit();upd();addEventListener("resize",fit);if(window.ResizeObserver)new ResizeObserver(()=>fit()).observe(st.querySelector(".st-head"));document.fonts&&document.fonts.ready.then(fit);addEventListener("load",fit);
-  const openUp=()=>{const r=st.getBoundingClientRect();scrollTo({top:r.top+scrollY+(r.height-pin.offsetHeight)*.74,behavior:quiet?"auto":"smooth"})};
+  const openUp=now=>{const r=st.getBoundingClientRect();scrollTo({top:r.top+scrollY+(r.height-pin.offsetHeight)*.74,behavior:quiet||now===1?"instant":"smooth"})};window.stOpen=openUp;
   $("stSeal").onclick=openUp;$("stCue").onclick=openUp;$("go0").onclick=openUp;
   $("stPrev").onclick=()=>pick(cur-1,true);$("stNext").onclick=()=>pick(cur+1,true);
   $("stDots").addEventListener("click",e=>{const b=e.target.closest("[data-j]");if(b)pick(+b.dataset.j,true)});
