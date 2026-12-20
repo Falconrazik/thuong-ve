@@ -80,11 +80,14 @@ button,input,select,textarea{font:inherit;color:inherit}button{cursor:pointer}sv
 .h2-facts dd{margin:0;font-size:13px;color:var(--soft);max-width:14ch;line-height:1.35}
 .h2-seal{position:absolute;right:max(20px,calc((100vw - var(--W,1160px))/2));top:48px;background:var(--accent);color:#fff;font-family:var(--serif);writing-mode:vertical-rl;display:flex;gap:6px;padding:14px 10px;font-size:20px;letter-spacing:.1em;border-radius:3px;box-shadow:inset 0 0 0 3px var(--accent),inset 0 0 0 4px #ffffff99;transform:rotate(2deg)}
 .h2-cap{justify-self:end;margin:0;padding:0 max(20px,calc((100vw - var(--W,1160px))/2)) 14px;font-size:12px;color:var(--soft);font-style:italic}
-.h2-names{border-top:1px solid var(--line);overflow:hidden;padding:14px 0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
-.h2-names .track{display:flex;width:max-content;animation:h2scroll 70s linear infinite}
+.h2-names{border-top:1px solid var(--line);overflow:hidden;padding:14px 0;position:relative;contain:paint}
+.h2-names::before,.h2-names::after{content:"";position:absolute;top:0;bottom:0;width:8%;z-index:1;pointer-events:none}
+.h2-names::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.h2-names::after{right:0;background:linear-gradient(270deg,var(--bg),transparent)}
+.h2-names .track{display:flex;width:max-content;animation:h2scroll var(--dur,70s) linear infinite;will-change:transform;backface-visibility:hidden;transform:translate3d(0,0,0)}
 .h2-names span{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--soft);white-space:nowrap;padding:0 22px;position:relative}
 .h2-names span::after{content:"";position:absolute;right:-3px;top:50%;width:5px;height:5px;border-radius:50%;background:var(--accent);opacity:.6}
-@keyframes h2scroll{to{transform:translateX(-50%)}}
+@keyframes h2scroll{to{transform:translate3d(-50%,0,0)}}
 @keyframes h2drift{to{transform:scale(1.06) translateX(-1.5%)}}
 .h2-in>*{animation:h2in .9s cubic-bezier(.2,.7,.2,1) both}.h2-in>:nth-child(2){animation-delay:.08s}.h2-in>:nth-child(3){animation-delay:.16s}.h2-in>:nth-child(4){animation-delay:.24s}.h2-in>:nth-child(5){animation-delay:.32s}
 @keyframes h2in{from{opacity:0;transform:translateY(14px)}}
@@ -969,7 +972,7 @@ const text=()=>{
  $("tips").innerHTML=t.tips.map(([a,b])=>`<li><b>${a}</b>${b}</li>`).join("");
  const fam=E.flatMap(e=>e.f.map(x=>({...x,e})));
  window.factsUpd&&factsUpd();
- const nm=[...fam.map(x=>x.nm),...O.map(x=>x.nm),...A.map(x=>x.n)].filter(Boolean).map(x=>`<span>${esc(x)}</span>`).join("");$("names").innerHTML=nm+nm;
+ const nm=[...fam.map(x=>x.nm),...O.map(x=>x.nm),...A.map(x=>x.n)].filter(Boolean);const pk=[...new Set(nm)].map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).slice(0,18).map(x=>`<span>${esc(x[1])}</span>`).join("");const ne=$("names");ne.innerHTML=pk+pk;requestAnimationFrame(()=>ne.style.setProperty("--dur",Math.max(20,Math.round(ne.scrollWidth/2/55))+"s"));
  stories();
  const nw=E[0].f.find(x=>x.art);
  $("l_list").innerHTML=t.l_li.map(x=>`<li>${x}</li>`).join("");
