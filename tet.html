@@ -540,8 +540,22 @@ body{max-width:100%;overscroll-behavior-x:none}
 .st-count{margin:6px 0 0;font-size:14.5px;font-weight:600;color:#8a5a2a}.st-count b{font:700 22px "Playfair Display";color:var(--acc,#a8201a)}
 .st-head .hero-go{margin-top:16px}
 .st-pick{position:absolute;z-index:3;left:0;right:0;top:calc(100vw*250/1512 - 6px);opacity:var(--p3,0);transform:translateY(calc((1 - var(--p3,0))*24px));pointer-events:none}
-.st-pick h2{font:800 clamp(34px,3.6vw,52px)/1.1 "Playfair Display";margin:0 0 6px}
-.st-pick p{margin:0;color:var(--soft);font-size:16px}
+.st-pick h2{font:400 clamp(40px,4vw,58px)/1.05 "Water Brush",var(--serif);color:var(--red2,#a8201a);margin:0 0 4px;display:flex;align-items:center;justify-content:center;gap:18px}
+.st-pick h2::before,.st-pick h2::after{content:"";width:min(90px,12vw);height:1px;background:linear-gradient(90deg,transparent,#c9a24a);-webkit-mask:none}
+.st-pick h2::after{background:linear-gradient(90deg,#c9a24a,transparent)}
+.st-hint{display:flex!important;flex-direction:column;align-items:center;gap:6px}
+.st-hint i{position:relative;display:block;width:132px;height:16px}
+.st-hint i::before{content:"";position:absolute;left:10px;right:10px;top:50%;border-top:1.5px dotted #c9a24a}
+.st-hint b{position:absolute;top:50%;left:6px;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff3c4,#f2c14e 55%,#c9a24a);box-shadow:0 0 0 3px #f2c14e33,0 0 12px 3px #f2c14e88;animation:stSweep 2.6s cubic-bezier(.55,0,.35,1) infinite}
+.st-hint b::before{content:"";position:absolute;right:4px;top:50%;width:34px;height:2px;margin-top:-1px;border-radius:2px;background:linear-gradient(90deg,transparent,#f2c14ecc);opacity:0;animation:stTrail 2.6s cubic-bezier(.55,0,.35,1) infinite}
+@keyframes stSweep{0%{translate:0 0;opacity:0;scale:.6}12%{opacity:1;scale:1}55%{translate:114px 0;opacity:1}70%,100%{translate:114px 0;opacity:0;scale:.6}}
+@keyframes stTrail{0%,10%{opacity:0}30%,50%{opacity:1}62%,100%{opacity:0}}
+.st-hint span{font:600 10.5px "Be Vietnam Pro";letter-spacing:.26em;text-transform:uppercase;color:#9a7434}
+.stage.seen .st-hint b{animation:none;opacity:0}
+.stage.seen .st-hint i::before{border-top-style:solid;opacity:.5}
+.stage.fill .st-hint{display:none!important}
+@media (prefers-reduced-motion:reduce){.st-hint b{animation:none;translate:57px 0}.st-hint b::before{display:none}}
+.st-pick p{margin:0}
 .st-env{position:absolute;z-index:4;left:50%;bottom:0;width:min(21vw,300px,38svh);aspect-ratio:320/500;translate:-50% calc(var(--e0,60%) - var(--p2,0)*8%);transform:rotate(calc(-2deg + var(--p3,0)*2deg))}
 .st-front{position:absolute;inset:0;z-index:3;transform:translateY(calc(var(--p3,0)*90%));opacity:calc(1 - var(--p3,0)*1.5);pointer-events:none;border-radius:6px;background:var(--ei,url(img/tet/e2-tt.jpg)) center/cover;box-shadow:0 40px 60px -30px #6e0d0899}
 .st-flap{position:absolute;left:0;top:0;width:100%;height:34%;z-index:4;transform-origin:50% 0;transform:translateY(calc(var(--p3,0)*265%)) scaleY(calc(1 - var(--p2,0)*2));opacity:calc(1 - var(--p3,0)*1.5);filter:drop-shadow(0 4px 5px #0004)}
@@ -599,7 +613,7 @@ body{max-width:100%;overscroll-behavior-x:none}
  .st-env{width:min(50vw,38svh);--e0:-24%}
  .fc .ck{width:38px;height:38px}
  .fc{--st:.16;--sx:120;--vis:1.6}
- .st-pick h2{font-size:clamp(26px,7.6vw,32px)}
+ .st-pick h2{font-size:clamp(34px,10vw,42px);gap:12px}
  .st-pick p{display:none}
  .st-ui{bottom:14px;gap:8px}
  .st-use{min-width:0;width:calc(100% - 40px);max-width:360px}
@@ -679,7 +693,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 <p class="st-count" id="stCount" hidden></p>
 <button type="button" class="btn red hero-go" id="go0"><span data-n="go0">Làm thiệp ngay</span><span aria-hidden="true">↓</span></button>
 </div>
-<div class="st-pick"><h2 id="stPickH">Vuốt để chọn mẫu thiệp</h2><p id="stPickP">Mẫu ở giữa là mẫu bạn chọn.</p></div>
+<div class="st-pick"><h2 id="stPickH">Chọn mẫu thiệp</h2><p class="st-hint" id="stPickP"><i aria-hidden="true"><b></b></i><span>Vuốt để xem · 8 mẫu</span></p></div>
 <div class="st-env" id="stEnv">
 <div class="st-fan" id="stFan" role="listbox" aria-labelledby="stPickH"></div>
 <div class="st-front"></div>
@@ -1176,7 +1190,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    fan.querySelectorAll(".fc").forEach(b=>{const o=+b.dataset.j===j;b.classList.toggle("on",o);b.setAttribute("aria-selected",String(o))});
    $("stDots").querySelectorAll("button").forEach(b=>b.setAttribute("aria-current",String(+b.dataset.j===j)));
    const d=DART[j];$("stNow").innerHTML=`<span>${esc(D[d].n[L()])}</span><small>${L()?"Design":"Mẫu"} ${j+1} / ${N}</small>`;
-   if(user&&j!==sel){const sb=$("sw").querySelector(`[data-d="${d}"]`);if(sb)sb.click()}sel=j};
+   if(user&&j!==sel){const sb=$("sw").querySelector(`[data-d="${d}"]`);if(sb)sb.click();st.classList.add("seen")}sel=j};
   const pin=st.querySelector(".st-pin");
   if(quiet)st.classList.add("still");
   const upd=()=>{if(st.classList.contains("fill"))return;const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;let p=quiet?1:tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;
@@ -1201,7 +1215,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   const F=$("f"),PV=$("pv"),fHome=[F.parentNode,F.nextSibling],pHome=[PV.parentNode,PV.nextSibling],fw=document.createElement("div"),fdots=document.createElement("div");
   fw.className="st-fill";fdots.className="st-fdots";fdots.setAttribute("aria-hidden","true");fdots.innerHTML="<b></b><b></b><b></b><b></b>";
   let filling=false;{const mi=$("mine");if(mi)st.after(mi)}
-  const fillTop=()=>{const r=st.querySelector(".st-pick").getBoundingClientRect();scrollTo({top:r.top+scrollY-(MQ.matches?6:20),behavior:"instant"})};
+  const fillTop=()=>{const r=st.querySelector(".st-pick").getBoundingClientRect();scrollTo({top:r.top+scrollY-(MQ.matches?18:20),behavior:"instant"})};
   const syncF=()=>{if(!filling)return;fdots.querySelectorAll("b").forEach((b,i)=>{b.classList.toggle("on",i===S-1);b.classList.toggle("dn",i<S-1)});if(!MQ.matches)requestAnimationFrame(fillTop)};
   new MutationObserver(syncF).observe($("steps"),{subtree:true,attributes:true,attributeFilter:["hidden"]});
   new MutationObserver(()=>{if($("out").hidden){$("studio").classList.remove("flown");return}if(filling)setTimeout(()=>scrollTo({top:st.getBoundingClientRect().top+scrollY-(document.querySelector(".top")?.offsetHeight||0),behavior:"instant"}),120)}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
@@ -1240,7 +1254,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
     pe.style.visibility="hidden";
     const dx=r1.left+r1.width/2-(r0.left+r0.width/2),dy=r1.top+r1.height/2-(r0.top+r0.height/2),sc=r1.width/r0.width;
     im.animate([{transform:"none"},{transform:`translate(${(dx*.18).toFixed(1)}px,${(-30).toFixed(1)}px) rotate(-8deg) scale(1.04)`,offset:.18},{transform:`translate(${(dx*.6).toFixed(1)}px,${(dy*.62-50).toFixed(1)}px) rotate(10deg) scale(${((1+sc)/2.2).toFixed(3)})`,offset:.62},{transform:`translate(${dx.toFixed(1)}px,${dy.toFixed(1)}px) rotate(-3deg) scale(${sc.toFixed(3)})`}],{duration:1250,easing:"cubic-bezier(.45,0,.25,1)"}).onfinish=()=>{im.remove();pe.style.visibility="";land()}},700)};
-  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Vuốt để chọn mẫu thiệp":"Swipe to pick a design";$("stPickP").textContent=z?"Có 8 mẫu. Mẫu ở giữa là mẫu bạn chọn.":"There are 8 designs. The one in the middle is your pick.";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);if(filling)fillTitle();drawFan()};
+  window.stText=()=>{const z=lang==="vi";$("stPickH").textContent=z?"Chọn mẫu thiệp":"Pick your card";$("stPickP").querySelector("span").textContent=z?"Vuốt để xem · 8 mẫu":"Swipe to browse · 8 designs";$("stCue").textContent=z?"Kéo xuống để mở ↓":"Scroll to open ↓";$("stUseT").textContent=z?"Dùng mẫu này":"Use this design";$("stPrev").setAttribute("aria-label",z?"Mẫu trước":"Previous design");$("stNext").setAttribute("aria-label",z?"Mẫu sau":"Next design");$("stSeal").setAttribute("aria-label",z?"Mở phong bao":"Open the envelope");cnt();fan.querySelectorAll(".fc").forEach(b=>b.setAttribute("aria-label",D[+b.dataset.fd].n[L()]));pick(cur,false);if(filling)fillTitle();drawFan()};
   stText()}
  $("nb").onclick=()=>go(S-1);$("nx").onclick=()=>S===steps.length-1?$("f").requestSubmit():go(S+1);
  $("pv").addEventListener("click",()=>{if(!MQ.matches||$("studio").classList.contains("done"))return;$("pv").classList.toggle("big")});addEventListener("keydown",e=>{if(e.key==="Escape")$("pv").classList.remove("big")});
