@@ -541,7 +541,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 .st-pick{position:absolute;z-index:3;left:0;right:0;top:calc(100vw*250/1512 - 6px);opacity:var(--p3,0);transform:translateY(calc((1 - var(--p3,0))*24px));pointer-events:none}
 .st-pick h2{font:800 clamp(34px,3.6vw,52px)/1.1 "Playfair Display";margin:0 0 6px}
 .st-pick p{margin:0;color:var(--soft);font-size:16px}
-.st-env{position:absolute;z-index:4;left:50%;bottom:0;width:min(21vw,300px,38svh);aspect-ratio:320/500;translate:-50% calc(var(--e0,60%) - var(--p2,0)*8% + var(--p3,0)*14%);transform:rotate(calc(-2deg + var(--p3,0)*2deg))}
+.st-env{position:absolute;z-index:4;left:50%;bottom:0;width:min(21vw,300px,38svh);aspect-ratio:320/500;translate:-50% calc(var(--e0,60%) - var(--p2,0)*8% + var(--p3,0)*var(--d3,14%));transform:rotate(calc(-2deg + var(--p3,0)*2deg))}
 .st-front{position:absolute;inset:0;z-index:3;border-radius:6px;background:var(--ei,url(img/tet/e2-tt.jpg)) center/cover;box-shadow:0 40px 60px -30px #6e0d0899}
 .st-flap{position:absolute;left:0;top:0;width:100%;height:34%;z-index:4;transform-origin:50% 0;transform:scaleY(calc(1 - var(--p2,0)*2));filter:drop-shadow(0 4px 5px #0004)}
 .st-env.open .st-flap{z-index:1;filter:none}
@@ -560,9 +560,11 @@ body{max-width:100%;overscroll-behavior-x:none}
  .st-head,.st-pick{top:calc(200vw*250/1512 + 22px)}
  .st-head .lead{display:none}
  #maker .stage h1{font-size:clamp(40px,12vw,56px)}
- .st-env{width:min(66vw,46svh);--e0:30%}
- .fc{--ri:84}
- .fc{--fa:.62}
+ .st-env{width:min(50vw,38svh);--e0:-24%;--d3:46%}
+ .fc{--ri:96;--fa:.5}
+ .st-pin .hd-goat{width:17vw;left:3vw;bottom:96px}
+ .st-pin .hd-mai2{width:34vw;right:-12vw;bottom:70px}
+ .st-cue{bottom:12px;padding:8px 14px;font-size:11.5px}
  .st-pick p{font-size:14.5px;padding:0 24px}
  .br-done{left:-50%;width:200%;margin-bottom:40px}
 }
