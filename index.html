@@ -384,7 +384,7 @@ svg.focus .lm-arc{opacity:.12!important}svg.focus .lm-arc.on{opacity:1!important
 .env.on{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 9%,var(--panel))}
 .env.on::after{content:"";position:absolute;top:8px;right:8px;width:18px;height:22px;background:var(--accent);opacity:.85;-webkit-mask:radial-gradient(circle 2px,#0000 98%,#000) -2px -2px/5px 5px;mask:radial-gradient(circle 2px,#0000 98%,#000) -2px -2px/5px 5px}
 .lr-hint{margin:0;font-size:13px;color:var(--soft)}
-.lr-track{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;scrollbar-width:none;transition:height .35s ease;outline:none;padding:0 0 26px}
+.lr-track{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;scrollbar-width:none;transition:height .35s ease;outline:none;padding:0 0 26px}
 .lr-track::-webkit-scrollbar{display:none}
 .letter{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative;background:light-dark(#fffdf6,#1b1917);padding:30px clamp(18px,4vw,56px) 26px;border:11px solid;border-image:repeating-linear-gradient(-45deg,#c9492f 0 13px,light-dark(#fffdf6,#1b1917) 13px 22px,#2f5f8f 22px 35px,light-dark(#fffdf6,#1b1917) 35px 44px) 11;box-shadow:0 14px 26px #0000001c}
 .lh{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
@@ -595,7 +595,7 @@ dialog .pic img{aspect-ratio:16/9}dialog figcaption{padding:0 clamp(18px,5vw,48p
 .vs-b{width:38px;height:38px;border-radius:50%;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:transparent;font-size:16px;cursor:pointer}
 .vs-b:hover{background:#b8391f;color:#fff;border-color:#b8391f}.vs-b:disabled{opacity:.3;pointer-events:none}
 .vs-c{font-size:13px;color:var(--soft);font-variant-numeric:tabular-nums;min-width:44px;text-align:center}
-.vs-track{display:flex;align-items:flex-start;transition:height .35s ease;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;gap:24px;scrollbar-width:none;margin:0 -4px;padding:0 4px}
+.vs-track{display:flex;align-items:flex-start;transition:height .35s ease;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;gap:24px;scrollbar-width:none;margin:0 -4px;padding:0 4px}
 .vs-track::-webkit-scrollbar{display:none}
 .vs-s{flex:0 0 100%;width:100%;max-width:100%;scroll-snap-align:start;min-width:0;overflow:hidden}
 .vs-o .vd-head{grid-template-columns:minmax(90px,140px) minmax(0,1fr)}
@@ -663,7 +663,8 @@ dialog .pic img{aspect-ratio:16/9}dialog figcaption{padding:0 clamp(18px,5vw,48p
 <script>(()=>{const t=document.getElementById("vs_t");if(!t)return;const S=[...t.children],d=[...document.querySelectorAll("#vs_d button")],c=document.getElementById("vs_c"),b=[...document.querySelectorAll(".vs-b")];let i=0;
 const go=n=>{n=Math.max(0,Math.min(S.length-1,n));t.scrollTo({left:S[n].offsetLeft-S[0].offsetLeft,behavior:"smooth"})};const fit=()=>{t.style.height=S[i].offsetHeight+"px"};
 const upd=()=>{i=Math.max(0,Math.min(S.length-1,Math.round(t.scrollLeft/(S[0].offsetWidth+24))));fit();d.forEach((x,k)=>x.setAttribute("aria-current",k===i));c.textContent=(i+1)+" / "+S.length;b[0].disabled=i===0;b[1].disabled=i===S.length-1};
-t.addEventListener("scroll",()=>{clearTimeout(t._u);t._u=setTimeout(upd,60)},{passive:true});
+let dn=false;t.addEventListener("touchstart",()=>{dn=true;clearTimeout(t._u)},{passive:true});t.addEventListener("touchend",()=>{dn=false;clearTimeout(t._u);t._u=setTimeout(upd,260)},{passive:true});
+t.addEventListener("scroll",()=>{clearTimeout(t._u);if(!dn)t._u=setTimeout(upd,"onscrollend" in window?500:180)},{passive:true});t.addEventListener("scrollend",()=>{if(!dn){clearTimeout(t._u);upd()}});
 b.forEach(x=>x.addEventListener("click",()=>go(i+ +x.dataset.vs)));d.forEach((x,k)=>x.addEventListener("click",()=>go(k)));
 t.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(i+1);if(e.key==="ArrowLeft")go(i-1)});t.tabIndex=0;addEventListener("resize",()=>{t.style.height="";fit()});upd()})()</script>
 <div id="oldbox"><h3 class="sub" data-t="old_h">Từ các tập trước của Mái Ấm Gia Đình Việt</h3>
@@ -940,7 +941,17 @@ const mark=(k,smooth=true)=>{window.hcUpd&&hcUpd();const c=$("cards"),tr=c.query
 const goL=j=>{const tk=$("cards").querySelector(".lr-track");if(!tk||j<0||j>=RD.length)return;tk.scrollTo({left:j*tk.clientWidth,behavior:Math.abs(j-(S.li||0))>1?"instant":"smooth"});const r=tk.getBoundingClientRect();if(r.top<0)window.scrollBy({top:r.top-80,behavior:"smooth"})};
 $("cards").addEventListener("click",e=>{const b=e.target.closest("[data-li],[data-step]");if(!b)return;b.dataset.li!=null?goL(+b.dataset.li):goL((S.li||0)+ +b.dataset.step)});
 $("cards").addEventListener("keydown",e=>{if(/INPUT|TEXTAREA|SELECT/.test(e.target.tagName))return;if(e.key==="ArrowRight"){e.preventDefault();goL((S.li||0)+1)}if(e.key==="ArrowLeft"){e.preventDefault();goL((S.li||0)-1)}});
-{let to=0;$("cards").addEventListener("scroll",e=>{const tk=e.target;if(!tk.classList?.contains("lr-track"))return;const k=Math.round(tk.scrollLeft/tk.clientWidth);if(k!==S.li){S.li=k;mark(k)}clearTimeout(to);to=setTimeout(()=>mark(S.li),120)},true);
+{/* update height and counter only once the swipe has settled: resizing the track mid-swipe breaks the snap on iOS */
+ let to=0,down=false;const isT=x=>x&&x.classList&&x.classList.contains("lr-track");
+ const settle=tk=>{if(down)return;const w=tk.clientWidth,k=Math.max(0,Math.min(RD.length-1,Math.round(tk.scrollLeft/w)));
+  if(Math.abs(tk.scrollLeft-k*w)>2){tk.scrollTo({left:k*w,behavior:"smooth"});return}
+  if(k!==S.li)S.li=k;mark(k)};
+ const later=(tk,ms)=>{clearTimeout(to);to=setTimeout(()=>settle(tk),ms)};
+ $("cards").addEventListener("touchstart",e=>{if(e.target.closest(".lr-track")){down=true;clearTimeout(to)}},{passive:true,capture:true});
+ const up=e=>{const tk=e.target.closest&&e.target.closest(".lr-track");if(down){down=false;if(tk)later(tk,260)}};
+ $("cards").addEventListener("touchend",up,{passive:true,capture:true});$("cards").addEventListener("touchcancel",up,{passive:true,capture:true});
+ $("cards").addEventListener("scroll",e=>{if(isT(e.target))later(e.target,"onscrollend" in window?500:180)},true);
+ $("cards").addEventListener("scrollend",e=>{if(isT(e.target)){clearTimeout(to);settle(e.target)}},true);
 addEventListener("resize",()=>{const tk=$("cards").querySelector(".lr-track");if(tk){tk.scrollLeft=(S.li||0)*tk.clientWidth;mark(S.li||0,false)}})}
 const journal=()=>{
  const t=T[S.lang],i=I(),won=ST.filter(s=>s[3](J)).length;
