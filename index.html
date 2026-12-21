@@ -1448,6 +1448,10 @@ new MutationObserver(m=>{if(LC)fill()}).observe(document.body,{childList:true,su
   const j=document.getElementById("journal"),x=document.getElementById("xpj");if(x&&j)x.hidden=j.hasAttribute("hidden");
   if(was!==v)dispatchEvent(new Event("resize"));
   if(jump){if(V[h]||!h)scrollTo(0,0);else if(el){const go=()=>el.scrollIntoView();requestAnimationFrame(go);setTimeout(go,350);setTimeout(go,900)}}};
+ /* the logo always goes back to the very top of the home page, even if we are already there */
+ document.addEventListener("click",e=>{const a=e.target.closest(".tvn-logo");if(!a||e.metaKey||e.ctrlKey)return;e.preventDefault();
+  if(location.hash){history.pushState(null,"",location.pathname+location.search);route(false)}
+  scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
  addEventListener("hashchange",()=>route(true));route(!!V[decodeURIComponent(location.hash.slice(1))])})();
 </script>
 <script>/* the airmail route: a dotted line that runs through steps 1→4, turns round and lands at the flying envelope */
