@@ -907,7 +907,7 @@ let lang="vi";try{lang=localStorage.getItem("gdn-lang")==="en"?"en":"vi"}catch(e
 const L=()=>lang==="vi"?0:1;
 const SITE="thuongve.org";
 const W=[["Thương","Love"],["An","Peace"],["Phúc","Blessings"],["Lộc","Good fortune"],["Khang","Good health"],["Bình an","Safe and well"]];
-const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một điều tốt: cơ hội giúp một người đang cần.","Món quà Tết năm nay không nằm trong phong bao, mà ở nụ cười bạn sẽ gửi về một gia đình đang chờ.","Thương gửi về nhà, dù mình đang ở xa. Chúc cả nhà một năm bình an.","Năm mới, chúc bạn luôn đủ đầy để còn có thương mà cho đi.","Viết lời chúc của riêng bạn"],
+const WISH={vi:["Chúc mừng năm mới! Năm nay mình lì xì bạn một việc tốt: cùng giúp một người đang cần.","Lì xì năm nay không nằm trong phong bao, mà là niềm vui bạn mang đến cho một gia đình đang khó khăn.","Dù ở xa, mình vẫn gửi thương về quê. Chúc cả nhà năm mới bình an.","Chúc bạn năm mới đủ đầy, để luôn còn thương mà sẻ chia.","Viết lời chúc của riêng bạn"],
 en:["Happy Lunar New Year! This year my lì xì to you is a good deed: the chance to help someone in need.","This year's Tết gift isn't in an envelope. It's the smile you'll send to someone in need.","Sending love home, even from far away. Wishing you all a peaceful year.","Wishing you a year full enough that there's always love to give.","Write your own wish"]};
 const D=[{n:["Phong bao đỏ","Red envelope"],bg:"#a8201a",bg2:"#6f110d",ink:"#fff4dc",soft:"#f6d9a8",gold:"#f2c14e",seal:"#f2c14e",sealT:"#7a120d",fl:["#ffd36b","#f7b733"],fc:"#b5651d",br:"#3b1a0e"},
 {n:["Hoa đào","Peach blossom"],bg:"#fcebe6",bg2:"#f3c9c0",ink:"#6e1712",soft:"#8f4a40",gold:"#c0392b",seal:"#b3261e",sealT:"#fff4dc",fl:["#f3a3b4","#e86f8c"],fc:"#fff1c9",br:"#4a2a20"},
@@ -932,8 +932,8 @@ capl:"Chú thích gợi ý",cpc:"Chép chú thích",tip:"Mẹo: đăng video lê
 fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên và lời chúc được lưu kèm liên kết ngắn để thiệp mở được, và không dùng vào việc gì khác.",pvn:"Xem trước. Thiệp thật có độ nét cao.",
 sh:"Chia sẻ",fb:"Facebook",ms:"Messenger",shf:"Gửi video",
 e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã tự chuyển giúp qua kênh chính thức.",
-dto:"bạn",dfr:"Một người thương bạn",
-c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một điều tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a}, để bạn gửi về:`,c_chw:"hãy chọn một người đang cần giúp để gửi thương về.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
+dto:"bạn",dfr:"Một người thương",
+c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Gửi ${t},`,c_did:f=>`${f} đã lì xì thay bạn cho`,c_ch:f=>`${f} lì xì bạn một việc tốt:`,c_cha:(f,a)=>`${f} lì xì bạn ${a} để làm việc tốt:`,c_chw:"bạn chọn một người đang cần giúp, mình sẽ chuyển tiền thẳng đến họ.",c_n:n=>`Tấm thiệp thứ ${n} trong chuỗi thương`,c_self:"người gửi tự xác nhận",c_env:"Bạn có một lì xì",c_from:f=>`từ ${f}`,
 og1:"Một lì xì thương gửi bạn",og2:w=>`Ai đó đã giúp ${w} thay cho bạn. Mở thiệp để đọc lời chúc.`,og3:"Mở thiệp để chọn một người đang cần giúp và đọc lời chúc.",
 tap:"Chạm để mở lì xì",v_where:"Điều tốt này đã đến đâu?",v_read:"Đọc câu chuyện",v_help:"Tôi cũng muốn giúp",v_ch:"Bạn muốn giúp ai? Hãy chọn một người",v_chd:"Bấm vào từng người để đọc câu chuyện. Chọn xong, người gửi thiệp sẽ chuyển tiền thẳng đến gia đình đó. Bạn không cần làm gì thêm.",
 v_pass:"Lì xì tiếp",v_passd:n=>n>1?`Tấm thiệp này đã đi qua ${n} người. Hãy gửi tiếp một điều tốt cho người bạn thương.`:"Hãy gửi tiếp một điều tốt cho người bạn thương.",v_save:"Lưu thiệp",v_own:"Tạo thiệp của tôi",v_note:"Người gửi tự xác nhận đã giúp. Thương Về không nhận tiền và không kiểm tra giao dịch.",
@@ -950,7 +950,7 @@ fine:"Thương Về never receives money and doesn't check transfers. Names and 
 sh:"Share",fb:"Facebook",ms:"Messenger",shf:"Send video",
 e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself through the official channel.",
 dto:"you",dfr:"Someone who loves you",
-c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"choose someone in need and send some love their way.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
+c_top:"LÌ XÌ THƯƠNG",c_to:t=>`Dear ${t},`,c_did:f=>`${f} gave lì xì in your name to`,c_ch:f=>`${f} is giving you a good deed:`,c_cha:(f,a)=>`${f} is giving you ${a} to send home:`,c_chw:"pick someone in need, and I will send the money straight to them.",c_n:n=>`Card no. ${n} in this chain of love`,c_self:"confirmed by the sender",c_env:"You have a lì xì",c_from:f=>`from ${f}`,
 og1:"A lì xì of love, for you",og2:w=>`Someone helped ${w} in your name. Open the card to read their wish.`,og3:"Open the card to choose someone in need, and read the wish.",
 tap:"Tap to open your lì xì",v_where:"Where did this good deed go?",v_read:"Read the story",v_help:"I want to help too",v_ch:"Who would you like to help? Choose one person",v_chd:"Tap each person to read their story. Once you choose, the person who sent you this card will send the money straight to that family. You don't need to do anything else.",
 v_pass:"Pass the lì xì on",v_passd:n=>n>1?`This card has passed through ${n} people. Send a good deed on to someone you love.`:"Send a good deed on to someone you love.",v_save:"Save the card",v_own:"Make my own card",v_note:"The sender confirmed they helped. Thương Về never receives money and doesn't check transfers.",
