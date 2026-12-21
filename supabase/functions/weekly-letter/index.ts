@@ -128,11 +128,11 @@ export function build(data: Data, lang: Lang, ep: number, list: Story[], now = n
 </td></tr>`;
 
   const html = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(t.head)}</title>
-<style>@media (max-width:620px){.wrap{padding:0 10px!important}.pad{padding:24px 18px!important}h1{font-size:30px!important}}</style></head>
+<style>@media (max-width:620px){.box{width:100%!important}.wrap{padding:0 10px!important}.pad{padding:24px 18px!important}h1{font-size:30px!important}}</style></head>
 <body style="margin:0;padding:0;background:#ece5d6">
 <div style="display:none;max-height:0;overflow:hidden">${esc(list.map((x) => x[lang]![0]).join(" · "))}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#ece5d6"><tr><td align="center" class="wrap" style="padding:28px 16px">
-<table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:100%;max-width:600px">
+<table role="presentation" class="box" width="600" align="center" cellpadding="0" cellspacing="0" border="0" style="width:600px">
  <tr><td style="padding:0 4px 10px;${F};font-size:12px;color:#7a6f63;text-align:right"><a href="{{ mirror }}" style="color:#7a6f63">${t.web}</a></td></tr>
  <tr><td style="background:#f6f1e6"><img src="${SITE}img/mail/air.png" width="600" alt="" style="display:block;width:100%;height:6px;border:0"></td></tr>
  <tr><td class="pad" style="background:#f6f1e6;padding:30px 24px 8px">
