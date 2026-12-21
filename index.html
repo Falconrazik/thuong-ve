@@ -595,7 +595,7 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 </div>
 
 </div>
-</section><div class="lx-route" aria-hidden="true"><svg viewBox="0 0 1440 200" preserveAspectRatio="none"><path d="M1180 0 C1150 70 1000 95 760 98 S330 108 250 128" vector-effect="non-scaling-stroke"/></svg><div class="lx-fly"><i class="lx-mail"><svg viewBox="0 0 74 50"><path d="M5 5 L37 28 L69 5"/><rect x="52" y="30" width="14" height="14"/></svg></i><span data-vi="thương đang trên đường về…" data-en="love is on its way home…">thương đang trên đường về…</span></div></div><style id="lxcss">
+</section><div class="lx-route" aria-hidden="true"><div class="lx-fly"><i class="lx-mail"><svg viewBox="0 0 74 50"><path d="M5 5 L37 28 L69 5"/><rect x="52" y="30" width="14" height="14"/></svg></i><span data-vi="thương đang trên đường về…" data-en="love is on its way home…">thương đang trên đường về…</span></div></div><style id="lxcss">
 .lxs{--fg:#2a1512;--soft:#5e4a3e;--mut:#7a6455;--gold:#a8201a;--g1:#c8321f;--g2:#a8201a;--g3:#b8862e;--line:#a8201a33;--sh:#7a3a2055;--chip:#a8201a;--chipt:#fff4dc;--btn:#a8201a;--btnt:#fff4dc;--paper:#fffaf2;--ring:#f7efe2;
  position:relative;overflow:hidden;color:var(--fg);padding:clamp(48px,6vw,80px) max(20px,calc((100vw - 1200px)/2)) clamp(60px,9vw,130px);
  background:radial-gradient(ellipse 70% 45% at 50% 18%,#fffaf0 0,#fffaf000 100%),linear-gradient(#f6ecdc 0,#f1e4cf 55%,#f4f1ea 100%)}
@@ -692,8 +692,10 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 @media (max-width:900px){.lx-bridge{order:5;margin-top:28px}}
 .lx-route{position:relative;height:80px;z-index:4;pointer-events:none;--rc:#c8321f}
 :root[data-theme=dark] .lx-route{--rc:#f2c14e}
-.lx-route>svg{position:absolute;left:0;top:-125px;width:100%;height:200px;overflow:visible}
-.lx-route path{fill:none;stroke:var(--rc);stroke-width:1.6;stroke-dasharray:3 9;opacity:.7}
+#lxtrail{position:absolute;left:0;top:0;width:100%;pointer-events:none;z-index:0;overflow:visible}
+#lxtrail path{fill:none;stroke:#c8321f;stroke-width:1.7;stroke-dasharray:3 9;stroke-linecap:round;opacity:.75}
+:root[data-theme=dark] #lxtrail path{stroke:#f2c14e}
+@media (max-width:900px){#lxtrail{display:none}}
 .lx-fly{position:absolute;left:max(20px,calc((100vw - 1160px)/2 + 40px));top:-10px;display:flex;align-items:center;gap:18px}
 .lx-mail{display:block;width:74px;height:50px;border-radius:3px;transform:rotate(-12deg);box-shadow:0 10px 20px -6px #0006;background:repeating-linear-gradient(135deg,#c8321f 0 7px,#fffaf0 7px 14px,#2f5f8f 14px 21px,#fffaf0 21px 28px);position:relative;animation:lxfly 4s ease-in-out infinite}
 .lx-mail::before{content:"";position:absolute;inset:5px;background:#fffaf0}
@@ -701,7 +703,7 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 .lx-fly span{font:400 clamp(22px,2.2vw,28px) "Water Brush",cursive;color:var(--rc);transform:rotate(-5deg)}
 @keyframes lxfly{0%,100%{translate:0 0}50%{translate:4px -6px}}
 @media (prefers-reduced-motion:reduce){.lx-mail{animation:none}}
-@media (max-width:900px){.lx-route{height:70px}.lx-route>svg{display:none}.lx-fly{top:-4px}.lx-mail{width:56px;height:38px}}
+@media (max-width:900px){.lx-route{height:70px}.lx-fly{top:-4px}.lx-mail{width:56px;height:38px}}
 </style>
 
 
@@ -1439,5 +1441,19 @@ new MutationObserver(m=>{if(LC)fill()}).observe(document.body,{childList:true,su
   if(jump){if(V[h]||!h)scrollTo(0,0);else if(el){const go=()=>el.scrollIntoView();requestAnimationFrame(go);setTimeout(go,350);setTimeout(go,900)}}};
  addEventListener("hashchange",()=>route(true));route(!!V[decodeURIComponent(location.hash.slice(1))])})();
 </script>
+<script>/* the airmail route: a dotted line that runs through steps 1→4, turns round and lands at the flying envelope */
+(()=>{const ns="http://www.w3.org/2000/svg",sv=document.createElementNS(ns,"svg");sv.id="lxtrail";sv.setAttribute("aria-hidden","true");
+const R=e=>{const r=e.getBoundingClientRect();return{l:r.left+scrollX,r:r.right+scrollX,t:r.top+scrollY,b:r.bottom+scrollY,x:(r.left+r.right)/2+scrollX,y:(r.top+r.bottom)/2+scrollY}};
+const draw=()=>{const li=[...document.querySelectorAll(".lx-steps li")],sp=document.querySelector(".lx-fly span");if(li.length<4||!sp)return;
+ if(!sv.isConnected)document.body.appendChild(sv);if(innerWidth<=900){sv.innerHTML="";return}
+ const v=li.map(x=>R(x.querySelector(".lx-v"))),m=R(sp),W=document.documentElement.clientWidth,y=v[0].y,e=v[3];
+ let d=`M${v[0].l-Math.min(160,v[0].l-10)} ${y+30}`;v.forEach((p,i)=>{d+=` S${p.x-(p.r-p.l)*.35} ${y+(i%2?-34:34)} ${p.x} ${y}`});
+ const yb=m.y+34,ry=(yb-y)/2,rx=Math.min(ry*.9,150),cx=Math.min(W-24-rx,e.r+150);
+ d+=` C${e.x+(cx-e.x)*.45} ${y} ${cx-30} ${y} ${cx} ${y} A${rx} ${ry} 0 0 1 ${cx} ${yb} C${cx-260} ${yb} ${m.r+160} ${m.y+8} ${m.r+22} ${m.y+8}`;
+ sv.setAttribute("height",Math.ceil(yb+40));sv.innerHTML=`<path d="${d}"/>`};
+let q=0;const later=()=>{cancelAnimationFrame(q);q=requestAnimationFrame(draw)};
+addEventListener("load",later);addEventListener("resize",later);document.fonts&&document.fonts.ready.then(later);
+const lx=document.querySelector(".lxs");if(lx&&window.ResizeObserver)new ResizeObserver(later).observe(lx);
+new MutationObserver(later).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]});later()})();</script>
 </body>
 </html>
