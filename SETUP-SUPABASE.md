@@ -75,8 +75,9 @@ campaign. Each episode is sent once. If no new episode was added that week, noth
 is sent, so add the new stories to the site before Saturday morning.
 
 20. Supabase → **Edge Functions → Deploy a new function → Via editor**. Name it
-    `weekly-letter`, paste `supabase/functions/weekly-letter/index.ts`,
-    **turn off "Verify JWT"**, Deploy. It uses the secrets you already have.
+    `weekly-letter`, paste `supabase/functions/weekly-letter/index.ts`, then add a
+    second file named `letter.ts` and paste `supabase/functions/weekly-letter/letter.ts`.
+    **Turn off "Verify JWT"**, Deploy. It uses the secrets you already have.
 21. Send yourself a test. In a terminal:
     ```
     curl -X POST "https://<your-project>.supabase.co/functions/v1/weekly-letter?test=you@email.com" \
@@ -90,6 +91,17 @@ is sent, so add the new stories to the site before Saturday morning.
     Sent letters also show in Brevo → Campaigns.
 
 New illustrations need an email copy (email apps do not show SVG). After adding stories,
-run `python3 tools/build_mail_art.py` and commit `img/mail/`. Stories without one use the
-YouTube thumbnail.
+run `python3 tools/build_mail_art.py` and commit `img/mail/`. `python3 tools/check_stories.py`
+(also run on every push) fails if a story's email picture is missing.
+
+## Deploying from a terminal instead
+
+With the [Supabase CLI](https://supabase.com/docs/guides/cli) linked to the project
+(`supabase link --project-ref <ref>`), one command deploys a function and its files:
+
+```
+supabase functions deploy weekly-letter --no-verify-jwt
+supabase functions deploy newsletter --no-verify-jwt
+supabase functions deploy lixi-notify --no-verify-jwt
+```
 
