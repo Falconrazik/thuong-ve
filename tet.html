@@ -1601,7 +1601,8 @@ const LX=(p,cv,S0,done)=>{const st=$("stage"),vi=p.l!=="en",tt=T[p.l]||T.vi;
   const F=k?fx:sq;sl.style.setProperty("--f",P(F.length>2?F:[[0,0],[0,0],[0,0]]));sl.style.setProperty("--b",(bk.length>2?bk:[[1,1],[1,1],[1,1]]).map(([x,y])=>`${((100+8+x*84)/3).toFixed(2)}% ${((100+8+y*84)/3).toFixed(2)}%`).join(","));sl.style.setProperty("--ga",(135+k*20)+"deg")};
  peelAt(0);let pk=0,pd=null;
  const unseal=()=>{if(ph)return;ph=1;buzz(12);sl.classList.add("gone");setTimeout(()=>o.classList.add("open"),380);
-  setTimeout(()=>{hint.textContent=vi?"Vuốt lên để rút thiệp":"Swipe up for your card";o.classList.add("pullme")},520)};
+  /* once the bird has taken the seal, the card slides out by itself: no swipe needed */
+   setTimeout(()=>{hint.textContent="";autoPull()},950)};
  /* phase 2: pull the card out */
  const finish=()=>{if(ph===3)return;ph=3;clearInterval(dust);buzz(10);o.classList.remove("pullme");const li=o.querySelector(".lx-in");li.style.transition="none";tilt(0,0);li.getBoundingClientRect();
   const a=card.getBoundingClientRect(),b=st.getBoundingClientRect();
