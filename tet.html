@@ -699,7 +699,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 @media (prefers-reduced-motion:reduce){.be,.be.bdrop{animation:none}}
 
 /* the fan: middle card upright, the rest curve away on both sides like a hand of cards; only the middle card shows its words */
-.fc{transform:translateX(calc(var(--d,0)*var(--sx,74)*var(--p3,0)*1%)) translateY(calc(10% - var(--p3,0)*var(--ri,80)*1% + var(--p3,0)*var(--ad,0)*var(--ad,0)*var(--arc,5)*1%)) rotate(calc((1 - var(--p3,0))*var(--a,0)*1.2deg + var(--p3,0)*var(--d,0)*var(--tilt,9)*1deg)) scale(calc((1 + var(--p3,0)*var(--cs,-.32))*(1 - var(--p3,0)*var(--ad,0)*var(--st,.13))))}
+.fc{transform:translateX(calc(var(--d,0)*var(--sx,74)*var(--p3,0)*1%)) translateY(calc(10% - var(--p3,0)*var(--ri,80)*1% + var(--p3,0)*var(--ad,0)*var(--ad,0)*var(--arc,2.8)*1%)) rotate(calc((1 - var(--p3,0))*var(--a,0)*1.2deg + var(--p3,0)*var(--d,0)*var(--tilt,8)*1deg)) scale(calc((1 + var(--p3,0)*var(--cs,-.32))*(1 - var(--p3,0)*var(--ad,0)*var(--st,.13))))}
 .st-env.live .fc:not(.on) canvas{filter:saturate(.88) brightness(.97)}
 .st-env.live .fc:not(.on):hover canvas{filter:none}
 .st-ar{display:none!important}
@@ -1247,7 +1247,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   const on0=$("sw").querySelector('[aria-pressed="true"]');let cur=Math.max(0,DART.indexOf(on0?+on0.dataset.d:DART[0])),sel=-1;
   const wrap=x=>((x%N)+N)%N;
   const lay=()=>{fan.querySelectorAll(".fc").forEach(b=>{const j=+b.dataset.j;let d=wrap(j-cur+N/2)-N/2;const ad=Math.abs(d);
-    b.style.setProperty("--d",d.toFixed(3));b.style.setProperty("--ad",Math.min(ad,3).toFixed(3));b.style.zIndex=String(20-Math.round(ad*4))})};
+    b.style.setProperty("--d",d.toFixed(3));b.style.setProperty("--ad",Math.min(ad,4).toFixed(3));b.style.zIndex=String(20-Math.round(ad*4))})};
   const pick=(j,user)=>{j=wrap(Math.round(j));cur=j;env.classList.add("snap");clearTimeout(pick.t);pick.t=setTimeout(()=>env.classList.remove("snap"),520);lay();
    fan.querySelectorAll(".fc").forEach(b=>{const o=+b.dataset.j===j;b.classList.toggle("on",o);b.setAttribute("aria-selected",String(o))});
    $("stDots").querySelectorAll("button").forEach(b=>b.setAttribute("aria-current",String(+b.dataset.j===j)));
