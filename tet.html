@@ -1029,10 +1029,10 @@ const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0
   if(L0.seal&&st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);const [sx,sy,ss]=L0.seal;seal(c,X(sx),Y(sy),F(ss),d,-.12);c.globalAlpha=1}
   if(!vi){c.globalAlpha=st.word*.9;c.fillStyle=L0.wish[3];font(c,`italic 700 ${F(15)}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,x0,yy+F(sty==="riso"?40:30));c.globalAlpha=1}}
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*U*14);
-  const [wy,wf,wsz,wc,wmw,wlh]=L0.wish;ff(wf,wsz);c.fillStyle=wc;bal(c,p.m,X(wmw)).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(wy)+i*F(wlh)));
+  const [wy,wf,wsz,wc,wmw,wlh]=L0.wish;ff(wf,wsz);c.fillStyle=wc;bal(c,p.m,X(wmw)).slice(0,st.wl||3).forEach((l,i)=>c.fillText(l,x0,Y(wy)+i*F(wlh)));
   if(L0.dv){const dy=Y(L0.dv[0]);c.strokeStyle=L0.dv[1];c.fillStyle=L0.dv[1];c.lineWidth=Math.max(1,U*.8);c.beginPath();c.moveTo(x0-X(60),dy);c.lineTo(x0-X(10),dy);c.moveTo(x0+X(10),dy);c.lineTo(x0+X(60),dy);c.stroke();c.save();c.translate(x0,dy);c.rotate(Math.PI/4);c.fillRect(-X(3),-X(3),X(6),X(6));c.restore()}
-  const [gy,g1,gs1,gc1,g2,gs2,gc2,glh]=L0.gift;ff(g1,gs1);c.fillStyle=gc1;c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),x0,Y(gy));
-  ff(g2,gs2);c.fillStyle=gc2;(s?bal(c,s.w[vi?0:1]+".",X(wmw+20)):bal(c,tt.c_chw,X(wmw+20))).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(gy)+F(glh)*(i+1)));
+  if(st.gift!==0){const [gy,g1,gs1,gc1,g2,gs2,gc2,glh]=L0.gift;ff(g1,gs1);c.fillStyle=gc1;c.fillText(s?tt.c_did(p.fr||tt.dfr):p.a?tt.c_cha(p.fr||tt.dfr,vnd(p.a)):tt.c_ch(p.fr||tt.dfr),x0,Y(gy));
+  ff(g2,gs2);c.fillStyle=gc2;(s?bal(c,s.w[vi?0:1]+".",X(wmw+20)):bal(c,tt.c_chw,X(wmw+20))).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(gy)+F(glh)*(i+1)))}
   c.restore()}
  if(st.foot>0){c.globalAlpha=ease(st.foot);const [fy,fc]=L0.foot;
   if(p.c>1)cap(tt.c_n(p.c),fy-22,fc,8.5,.2);
@@ -1242,7 +1242,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   const N=DART.length,MAI=`<svg viewBox="-50 -50 100 100">${[0,72,144,216,288].map(a=>`<path d="M0 -6C-15 -14 -19 -36 0 -46C19 -36 15 -14 0 -6Z" fill="#f2c14e" stroke="#c98d1e" stroke-width="2" transform="rotate(${a})"/>`).join("")}${[36,108,180,252,324].map(a=>`<path d="M0 -8V-22" stroke="#a8201a" stroke-width="2" stroke-linecap="round" transform="rotate(${a})"/><circle cy="-23" r="2.6" fill="#a8201a" transform="rotate(${a})"/>`).join("")}<circle r="8" fill="#c8321f"/><circle r="3.4" fill="#f7d77a"/></svg>`;
   fan.innerHTML=DART.map((d,j)=>`<button type="button" class="fc" role="option" data-fd="${d}" data-j="${j}" style="--a:${(j-(N-1)/2)*4}" aria-label="${esc(D[d].n[L()])}"><canvas width="324" height="576"></canvas><span class="ck" aria-hidden="true">${MAI}</span></button>`).join("");
   $("stDots").innerHTML=DART.map((d,j)=>`<button type="button" data-j="${j}" aria-label="${j+1}"><svg viewBox="-10 -10 20 20" aria-hidden="true">${[0,72,144,216,288].map(a=>`<ellipse cy="-4.6" rx="3.3" ry="4.6" transform="rotate(${a})"/>`).join("")}<circle r="2"/></svg></button>`).join("");
-  let fr=0;const drawFan=()=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{const p0=val();fan.querySelectorAll(".fc").forEach(b=>{const d=+b.dataset.fd,c=b.querySelector("canvas");try{drawCard(c.getContext("2d"),c.width,c.height,{...p0,d,e:D[d].e},b.classList.contains("on")?undefined:{env:1,word:1,txt:0,foot:0,grow:1})}catch(e){}})})};
+  let fr=0;const drawFan=()=>{cancelAnimationFrame(fr);fr=requestAnimationFrame(()=>{const p0=val();fan.querySelectorAll(".fc").forEach(b=>{const d=+b.dataset.fd,c=b.querySelector("canvas");const on=b.classList.contains("on");try{drawCard(c.getContext("2d"),c.width,c.height,{...p0,d,e:D[d].e,m:on?String(p0.m||"").split(/(?<=[.!?])\s+/)[0]:p0.m},on?{env:1,word:1,txt:1,foot:0,grow:1,gift:0,wl:2}:{env:1,word:1,txt:0,foot:0,grow:1})}catch(e){}})})};
   drawFan();addEventListener("tvimg",drawFan);$("f").addEventListener("input",drawFan);
   /* the carousel: cur is the card in the middle (fractional while dragging); it wraps around */
   const on0=$("sw").querySelector('[aria-pressed="true"]');let cur=Math.max(0,DART.indexOf(on0?+on0.dataset.d:DART[0])),sel=-1;
@@ -1256,13 +1256,16 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    if(user&&j!==sel){const sb=$("sw").querySelector(`[data-d="${d}"]`);if(sb)sb.click();st.classList.add("seen")}sel=j};
   const pin=st.querySelector(".st-pin");
   if(quiet)st.classList.add("still");
+  let latch=0;
   const upd=()=>{if(st.classList.contains("fill"))return;const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;let p=quiet?1:tot>0?Math.min(1,Math.max(0,-r.top/tot)):1;
+   /* once the cards are fanned out, small scrolls (or a slightly diagonal swipe) must not fold them back; it unlatches only when the reader scrolls back to the top of the stage */
+   if(r.top>-4)latch=0;if(latch)p=Math.max(p,.72);
    const p2=Math.min(1,p/.3),p3=Math.min(1,Math.max(0,(p-.25)/.45));st.style.setProperty("--p2",p2.toFixed(3));st.style.setProperty("--p3",p3.toFixed(3));
-   env.classList.toggle("open",p2>.5);st.classList.toggle("opened",p2>.65);env.classList.toggle("live",p3>.9);env.classList.toggle("fanned",p3>.9)};
+   env.classList.toggle("open",p2>.5);st.classList.toggle("opened",p2>.65);env.classList.toggle("live",p3>.9);env.classList.toggle("fanned",p3>.9);if(p3>.9)latch=1};
   let ur=0,sy=scrollY,sd=0,si=0,tch=0;addEventListener("scroll",()=>{cancelAnimationFrame(ur);ur=requestAnimationFrame(upd);const y=scrollY;if(y!==sy){sd=y>sy?1:-1;sy=y}clearTimeout(si);si=setTimeout(settle,160)},{passive:true});addEventListener("resize",upd);
   addEventListener("touchstart",()=>{tch=1;clearTimeout(si)},{passive:true});addEventListener("touchend",()=>{tch=0;clearTimeout(si);si=setTimeout(settle,160)},{passive:true});
   const settle=()=>{if(tch||quiet||filling||!MQ.matches||st.classList.contains("fill"))return;const r=st.getBoundingClientRect(),tot=r.height-pin.offsetHeight;if(tot<=0)return;const p=-r.top/tot;
-   if(sd>0&&p>.04&&p<.7)openUp();else if(sd<0&&p>.04&&p<.5)scrollTo({top:r.top+scrollY,behavior:"smooth"})};
+   if(latch)return;if(sd>0&&p>.04&&p<.7)openUp();else if(sd<0&&p>.04&&p<.5)scrollTo({top:r.top+scrollY,behavior:"smooth"})};
   /* size and place the middle card to fill the space between the heading and the controls */
   const fitEnv=()=>{if(!MQ.matches){env.style.width="";env.style.removeProperty("--e0");
    /* desktop: the envelope peeks up from the bottom; keep its top below the button however tall the heading is */
@@ -1312,7 +1315,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   pin.addEventListener("pointerdown",e=>{if(filling||!env.classList.contains("live")||e.button>0)return;if(e.target.closest("button:not(.fc),a,input,textarea,select"))return;
    px=e.clientX;py=e.clientY;lx=px;lt=e.timeStamp;vx=0;c0=cur;moved=0});
   addEventListener("pointermove",e=>{if(px==null)return;const dx=e.clientX-px,dy=e.clientY-py;
-   if(!moved){if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)){px=null;return}if(Math.abs(dx)>6){moved=1;env.classList.add("drag")}}
+   if(!moved){if(Math.abs(dy)>10&&Math.abs(dy)>Math.abs(dx)*1.25){px=null;return}if(Math.abs(dx)>6){moved=1;env.classList.add("drag")}}
    if(moved){const dt=e.timeStamp-lt;if(dt>0)vx=.7*vx+.3*(e.clientX-lx)/dt;lx=e.clientX;lt=e.timeStamp;
     /* a short swipe on a phone moves a whole card */
     const fc=fan.querySelector(".fc"),w=Math.min(fc.offsetWidth*(parseFloat(getComputedStyle(fc).getPropertyValue("--sx"))||74)/100,innerWidth*.42);cur=c0-dx/w;lay()}});
@@ -1321,6 +1324,13 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    if(t===c0&&(Math.abs(dx)>28||Math.abs(vx)>.3))t=c0+(dx<0?1:-1);else if(Math.abs(vx)>.9)t=Math.round(cur-Math.sign(vx));
    pick(t,true)};
   addEventListener("pointerup",up);addEventListener("pointercancel",up);
+  /* phones: once a swipe is clearly sideways, stop the page from scrolling for the rest of that touch */
+  let tx=null,ty=0,tlock=0;
+  pin.addEventListener("touchstart",e=>{if(!env.classList.contains("live")||e.touches.length>1){tx=null;return}tx=e.touches[0].clientX;ty=e.touches[0].clientY;tlock=0},{passive:true});
+  pin.addEventListener("touchmove",e=>{if(tx==null)return;const t=e.touches[0],dx=t.clientX-tx,dy=t.clientY-ty;
+   if(!tlock&&(Math.abs(dx)>5||Math.abs(dy)>5))tlock=Math.abs(dx)>=Math.abs(dy)*.8?1:2;
+   if(tlock===1&&e.cancelable)e.preventDefault()},{passive:false});
+  pin.addEventListener("touchend",()=>{tx=null;tlock=0},{passive:true});
   pin.addEventListener("click",e=>{if(moved&&!e.target.closest(".fc")){moved=0}},true);
   fan.addEventListener("click",e=>{const b=e.target.closest(".fc");if(!b)return;if(!env.classList.contains("live")){openUp();return}if(moved){moved=0;return}
    const j=+b.dataset.j;if(j===wrap(Math.round(cur)))useIt();else pick(j,true)});
