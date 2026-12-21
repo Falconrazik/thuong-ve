@@ -1133,6 +1133,7 @@ const initMaker=()=>{$("maker").hidden=false;$("maker").style.visibility="";$("v
  const q=new URLSearchParams(location.search),h=new URLSearchParams(location.hash.slice(1));
  const tiep=dec(h.get("tiep")||"");if(tiep){P0={c:Math.min(9999,(tiep.c|0)+1),r:(tiep.r||[]).map(x=>clean(x,24)).filter(Boolean).slice(-5)};if(tiep.d!=null)des=D[tiep.d|0]&&D[tiep.d|0].art?tiep.d|0:D0}
  fillMaker();text();
+ {const t0=(q.get("to")||"").trim().slice(0,28);if(t0&&$("to")){$("to").value=t0;preview()}}
  if(tiep)setTimeout(()=>window.stOpen&&window.stOpen(1),150);
  $("f").addEventListener("input",e=>{if(e.target.id==="m")$("m").dataset.own=1;preview()});
 $("f").addEventListener("change",e=>{if(e.target.id==="ws"){const i=+e.target.value;$("m").value=i<4?WISH[lang][i]:"";delete $("m").dataset.own;if(i===4)$("m").focus()}preview()});
