@@ -77,6 +77,7 @@ Deno.serve(async (req) => {
   const foot = en ? "You get this email once, because you asked to be told when they chose. We have now deleted your address. Thương Về never receives money." : "Bạn nhận thư này một lần vì đã nhờ chúng tôi báo khi người nhận chọn xong. Địa chỉ email của bạn đã được xóa. Thương Về không nhận tiền.";
   const html = `<!doctype html><html><body style="margin:0;background:#f4f1ea;font-family:Arial,sans-serif;color:#171313">
 <div style="max-width:520px;margin:0 auto;padding:24px">
+<a href="${SITE}" style="display:inline-block;margin:0 0 14px"><img src="${SITE}img/brand/logo.png" width="150" height="41" alt="Thương Về" style="display:block;width:150px;height:auto;border:0"></a>
 <div style="background:#a8201a;color:#fff4dc;padding:28px 24px;border:3px double #f2c14e">
 <p style="margin:0 0 6px;color:#f2c14e;letter-spacing:3px;font-size:12px;font-weight:bold">THƯƠNG VỀ · ${en ? "LUNAR NEW YEAR" : "TẾT"}</p>
 <h1 style="margin:0 0 14px;font-family:Georgia,serif;font-size:28px;line-height:1.2">${esc(subject.slice(3))}</h1>
