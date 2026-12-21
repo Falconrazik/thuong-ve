@@ -329,6 +329,11 @@ html{overflow-x:clip}
 .dpf{position:sticky;bottom:0;display:grid;grid-template-columns:1.4fr 1fr;gap:10px;padding:14px 22px 18px;background:linear-gradient(#fffdf800,#fffdf8 30%)}
 .dpf .btn{justify-content:center;white-space:nowrap;padding:12px 10px;font-size:14.5px}
 @media (prefers-reduced-motion:reduce){.dpw{animation:none}}
+
+.chosen.wp{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:20px;align-items:start}
+.cpic{margin:0;position:relative}.cpic img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;background:#e9dfcf;box-shadow:0 10px 22px -14px #0007}
+.cpic figcaption{position:absolute;left:8px;bottom:8px;font:500 10.5px "Be Vietnam Pro",sans-serif;color:#fff;background:#0007;padding:3px 8px;border-radius:20px;max-width:calc(100% - 16px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:600px){.chosen.wp{grid-template-columns:1fr;gap:12px}.cpic img{aspect-ratio:3/2}}
 </style>
 <style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
 .stage canvas.lxhide{opacity:0}
@@ -1494,7 +1499,7 @@ const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localSt
  deck.addEventListener("touchmove",e=>{if(tx==null)return;const t=e.touches[0],x=t.clientX-tx,y=t.clientY-ty;if(!tl&&(Math.abs(x)>5||Math.abs(y)>5))tl=Math.abs(x)>=Math.abs(y)*.8?1:2;if(tl===1&&e.cancelable)e.preventDefault()},{passive:false});
  deck.addEventListener("touchend",()=>{tx=null},{passive:true})};
 const chosenUI=(p,k)=>{const z=x2(),s=byK[k],box=$("chz"),fr=p.fr||t().dfr,rl=replyLink(p,k),msg=z.rmsg(s.w[L()],rl);
- box.innerHTML=`<div class="chosen"><span class="meta">${esc(z.chosen)}</span><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}">${esc(t().v_read)} ↗</a></div>
+ box.innerHTML=`<div class="chosen" data-pic="${esc(k)}"><div class="ctx"><span class="meta">${esc(z.chosen)}</span><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}">${esc(t().v_read)} ↗</a></div></div>
 <h2>${esc(z.tell(fr))}</h2><p class="meta">${esc(z.telld(fr))}</p><p class="note" id="autok" hidden>✓ ${esc(z.auto(fr))}</p>
 <div class="shr" id="rsh"><button type="button" data-sh="z">${ic("z")}${z.z}</button><button type="button" data-sh="m">${ic("m")}${z.me}</button><button type="button" data-sh="c"><i class="ap ap-c"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.5 5.43"/><path d="M14 10a5 5 0 0 0-7.07 0L4.1 12.83a5 5 0 0 0 7.07 7.07l1.33-1.33"/></svg></i>${t().cp}</button>${navigator.share?`<button type="button" data-sh="n"><i class="ap ap-n"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></i>${z.more}</button>`:""}</div>
 <button type="button" class="btn line" id="rechoose">${esc(z.change)}</button>`;
@@ -1506,11 +1511,19 @@ const chosenUI=(p,k)=>{const z=x2(),s=byK[k],box=$("chz"),fr=p.fr||t().dfr,rl=re
 
 /* ---------- the sender sees the choice and sends ---------- */
 const memoOf=(s,p)=>s.ac.memo?s.ac.memo[0]:("Li xi Tet "+un(p.to||"")+" ung ho "+un(s.ac.h)).replace(/\s+/g," ").trim().slice(0,50);
+/* add the story's photo (or its drawing) to any [data-pic] box; the photo list lives in data/stories.js, loaded only when needed */
+const addPics=()=>{const els=[...document.querySelectorAll("[data-pic]:not([data-picd])")];if(!els.length)return;
+ if(!window.TV_DATA){if(!addPics.l){addPics.l=1;const sc=document.createElement("script");sc.src="data/stories.js";sc.onload=sc.onerror=()=>{window.TV_DATA=window.TV_DATA||{stories:[]};addPics()};document.head.appendChild(sc)}return}
+ els.forEach(el=>{el.dataset.picd=1;const d=(TV_DATA.stories||[]).find(x=>x.key===el.dataset.pic);if(!d)return;const u=d.photo&&d.photo.u,ill=d.ph?`img/${d.ph}.svg`:"";if(!u&&!ill)return;
+  const f=document.createElement("figure");f.className="cpic";
+  f.innerHTML=`<img src="${esc(u||ill)}" alt="" referrerpolicy="no-referrer"${u&&ill?` onerror="this.onerror=null;this.src='${esc(ill)}';this.nextElementSibling?.remove()"`:""}>${u&&d.photo.by?`<figcaption>${esc((L()?"Photo: ":"Ảnh: ")+d.photo.by)}</figcaption>`:""}`;
+  el.classList.add("wp");el.prepend(f)})};
+new MutationObserver(()=>addPics()).observe(document.body,{childList:true,subtree:true});
 const initSend=r=>{$("maker").hidden=true;$("view").hidden=true;$("send").hidden=false;lang=r.l==="en"?"en":"vi";text();
  const z=x2(),s=byK[r.s];if(!s){initMaker();return}const me=upMine(r.id,{s:r.s,picked:Date.now()})||{};
  const amt0=me.amt||r.a||0,to=r.to||t().dto,fr=r.fr||t().dfr;document.title=z.s_h(to)+" · Thương Về";
  $("send").innerHTML=`<p class="kick">🧧 ${esc(t().kick)}</p><h1>${esc(z.s_h(to))}</h1><p class="lead">${esc(z.s_d)}</p>
-<div class="chosen"><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(z.s_read)} ↗</a></div>
+<div class="chosen" data-pic="${esc(s.k)}"><div class="ctx"><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(z.s_read)} ↗</a></div></div>
 ${s.ac?`<div class="bank"><div><span class="k">${esc(z.s_acc)} · ${esc(s.ac.b)}</span><div class="n" translate="no">${esc(s.ac.n)}</div><div>${esc(s.ac.h)}${s.ac.r?` <i class="note">(${esc(s.ac.r[L()])})</i>`:""}</div>
 <div class="row"><button type="button" class="btn line" data-cp="${esc(s.ac.n)}">${esc(t().cp)}</button><button type="button" class="btn red tvbk-btn" id="sbk"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path d="M3 10h18M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18M12 3l9 5H3z"/></svg>${lang==="en"?"Transfer now":"Chuyển khoản ngay"}</button></div>
 <label for="samt">${esc(z.s_amt)}</label><input type="text" id="samt" inputmode="numeric" value="${amt0?Number(amt0).toLocaleString("vi-VN"):""}" placeholder="${lang==="en"?"Enter amount":"Nhập số tiền"}">
