@@ -758,7 +758,7 @@ body{max-width:100%;overscroll-behavior-x:none}
 @media (prefers-reduced-motion:reduce){.be,.be.bdrop{animation:none}}
 
 /* the fan: middle card upright, the rest curve away on both sides like a hand of cards; only the middle card shows its words */
-.fc{transform:translateX(calc(var(--d,0)*var(--sx,74)*var(--p3,0)*1%)) translateY(calc(10% - var(--p3,0)*var(--ri,80)*1% + var(--p3,0)*var(--ad,0)*var(--ad,0)*var(--arc,2.8)*1%)) rotate(calc((1 - var(--p3,0))*var(--a,0)*1.2deg + var(--p3,0)*var(--d,0)*var(--tilt,8)*1deg)) scale(calc((1 + var(--p3,0)*var(--cs,-.32))*(1 - var(--p3,0)*var(--ad,0)*var(--st,.13))))}
+.fc{transform:translateX(calc(var(--d,0)*(1 - var(--ad,0)*var(--st,.13)/2)*var(--sx,74)*var(--p3,0)*1%)) translateY(calc(10% - var(--p3,0)*var(--ri,80)*1% + var(--p3,0)*var(--ad,0)*var(--ad,0)*var(--arc,2.8)*1%)) rotate(calc((1 - var(--p3,0))*var(--a,0)*1.2deg + var(--p3,0)*var(--d,0)*var(--tilt,8)*1deg)) scale(calc((1 + var(--p3,0)*var(--cs,-.32))*(1 - var(--p3,0)*var(--ad,0)*var(--st,.13))))}
 .st-env.live .fc:not(.on) canvas{filter:saturate(.88) brightness(.97)}
 .st-env.live .fc:not(.on):hover canvas{filter:none}
 .st-ar{display:none!important}
@@ -1054,12 +1054,12 @@ const envSrc=k=>`img/tet/e2-${k}.jpg`,artSrc=(k,small)=>`img/tet/c-${k}${small?"
 const FX={wb:"400 S \"Water Brush\"",pf:"italic 700 S \"Playfair Display\"",ds:"600 S \"Dancing Script\"",dsb:"700 S \"Dancing Script\"",bv:"600 S \"Be Vietnam Pro\"",bvb:"700 S \"Be Vietnam Pro\""};
 const GOLD=["#9c6b1c","#f2cf73","#fff3c8","#d9a648","#f6dc8b","#8a5a16"],BRONZE=["#7a4f22","#e7b877","#fbe2b0","#b07a3c","#e8bf82","#8a5a26"];
 const LY={
- tt:{x:270,cap:[250,"#f2cf73"],to:[302,"pf",31,"#fff1d6"],word:[528,206,"foil",GOLD],seal:[442,404,46],dv:[612,"#f2cf73"],wish:[662,"ds",27,"#fff1d6",390,37],gift:[788,"ds",21,"#f6d9a8","dsb",26,"#fff1d6",33],foot:[906,"#f2cf73"],amt:[356,"#f2cf73","#6e1410"]},
- mc:{x:270,cap:[250,"#f0cf7a"],to:[302,"pf",31,"#fff1e6"],word:[528,206,"foil",GOLD],seal:[442,404,46],dv:[612,"#f0cf7a"],wish:[662,"ds",27,"#fff1e6",390,37],gift:[788,"ds",21,"#f3d3dc","dsb",26,"#fff1e6",33],foot:[906,"#f0cf7a"],amt:[358,"#f0cf7a","#5e1030"]},
+ tt:{x:270,cap:[222,"#f2cf73"],to:[272,"pf",31,"#fff1d6"],word:[500,206,"foil",GOLD],seal:[442,378,46],dv:[580,"#f2cf73"],wish:[626,"ds",26,"#fff1d6",390,35],gift:[738,"ds",20,"#f6d9a8","dsb",25,"#fff1d6",31],gw:330,foot:[906,"#f2cf73"],amt:[326,"#f2cf73","#6e1410"]},
+ mc:{x:270,cap:[222,"#f0cf7a"],to:[272,"pf",31,"#fff1e6"],word:[500,206,"foil",GOLD],seal:[442,378,46],dv:[580,"#f0cf7a"],wish:[626,"ds",26,"#fff1e6",390,35],gift:[738,"ds",20,"#f3d3dc","dsb",25,"#fff1e6",31],gw:330,foot:[906,"#f0cf7a"],amt:[326,"#f0cf7a","#5e1030"]},
  tn:{x:52,al:"left",cap:[72,"#c43d2b"],sub:[92,"#6b5f55"],lead:[292,"#6b5f55"],to:[366,"wb",80,"#1f2a44","name"],rule:[384,"#1f2a4433",300],word:[598,214,"solid","#b8341f",-.08],seal:[452,598,54],wish:[676,"ds",26,"#2a2622",420,36],gift:[800,"ds",21,"#6b5f55","dsb",25,"#1f2a44",32],foot:[912,"#6b5f55"],amt:[434,"#b8341f","#fff8ea"]},
- gc:{x:270,cap:[70,"#f7c873"],to:[372,"pf",30,"#ffe3bd"],word:[540,168,"shadow","#fff0d6"],seal:[452,430,44],wish:[594,"ds",25,"#ffd9b0",410,33],gift:[702,"ds",20,"#ffd9b0","dsb",25,"#fff0d6",31],foot:[928,"#7d170f"],amt:[846,"#f7c873","#6e1410"]},
- td:{x:270,cap:[72,"#d9ad6c"],word:[268,196,"foil",BRONZE],seal:[460,166,44],to:[334,"pf",29,"#efe3cc"],wish:[384,"ds",25,"#e6dac2",420,33],gift:[492,"ds",20,"#cfc3ab","dsb",25,"#efe3cc",31],foot:[928,"#d9ad6c"],amt:[600,"#d9ad6c","#13231c"]},
- mn:{x:270,cap:[96,"#5d574f"],sub2:1,word:[440,150,"solid","#151312"],seal:[424,248,44],to:[676,"pf",33,"#151312"],wish:[724,"ds",24,"#3a3530",420,32],gift:[836,"ds",19,"#8b8379","dsb",24,"#151312",30],foot:[936,"#8b8379"],amt:[608,"#151312","#f4efe6"]},
+ gc:{x:270,cap:[70,"#f7c873"],to:[402,"pf",30,"#ffe3bd"],word:[552,150,"shadow","#fff0d6"],seal:[456,452,40],wish:[610,"ds",25,"#ffd9b0",410,32],gift:[714,"ds",20,"#ffd9b0","dsb",25,"#fff0d6",30],foot:[928,"#7d170f"],amt:[846,"#f7c873","#6e1410"]},
+ td:{x:270,cap:[64,"#d9ad6c"],word:[250,190,"foil",BRONZE],seal:[460,150,42],to:[312,"pf",29,"#efe3cc"],wish:[358,"ds",24,"#e6dac2",420,31],gift:[434,"ds",19,"#cfc3ab","dsb",24,"#efe3cc",29],foot:[928,"#d9ad6c"],amt:[600,"#d9ad6c","#13231c"]},
+ mn:{x:270,wmax:330,cap:[96,"#5d574f"],sub2:1,word:[440,150,"solid","#151312"],seal:[424,248,44],to:[676,"pf",33,"#151312"],wish:[724,"ds",24,"#3a3530",420,32],gift:[836,"ds",19,"#8b8379","dsb",24,"#151312",30],foot:[936,"#8b8379"],amt:[608,"#151312","#f4efe6"]},
  rs:{x:46,al:"left",cap:[62,"#1d6fc0"],lead:[262,"#1d6fc0"],to:[338,"wb",76,"#ff3f9e","name"],word:[590,226,"riso","#1d6fc0"],wish:[650,"bv",19,"#1d3f6e",360,28],gift:[750,"bv",15,"#1d6fc0","bvb",19,"#1d3f6e",27],foot:[880,"#1d6fc0"],amt:[402,"#1d6fc0","#fff6ea"]},
  lu:{x:270,cap:[214,"#8c6a2a"],word:[450,170,"foil",GOLD],to:[612,"pf",31,"#4a3a22"],wish:[660,"ds",24,"#5c4b33",380,32],gift:[770,"ds",19,"#8c6a2a","dsb",24,"#4a3a22",30],foot:[876,"#8c6a2a"],amt:[534,"#8c6a2a","#fffaf0"]}};
 const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0.al||"center";
@@ -1077,7 +1077,13 @@ const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0
  {const [y,f,sz,col,mode]=L0.to,name=p.to||tt.dto,txt=mode==="name"?name+",":tt.c_to(name);ff(f,sz);let fs=sz;while(c.measureText(txt).width>X(al==="center"?470:440)&&fs>sz*.5){fs*=.92;ff(f,fs)}c.fillStyle=col;c.fillText(txt,x0,Y(y))}
  if(L0.rule){c.fillStyle=L0.rule[1];c.fillRect(x0,Y(L0.rule[0]),X(L0.rule[2]),Math.max(1,U))}
  c.globalAlpha=1;
- if(st.word>0){const [y,sz0,sty,col,rot=0]=L0.word,wd=W[p.w][0];let sz=sz0*(wd.length>4?.72:1);ff("wb",sz);let mw=c.measureText(wd).width;const lim=X(al==="center"?480:450);if(mw>lim){sz*=lim/mw;ff("wb",sz);mw=lim}
+ if(st.word>0){const [y,sz0,sty,col,rot=0]=L0.word,wd=W[p.w][0];let sz=sz0*(wd.length>4?.72:1);ff("wb",sz);let mw=c.measureText(wd).width;const lim=X(L0.wmax||(al==="center"?480:450));if(mw>lim){sz*=lim/mw;ff("wb",sz);mw=lim}
+  /* keep the word clear of the amount tag: short words (An, Lộc) are drawn bigger, so shrink them if they would reach it */
+  if(!s&&L0.amt){const ay=L0.amt[0],ph=F(44),gp=F(12),by=Y(y),m=c.measureText(wd);
+   if(ay<y){const room=by-(Y(ay)+ph/2+gp);if(m.actualBoundingBoxAscent>room&&room>0){sz*=room/m.actualBoundingBoxAscent;ff("wb",sz);mw=c.measureText(wd).width}}
+   else{const room=(Y(ay)-ph/2-gp)-by;if(m.actualBoundingBoxDescent>room&&room>0){sz*=room/m.actualBoundingBoxDescent;ff("wb",sz);mw=c.measureText(wd).width}}}
+  /* and clear of the wish below it: descenders (g, the dot of ộ) must not touch the first wish line */
+  {const wy0=L0.wish[0],ws0=L0.wish[2];if(wy0>y){const m2=c.measureText(wd),room=Y(wy0)-F(ws0)*.95-F(8)-Y(y);if(m2.actualBoundingBoxDescent>room&&room>0){sz*=Math.max(.6,room/m2.actualBoundingBoxDescent);ff("wb",sz);mw=c.measureText(wd).width}}}
   const wx=al==="center"?x0:x0-X(8),cx=al==="center"?x0:wx+mw/2,yy=Y(y);
   c.save();c.beginPath();c.rect(cx-mw/2-X(40),yy-F(sz)*1.05,(mw+X(80))*ease(st.word),F(sz)*1.5);c.clip();c.translate(cx,yy);c.rotate(rot);c.translate(-cx,-yy);
   if(sty==="foil"){const g=c.createLinearGradient(cx-mw/2,yy-F(sz)*.9,cx+mw/2,yy);col.forEach((v,i)=>g.addColorStop(i/(col.length-1),v));c.shadowColor="#00000066";c.shadowOffsetY=F(1.5);c.shadowBlur=F(3);c.fillStyle=g}
@@ -1085,7 +1091,8 @@ const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0
   else if(sty==="riso"){c.globalAlpha=.75;c.fillStyle="#ff5fae";c.fillText(wd,wx+X(6),yy+X(6));c.globalAlpha=1;c.globalCompositeOperation="multiply";c.fillStyle=col}
   else c.fillStyle=col;
   c.fillText(wd,wx,yy);c.restore();
-  if(L0.seal&&st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);const [sx,sy,ss]=L0.seal;seal(c,X(sx),Y(sy),F(ss),d,-.12);c.globalAlpha=1}
+  const wm=c.measureText(wd),wb=[cx-mw/2,yy-wm.actualBoundingBoxAscent,cx+mw/2,yy+wm.actualBoundingBoxDescent],sr=L0.seal&&[X(L0.seal[0])-F(L0.seal[2])*.6,Y(L0.seal[1])-F(L0.seal[2])*.6,X(L0.seal[0])+F(L0.seal[2])*.6,Y(L0.seal[1])+F(L0.seal[2])*.6],hit=sr&&sr[0]<wb[2]&&sr[2]>wb[0]&&sr[1]<wb[3]&&sr[3]>wb[1];
+  if(L0.seal&&!hit&&st.word>=.9){c.globalAlpha=cl((st.word-.9)*10);const [sx,sy,ss]=L0.seal;seal(c,X(sx),Y(sy),F(ss),d,-.12);c.globalAlpha=1}
   if(!vi){c.globalAlpha=st.word*.9;c.fillStyle=L0.wish[3];font(c,`italic 700 ${F(15)}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,x0,yy+F(sty==="riso"?40:30));c.globalAlpha=1}}
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*U*14);
   /* the amount sits in its own gold tag in the gap of each design; hidden amounts show dots, like the story image */
@@ -1096,7 +1103,7 @@ const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0
   const [wy,wf,wsz,wc,wmw,wlh]=L0.wish;ff(wf,wsz);c.fillStyle=wc;bal(c,p.m,X(wmw)).slice(0,st.wl||3).forEach((l,i)=>c.fillText(l,x0,Y(wy)+i*F(wlh)));
   if(L0.dv){const dy=Y(L0.dv[0]);c.strokeStyle=L0.dv[1];c.fillStyle=L0.dv[1];c.lineWidth=Math.max(1,U*.8);c.beginPath();c.moveTo(x0-X(60),dy);c.lineTo(x0-X(10),dy);c.moveTo(x0+X(10),dy);c.lineTo(x0+X(60),dy);c.stroke();c.save();c.translate(x0,dy);c.rotate(Math.PI/4);c.fillRect(-X(3),-X(3),X(6),X(6));c.restore()}
   if(st.gift!==0){const [gy,g1,gs1,gc1,g2,gs2,gc2,glh]=L0.gift;ff(g1,gs1);c.fillStyle=gc1;c.fillText(s?tt.c_did(p.fr||tt.dfr):tt.c_ch(p.fr||tt.dfr),x0,Y(gy));
-  ff(g2,gs2);c.fillStyle=gc2;(s?bal(c,s.w[vi?0:1]+".",X(wmw+20)):bal(c,tt.c_chw,X(wmw+20))).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(gy)+F(glh)*(i+1)))}
+  ff(g2,gs2);c.fillStyle=gc2;(s?bal(c,s.w[vi?0:1]+".",X(wmw+20)):bal(c,tt.c_chw,X(L0.gw||wmw+20))).slice(0,3).forEach((l,i)=>c.fillText(l,x0,Y(gy)+F(glh)*(i+1)))}
   c.restore()}
  if(st.foot>0){c.globalAlpha=ease(st.foot);const [fy,fc]=L0.foot;
   if(p.c>1)cap(tt.c_n(p.c),fy-22,fc,8.5,.2);
