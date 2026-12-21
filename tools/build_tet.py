@@ -25,12 +25,12 @@ async def main():
 <title>Một lì xì thương gửi bạn · Thương Về</title><meta name="robots" content="noindex">
 <meta name="description" content="{e(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Thương Về">
 <meta property="og:title" content="Một lì xì thương gửi bạn 🧧"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{BASE}t/{s['sl']}.html"><meta property="og:image" content="{BASE}t/{s['sl']}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="{BASE}t/{s['sl']}"><meta property="og:image" content="{BASE}t/{s['sl']}.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{BASE}t/{s['sl']}.jpg">
 <script>location.replace("{dest}"+location.hash)</script></head>
 <body style="font-family:system-ui;padding:24px"><p><a href="{dest}">Mở thiệp Tết · Open the Tết card</a></p></body></html>
 """)
-        ix=open(f"{ROOT}/t/chon").read().replace('content="https://thuongve.org/t/chon"','content="https://thuongve.org/t/"').replace('<script>location.replace("../tet"+location.hash)</script>','<script>var h=location.hash.slice(1);location.replace("../tet"+(/^[a-z0-9]{5,16}$/.test(h)?"#k="+h:location.hash))</script>')
+        ix=open(f"{ROOT}/t/chon.html").read().replace('content="https://thuongve.org/t/chon"','content="https://thuongve.org/t/"').replace('<script>location.replace("../tet"+location.hash)</script>','<script>var h=location.hash.slice(1);location.replace("../tet"+(/^[a-z0-9]{5,16}$/.test(h)?"#k="+h:location.hash))</script>')
         open(f"{ROOT}/t/index.html","w").write(ix)
         await b.close();print("share pages t/chon, t/index.html")
 asyncio.run(main())

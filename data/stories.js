@@ -1370,7 +1370,7 @@ window.TV_DATA={
     "Ninh Bình · FOUR PAWS, May 2024"
    ],
    "u": "https://www.four-paws.org/our-stories/rescues-success-stories/rescue-bear-chinh",
-   "go": "https://donate.four-paws.org/s/saddestbears",
+   "go": "https://www.bearsanctuary-ninhbinh.org/vi/ways-to-give",
    "vi": [
     "Gần 20 năm trong chiếc lồng vừa bằng thân mình",
     "Chinh là con gấu cuối cùng còn lại ở một trại nuôi gấu lấy mật tại Việt Nam, nơi nó bị nhốt gần hai mươi năm, ít nhất từ năm 2005. Chiếc lồng sắt chỉ nhỉnh hơn thân mình, không có gì để chơi, thiếu cả những thứ cơ bản như nước uống.\nLông trên đầu và trán bị cọ trụi, răng nanh trên gãy, bàn chân chai cứng vì đứng trên song sắt quá lâu, và nó cứ lắc đầu liên tục như những con gấu bị giam lâu ngày.\nMuốn cứu phải được chủ trại đồng ý. Trước Chinh, đã có 14 con gấu khác được đưa khỏi trại này qua ba đợt từ năm 2019. Tháng 5/2024, khi chủ trại sẵn lòng giao lại, đội cứu hộ FOUR PAWS đi hai ngày đường, có bác sĩ thú y theo suốt chặng, đưa Chinh về khu bảo tồn gấu ở Ninh Bình. Ở đó nó được cách ly 30 ngày, được chăm sóc thú y, ăn đúng chế độ, và sẽ có khu chuồng cả trong nhà lẫn ngoài trời, với hồ nước và chỗ leo trèo.",
@@ -1383,9 +1383,16 @@ window.TV_DATA={
    ],
    "province": "Ninh Bình",
    "account": {
-    "no": [
-     "Four Paws nhận ủng hộ qua trang quyên góp trực tuyến, không công bố số tài khoản Việt Nam.",
-     "Four Paws takes gifts through its online donate page and lists no Vietnamese bank account."
+    "h": "Trung tâm bảo tồn động vật hoang dã nước Việt (FOUR PAWS VIET)",
+    "r": [
+     "tổ chức chăm sóc gấu ở Ninh Bình",
+     "the group caring for the bears in Ninh Bình"
+    ],
+    "n": "899704060000123",
+    "b": "VIB",
+    "src": [
+     "Trang Ủng hộ của Cơ sở Bảo tồn Gấu Ninh Bình (bearsanctuary-ninhbinh.org)",
+     "The donation page of Bear Sanctuary Ninh Binh (bearsanctuary-ninhbinh.org)"
     ],
     "intl": {
      "u": "https://donate.four-paws.org/s/saddestbears",
