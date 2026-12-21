@@ -33,7 +33,7 @@ flowchart LR
 
 | Part | Where | Notes |
 |---|---|---|
-| Pages | `index.html`, `tet.html`, `letters.html`, `about.html`, `admin.html` | Each page is one file. Fonts are self-hosted (`fonts/`). Light and dark themes. Tested at 390px wide first. |
+| Pages | `index.html`, `tet.html`, `letters.html`, `about.html`, `admin.html` | Each page is one file. The header is shared through `nav.css` and `nav.js`. Fonts are self-hosted (`fonts/`). Light and dark themes. Tested at 390px wide first. |
 | Story data | `data/stories.js` | The single source for every page, the map, the Tết cards and the email. See [STORIES.md](STORIES.md). |
 | Database | `supabase.sql`, `supabase/migrations/` | Every table has row-level security. Safe to re-run. |
 | Functions | `supabase/functions/` | Deno, TypeScript, one file each so they can be pasted into the Supabase editor. The weekly letter's `pick` and `build` are pure functions with unit tests. |
