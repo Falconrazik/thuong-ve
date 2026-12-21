@@ -1,6 +1,12 @@
 // Run: deno test supabase/functions/weekly-letter/
 import { assert, assertEquals } from "jsr:@std/assert@1";
-import { build, type Data, pick, type Story } from "./letter.ts";
+import type { Data, Story } from "./index.ts";
+
+// index.ts starts its server on import. Stub Deno.serve so the test only loads the code.
+const serve = Deno.serve;
+Object.assign(Deno, { serve: () => ({ finished: Promise.resolve(), shutdown: async () => {} }) });
+const { build, pick } = await import("./index.ts");
+Object.assign(Deno, { serve });
 
 const story = (ep: number, s: string, extra: Partial<Story> = {}): Story => ({
   type: "family",

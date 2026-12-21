@@ -75,9 +75,8 @@ campaign. Each episode is sent once. If no new episode was added that week, noth
 is sent, so add the new stories to the site before Saturday morning.
 
 20. Supabase → **Edge Functions → Deploy a new function → Via editor**. Name it
-    `weekly-letter`, paste `supabase/functions/weekly-letter/index.ts`, then add a
-    second file named `letter.ts` and paste `supabase/functions/weekly-letter/letter.ts`.
-    **Turn off "Verify JWT"**, Deploy. It uses the secrets you already have.
+    `weekly-letter`, paste `supabase/functions/weekly-letter/index.ts`,
+    **turn off "Verify JWT"**, Deploy. It uses the secrets you already have.
 21. Send yourself a test. In a terminal:
     ```
     curl -X POST "https://<your-project>.supabase.co/functions/v1/weekly-letter?test=you@email.com" \
