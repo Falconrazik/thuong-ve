@@ -24,18 +24,18 @@ const env = (k: string) => (typeof Deno === "undefined" ? "" : Deno.env.get(k) ?
 type Lang = "vi" | "en";
 type Story = {
   type: string; ep: number; s: string; nm?: string; a?: number; p?: string; ph?: string;
-  video?: string; vi: string[]; en?: string[];
+  video?: string; photo?: { u: string; by?: string; from?: string }; vi: string[]; en?: string[];
 };
 export type Data = { episodes: { n: number; y: string }[]; stories: Story[] };
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
 
-// First sentence, plus the second when the two stay short.
-function excerpt(s: string, max = 230): string {
+// Whole sentences from the first paragraph, up to about four lines in an email.
+function excerpt(s: string, max = 420): string {
   const parts = (s || "").split("\n")[0].split(/(?<=[.!?])\s+/);
   let o = parts[0] || "";
-  if (parts[1] && (o + " " + parts[1]).length <= max) o += " " + parts[1];
+  for (const p of parts.slice(1)) { if ((o + " " + p).length > max) break; o += " " + p; }
   return o;
 }
 
@@ -48,6 +48,8 @@ const T = {
     age: (a: number) => `${a} tuổi`,
     read: "Đọc câu chuyện",
     give: "Trang ủng hộ chính thức",
+    photoBy: (b: string) => `Ảnh: ${b}`,
+    videoBy: "Ảnh từ video chính thức của Mái Ấm Gia Đình Việt trên YouTube",
     video: "Xem tập phim",
     safeH: "Trước khi chuyển tiền",
     safe: "Chỉ chuyển vào số tài khoản ghi trên trang chính thức của chương trình. Thương Về không nhận tiền và không bao giờ nhắn tin xin tiền.",
@@ -65,6 +67,8 @@ const T = {
     age: (a: number) => `age ${a}`,
     read: "Read the story",
     give: "Official page to give",
+    photoBy: (b: string) => `Photo: ${b}`,
+    videoBy: "Still from the official Mái Ấm Gia Đình Việt video on YouTube",
     video: "Watch the episode",
     safeH: "Before you send money",
     safe: "Only send to the account listed on the program's official page. Thương Về never takes money and never messages you asking for it.",
@@ -90,7 +94,11 @@ export function pick(data: Data, lang: Lang, sent: number[], ep?: number): { ep:
 export function build(data: Data, lang: Lang, ep: number, list: Story[], now = new Date()): { subject: string; html: string } {
   const t = T[lang];
   const vn = new Date(now.getTime() + 7 * 3600e3); // date as seen in Vietnam
-  const img = (x: Story) => x.ph ? `${SITE}img/mail/${x.ph}.jpg` : x.video ? `https://i.ytimg.com/vi/${x.video}/hqdefault.jpg` : "";
+  // The same picture the website shows: the program's photo, else the video still, else our drawing.
+  const pic = (x: Story): { src: string; cap: string; href: string } | null =>
+    x.photo?.u ? { src: x.photo.u, cap: t.photoBy(x.photo.by || "Mái Ấm Gia Đình Việt"), href: x.photo.from || MAGDV + x.s + "/" }
+    : x.video ? { src: `https://i.ytimg.com/vi/${x.video}/hqdefault.jpg`, cap: t.videoBy, href: `https://www.youtube.com/watch?v=${x.video}` }
+    : x.ph ? { src: `${SITE}img/mail/${x.ph}.jpg`, cap: "", href: SITE + "#s=" + x.s } : null;
   // The name the story itself uses: "Vân Anh" for Thạch Thị Vân Anh, "Thúy" for Bùi Thị Minh Thúy.
   const first = (x: Story) => {
     const w = (x.nm || "").trim().split(/\s+/), two = w.slice(-2).join(" ");
@@ -109,7 +117,7 @@ export function build(data: Data, lang: Lang, ep: number, list: Story[], now = n
   <tr><td style="padding:16px 22px 14px;border-bottom:1px solid #e4dccb">
    <span style="display:inline-block;background:#12292d;color:#f6f1e6;${F};font-size:11px;font-weight:700;letter-spacing:2px;padding:4px 8px">0${k + 1} / 0${list.length}</span>
   </td></tr>
-  ${img(x) ? `<tr><td><a href="${esc(SITE + "#s=" + x.s)}"><img src="${esc(img(x))}" width="554" alt="" style="display:block;width:100%;max-width:554px;height:auto;border:0;background:#efe8da"></a></td></tr>` : ""}
+  ${(() => { const p = pic(x); return p ? `<tr><td><a href="${esc(SITE + "#s=" + x.s)}"><img src="${esc(p.src)}" width="554" alt="${esc(x[lang]![0])}" style="display:block;width:100%;max-width:554px;height:auto;border:0;background:#efe8da"></a>${p.cap ? `<p style="margin:0;padding:6px 22px 0;${F};font-size:11px;line-height:1.5;color:#8a7f72"><a href="${esc(p.href)}" style="color:#8a7f72;text-decoration:none">${esc(p.cap)}</a></p>` : ""}</td></tr>` : ""; })()}
   <tr><td style="padding:20px 22px 22px">
    <p style="margin:0 0 8px;${F};font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:#b8391f">${esc(meta(x))}</p>
    <h2 style="margin:0 0 10px;${S};font-size:23px;line-height:1.3;font-weight:700;color:#12292d">${esc(x[lang]![0])}</h2>
