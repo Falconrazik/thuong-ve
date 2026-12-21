@@ -1089,7 +1089,7 @@ const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0
   if(!vi){c.globalAlpha=st.word*.9;c.fillStyle=L0.wish[3];font(c,`italic 700 ${F(15)}px "Playfair Display"`);c.fillText(`“${W[p.w][1]}”`,x0,yy+F(sty==="riso"?40:30));c.globalAlpha=1}}
  if(st.txt>0){c.save();c.globalAlpha=ease(st.txt);c.translate(0,(1-ease(st.txt))*U*14);
   /* the amount sits in its own gold tag in the gap of each design; hidden amounts show dots, like the story image */
-  if(!s&&L0.amt&&(p.a||p.h)){const [ay,af,at]=L0.amt,txt=p.a?vnd(p.a):"• • • • • •  đ";font(c,`700 ${F(25)}px "Be Vietnam Pro"`);c.letterSpacing=F(p.a?1:0)+"px";const tw=c.measureText(txt).width,ph=F(44),pw=tw+F(46),px=al==="center"?x0-pw/2:x0,py=Y(ay)-ph/2;
+  if(!s&&L0.amt){const [ay,af,at]=L0.amt,txt=p.a?vnd(p.a):"• • • • • •  đ";font(c,`700 ${F(25)}px "Be Vietnam Pro"`);c.letterSpacing=F(p.a?1:0)+"px";const tw=c.measureText(txt).width,ph=F(44),pw=tw+F(46),px=al==="center"?x0-pw/2:x0,py=Y(ay)-ph/2;
    c.save();c.shadowColor="#0004";c.shadowBlur=U*10;c.shadowOffsetY=U*3;c.fillStyle=af;c.beginPath();c.roundRect(px,py,pw,ph,ph/2);c.fill();c.restore();
    c.save();c.strokeStyle=at;c.globalAlpha*=.35;c.lineWidth=Math.max(1,U);c.beginPath();c.roundRect(px+U*3.5,py+U*3.5,pw-U*7,ph-U*7,ph/2-U*3.5);c.stroke();c.restore();
    c.fillStyle=at;const ta=c.textAlign;c.textAlign="center";c.textBaseline="middle";c.fillText(txt,px+pw/2,py+ph/2+U);c.textBaseline="alphabetic";c.textAlign=ta;c.letterSpacing="0px"}
