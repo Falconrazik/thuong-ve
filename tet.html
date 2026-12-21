@@ -929,7 +929,7 @@ s3:"Viết thiệp",to:"Gửi đến",toh:"(ví dụ: Mẹ, Bà ngoại, Lan)",f
 s4:"Chọn mẫu thiệp",mk:"Tạo thiệp",s5:"Chia sẻ",lnl:"Liên kết thiệp",cp:"Chép",cpd:"Đã chép",dll:"Tải về để đăng story hoặc bài viết",dv:"Video story",di:"Ảnh story",df:"Ảnh bài viết",
 vtip:"Video được dựng ngay trên máy bạn, mất khoảng 8 giây.",vmk:"Đang dựng video…",vok:"Xong. Video đã được tải về.",vwebm:"Trình duyệt này lưu video dạng WebM. Nếu Instagram không nhận, hãy dùng Ảnh story hoặc mở trang bằng Safari hay Chrome mới nhất.",vno:"Trình duyệt này chưa dựng được video. Hãy dùng Ảnh story.",
 capl:"Chú thích gợi ý",cpc:"Chép chú thích",tip:"Mẹo: đăng video lên story TikTok, Facebook hoặc Instagram, rồi gắn liên kết thiệp bằng sticker liên kết hoặc dán vào phần bình luận. Trên Zalo, hãy dùng nút Chia sẻ để gửi thẳng.",
-fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên và lời chúc được lưu kèm liên kết ngắn để thiệp mở được, và không dùng vào việc gì khác.",pvn:"Xem trước. Thiệp thật có độ nét cao.",
+fine:"Thương Về không nhận tiền và không kiểm tra giao dịch. Tên và lời chúc được lưu kèm liên kết ngắn để thiệp mở được, và không dùng vào việc gì khác.",pvn:"Xem trước thiệp",
 sh:"Chia sẻ",fb:"Facebook",ms:"Messenger",shf:"Gửi video",
 e1:"Hãy chọn câu chuyện bạn đã giúp.",e2:"Hãy xác nhận bạn đã tự chuyển giúp qua kênh chính thức.",
 dto:"bạn",dfr:"Một người thương",
@@ -946,7 +946,7 @@ s3:"Write the card",to:"To",toh:"(e.g. Mom, Grandma, Lan)",fr:"From",frh:"(name 
 s4:"Pick a design",mk:"Make the card",s5:"Share",lnl:"Card link",cp:"Copy",cpd:"Copied",dll:"Download for your story or a post",dv:"Story video",di:"Story image",df:"Post image",
 vtip:"The video is made right on your device and takes about 8 seconds.",vmk:"Making the video…",vok:"Done. The video has been downloaded.",vwebm:"This browser saves video as WebM. If Instagram won't take it, use the story image, or open this page in the latest Safari or Chrome.",vno:"This browser can't make the video yet. Use the story image instead.",
 capl:"Suggested caption",cpc:"Copy caption",tip:"Tip: post the video to your TikTok, Facebook or Instagram story, then add the card link with a link sticker or in the comments. For Zalo, use the Share button to send it directly.",
-fine:"Thương Về never receives money and doesn't check transfers. Names and wishes are saved with the short link so the card can open, and are used for nothing else.",pvn:"Preview. The real card is high resolution.",
+fine:"Thương Về never receives money and doesn't check transfers. Names and wishes are saved with the short link so the card can open, and are used for nothing else.",pvn:"Card preview",
 sh:"Share",fb:"Facebook",ms:"Messenger",shf:"Send video",
 e1:"Choose the story you helped.",e2:"Please confirm that you sent help yourself through the official channel.",
 dto:"you",dfr:"Someone who loves you",
@@ -1194,7 +1194,7 @@ const shareRow=p=>{const tt=t(),z=x2(),u=encodeURIComponent(link);
 const copyQ=async v=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}};
 const make=e=>{e.preventDefault();const tt=t(),p=val();$("err").textContent="";
  cur=p;link=new URL("t/chon",location.href).href+"#c="+enc(p);
- {const em=$("em").value.trim();if(SBON&&em&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)&&!make.sent?.[p.id+em]){(make.sent||={})[p.id+em]=1;{const row={id:p.id,email:em,to_name:p.to||null,fr_name:p.fr||null,w:p.w,d:p.d,l:p.l},am=num($("amt").value)||0,post=b=>fetch(SBC.url+"/rest/v1/lixi_notify",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify(b)});post({...row,a:am}).then(r=>r.ok?r:post(row)).then(r=>{if(r.ok)toast(x2().emok)}).catch(()=>{})}}}{const a=MINE().filter(x=>x.id!==p.id);a.push({id:p.id,to:p.to,fr:p.fr,amt:num($("amt").value),w:p.w,d:p.d,made:Date.now(),u:link});saveMine(a);mineList()}
+ {const em=$("em").value.trim();if(SBON&&em&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)&&!make.sent?.[p.id+em]){(make.sent||={})[p.id+em]=1;{const row={id:p.id,email:em,to_name:p.to||null,fr_name:p.fr||null,w:p.w,d:p.d,l:p.l},am=num($("amt").value)||0,post=b=>fetch(SBC.url+"/rest/v1/lixi_notify",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify(b)});post({...row,a:am}).then(r=>r.ok?r:post(row)).then(r=>{if(r.ok)toast(x2().emok)}).catch(()=>{})}}}{const a=MINE().filter(x=>x.id!==p.id);a.push({id:p.id,to:p.to,fr:p.fr,amt:num($("amt").value),w:p.w,d:p.d,made:Date.now(),u:link,p});saveMine(a);mineList()}
  $("ln").value=link;$("cap").value=caption(p);shareRow(p);$("out").hidden=false;
  if(SBON){const k=Array.from(crypto.getRandomValues(new Uint8Array(7)),x=>"abcdefghjkmnpqrstuvwxyz23456789"[x%31]).join(""),long=link;fetch(SBC.url+"/rest/v1/cards",{method:"POST",headers:{...sbh,Prefer:"return=minimal"},body:JSON.stringify({id:k,p})}).then(r=>{if(r.ok&&cur===p&&link===long){link=new URL("t/",location.href).href+"#"+k;upMine(p.id,{u:link});mineList();$("ln").value=link;$("cap").value=caption(p);shareRow(p)}}).catch(()=>{})}$("vn").textContent=tt.vtip;matchMedia("(max-width:860px)").matches?setTimeout(()=>scrollTo({top:$("pv").getBoundingClientRect().top+scrollY-6,behavior:"instant"}),60):$("out").scrollIntoView({behavior:"smooth",block:"start"})};
 const copy=async(v,b)=>{try{await navigator.clipboard.writeText(v)}catch(e){const x=document.createElement("textarea");x.value=v;document.body.appendChild(x);x.select();document.execCommand("copy");x.remove()}const o=b.textContent;b.textContent=t().cpd;setTimeout(()=>b.textContent=o,1400)};
@@ -1381,6 +1381,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
    pHome[0].insertBefore(PV,pHome[1]);fHome[0].insertBefore(F,fHome[1]);fw.remove();fdots.remove();go(0,false);stText();fit();lay();upd();openUp()};
   $("nb").addEventListener("click",e=>{if(filling&&S<=1){e.stopImmediatePropagation();exitFill()}},true);
   $("stUse").onclick=useIt;
+  window.stReopen=d=>{const j=DART.indexOf(d);if(j>=0)pick(j,true);if(!filling)useIt()};
   /* swipe: drag sideways to move through the cards; a tap on a side card brings it to the middle */
   let px=null,py=0,c0=0,moved=0,vx=0,lt=0,lx=0;
   pin.addEventListener("pointerdown",e=>{if(filling||!env.classList.contains("live")||e.button>0)return;if(e.target.closest("button:not(.fc),a,input,textarea,select"))return;
@@ -1438,7 +1439,7 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
  pv.addEventListener("pointerleave",()=>{$("pe").classList.remove("lift");tl.classList.remove("move");tl.style.setProperty("--rx","0deg");tl.style.setProperty("--ry","0deg")});
  /* sealed: stamp the card, scatter petals, show sharing */
  const burst=()=>{if(quiet)return;const r=tl.getBoundingClientRect(),d=D[des]||D[0],cs=[...d.fl,"#f2c14e",d.seal];for(let i=0;i<46;i++){const p=document.createElement("i"),a=Math.random()*Math.PI*2,v=120+Math.random()*320;p.className="burst";p.style.left=r.left+r.width/2+"px";p.style.top=r.top+r.height*.45+"px";p.style.background=cs[i%cs.length];p.style.setProperty("--dx",Math.cos(a)*v+"px");p.style.setProperty("--dy",Math.sin(a)*v+160+"px");p.style.setProperty("--r",(Math.random()*720-360)+"deg");document.body.appendChild(p);setTimeout(()=>p.remove(),1500)}};
- new MutationObserver(()=>{const on=!$("out").hidden;if(on&&!R.classList.contains("done")){R.classList.add("done");burst();try{window.stHang&&stHang(val())}catch(e){}}else if(!on)R.classList.remove("done")}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
+ new MutationObserver(()=>{const on=!$("out").hidden;if(on&&!R.classList.contains("done")){R.classList.add("done");if(reopen.on){reopen.on=0}else{burst();try{window.stHang&&stHang(val())}catch(e){}}}else if(!on)R.classList.remove("done")}).observe($("out"),{attributes:true,attributeFilter:["hidden"]});
  $("edit").onclick=()=>{$("out").hidden=true;go(4,false);R.querySelector(".panel").scrollIntoView({behavior:"smooth",block:"start"})};
  /* the email is required: it is how the sender learns who was chosen */
  const emOK=()=>{const w=$("emw");if(!w||w.hidden)return true;const v=$("em").value.trim(),m=$("emm");if(v&&/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v)){m.textContent="";$("em").removeAttribute("aria-invalid");return true}m.textContent=v?N().emBad:N().emReq;$("em").setAttribute("aria-invalid","true");return false};
@@ -1584,10 +1585,20 @@ const drawDone=(c,w,h,r,s)=>{const d=D[r.d|0]||D[0],z=X2[lang],u=w/1080,cx=w/2;c
 
 /* ---------- the sender's own list, with live status when storage is connected ---------- */
 addEventListener("hashchange",()=>{if(/^#(r|c|k)=/.test(location.hash))location.reload()});
+/* the sender taps a card still waiting for a choice: bring back its share screen, not the card itself */
+const reopen=async id=>{const x=MINE().find(y=>y.id===id);if(!x)return;let p=x.p;
+ if(!p&&x.u){const m=x.u.match(/#c=([^&]+)/);if(m)p=dec(m[1]);else{const k=(x.u.match(/\/t\/#([a-z0-9]{5,16})$/)||[])[1];if(k&&SBON){try{const r=await fetch(SBC.url+"/rest/v1/rpc/get_card",{method:"POST",headers:{...sbh,"Content-Type":"application/json"},body:JSON.stringify({k})});if(r.ok)p=await r.json()}catch(e){}}}}
+ p=norm(p||{id:x.id,to:x.to,fr:x.fr,w:x.w,d:x.d,a:x.amt,l:lang});
+ CID=p.id;word=p.w;cov=p.e&&p.e!==D[p.d]?.e?p.e:"";$("to").value=p.to||"";$("fr").value=p.fr||"";
+ const wi=WISH[lang].indexOf(p.m),ws=$("ws");if(wi>=0&&wi<4){ws.selectedIndex=wi;delete $("m").dataset.own}else if(p.m){ws.selectedIndex=4;$("m").dataset.own=1}$("m").value=p.m||WISH[lang][0];
+ if(x.amt)$("amt").value=x.amt.toLocaleString("vi-VN");$("sha").checked=!p.h;
+ window.stReopen?stReopen(p.d):(des=p.d);
+ setTimeout(()=>{fillMaker();cur=p;link=x.u||new URL("t/chon",location.href).href+"#c="+enc(p);$("ln").value=link;$("cap").value=caption(p);shareRow(p);$("brNote").hidden=true;reopen.on=1;$("out").hidden=false;preview()},window.stReopen?320:0)};
+document.addEventListener("click",e=>{const a=e.target.closest("#minel [data-re]");if(!a||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();reopen(a.dataset.re)});
 const mineList=async()=>{const a=MINE().slice().reverse(),z=x2();if(!$("mine"))return;$("mine").hidden=!a.length;if(!a.length)return;
  if(SBON){try{const q=a.filter(x=>!x.s).map(x=>x.id);if(q.length){const r=await fetch(SBC.url+"/rest/v1/lixi?select=id,story&id=in.("+q.join(",")+")",{headers:sbh});if(r.ok){const rows=await r.json();rows.forEach(y=>{if(byK[y.story]){const x=upMine(y.id,{s:y.story,picked:Date.now()});if(x&&"Notification"in window&&Notification.permission==="granted")new Notification("🧧 "+z.s_h(x.to||t().dto),{body:byK[y.story].w[L()]})}})}}}catch(e){}}
  const b=MINE().slice().reverse();
- $("minel").innerHTML=b.map(x=>{const s=byK[x.s],st=x.sent?z.m_sent:s?z.m_pick:z.m_wait;return s?`<a href="tet#r=${enc({id:x.id,s:x.s,to:x.to,fr:x.fr,w:x.w,d:x.d,l:lang})}"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${esc(s.w[L()])}</span></a>`:`<a href="${esc(x.u||new URL("t/chon",location.href).href+"#c="+enc({id:x.id,to:x.to,fr:x.fr,w:x.w,d:x.d,a:x.amt,l:lang}))}" target="_blank" rel="noopener"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${new Date(x.made).toLocaleDateString(lang==="vi"?"vi-VN":"en-US")}${x.amt?" · "+vnd(x.amt):""}</span></a>`}).join("")};
+ $("minel").innerHTML=b.map(x=>{const s=byK[x.s],st=x.sent?z.m_sent:s?z.m_pick:z.m_wait;return s?`<a href="tet#r=${enc({id:x.id,s:x.s,to:x.to,fr:x.fr,w:x.w,d:x.d,l:lang})}"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${esc(s.w[L()])}</span></a>`:`<a href="${esc(x.u||new URL("t/chon",location.href).href+"#c="+enc({id:x.id,to:x.to,fr:x.fr,w:x.w,d:x.d,a:x.amt,l:lang}))}" data-re="${esc(x.id)}"><b>${esc(x.to||t().dto)} · ${esc(st)}</b><span>${new Date(x.made).toLocaleDateString(lang==="vi"?"vi-VN":"en-US")}${x.amt?" · "+vnd(x.amt):""}</span></a>`}).join("")};
 
 
 /* ---------- the opening: a red envelope you open with your own hands ---------- */
