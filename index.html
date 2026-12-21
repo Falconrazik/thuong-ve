@@ -2,6 +2,8 @@
 <html lang="vi" data-theme="light">
 <head>
 <meta charset="utf-8">
+<link rel="stylesheet" href="nav.css?v=1">
+<script src="nav.js?v=1" defer></script>
 <script src="config.js?v=2"></script>
 <script src="geo.js?v=1"></script>
 <script src="bankapp.js?v=3"></script>
@@ -155,10 +157,10 @@ body:not([data-view="home"]) .band[data-v]:first-of-type{padding-top:48px}
 <style>
 html{scroll-behavior:smooth}
 [id]{scroll-margin-top:84px}
-.logo .lgm{flex:none;color:var(--ink);transition:transform .6s cubic-bezier(.2,.7,.2,1)}
-.logo:hover .lgm{transform:rotate(-4deg) scale(1.06)}
-.logo .lgm .mk-t{stroke-dasharray:90;stroke-dashoffset:90;animation:mkdraw 2.2s .3s cubic-bezier(.45,.05,.25,1) forwards}
-@keyframes mkdraw{to{stroke-dashoffset:0}}
+
+
+
+
 .h2-svg .halo{opacity:0;transform-origin:600px 420px;animation:h2halo 1.6s 4.1s ease forwards,h2breath 5s 5.7s ease-in-out infinite}
 .h2-svg .lantern{opacity:0;transform-origin:600px 300px;animation:h2glow 1s 3.9s ease forwards,h2sway 6s 4.9s ease-in-out infinite}
 .h2-svg .lantern .cord{stroke:var(--ink);stroke-width:2;fill:none}
@@ -179,7 +181,7 @@ nav.scrolled{backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:sa
 .post:hover .pic img{transform:scale(1.04)}
 .btn{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .3s,color .3s,box-shadow .35s}
 .btn:hover{transform:translateY(-2px)}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.logo .lgm .mk-t{animation:none;stroke-dashoffset:0}.h2-svg .halo,.h2-svg .lantern{animation:none;opacity:1}.prog{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.h2-svg .halo,.h2-svg .lantern{animation:none;opacity:1}.prog{display:none}}
 </style>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23f4f1ea%22/%3E%3Cpath%20d%3D%22M25%2027%20C21.5%2019.5%2017%2014.5%209.5%2011.5%20C13.5%2017.5%2016.5%2022.5%2019%2028%20Z%22%20fill%3D%22%237d2414%22/%3E%3Cpath%20d%3D%22M2.5%2034L16.5%2028.2%20C19%2026.6%2021%2025.8%2023%2025.6%20C26.5%2017.5%2031.5%2011.5%2042%207%20C37%2014.5%2034%2019.5%2032.3%2024.4%20C35.4%2023.3%2038.2%2023.4%2040.6%2025%20C38.4%2026.8%2035.8%2028.2%2032.6%2029.4%20C28.6%2031.2%2024.3%2032%2020.2%2032%20L5%2041%20L15.4%2030.8%20Z%22%20fill%3D%22%23b8391f%22/%3E%3Cg%20transform%3D%22translate%2837%2025.5%29%20rotate%28-14%29%22%3E%3Crect%20width%3D%2210%22%20height%3D%227%22%20rx%3D%22.8%22%20fill%3D%22%23fff8ea%22%20stroke%3D%22%23161513%22%20stroke-width%3D%221.3%22/%3E%3Cpath%20d%3D%22M.5%20.7L5%204.1L9.5%20.7%22%20fill%3D%22none%22%20stroke%3D%22%23161513%22%20stroke-width%3D%221.2%22%20stroke-linejoin%3D%22round%22/%3E%3C/g%3E%3C/svg%3E">
 <style>
@@ -265,15 +267,7 @@ nav.scrolled{backdrop-filter:saturate(1.2) blur(10px);-webkit-backdrop-filter:sa
 @keyframes h5bob{0%,100%{translate:0 0}50%{translate:0 1.2px}}
 @keyframes h5oar{0%,100%{rotate:0deg}50%{rotate:-14deg}}
 @media(prefers-reduced-motion:reduce){.h3 .h5-boat{transform:translate(540px,522px)}}
-</style><style>#theme{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:999px;background:none;color:inherit;cursor:pointer;transition:background .25s,border-color .25s,transform .4s cubic-bezier(.3,1.4,.5,1)}
-#theme:hover{border-color:var(--line);transform:rotate(-14deg)}#theme:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-#theme svg{grid-area:1/1;transition:opacity .35s,transform .5s cubic-bezier(.3,1.3,.5,1)}
-#theme .ic-sun{opacity:0;transform:rotate(-90deg) scale(.6)}
-:root[data-theme=dark] #theme .ic-sun{opacity:1;transform:none}:root[data-theme=dark] #theme .ic-moon{opacity:0;transform:rotate(90deg) scale(.6)}
-@media(prefers-color-scheme:dark){:root:not([data-theme=light]) #theme .ic-sun{opacity:1;transform:none}:root:not([data-theme=light]) #theme .ic-moon{opacity:0;transform:rotate(90deg) scale(.6)}}
-html.theming,html.theming *{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease!important}
-@media(prefers-reduced-motion:reduce){html.theming,html.theming *{transition:none!important}}
-</style><style>.acbt .bkb{margin-left:8px}.acbt{display:flex;gap:8px;flex-wrap:wrap}.qrw{flex-basis:100%;grid-column:1/-1;text-align:center;padding:8px 0 2px}.qrw img{display:block;margin:0 auto;width:min(270px,100%);height:auto;border-radius:10px;background:#fff;padding:6px}.qrw p{font-size:13px;opacity:.75;margin:8px auto 0;max-width:34em}.qrw[hidden]{display:none}</style><style>.acb,.acb.full{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}.acb .acr{min-width:0}.acn{overflow-wrap:anywhere}.acbt{display:flex;gap:8px;flex-wrap:wrap}.acb.none{display:block}</style><style>.tx>.acb{align-self:stretch;width:100%;margin-top:auto}.tx>.acb+*{margin-top:4px}</style><style id="amcss">
+</style><style></style><style>.acbt .bkb{margin-left:8px}.acbt{display:flex;gap:8px;flex-wrap:wrap}.qrw{flex-basis:100%;grid-column:1/-1;text-align:center;padding:8px 0 2px}.qrw img{display:block;margin:0 auto;width:min(270px,100%);height:auto;border-radius:10px;background:#fff;padding:6px}.qrw p{font-size:13px;opacity:.75;margin:8px auto 0;max-width:34em}.qrw[hidden]{display:none}</style><style>.acb,.acb.full{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;align-items:start}.acb .acr{min-width:0}.acn{overflow-wrap:anywhere}.acbt{display:flex;gap:8px;flex-wrap:wrap}.acb.none{display:block}</style><style>.tx>.acb{align-self:stretch;width:100%;margin-top:auto}.tx>.acb+*{margin-top:4px}</style><style id="amcss">
 .hero2 .h2-art{display:grid;place-items:center}
 .am{position:relative;width:100%;max-width:680px;aspect-ratio:1.22;container-type:inline-size;--hand:"Dancing Script",cursive}
 .am>div{position:absolute;box-shadow:0 2.4cqw 5cqw -2cqw #0005,0 .2cqw .6cqw #0002}
@@ -487,7 +481,6 @@ svg.focus .lm-arc{opacity:.12!important}svg.focus .lm-arc.on{opacity:1!important
 .lr-tray{padding-bottom:18px!important}
 @media (prefers-reduced-motion:reduce){.lr-tray .env{transition:none}}
 </style>
-<style id="navfit">.top .logo span{white-space:nowrap}.top .logo svg{flex:none}@media (min-width:861px) and (max-width:1760px){nav.top{gap:0 18px!important;flex-wrap:nowrap!important}nav.top a:not(.btn,.logo){font-size:13.5px!important;letter-spacing:.03em!important;white-space:nowrap}nav.top .btn{white-space:nowrap;padding:8px 14px}}#menu{display:none}@media(max-width:860px){nav.top{flex-wrap:wrap;gap:0 14px!important}nav.top .logo{order:-2}#theme,#lang,#menu{order:-1}#menu{display:inline-grid;place-items:center;width:44px;height:44px;border:0;background:none;color:var(--ink);cursor:pointer}#menu svg{width:24px;height:24px}#menu .x,nav.top.open #menu .h{display:none}nav.top.open #menu .x{display:block}nav.top>a:not(.logo){display:none!important}nav.top.open>a:not(.logo,.btn){display:flex!important;order:5;width:100%;min-height:52px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent);font-size:15px}nav.top.open>a.btn{display:flex!important;order:6;width:100%;justify-content:center;margin:8px 0 16px}}</style>
 <style id="givecss">
 .acb.give{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 212px;gap:16px 26px;align-items:start;padding:18px 20px;margin:6px 0 0}
 .acb.give .g1,.acb.give .g2{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -545,10 +538,6 @@ let t;document.addEventListener("input",e=>{const i=e.target.closest(".gin");if(
 </style></head>
 <body>
 <style>
-.bar0{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(16px,calc((100vw - var(--W,1160px))/2))}
-.top{display:flex;gap:4px 28px;align-items:center;flex-wrap:wrap}.top .logo{margin-right:auto;gap:12px;font-size:21px;font-weight:700}
-.top a:not(.btn){color:var(--ink);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;font-weight:500}.top a:not(.btn,.logo):hover{text-decoration:underline;text-underline-offset:6px}
-.top .btn{min-height:44px}#lang{min-height:44px;padding:0 4px;border:0;background:none;font-weight:500;text-decoration:underline;text-underline-offset:4px}
 .hero{position:relative;background:#101c26;color:#fff;display:grid;align-items:end;min-height:min(680px,calc(100vh - 66px))}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#08141cd9 0,#08141c99 45%,#08141c1a 80%)}
@@ -556,9 +545,9 @@ let t;document.addEventListener("input",e=>{const i=e.target.closest(".gin");if(
 h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:12em;text-wrap:balance}
 .hero p{font-size:19px;max-width:44ch;margin:18px 0 28px}.acts{display:flex;flex-wrap:wrap;gap:12px}
 .hero .btn.line{color:#fff}.hero small{position:absolute;z-index:1;right:16px;bottom:10px;font-size:13px;color:#e4ecee}
-@media(max-width:760px){.bar0{position:static}.top{gap:0 20px}#lang{order:-1}#theme{order:-1;width:40px;height:40px}.top .logo{order:-2}.top .btn{display:none}.hero{min-height:600px}.hero>div{padding-bottom:72px}.hero small{left:16px}.hero::after{background:linear-gradient(0deg,#08141ce6 20%,#08141c4d 90%)}}
+@media(max-width:760px){.hero{min-height:600px}.hero>div{padding-bottom:72px}.hero small{left:16px}.hero::after{background:linear-gradient(0deg,#08141ce6 20%,#08141c4d 90%)}}
 </style>
-<div class="bar0" id="top"><nav class="top"><a class="logo" href="#top"><svg class="lgm" viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/><g transform="translate(37 25.5) rotate(-14)"><rect width="10" height="7" rx=".8" fill="#fff8ea" stroke="#161513" stroke-width="1.3"/><path d="M.5 .7L5 4.1L9.5 .7" fill="none" stroke="#161513" stroke-width="1.2" stroke-linejoin="round"/></g></svg><span>Thương Về</span></a><a href="#stories" data-t="n1">Câu chuyện</a><a href="tet.html" data-vi="Lì xì" data-en="Lì xì">Lì xì</a><a href="#places" data-t="n2">Nơi ủng hộ</a><a href="letters.html" data-vi="Lời thương" data-en="Letters">Lời thương</a><a href="about.html" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a><button id="theme" type="button" aria-pressed="false"><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><button id="lang" type="button">English</button><button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="top"><svg class="h" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><a class="btn gold" href="#letter" data-t="n4">Thư hằng tuần</a></nav></div><script>(()=>{const n=document.querySelector("nav.top"),b=document.getElementById("menu"),set=o=>{n.classList.toggle("open",o);b.setAttribute("aria-expanded",o)};b.addEventListener("click",()=>set(!n.classList.contains("open")));n.addEventListener("click",e=>{if(e.target.closest("a:not(.logo)"))set(false)});addEventListener("keydown",e=>{if(e.key==="Escape"&&n.classList.contains("open")){set(false);b.focus()}});matchMedia("(min-width:861px)").addEventListener("change",e=>e.matches&&set(false))})()</script>
+<header class="top tvn" id="top"><nav class="tvn-in" id="tvn" aria-label="Thương Về"><a class="tvn-logo" href="#top"><svg viewBox="0 0 48 48" width="40" height="40" aria-hidden="true"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/><g transform="translate(37 25.5) rotate(-14)"><rect width="10" height="7" rx=".8" fill="#fff8ea" stroke="#161513" stroke-width="1.3"/><path d="M.5 .7L5 4.1L9.5 .7" fill="none" stroke="#161513" stroke-width="1.2" stroke-linejoin="round"/></g></svg><span>Thương Về</span></a><a href="#stories" data-vi="Câu chuyện" data-en="Stories">Câu chuyện</a><a href="tet.html" data-vi="Lì xì" data-en="Lì xì">Lì xì</a><a href="#places" data-vi="Nơi ủng hộ" data-en="Places to give">Nơi ủng hộ</a><a href="letters.html" data-vi="Lời thương" data-en="Letters">Lời thương</a><a href="about.html" data-vi="Về chúng tôi" data-en="About us">Về chúng tôi</a><button class="tvn-ic" id="theme" type="button" aria-pressed="false"><svg class="ic-moon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><svg class="ic-sun" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M5.3 18.7 7 17M17 7l1.7-1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button><button class="tvn-lang" id="lang" type="button">English</button><button class="tvn-ic tvn-menu" id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="tvn"><svg class="h" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button><a class="tvn-cta" href="#letter" data-vi="Thư hằng tuần" data-en="Weekly letter">Thư hằng tuần</a></nav></header>
 <header class="hero2" data-v="home">
 <div class="h2-art" aria-hidden="true"><div class="am"><div class="am-pc"><span data-t="am_pc"></span></div>
 <div class="am-lt"><span data-t="am_l1"></span><br><span data-t="am_l2"></span><br><span data-t="am_l3"></span></div>
@@ -1117,11 +1106,6 @@ const connect=async()=>{
 };
 /* ---------- events ---------- */
 {const d=new Date(),e=document.getElementById("am_d");if(e)e.textContent=String(d.getDate()).padStart(2,"0")+" · "+String(d.getMonth()+1).padStart(2,"0")+" · "+d.getFullYear()}
-(()=>{const b=$("theme"),R=document.documentElement,mq=matchMedia("(prefers-color-scheme: dark)");
-const cur=()=>R.dataset.theme||(mq.matches?"dark":"light");
-const lab=()=>{const d=cur()==="dark",v=S.lang==="vi";b.setAttribute("aria-pressed",String(d));b.setAttribute("aria-label",d?(v?"Chuyển sang giao diện sáng":"Switch to light theme"):(v?"Chuyển sang giao diện tối":"Switch to dark theme"));b.title=b.getAttribute("aria-label")};
-b.onclick=()=>{const n=cur()==="dark"?"light":"dark";R.classList.add("theming");R.dataset.theme=n;try{localStorage.setItem("tv-theme",n)}catch(e){}lab();setTimeout(()=>R.classList.remove("theming"),500)};
-mq.addEventListener?.("change",lab);$("lang").addEventListener("click",lab);lab()})();
 
 $("lang").onclick=()=>{S.lang=S.lang==="vi"?"en":"vi";try{localStorage.setItem("gdn-lang",S.lang)}catch(e){}$("thanks").textContent="";text();cloudText()};
 $("street").onclick=e=>{const b=e.target.closest("button");if(b){S.k=b.dataset.k;list()}};
@@ -1263,12 +1247,10 @@ h?.ready?h.ready(start):start(h?.data);
 <style>
 :root{--bg:light-dark(#f4f1ea,#121212);--ink:light-dark(#141414,#ede9e0);--soft:light-dark(#5b5853,#a6a29a);--line:light-dark(#14141433,#ede9e033);--deep:var(--ink);--sun:var(--ink);--brick:var(--ink);--card:var(--bg);--panel:light-dark(#ebe7de,#1a1a1a);--serif:"Playfair Display","Times New Roman",serif;--accent:light-dark(#c9492f,#ec7a5e);--ochre:#e2a33c;--teal:light-dark(#2f6e6a,#6fb3ac)}
 body{font-weight:400;-webkit-font-smoothing:antialiased}
-h1,h2,h3,.logo span,.ft b{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+h1,h2,h3,.ft b{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
 h2{font-size:clamp(32px,4.6vw,54px);line-height:1.04}h2::after{content:"";display:block;width:56px;height:3px;background:var(--accent);margin-top:18px}
 .btn{border-radius:0;background:var(--ink);color:var(--bg);letter-spacing:.02em}.btn.gold{background:var(--accent);color:#fff}.btn.gold:hover{background:var(--bg);color:var(--accent);box-shadow:inset 0 0 0 1.5px var(--accent)}.btn.line{border-width:1.5px}
 .btn:hover{background:var(--bg);color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.btn.line:hover{background:var(--ink);color:var(--bg)}
-.bar0{border-bottom:1.5px solid var(--ink)}
-.top a:not(.btn,.logo){font-size:15px;letter-spacing:.04em;text-transform:uppercase}#lang{font-size:15px}
 .hero{background:var(--bg);color:var(--ink);min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);align-items:center;gap:24px 56px;padding:56px max(16px,calc((100vw - var(--W,1160px))/2)) 64px;border-bottom:1.5px solid var(--ink)}
 .hero::after{display:none}.hero>div{padding:0}.hero .btn.line{color:var(--ink)}
 .kick{color:var(--accent);font-weight:600;font-size:13px!important;letter-spacing:.18em;text-transform:uppercase;margin:0 0 18px!important;padding-bottom:12px;border-bottom:1px solid var(--line);max-width:none!important}

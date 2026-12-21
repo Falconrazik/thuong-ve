@@ -1,0 +1,54 @@
+/* Thương Về: the site header, shared by every page. Markup is in each page; behaviour is in nav.js.
+   Pages can set --W to line the header up with their own content width (default 1160px). */
+.tvn{--tvn-acc:light-dark(#c9492f,#ec7a5e);position:sticky;top:0;z-index:30;padding:10px max(16px,calc((100vw - var(--W,1160px))/2));background:var(--bg);border-bottom:1.5px solid var(--ink);color:var(--ink);font:16px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+.tvn-in{display:flex;align-items:center;gap:0 28px}
+.tvn-logo{display:inline-flex;align-items:center;gap:12px;min-height:44px;margin-right:auto;color:inherit;text-decoration:none}
+.tvn-logo svg{flex:none;width:40px;height:40px;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.tvn-logo:hover svg{transform:rotate(-4deg) scale(1.06)}
+.tvn-logo span{font-family:"Playfair Display","Times New Roman",serif;font-size:21px;font-weight:600;letter-spacing:-.01em;white-space:nowrap}
+.tvn-in>a:not(.tvn-logo,.tvn-cta){display:inline-flex;align-items:center;min-height:44px;color:inherit;text-decoration:none;font-size:15px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap}
+.tvn-in>a:not(.tvn-logo,.tvn-cta):hover{text-decoration:underline;text-underline-offset:6px}
+.tvn-in>a[aria-current=page]{color:var(--tvn-acc)}
+.tvn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 20px;background:var(--tvn-acc);color:#fff;font-weight:600;letter-spacing:.02em;text-decoration:none;white-space:nowrap}
+.tvn-cta:hover{background:var(--bg);color:var(--tvn-acc);box-shadow:inset 0 0 0 1.5px var(--tvn-acc)}
+.tvn-lang{min-height:44px;padding:0 4px;border:0;background:none;color:inherit;font:500 15px "Be Vietnam Pro",system-ui,sans-serif;text-decoration:underline;text-underline-offset:4px;cursor:pointer}
+.tvn-ic{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid transparent;border-radius:999px;background:none;color:inherit;cursor:pointer}
+.tvn-ic svg{grid-area:1/1;width:20px;height:20px}
+.tvn :focus-visible{outline:2px solid var(--tvn-acc);outline-offset:2px}
+
+/* theme switch: moon in light mode, sun in dark mode */
+#theme{transition:border-color .25s,transform .4s cubic-bezier(.3,1.4,.5,1)}
+#theme:hover{border-color:var(--line);transform:rotate(-14deg)}
+#theme svg{transition:opacity .35s,transform .5s cubic-bezier(.3,1.3,.5,1)}
+#theme .ic-sun,:root[data-theme=dark] #theme .ic-moon{opacity:0;transform:rotate(90deg) scale(.6)}
+:root[data-theme=dark] #theme .ic-sun{opacity:1;transform:none}
+html.theming,html.theming *{transition:background-color .45s ease,color .45s ease,border-color .45s ease,fill .45s ease,stroke .45s ease!important}
+
+/* menu button, phones only */
+.tvn-menu{display:none}
+.tvn-menu svg{width:24px;height:24px}
+.tvn-menu .x,.tvn-in.open .tvn-menu .h{display:none}
+.tvn-in.open .tvn-menu .x{display:block}
+
+@media (min-width:861px) and (max-width:1760px){
+ .tvn-in{gap:0 18px}
+ .tvn-in>a:not(.tvn-logo,.tvn-cta){font-size:13.5px;letter-spacing:.03em}
+ .tvn-cta{padding:8px 14px}
+}
+@media (max-width:860px){
+ .tvn-in{flex-wrap:wrap;gap:0 14px}
+ .tvn-logo{order:-2}
+ .tvn-ic,.tvn-lang{order:-1}
+ .tvn-menu{display:inline-grid}
+ .tvn-in>a:not(.tvn-logo){display:none}
+ .tvn-in.open>a:not(.tvn-logo,.tvn-cta){display:flex;order:5;width:100%;min-height:52px;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+ .tvn-in.open>.tvn-cta{display:flex;order:6;width:100%;margin:8px 0 16px}
+}
+@media (max-width:760px){
+ .tvn{position:static}
+ #theme{width:40px;height:40px}
+}
+@media (prefers-reduced-motion:reduce){
+ .tvn-logo svg,#theme,#theme svg{transition:none}
+ html.theming,html.theming *{transition:none!important}
+}
