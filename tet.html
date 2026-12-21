@@ -275,6 +275,43 @@ textarea{min-height:96px;resize:vertical}
 @keyframes burst{to{transform:translate(var(--dx),var(--dy)) rotate(var(--r));opacity:0}}
 @media(max-width:900px){#maker .grid{grid-template-columns:1fr;gap:28px}#maker .pv{position:relative;top:0;order:-1}.tilt{max-width:min(300px,62vw)}#maker .hero{padding-top:34px}}
 @media(prefers-reduced-motion:reduce){.amb,.halo{display:none}.tilt{animation:none}.st{animation:none}#maker .hero h1 em{animation:none;clip-path:none}#maker .lead,.hl{animation:none;opacity:1}}
+
+/* the recipient's choice: a deck of story cards */
+.dfl{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -16px 6px;padding:2px 16px}.dfl::-webkit-scrollbar{display:none}
+.dfl button{flex:none;font:500 13.5px var(--sans,"Be Vietnam Pro"),sans-serif;padding:7px 14px;border-radius:30px;border:1px solid #a8201a33;background:#fffaf2;color:#5e4a3e;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.dfl button i{font-style:normal;font-size:11.5px;opacity:.6}.dfl button[aria-pressed=true]{background:#a8201a;color:#fff4dc;border-color:#a8201a}
+.deck{position:relative;height:600px;margin:6px -16px 4px;overflow:hidden;touch-action:pan-y;outline:none;--dx:0px;--cw:min(330px,82vw)}
+.dcs{position:absolute;inset:0}
+.dc{position:absolute;top:8px;left:calc(50% - var(--cw)/2);width:var(--cw);height:570px;background:#fffdf8;color:#1d1714;border:1px solid #e9dcc6;border-radius:16px;overflow:hidden;box-shadow:0 26px 40px -22px #7a3a2099;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.3,1);user-select:none;-webkit-user-select:none}
+.dc.cur{z-index:3;transform:translateX(var(--dx)) rotate(calc(var(--dx)/40*1deg))}
+.dc.nxt{z-index:2;transform:translateX(calc(100% + 14px + var(--dx))) rotate(4deg) scale(.93);filter:brightness(.95);cursor:pointer}
+.dc.prv{z-index:1;transform:translateX(calc(-100% - 14px + var(--dx))) rotate(-4deg) scale(.93);filter:brightness(.95);cursor:pointer}
+.deck.drag .dc{transition:none}
+.dc.inr{animation:dinr .4s cubic-bezier(.2,.8,.3,1)}.dc.inl{animation:dinl .4s cubic-bezier(.2,.8,.3,1)}
+@keyframes dinr{from{transform:translateX(60%) rotate(4deg) scale(.93);opacity:.6}}@keyframes dinl{from{transform:translateX(-60%) rotate(-4deg) scale(.93);opacity:.6}}
+.dph{position:relative;height:240px;flex:none;background:#efe6d6}.dph img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.dph::after{content:"";position:absolute;inset:auto 0 0;height:80px;background:linear-gradient(transparent,#0000005c);pointer-events:none}
+.dtag{position:absolute;left:12px;top:12px;font:700 10.5px "Be Vietnam Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:20px;background:#fbe9e2;color:#a8201a;box-shadow:0 2px 6px #0002}
+.dt-a{background:#e6f0e3;color:#2f6b3a}.dt-e{background:#f3ead8;color:#8a5a12}.dt-v{background:#e7eef6;color:#2f5f8f}.dt-f{background:#efe7f3;color:#6a3f7a}
+.dsrc{position:absolute;right:10px;top:12px;max-width:52%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font:500 10.5px "Be Vietnam Pro",sans-serif;color:#fff;background:#0007;padding:3px 8px;border-radius:20px}
+.dpl{position:absolute;left:14px;bottom:10px;z-index:1;color:#fff;font:500 13px "Be Vietnam Pro",sans-serif;text-shadow:0 1px 3px #0009}
+.din{padding:12px 18px 14px;display:flex;flex-direction:column;flex:1;min-height:0}
+.dnm{font:400 30px/1.05 "Water Brush",cursive;color:#a8201a;margin:0 0 4px}
+.din h3{font:600 19px/1.22 "Playfair Display",Georgia,serif;margin:0 0 8px;color:#1d1714}
+.din p{font-size:13.5px;line-height:1.55;color:#5e4a3e;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.dmore{font:600 13px "Be Vietnam Pro",sans-serif;color:#a8201a;margin:8px 0 0;text-decoration:none}
+.dgo{margin-top:auto;display:grid;gap:6px}.dgo .btn{width:100%;justify-content:center;padding:13px;font-size:15px}.dgo small{text-align:center;font-size:11.5px;color:#8a6a4a}
+.dar{position:absolute;top:220px;z-index:5;width:42px;height:42px;border-radius:50%;background:#fffdf8;border:1px solid #e9dcc6;box-shadow:0 6px 14px -6px #0005;color:#a8201a;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.dar.l{left:max(6px,calc(50% - var(--cw)/2 - 21px))}.dar.r{right:max(6px,calc(50% - var(--cw)/2 - 21px))}
+.dar:hover{background:#a8201a;color:#fff}
+.dhint{position:absolute;left:50%;top:120px;z-index:6;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;transition:opacity .5s}
+.dhint span{background:#1d1714d9;color:#fff;font:500 13px "Be Vietnam Pro",sans-serif;padding:8px 14px;border-radius:30px;white-space:nowrap}
+.dhint svg{width:50px;height:50px;filter:drop-shadow(0 4px 6px #0006);animation:dsw 1.6s ease-in-out infinite}
+.dhint.bye{opacity:0}
+@keyframes dsw{0%,100%{transform:translateX(-26px) rotate(-8deg)}50%{transform:translateX(26px) rotate(8deg)}}
+.dnav{display:flex;align-items:center;justify-content:center;gap:12px;margin:2px 0 8px;font:600 13px "Be Vietnam Pro",sans-serif;color:#5e4a3e}
+.dnav #dcl{font-weight:500;color:#8a6a4a}.dbar{width:140px;height:4px;border-radius:2px;background:#a8201a22;overflow:hidden}.dbar i{display:block;height:100%;background:#a8201a;border-radius:2px;transition:width .3s}
+@media (prefers-reduced-motion:reduce){.dc,.dc.inr,.dc.inl{animation:none;transition:none}.dhint svg{animation:none}}
 </style>
 <style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
 .stage canvas.lxhide{opacity:0}
@@ -900,7 +937,7 @@ const t=()=>T[lang];
 const X2={vi:{amt:"Số tiền lì xì bạn sẽ gửi",amth:"(không bắt buộc; khi người nhận chọn xong, mã QR sẽ có sẵn số tiền này)",sha:"Ghi số tiền trên thiệp",
 mine:"Lì xì bạn đã gửi",mined:"Khi người nhận chọn một người để giúp, lá thư sẽ hiện ở đây cùng mã QR để bạn chuyển.",notif:"Báo cho tôi khi có người chọn",em:"Email để nhận thông báo",emh:"(để biết ngay khi người nhận chọn người cần giúp; gửi xong chúng tôi xóa email này)",emok:"Sẽ email cho bạn khi có người chọn.",m_wait:"Đang chờ chọn",m_pick:"Đã chọn",m_sent:"Đã gửi",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"Khác",cpz:"Đã chép liên kết. Hãy dán vào khung chat Zalo.",cpm:"Đã chép liên kết. Hãy dán vào Messenger.",cpi:"Đã lưu ảnh story và chép liên kết. Đăng ảnh lên story Instagram, rồi thêm sticker liên kết.",
-pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Bấm vào từng người để đọc câu chuyện. Khi đã chắc chắn, bấm “Chọn giúp người này” để xác nhận. Mỗi người đều có số tài khoản chính thức, và người gửi sẽ chuyển thẳng đến họ.",
+pick:"Chọn giúp người này",pickh:"Bạn muốn lì xì này về đâu?",pickd:"Vuốt để xem từng người và đọc câu chuyện của họ. Khi đã chắc chắn, bấm “Chọn lì xì về đây” để xác nhận. Mỗi người đều có số tài khoản chính thức, và người gửi sẽ chuyển thẳng đến họ.",
 chosen:"Bạn đã chọn",tell:f=>`Báo cho ${f}`,telld:f=>`Gửi lại liên kết này cho ${f} qua Zalo hoặc Messenger để ${f} chuyển lì xì đến gia đình bạn chọn.`,auto:f=>`Đã tự động báo cho ${f}.`,change:"Chọn lại",
 rmsg:(w,u)=>`Mình chọn ${w} 🧧 Mở để gửi lì xì nhé: ${u}`,
 s_h:to=>`${to} đã chọn`,s_d:"Lì xì của bạn sẽ về đây. Hãy chuyển thẳng cho gia đình qua số tài khoản chính thức bên dưới.",s_acc:"Số tài khoản",s_amt:"Số tiền",s_memo:"Nội dung chuyển khoản",s_qr:"Quét bằng app ngân hàng: số tài khoản và số tiền đã điền sẵn.",s_chk:"Hãy kiểm tra tên chủ tài khoản trên app ngân hàng trước khi chuyển.",s_read:"Đọc câu chuyện",s_did:"Tôi đã chuyển xong",s_noacc:"Câu chuyện này không có số tài khoản riêng.",
@@ -909,7 +946,7 @@ k_top:"LÌ XÌ ĐÃ VỀ ĐẾN NHÀ",k_by:(to,fr)=>`${to} chọn, ${fr} gửi`,
 en:{amt:"How much lì xì you'll send",amth:"(optional; once they choose, the QR code will have this amount filled in)",sha:"Show the amount on the card",
 mine:"Lì xì you've sent",mined:"When someone chooses a home, it shows up here with a QR code so you can send the money.",notif:"Notify me when someone chooses",em:"Email for the notification",emh:"(so you know the moment they choose; we delete it after sending)",emok:"We'll email you when they choose.",m_wait:"Waiting for a choice",m_pick:"Chosen",m_sent:"Sent",
 z:"Zalo",me:"Messenger",ig:"Instagram",fb:"Facebook",more:"More",cpz:"Link copied. Paste it into your Zalo chat.",cpm:"Link copied. Paste it into Messenger.",cpi:"Story image saved and link copied. Post the image to your Instagram story, then add a link sticker.",
-pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Tap a person to read their story. When you are sure, tap “Choose this person” to confirm. Everyone here has an official account, and the sender transfers straight to them.",
+pick:"Choose this person",pickh:"Where should this lì xì go?",pickd:"Swipe to meet each person and read their story. When you are sure, tap “Send my lì xì here” to confirm. Everyone here has an official account, and the sender transfers straight to them.",
 chosen:"You chose",tell:f=>`Tell ${f}`,telld:f=>`Send this link back to ${f} on Zalo or Messenger so they can send the lì xì to the family you chose.`,auto:f=>`${f} has been notified automatically.`,change:"Choose again",
 rmsg:(w,u)=>`I chose ${w} 🧧 Open this to send the lì xì: ${u}`,
 s_h:to=>`${to} chose`,s_d:"Your lì xì goes here. Send it straight to the family using the official account below.",s_acc:"Account number",s_amt:"Amount",s_memo:"Transfer note",s_qr:"Scan with your banking app: the account and amount are filled in.",s_chk:"Check the account holder's name in your banking app before sending.",s_read:"Read the story",s_did:"I've sent it",s_noacc:"This story has no account of its own.",
@@ -1382,19 +1419,48 @@ const chosenKey=id=>"tv-pick-"+id;
 const replyLink=(p,k)=>new URL("tet.html",location.href).href+"#r="+enc({id:p.id,s:k,to:p.to,fr:p.fr,w:p.w,d:p.d,l:p.l,a:p.a});
 const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localStorage.getItem(chosenKey(p.id))||""}catch(e){}
  if(k&&byK[k])return chosenUI(p,k);
- box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="pick">${ACS.map(x=>`<button type="button" data-k="${esc(x.k)}"><b>${esc(x.t[L()])}</b><span>${esc(x.w[L()].replace(/^./,y=>y.toUpperCase()))}</span></button>`).join("")}</div>`;
- const fr0=p.fr||t().dfr;
- box.onclick=e=>{const ok=e.target.closest("[data-ok]"),no=e.target.closest("[data-no]"),b=e.target.closest("[data-k]");
-  if(no){box.querySelectorAll(".pdet").forEach(d=>d.remove());box.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed","false"));return}
+ /* story photos, places and categories live in the main data file; load it once, only for the person choosing */
+ if(!window.TV_DATA){box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">…</p>`;const sc=document.createElement("script");sc.src="data/stories.js";sc.onload=sc.onerror=()=>{window.TV_DATA=window.TV_DATA||{stories:[]};choose(p)};document.head.appendChild(sc);return}
+ const en=L(),fr0=p.fr||t().dfr,DD={};(TV_DATA.stories||[]).forEach(d=>DD[d.key]=d);
+ const CAT={child:["Trẻ em","Children","c"],vendor:["Bán hàng rong","Street vendors","v"],elder:["Người già","Elders","e"],animal:["Động vật","Animals","a"],fund:["Quỹ chung","Shared funds","f"]};
+ const cap=x=>String(x||"").replace(/^./,y=>y.toUpperCase());
+ const ALL=ACS.map(x=>{const d=DD[x.k]||{},cat=d.type==="family"?["child"]:d.type==="fund"?["fund"]:(d.cat&&d.cat.length?d.cat:["child"]);
+  const nm=cap(d.nm||(d.n||"").replace(/^(Em|Bé|Bà|Cụ|Ông|Chị|Anh|Cô)\s+(?=[A-ZĐ])/,"")||x.w[en]);
+  const pl=d.p||((d.m&&d.m[0]||"").split("·")[0].split(",").slice(1).join(",").trim())||"";
+  return{...x,cat,nm,pl,img:d.photo&&d.photo.u||"",ill:d.ph?`img/${d.ph}.svg`:"",by:d.photo&&d.photo.by||""}});
+ const cats=["all",...Object.keys(CAT).filter(c=>ALL.some(x=>x.cat.includes(c)))];
+ let f="all",i=0,L0=ALL;const W=n=>(n%L0.length+L0.length)%L0.length;
+ const card=(x,cl)=>`<article class="dc ${cl}" data-k="${esc(x.k)}"${cl==="cur"?"":' aria-hidden="true"'}><div class="dph">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.parentNode.querySelector('.dsrc')?.remove();${x.ill?`this.onerror=null;this.src='${esc(x.ill)}'`:"this.remove()"}">`:x.ill?`<img src="${esc(x.ill)}" alt="">`:""}<span class="dtag dt-${CAT[x.cat[0]][2]}">${esc(CAT[x.cat[0]][en])}</span>${x.by&&x.img?`<span class="dsrc">${esc((en?"Photo: ":"Ảnh: ")+x.by)}</span>`:""}${x.pl?`<span class="dpl">📍 ${esc(x.pl)}</span>`:""}</div>
+<div class="din"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3><p>${esc(x.x[en])}</p><a class="dmore" href="./#s=${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(en?"Read the whole story":"Đọc cả câu chuyện")} ↗</a>
+<div class="dgo"><button type="button" class="btn red" data-ok="${esc(x.k)}">❤ ${esc(en?"Send my lì xì here":"Chọn lì xì về đây")}</button><small>${esc(en?`${fr0} will send it straight to their official account`:`${fr0} sẽ chuyển thẳng vào tài khoản chính thức`)}</small></div></div></article>`;
+ let hint=1;try{hint=!localStorage.getItem("tv-swiped")}catch(e){}
+ box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="dfl" role="group" aria-label="${en?"Filter":"Lọc"}">${cats.map(c=>`<button type="button" data-f="${c}" aria-pressed="${c===f}">${esc(c==="all"?(en?"All":"Tất cả"):CAT[c][en])}<i>${c==="all"?ALL.length:ALL.filter(x=>x.cat.includes(c)).length}</i></button>`).join("")}</div>
+<div class="deck" id="deck" tabindex="0" aria-roledescription="carousel"><div class="dcs" id="dcs"></div><button type="button" class="dar l" data-d="-1" aria-label="${en?"Previous person":"Người trước"}">‹</button><button type="button" class="dar r" data-d="1" aria-label="${en?"Next person":"Người tiếp theo"}">›</button>${hint?`<div class="dhint" id="dhint" aria-hidden="true"><span>‹ ${esc(en?"Swipe to see others":"Vuốt để xem người khác")} ›</span><svg viewBox="0 0 64 64"><path d="M26 58c-6-6-12-13-14-18-1-3 2-5 5-3l5 5V14a4 4 0 0 1 8 0v16a4 4 0 0 1 8 0v2a4 4 0 0 1 8 0v2a4 4 0 0 1 8 0v12c0 7-4 12-8 12z" fill="#fff" stroke="#1d1714" stroke-width="2.5" stroke-linejoin="round"/></svg></div>`:""}</div>
+<div class="dnav"><span id="dcn"></span><span class="dbar"><i id="dbi"></i></span><span id="dcl"></span></div>`;
+ const dcs=$("dcs"),deck=$("deck");
+ const draw=dir=>{if(!L0.length){dcs.innerHTML="";return}const n=L0.length;
+  dcs.innerHTML=(n>2?card(L0[W(i-1)],"prv"):"")+(n>1?card(L0[W(i+1)],"nxt"):"")+card(L0[W(i)],"cur"+(dir?` in${dir>0?"r":"l"}`:""));
+  $("dcn").textContent=`${W(i)+1} / ${n}`;$("dbi").style.width=(100*(W(i)+1)/n).toFixed(1)+"%";$("dcl").textContent=f==="all"?(en?"Everyone":"Tất cả"):CAT[f][en];
+  deck.querySelectorAll(".dar").forEach(b=>b.hidden=n<2)};
+ const go=d=>{i+=d;draw(d);const h=$("dhint");if(h){h.remove();try{localStorage.setItem("tv-swiped","1")}catch(e){}}};
+ draw(0);if(hint)setTimeout(()=>$("dhint")?.classList.add("bye"),5200);
+ box.onclick=e=>{const fb=e.target.closest("[data-f]"),ar=e.target.closest(".dar"),ok=e.target.closest("[data-ok]");
+  if(fb){f=fb.dataset.f;L0=f==="all"?ALL:ALL.filter(x=>x.cat.includes(f));i=0;box.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===fb));draw(0);return}
+  if(ar){go(+ar.dataset.d);return}
+  if(e.target.closest(".dc.nxt")){go(1);return}if(e.target.closest(".dc.prv")){go(-1);return}
   if(ok){const k=ok.dataset.ok;try{localStorage.setItem(chosenKey(p.id),k)}catch(e){}
    if(SBON&&p.id)fetch(SBC.url+"/rest/v1/lixi",{method:"POST",headers:{...sbh,Prefer:"return=minimal,resolution=ignore-duplicates"},body:JSON.stringify({id:p.id,story:k})}).then(r=>{if(r.ok)$("autok")?.removeAttribute("hidden")}).catch(()=>{});
-   chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"});return}
-  if(!b)return;const k=b.dataset.k,s=byK[k],open=b.getAttribute("aria-pressed")==="true";
-  box.querySelectorAll(".pdet").forEach(d=>d.remove());box.querySelectorAll("[data-k]").forEach(x=>x.setAttribute("aria-pressed","false"));
-  if(open||!s)return;b.setAttribute("aria-pressed","true");
-  const d=document.createElement("div");d.className="pdet";
-  d.innerHTML=`${s.m?`<span class="meta">${esc(s.m[L()])}</span>`:""}<p>${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}" target="_blank" rel="noopener">${esc(L()?"Read the full story":"Đọc toàn bộ câu chuyện")} ↗</a><p class="note">${esc(L()?`When you confirm, ${fr0} will get a message and send the money straight to them.`:`Khi bạn xác nhận, ${fr0} sẽ nhận được tin và chuyển tiền thẳng đến người này.`)}</p><div class="prow"><button type="button" class="btn red" data-ok="${esc(k)}">${esc(z.pick)}</button><button type="button" class="btn line" data-no>${esc(L()?"See others":"Xem người khác")}</button></div>`;
-  b.after(d);d.scrollIntoView({behavior:"smooth",block:"nearest"})}};
+   chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"})}};
+ deck.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();go(1)}if(e.key==="ArrowLeft"){e.preventDefault();go(-1)}});
+ /* swipe: sideways drags move the deck; once a touch is clearly sideways the page does not scroll */
+ let sx=null,sy=0,lk=0,dx=0;
+ deck.addEventListener("pointerdown",e=>{if(e.button>0||e.target.closest("a,button"))return;sx=e.clientX;sy=e.clientY;lk=0;dx=0});
+ deck.addEventListener("pointermove",e=>{if(sx==null)return;const x=e.clientX-sx,y=e.clientY-sy;if(!lk&&(Math.abs(x)>6||Math.abs(y)>6))lk=Math.abs(x)>=Math.abs(y)*.8?1:2;if(lk===2){sx=null;return}if(lk===1){dx=x;deck.classList.add("drag");deck.style.setProperty("--dx",dx+"px")}});
+ const end=()=>{if(sx==null)return;sx=null;deck.classList.remove("drag");deck.style.setProperty("--dx","0px");if(lk===1&&Math.abs(dx)>50)go(dx<0?1:-1);lk=0};
+ deck.addEventListener("pointerup",end);deck.addEventListener("pointercancel",end);deck.addEventListener("pointerleave",end);
+ let tx=null,ty=0,tl=0;deck.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;tl=0},{passive:true});
+ deck.addEventListener("touchmove",e=>{if(tx==null)return;const t=e.touches[0],x=t.clientX-tx,y=t.clientY-ty;if(!tl&&(Math.abs(x)>5||Math.abs(y)>5))tl=Math.abs(x)>=Math.abs(y)*.8?1:2;if(tl===1&&e.cancelable)e.preventDefault()},{passive:false});
+ deck.addEventListener("touchend",()=>{tx=null},{passive:true})};
 const chosenUI=(p,k)=>{const z=x2(),s=byK[k],box=$("chz"),fr=p.fr||t().dfr,rl=replyLink(p,k),msg=z.rmsg(s.w[L()],rl);
  box.innerHTML=`<div class="chosen"><span class="meta">${esc(z.chosen)}</span><b>${esc(s.w[L()].replace(/^./,y=>y.toUpperCase()))}</b><p>${s.w[0].includes(s.t[0])?"":esc(s.t[L()])+". "}${esc(s.x[L()])}</p><a href="./#s=${encodeURIComponent(s.id)}">${esc(t().v_read)} ↗</a></div>
 <h2>${esc(z.tell(fr))}</h2><p class="meta">${esc(z.telld(fr))}</p><p class="note" id="autok" hidden>✓ ${esc(z.auto(fr))}</p>
