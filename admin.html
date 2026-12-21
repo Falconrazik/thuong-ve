@@ -36,7 +36,7 @@ input,select{font:inherit;padding:9px 12px;border:1px solid var(--line);backgrou
 </div>
 <div id="sheets" class="print-only"></div>
 </main>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.118.0/dist/umd/supabase.js" integrity="sha384-TcHRA3zBbn+Lexh5n+Oil4guNPOS3rjNDpGRAN46u/s/mB2IZ50ceC6TYDU2yvgK" crossorigin="anonymous"></script>
 <script>
 {
 const C=window.TV_SB||{},$=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -49,7 +49,7 @@ $("send").onclick=async()=>{const e=$("em").value.trim();if(!e)return;$("lmsg").
 $("out").onclick=async()=>{await db.auth.signOut();show()};
 document.querySelector(".tabs").onclick=e=>{const b=e.target.closest("button");if(!b)return;V=b.dataset.v;document.querySelectorAll(".tabs button").forEach(x=>x.setAttribute("aria-pressed",x===b));render()};
 const letters=async q=>{const {data,error}=await q;if(error){$("view").innerHTML=`<p class="flag">Lỗi: ${esc(error.message)}. Kiểm tra email quản lý trong quy tắc cơ sở dữ liệu.</p>`;return null}return data};
-const card=x=>`<div class="card" data-id="${x.id}"><h3>Gửi ${esc(x.story_name||x.story)}${BAD.test(x.body+" "+(x.name||""))?'<span class="flag">Có số điện thoại, email hoặc link</span>':""}</h3><div class="muted">${esc(x.name||"Giấu tên")}${x.place?" · "+esc(x.place):""} · ${fmt(x.created_at)}</div><div class="body">${esc(x.body)}</div><div class="row">${x.status==="pending"?'<button class="ok" data-a="approved">Duyệt</button><button class="no" data-a="rejected">Từ chối</button>':'<button class="no" data-a="rejected">Gỡ khỏi trang</button>'}<button data-a="del">Xóa hẳn</button></div></div>`;
+const card=x=>`<div class="card" data-id="${esc(x.id)}"><h3>Gửi ${esc(x.story_name||x.story)}${BAD.test(x.body+" "+(x.name||""))?'<span class="flag">Có số điện thoại, email hoặc link</span>':""}</h3><div class="muted">${esc(x.name||"Giấu tên")}${x.place?" · "+esc(x.place):""} · ${fmt(x.created_at)}</div><div class="body">${esc(x.body)}</div><div class="row">${x.status==="pending"?'<button class="ok" data-a="approved">Duyệt</button><button class="no" data-a="rejected">Từ chối</button>':'<button class="no" data-a="rejected">Gỡ khỏi trang</button>'}<button data-a="del">Xóa hẳn</button></div></div>`;
 const render=async()=>{const v=$("view");v.innerHTML='<p class="muted">Đang tải…</p>';
  const {count}=await db.from("letters").select("id",{count:"exact",head:true}).eq("status","pending");$("np").textContent=count?"("+count+")":"";
  if(V==="pending"||V==="approved"){const d=await letters(db.from("letters").select("*").in("status",V==="pending"?["pending"]:["approved","sent"]).order("created_at",{ascending:V==="pending"}).limit(200));if(!d)return;v.innerHTML=d.length?d.map(card).join(""):'<p class="muted">Không có thư nào.</p>'}
@@ -64,7 +64,7 @@ const render=async()=>{const v=$("view");v.innerHTML='<p class="muted">Đang t�
    $("prev").innerHTML=Object.keys(go).length?Object.entries(go).map(([o,g])=>`<div class="card"><h3>${esc(o)}</h3><div class="muted">${Object.entries(g).map(([n,l])=>esc(n)+" ("+l.length+")").join(" · ")}</div></div>`).join(""):'<p class="muted">Không có thư đã duyệt trong tháng này.</p>';return d};
   let cur=await load();$("pv").onclick=async()=>{cur=await load()};$("mo").onchange=async()=>{$("og").value="";cur=await load()};$("og").onchange=async()=>{cur=await load()};$("pr").onclick=()=>window.print();
   $("sent").onclick=async()=>{if(!cur.length||!confirm("Đánh dấu "+cur.length+" lá thư"+($("og").value?" của "+$("og").value:"")+" là đã gửi đến tổ chức? Chỉ bấm khi tổ chức đã nhận."))return;const {error}=await db.from("letters").update({status:"sent",reviewed_at:new Date().toISOString()}).in("id",cur.map(x=>x.id));alert(error?"Lỗi: "+error.message:"Đã cập nhật.");cur=await load()}}
- else{const {data,error}=await db.from("checkins").select("*").order("created_at",{ascending:false}).limit(300);if(error){v.innerHTML=`<p class="flag">Lỗi: ${esc(error.message)}</p>`;return}v.innerHTML=`<p class="muted">${data.length} đánh dấu gần nhất. Xóa những đánh dấu sai hoặc spam.</p>`+data.map(x=>`<div class="card row" data-ci="${x.id}" style="justify-content:space-between"><span>${esc(x.city)} → ${esc(x.story)}<br><span class="muted">${fmt(x.created_at)}</span></span><button data-a="delci">Xóa</button></div>`).join("")}};
+ else{const {data,error}=await db.from("checkins").select("*").order("created_at",{ascending:false}).limit(300);if(error){v.innerHTML=`<p class="flag">Lỗi: ${esc(error.message)}</p>`;return}v.innerHTML=`<p class="muted">${data.length} đánh dấu gần nhất. Xóa những đánh dấu sai hoặc spam.</p>`+data.map(x=>`<div class="card row" data-ci="${esc(x.id)}" style="justify-content:space-between"><span>${esc(x.city)} → ${esc(x.story)}<br><span class="muted">${fmt(x.created_at)}</span></span><button data-a="delci">Xóa</button></div>`).join("")}};
 $("view").onclick=async e=>{const b=e.target.closest("button[data-a]");if(!b)return;const a=b.dataset.a;
  if(a==="delci"){const id=b.closest("[data-ci]").dataset.ci;if(!confirm("Xóa đánh dấu này?"))return;await db.from("checkins").delete().eq("id",id);return render()}
  const id=b.closest("[data-id]").dataset.id;

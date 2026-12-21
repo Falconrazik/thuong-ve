@@ -21,6 +21,15 @@ const SITE = "https://thuongve.org/";
 const MAGDV = "https://maiamgiadinhviet.vn/hoan-canh/";
 const env = (k: string) => (typeof Deno === "undefined" ? "" : Deno.env.get(k) ?? "");
 
+// Constant-time comparison, so the response time does not leak the secret.
+function sameSecret(got: string | null): boolean {
+  const want = env("WEBHOOK_SECRET");
+  if (!want || !got || got.length !== want.length) return false;
+  let d = 0;
+  for (let i = 0; i < want.length; i++) d |= got.charCodeAt(i) ^ want.charCodeAt(i);
+  return d === 0;
+}
+
 type Lang = "vi" | "en";
 type Story = {
   type: string; ep: number; s: string; nm?: string; a?: number; p?: string; ph?: string;
@@ -206,7 +215,7 @@ async function sendCampaign(lang: Lang, list: number, subject: string, html: str
 }
 
 async function handle(req: Request): Promise<Response> {
-  if (!env("WEBHOOK_SECRET") || req.headers.get("x-webhook-secret") !== env("WEBHOOK_SECRET")) {
+  if (!sameSecret(req.headers.get("x-webhook-secret"))) {
     return new Response("forbidden", { status: 403 });
   }
   const u = new URL(req.url);
