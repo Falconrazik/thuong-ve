@@ -44,9 +44,9 @@ The only things to send are the **Project URL** and the **publishable key**
     The email should arrive within a minute (check Spam the first time).
 
 ## C. Weekly letter sign-up (about 10 minutes)
-Readers type their email on the "Mỗi tuần, ba câu chuyện" section. They get one
-confirmation email, and only after they click it are they added to your Brevo list.
-Supabase never keeps the address: the row is deleted once the email is sent.
+Readers type their email on the "Mỗi tuần, ba câu chuyện" section and are added
+straight to your Brevo list. Supabase never keeps the address: the row is deleted
+once Brevo has it.
 
 13. Supabase → **SQL Editor**: run `supabase.sql` again (safe to re-run). It adds the
     `newsletter_signup` table.
@@ -58,13 +58,12 @@ Supabase never keeps the address: the row is deleted once the email is sent.
 16. Supabase → **Edge Functions → Secrets**, add:
     - `NEWSLETTER_LIST_ID` = the list ID from step 14
     - `NEWSLETTER_LIST_ID_EN` = the English list ID (optional)
-    (`BREVO_API_KEY`, `SENDER_EMAIL`, `SENDER_NAME`, `WEBHOOK_SECRET` are already there.)
+    (`BREVO_API_KEY` and `WEBHOOK_SECRET` are already there.)
 17. Supabase → **Database → Webhooks → Create a new hook**:
     - Name `newsletter_signup`, table `newsletter_signup`, event **Insert**
     - HTTP Request, POST, URL `https://<your-project>.supabase.co/functions/v1/newsletter`
     - Header `x-webhook-secret` = the same text as `WEBHOOK_SECRET`
-18. Test: enter your email on thuongve.org/#letter, open the confirmation email, click
-    the button. You land back on the site with "Bạn đã đăng ký", and the address shows
-    in the Brevo list.
+18. Test: enter your email on thuongve.org/#letter. Within a minute the address shows
+    in the Brevo list. If not, check Edge Functions → newsletter → Logs.
 19. To send the letter: Brevo → **Campaigns → Create an email campaign**, pick the list.
     Brevo adds the unsubscribe link for you.
