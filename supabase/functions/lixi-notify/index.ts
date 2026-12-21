@@ -14,6 +14,15 @@
 const SITE = "https://thuongve.org/";
 const env = (k: string) => Deno.env.get(k) ?? "";
 
+// Constant-time comparison, so the response time does not leak the secret.
+function sameSecret(got: string | null): boolean {
+  const want = env("WEBHOOK_SECRET");
+  if (!want || !got || got.length !== want.length) return false;
+  let d = 0;
+  for (let i = 0; i < want.length; i++) d |= got.charCodeAt(i) ^ want.charCodeAt(i);
+  return d === 0;
+}
+
 function secretKey(): string {
   // Prefer the new secret key; legacy JWT keys may be disabled on newer projects.
   try { const k = JSON.parse(env("SUPABASE_SECRET_KEYS"))["default"]; if (k) return k; } catch { /* none */ }
@@ -44,7 +53,7 @@ async function storyName(key: string, en: boolean): Promise<string> {
 
 Deno.serve(async (req) => {
   if (req.method !== "POST") return new Response("method", { status: 405 });
-  if (!env("WEBHOOK_SECRET") || req.headers.get("x-webhook-secret") !== env("WEBHOOK_SECRET")) {
+  if (!sameSecret(req.headers.get("x-webhook-secret"))) {
     return new Response("forbidden", { status: 403 });
   }
   const body = await req.json().catch(() => ({}));

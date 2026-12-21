@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /t/
+
+Sitemap: https://thuongve.org/sitemap.xml

@@ -16,6 +16,15 @@
 
 const env = (k: string) => Deno.env.get(k) ?? "";
 
+// Constant-time comparison, so the response time does not leak the secret.
+function sameSecret(got: string | null): boolean {
+  const want = env("WEBHOOK_SECRET");
+  if (!want || !got || got.length !== want.length) return false;
+  let d = 0;
+  for (let i = 0; i < want.length; i++) d |= got.charCodeAt(i) ^ want.charCodeAt(i);
+  return d === 0;
+}
+
 function secretKey(): string {
   try { const k = JSON.parse(env("SUPABASE_SECRET_KEYS"))["default"]; if (k) return k; } catch { /* none */ }
   return env("SUPABASE_SERVICE_ROLE_KEY");
@@ -36,7 +45,7 @@ const listFor = (l: string) => Number(l === "en" && env("NEWSLETTER_LIST_ID_EN")
 const okEmail = (e: string) => /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e) && e.length <= 120;
 
 async function request(req: Request): Promise<Response> {
-  if (!env("WEBHOOK_SECRET") || req.headers.get("x-webhook-secret") !== env("WEBHOOK_SECRET")) {
+  if (!sameSecret(req.headers.get("x-webhook-secret"))) {
     return new Response("forbidden", { status: 403 });
   }
   const body = await req.json().catch(() => ({}));

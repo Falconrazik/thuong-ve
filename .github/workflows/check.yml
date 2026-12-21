@@ -1,0 +1,44 @@
+name: Check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate story data
+        run: python3 tools/check_stories.py
+
+      - name: Check inline scripts parse
+        run: |
+          python3 - <<'PY'
+          import re, subprocess, sys, tempfile
+          bad = 0
+          for f in ["index.html", "tet.html", "about.html", "admin.html", "letters.html", "404.html"]:
+              s = open(f, encoding="utf-8").read()
+              for i, js in enumerate(re.findall(r"<script(?![^>]*\bsrc=)[^>]*>(.*?)</script>", s, re.S)):
+                  with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False) as t:
+                      t.write(js)
+                  r = subprocess.run(["node", "--check", t.name], capture_output=True, text=True)
+                  if r.returncode:
+                      bad += 1
+                      print(f"{f} script {i}:\n{r.stderr}")
+          sys.exit(1 if bad else 0)
+          PY
+
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+
+      - name: Type-check edge functions
+        run: deno check supabase/functions/*/index.ts
+
+      - name: Test the weekly letter
+        run: deno test supabase/functions/

@@ -1,0 +1,10 @@
+.DS_Store
+*.log
+__pycache__/
+node_modules/
+.env
+.env.*
+supabase/.temp/
+# design drafts kept out of the repo
+img/tet/goat-art.svg
+img/tet/gopt-*.svg

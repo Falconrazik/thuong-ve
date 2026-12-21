@@ -983,7 +983,7 @@ const ewDraw=(c,x,y,u,k,w)=>{const s=EW[k]||EW.tt,fs=ewFit(k,w);c.save();c.trans
  const mw=c.measureText(w).width;if(s.gold){const x0=s.enso?-mw/2:0,g=c.createLinearGradient(x0,-fs*.8,x0+mw,fs*.25);[[0,"#8a5a16"],[.3,"#f2cf73"],[.45,"#fff0be"],[.62,"#cf9b3a"],[1,"#8a5a16"]].forEach(([o,v])=>g.addColorStop(o,v));c.fillStyle=g}else c.fillStyle=s.c;
  if(s.sh){c.shadowColor=s.sh;c.shadowOffsetY=s.sy||1;c.shadowBlur=s.sb||0}c.fillText(w,0,0);c.restore()};
 const ewSvg=(k,w)=>{const s=EW[k]||EW.tt,fs=ewFit(k,w).toFixed(1),f=s.gold?"url(#ewg)":s.c,sh=s.sh?` style="filter:drop-shadow(0 ${s.sy||1}px ${s.sb||0}px ${s.sh})"`:"",at=s.enso?`x="84" y="352" text-anchor="middle"`:`x="30" y="324" transform="rotate(-6 30 324)"`;return `<svg class="ew" viewBox="0 0 320 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${s.gold?`<defs><linearGradient id="ewg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8a5a16"/><stop offset=".3" stop-color="#f2cf73"/><stop offset=".45" stop-color="#fff0be"/><stop offset=".62" stop-color="#cf9b3a"/><stop offset="1" stop-color="#8a5a16"/></linearGradient></defs>`:""}<text ${at} font-family="Water Brush" font-size="${fs}" fill="${f}"${sh}>${esc(w)}</text></svg>`};
-const envSrc=k=>`img/tet/e2-${k}.jpg`,artSrc=k=>`img/tet/c-${k}.jpg`;
+const envSrc=k=>`img/tet/e2-${k}.jpg`,artSrc=(k,small)=>`img/tet/c-${k}${small?"-s":""}.jpg`; /* small: a 540x960 copy for previews */
 /* text layouts, in a 540 x 960 card */
 const FX={wb:"400 S \"Water Brush\"",pf:"italic 700 S \"Playfair Display\"",ds:"600 S \"Dancing Script\"",dsb:"700 S \"Dancing Script\"",bv:"600 S \"Be Vietnam Pro\"",bvb:"700 S \"Be Vietnam Pro\""};
 const GOLD=["#9c6b1c","#f2cf73","#fff3c8","#d9a648","#f6dc8b","#8a5a16"],BRONZE=["#7a4f22","#e7b877","#fbe2b0","#b07a3c","#e8bf82","#8a5a26"];
@@ -998,7 +998,7 @@ const LY={
  lu:{x:270,cap:[214,"#8c6a2a"],word:[450,170,"foil",GOLD],to:[612,"pf",31,"#4a3a22"],wish:[660,"ds",24,"#5c4b33",380,32],gift:[770,"ds",19,"#8c6a2a","dsb",24,"#4a3a22",30],foot:[876,"#8c6a2a"]}};
 const drawArt=(c,w,h,p,st,d,tt,s)=>{const U=w/540,story=h/w>1.5,L0=LY[d.k],al=L0.al||"center";
  const Y=v=>story?v*U:h/2+(v-480)*U*.7,F=v=>v*U*(story?1:.86),X=v=>v*U;
- const im=img(artSrc(d.k));
+ const im=w<=600?(okImg(IMG[artSrc(d.k)])?IMG[artSrc(d.k)]:img(artSrc(d.k,true))):img(artSrc(d.k));
  if(okImg(im)){if(story)c.drawImage(im,0,0,w,h);else{const sh=im.naturalHeight*w/im.naturalWidth;c.drawImage(im,0,(h-sh)/2,w,sh)}}
  else{const g=c.createLinearGradient(0,0,0,h);g.addColorStop(0,d.bg);g.addColorStop(1,d.bg2);c.fillStyle=g;c.fillRect(0,0,w,h)}
  const x0=X(L0.x);c.textAlign=al;const ff=(k,sz)=>font(c,FX[k].replace("S",F(sz)+"px"));
@@ -1093,7 +1093,7 @@ const record=async(p,onp)=>{await need(p);const cv=$("rc");cv.width=1080;cv.heig
 let CID=rid(),P0={c:1,r:[]},word=0,des=D0,cov="",cur=null,link="";
 const val=()=>norm({id:CID,a:$("sha").checked?num($("amt").value):0,s:"",l:lang,to:$("to").value,fr:$("fr").value,w:word,m:$("m").value||WISH[lang][0],d:des,e:cov||D[des].e,c:P0.c,r:[...P0.r,$("city").value].filter(Boolean)});
 const pcx=$("pc").getContext("2d");
-let raf=0;let pet=0;setTimeout(()=>ENV.forEach(x=>img(envSrc(x.k))),600);const drawEnv=()=>{const cv=document.getElementById("pe");if(!cv)return;const c=cv.getContext("2d"),p=val(),e=byE[p.e||D[p.d].e],prev=lang;lang=p.l;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,680,1080);c.save();c.textBaseline="alphabetic";try{if(!(e&&envArt(c,680,1080,1,p,0,0,e))){envelope(c,680,1080,.95,p,0,0);if(e&&(drawEnv.n=(drawEnv.n||0)+1)<40)setTimeout(drawEnv,250)}else drawEnv.n=0}catch(x){}c.restore();c.setTransform(1,0,0,1,0,0);lang=prev};
+let raf=0;let pet=0;(window.requestIdleCallback||(f=>setTimeout(f,1500)))(()=>ENV.forEach(x=>img(envSrc(x.k))),{timeout:4000});const drawEnv=()=>{const cv=document.getElementById("pe");if(!cv)return;const c=cv.getContext("2d"),p=val(),e=byE[p.e||D[p.d].e],prev=lang;lang=p.l;c.setTransform(1,0,0,1,0,0);c.globalAlpha=1;c.clearRect(0,0,680,1080);c.save();c.textBaseline="alphabetic";try{if(!(e&&envArt(c,680,1080,1,p,0,0,e))){envelope(c,680,1080,.95,p,0,0);if(e&&(drawEnv.n=(drawEnv.n||0)+1)<40)setTimeout(drawEnv,250)}else drawEnv.n=0}catch(x){}c.restore();c.setTransform(1,0,0,1,0,0);lang=prev};
 const preview=()=>{cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{const p=val();drawCard(pcx,1080,1920,p);drawEnv()})};
 const fillMaker=()=>{const tt=t();
  $("wd").innerHTML=W.map((x,i)=>`<button type="button" data-w="${i}" aria-pressed="${i===word}"><b>${x[0]}</b><span>${lang==="vi"?"":x[1]}</span></button>`).join("");
@@ -1214,7 +1214,10 @@ const studio=()=>{const R=$("studio");if(!R||R.dataset.on)return;R.dataset.on=1;
   brDraw($("stBr"),[]);
   if(SBON){const h={...sbh,Prefer:"count=exact"},n=r=>+((r.headers.get("content-range")||"").split("/")[1])||0;
    const load=(poll)=>{
-    fetch(SBC.url+"/rest/v1/cards?select=e:p->>e,d:p->>d,i:p->>id,c:created_at&order=created_at.desc&limit=14",{headers:h}).then(async r=>{if(!r.ok)return;const nc=n(r),rows=await r.json();
+    /* recent_cards() returns only the design of the latest cards and a total, never the card text */
+     const recent=()=>fetch(SBC.url+"/rest/v1/rpc/recent_cards",{method:"POST",headers:{...sbh,"Content-Type":"application/json"},body:"{}"}).then(async r=>{if(r.ok){const j=await r.json();return{nc:+j.n||0,rows:j.rows||[]}}
+      const o=await fetch(SBC.url+"/rest/v1/cards?select=e:p->>e,d:p->>d,i:p->>id,c:created_at&order=created_at.desc&limit=14",{headers:h});return o.ok?{nc:n(o),rows:await o.json()}:null});
+     recent().then(async res=>{if(!res)return;const {nc,rows}=res;
      const up=poll&&NC>0&&nc>NC?nc-NC:0;if(poll&&nc<=NC&&!rows.length)return;
      NC=Math.max(NC,nc);LT=rows[0]?.c||LT;
      if(!poll||up){BL=rows.map(x=>({e:x.e||(D[+x.d]||D[0]).e,id:x.i}));
@@ -1545,7 +1548,7 @@ const initView=p=>{$("maker").hidden=true;$("view").hidden=false;lang=p.l;text()
  const q=new URLSearchParams(location.search);
  if(q.has("og")){const cv=document.createElement("canvas");cv.width=1200;cv.height=630;drawOG(cv.getContext("2d"),q.get("og"));window.OG=cv.toDataURL("image/jpeg",.86);return}
  const h=new URLSearchParams(location.hash.slice(1));let p=norm(dec(h.get("c")||""));
- const sk=h.get("k");if(!p&&sk&&/^[a-z0-9]{5,16}$/.test(sk)&&SBON){try{const r=await fetch(SBC.url+"/rest/v1/cards?select=p&id=eq."+sk,{headers:sbh});const j=r.ok?await r.json():[];if(j[0])p=norm(j[0].p)}catch(e){}}
+ const sk=h.get("k");if(!p&&sk&&/^[a-z0-9]{5,16}$/.test(sk)&&SBON){try{const r=await fetch(SBC.url+"/rest/v1/rpc/get_card",{method:"POST",headers:{...sbh,"Content-Type":"application/json"},body:JSON.stringify({k:sk})});if(r.ok){const j=await r.json();if(j)p=norm(j)}else{const o=await fetch(SBC.url+"/rest/v1/cards?select=p&id=eq."+sk,{headers:sbh});const j=o.ok?await o.json():[];if(j[0])p=norm(j[0].p)}}catch(e){}}
  const r=dec(h.get("r")||"");if(r&&r.s){initSend(r);return}
  if(p)initView(p);else{initMaker();{const g=window.TVGEO,ci=$("city"),gb=$("geo"),gs=$("geos");const nm=c=>lang==="en"?c[1]:c[0];
  const run=async quiet=>{if(!g)return;if(!quiet)gs.textContent=t().geof;try{const q=await g.locate(),c=g.near(q.la,q.lo,150);if(c){ci.value=nm(c);try{localStorage.setItem("tv-city",c[0])}catch(e){}gs.textContent=t().geok;ci.dispatchEvent(new Event("input",{bubbles:true}))}else if(!quiet)gs.textContent=t().geon}catch(e){if(!quiet)gs.textContent=t().geon}};

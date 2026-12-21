@@ -99,11 +99,40 @@ create table if not exists public.cards (
   created_at timestamptz not null default now()
 );
 alter table public.cards enable row level security;
-drop policy if exists "anyone can read a card" on public.cards;
-create policy "anyone can read a card" on public.cards for select using (true);
 drop policy if exists "anyone can save a card" on public.cards;
 create policy "anyone can save a card" on public.cards for insert with check (true);
-grant select, insert on public.cards to anon, authenticated;
+grant insert on public.cards to anon, authenticated;
+-- Card text is private: read one card by id, or the designs of the latest ones.
+-- (Same as supabase/migrations/20261220_cards_private.sql.)
+drop policy if exists "anyone can read a card" on public.cards;
+revoke select on public.cards from anon, authenticated;
+
+create or replace function public.get_card(k text)
+returns jsonb
+language sql stable security definer
+set search_path = ''
+as $$
+  select c.p from public.cards c where c.id = k and k ~ '^[a-z0-9]{5,16}$';
+$$;
+
+create or replace function public.recent_cards()
+returns jsonb
+language sql stable security definer
+set search_path = ''
+as $$
+  select jsonb_build_object(
+    'n', (select count(*) from public.cards),
+    'rows', coalesce((
+      select jsonb_agg(r) from (
+        select c.p->>'e' as e, c.p->>'d' as d, c.p->>'id' as i, c.created_at as c
+        from public.cards c order by c.created_at desc limit 14
+      ) r), '[]'::jsonb)
+  );
+$$;
+
+revoke all on function public.get_card(text), public.recent_cards() from public;
+grant execute on function public.get_card(text), public.recent_cards() to anon, authenticated;
+
 
 -- ============ Weekly letter: sign-up requests (safe to run again) ============
 -- The browser can only add a row; nobody can read it from the site. The function
