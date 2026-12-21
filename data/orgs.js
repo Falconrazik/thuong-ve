@@ -1,5 +1,5 @@
 /* Thương Về: who tells each story, and therefore who can pass letters on to the family.
-   Shared by index.html, letters.html and admin.html. Needs data/stories.js first. */
+   Shared by index.html, letters and admin. Needs data/stories.js first. */
 (function(){
  var HOST={"dantri.com.vn":"báo Dân trí","thanhnien.vn":"báo Thanh Niên","vietnamnet.vn":"báo VietNamNet","sggp.org.vn":"báo Sài Gòn Giải Phóng","givenow.vn":"GiveNow","vnexpress.net":"báo VnExpress","phunuvietnam.vn":"báo Phụ nữ Việt Nam","baocantho.com.vn":"báo Cần Thơ","baogialai.com.vn":"báo Gia Lai","four-paws.org":"FOUR PAWS","animalsasia.org":"Animals Asia","svw.vn":"Save Vietnam's Wildlife","sannhanhieucho.com":"Sân Nhà Nhiều Chó","vietnamplus.vn":"VietnamPlus","nongnghiepmoitruong.vn":"báo Nông nghiệp và Môi trường","vietnam.vn":"vietnam.vn","baomoi.com":"Báo Mới"};
  var byHost=function(u){var h=((u||"").split("/")[2]||"").replace(/^www\./,"");for(var k in HOST)if(h===k||h.slice(-k.length-1)==="."+k)return HOST[k];return h};

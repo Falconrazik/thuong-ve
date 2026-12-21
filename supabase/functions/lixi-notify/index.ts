@@ -68,7 +68,7 @@ Deno.serve(async (req) => {
   const en = n.l === "en";
   const to = n.to_name || (en ? "They" : "Người nhận");
   const who = await storyName(rec.story, en);
-  const link = SITE + "tet.html#r=" + b64url({ id: rec.id, s: rec.story, to: n.to_name || "", fr: n.fr_name || "", w: n.w ?? 0, d: n.d ?? 0, l: n.l || "vi", a: Number(n.a) || 0 });
+  const link = SITE + "tet#r=" + b64url({ id: rec.id, s: rec.story, to: n.to_name || "", fr: n.fr_name || "", w: n.w ?? 0, d: n.d ?? 0, l: n.l || "vi", a: Number(n.a) || 0 });
 
   const subject = en ? `🧧 ${to} chose where your lì xì goes` : `🧧 ${to} đã chọn nơi gửi lì xì`;
   const lead = en ? `${esc(to)} opened your Tết card and chose <b>${esc(who)}</b>.` : `${esc(to)} đã mở thiệp Tết và chọn <b>${esc(who)}</b>.`;

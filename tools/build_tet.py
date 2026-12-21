@@ -1,6 +1,6 @@
 """Rebuild the Tết card data and share pages after stories change in index.html.
 Run from the repo root:  python3 tools/build_tet.py
-Makes tet-stories.js, t/<story>.html (link previews that open tet.html) and t/<story>.png (1200x630)."""
+Makes tet-stories.js, t/<story>.html (link previews that open tet) and t/<story>.png (1200x630)."""
 import asyncio,base64,json,os,subprocess,html
 from playwright.async_api import async_playwright
 ROOT=os.path.abspath(os.path.join(os.path.dirname(__file__),".."));BASE="https://thuongve.org/"
@@ -19,7 +19,7 @@ async def main():
             o=await b.new_page();await o.goto(f"file://{ROOT}/tet.html?og={s['k']}");await o.wait_for_function("window.OG");d=await o.evaluate("window.OG");await o.close()
             open(f"{ROOT}/t/{s['sl']}.jpg","wb").write(base64.b64decode(d.split(",")[1]))
             desc=f"Ai đó đã giúp {s['w'][0]} thay cho bạn. Mở thiệp để đọc lời chúc Tết." if s["w"] else "Mở thiệp để đọc lời chúc Tết và chọn một người đang cần giúp để gửi thương về."
-            dest="../tet.html"+(f"?s={s['k']}" if s["k"] else "")
+            dest="../tet"+(f"?s={s['k']}" if s["k"] else "")
             e=html.escape
             open(f"{ROOT}/t/{s['sl']}.html","w").write(f"""<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Một lì xì thương gửi bạn · Thương Về</title><meta name="robots" content="noindex">
@@ -30,7 +30,7 @@ async def main():
 <script>location.replace("{dest}"+location.hash)</script></head>
 <body style="font-family:system-ui;padding:24px"><p><a href="{dest}">Mở thiệp Tết · Open the Tết card</a></p></body></html>
 """)
-        ix=open(f"{ROOT}/t/chon.html").read().replace('content="https://thuongve.org/t/chon.html"','content="https://thuongve.org/t/"').replace('<script>location.replace("../tet.html"+location.hash)</script>','<script>var h=location.hash.slice(1);location.replace("../tet.html"+(/^[a-z0-9]{5,16}$/.test(h)?"#k="+h:location.hash))</script>')
+        ix=open(f"{ROOT}/t/chon").read().replace('content="https://thuongve.org/t/chon"','content="https://thuongve.org/t/"').replace('<script>location.replace("../tet"+location.hash)</script>','<script>var h=location.hash.slice(1);location.replace("../tet"+(/^[a-z0-9]{5,16}$/.test(h)?"#k="+h:location.hash))</script>')
         open(f"{ROOT}/t/index.html","w").write(ix)
-        await b.close();print("share pages t/chon.html, t/index.html")
+        await b.close();print("share pages t/chon, t/index.html")
 asyncio.run(main())
