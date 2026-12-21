@@ -312,6 +312,23 @@ html{overflow-x:clip}
 .dnav{display:flex;align-items:center;justify-content:center;gap:12px;margin:2px 0 8px;font:600 13px "Be Vietnam Pro",sans-serif;color:#5e4a3e}
 .dnav #dcl{font-weight:500;color:#8a6a4a}.dbar{width:140px;height:4px;border-radius:2px;background:#a8201a22;overflow:hidden}.dbar i{display:block;height:100%;background:#a8201a;border-radius:2px;transition:width .3s}
 @media (prefers-reduced-motion:reduce){.dc{transition:opacity .2s}.dhint svg{animation:none}}
+
+.dmore{background:none;border:0;padding:0;cursor:pointer;text-align:left}
+.dpop{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100%;height:100%;margin:0;inset:0}
+.dpop::backdrop{background:#1d1714b3;backdrop-filter:blur(3px)}
+.dpop[open]{display:grid;place-items:end center}
+@media (min-width:700px){.dpop[open]{place-items:center}}
+.dpw{position:relative;width:min(560px,100%);max-height:92vh;overflow:auto;background:#fffdf8;color:#1d1714;border-radius:18px 18px 0 0;display:flex;flex-direction:column;animation:dpin .35s cubic-bezier(.2,.8,.3,1);overscroll-behavior:contain}
+@media (min-width:700px){.dpw{border-radius:16px;max-height:88vh}}
+@keyframes dpin{from{transform:translateY(40px);opacity:0}}
+.dpx{position:absolute;right:12px;top:12px;z-index:3;width:38px;height:38px;border-radius:50%;border:0;background:#fffdf8e6;color:#1d1714;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 8px #0003}
+.dpp{height:auto;aspect-ratio:3/2}
+.dpb{padding:16px 22px 6px}.dpb h3{font:600 22px/1.25 "Playfair Display",Georgia,serif;margin:0 0 10px}
+.dpb p{font-size:15px;line-height:1.7;color:#3d322b;margin:0 0 12px}
+.dpsrc{font:600 13px "Be Vietnam Pro",sans-serif;color:#a8201a;text-decoration:none}
+.dpf{position:sticky;bottom:0;display:grid;grid-template-columns:1.4fr 1fr;gap:10px;padding:14px 22px 18px;background:linear-gradient(#fffdf800,#fffdf8 30%)}
+.dpf .btn{justify-content:center;white-space:nowrap;padding:12px 10px;font-size:14.5px}
+@media (prefers-reduced-motion:reduce){.dpw{animation:none}}
 </style>
 <style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
 .stage canvas.lxhide{opacity:0}
@@ -1427,11 +1444,11 @@ const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localSt
  const ALL=ACS.map(x=>{const d=DD[x.k]||{},cat=d.type==="family"?["child"]:d.type==="fund"?["fund"]:(d.cat&&d.cat.length?d.cat:["child"]);
   const nm=cap(d.nm||(d.n||"").replace(/^(Em|Bé|Bà|Cụ|Ông|Chị|Anh|Cô)\s+(?=[A-ZĐ])/,"")||x.w[en]);
   const pl=d.p||((d.m&&d.m[0]||"").split("·")[0].split(",").slice(1).join(",").trim())||"";
-  return{...x,cat,nm,pl,img:d.photo&&d.photo.u||"",ill:d.ph?`img/${d.ph}.svg`:"",by:d.photo&&d.photo.by||""}});
+  const full=(en?d.en:d.vi)||[];return{...x,cat,nm,pl,img:d.photo&&d.photo.u||"",ill:d.ph?`img/${d.ph}.svg`:"",by:d.photo&&d.photo.by||"",full:full[1]||x.x[en],src:d.u||(d.photo&&d.photo.from)||""}});
  const cats=["all",...Object.keys(CAT).filter(c=>ALL.some(x=>x.cat.includes(c)))];
  let f="all",i=0,L0=ALL;const W=n=>(n%L0.length+L0.length)%L0.length;
  const card=(x,j)=>`<article class="dc" data-j="${j}" data-k="${esc(x.k)}"><div class="dph">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.querySelector('.dsrc')?.remove();${x.ill?`this.onerror=null;this.src='${esc(x.ill)}'`:"this.remove()"}">`:x.ill?`<img src="${esc(x.ill)}" alt="">`:""}<span class="dtag dt-${CAT[x.cat[0]][2]}">${esc(CAT[x.cat[0]][en])}</span>${x.by&&x.img?`<span class="dsrc">${esc((en?"Photo: ":"Ảnh: ")+x.by)}</span>`:""}${x.pl?`<span class="dpl">📍 ${esc(x.pl)}</span>`:""}</div>
-<div class="din"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3><p>${esc(x.x[en])}</p><a class="dmore" href="./#s=${encodeURIComponent(x.id)}">${esc(en?"Read the whole story":"Đọc cả câu chuyện")} →</a>
+<div class="din"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3><p>${esc(x.x[en])}</p><button type="button" class="dmore" data-more="${esc(x.k)}">${esc(en?"Read the whole story":"Đọc cả câu chuyện")} →</button>
 <div class="dgo"><button type="button" class="btn red" data-ok="${esc(x.k)}">❤ ${esc(en?"Send my lì xì here":"Chọn lì xì về đây")}</button><small>${esc(en?`${fr0} will send it straight to their official account`:`${fr0} sẽ chuyển thẳng vào tài khoản chính thức`)}</small></div></div></article>`;
  let hint=1;try{hint=!localStorage.getItem("tv-swiped")}catch(e){}
  box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="dfl" role="group" aria-label="${en?"Filter":"Lọc"}">${cats.map(c=>`<button type="button" data-f="${c}" aria-pressed="${c===f}">${esc(c==="all"?(en?"All":"Tất cả"):CAT[c][en])}<i>${c==="all"?ALL.length:ALL.filter(x=>x.cat.includes(c)).length}</i></button>`).join("")}</div>
@@ -1449,7 +1466,15 @@ const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localSt
  const draw=()=>build();
  const go=d=>{i+=d;place();const h=$("dhint");if(h){h.classList.add("bye");setTimeout(()=>h.remove(),500);try{localStorage.setItem("tv-swiped","1")}catch(e){}}};
  draw();if(hint)setTimeout(()=>$("dhint")?.classList.add("bye"),5200);
- box.onclick=e=>{const fb=e.target.closest("[data-f]"),ar=e.target.closest(".dar"),ok=e.target.closest("[data-ok]");
+ const pop=x=>{let dl=$("dpop");if(!dl){dl=document.createElement("dialog");dl.id="dpop";dl.className="dpop";document.body.appendChild(dl);
+  dl.addEventListener("click",e=>{if(e.target===dl||e.target.closest("[data-x]"))dl.close()})}
+  const c=CAT[x.cat[0]];
+  dl.innerHTML=`<div class="dpw"><button type="button" class="dpx" data-x aria-label="${en?"Close":"Đóng"}">×</button><div class="dph dpp">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.querySelector('.dsrc')?.remove();${x.ill?`this.onerror=null;this.src='${esc(x.ill)}'`:"this.remove()"}">`:x.ill?`<img src="${esc(x.ill)}" alt="">`:""}<span class="dtag dt-${c[2]}">${esc(c[en])}</span>${x.by&&x.img?`<span class="dsrc">${esc((en?"Photo: ":"Ảnh: ")+x.by)}</span>`:""}${x.pl?`<span class="dpl">📍 ${esc(x.pl)}</span>`:""}</div>
+<div class="dpb"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3>${String(x.full).split(/\n+/).map(t=>`<p>${esc(t)}</p>`).join("")}${x.src?`<a class="dpsrc" href="${esc(x.src)}" target="_blank" rel="noopener">${esc(en?"Original source":"Nguồn bài gốc")} ↗</a>`:""}</div>
+<div class="dpf"><button type="button" class="btn red" data-ok="${esc(x.k)}">❤ ${esc(en?"Send my lì xì here":"Chọn lì xì về đây")}</button><button type="button" class="btn line" data-x>${esc(en?"Back to the list":"Xem người khác")}</button></div></div>`;
+  dl.querySelector("[data-ok]").onclick=()=>{dl.close();box.querySelector(`.dc [data-ok="${CSS.escape(x.k)}"]`)?.click()};
+  dl.showModal();dl.querySelector(".dpw").scrollTop=0};
+ box.onclick=e=>{const mo=e.target.closest("[data-more]");if(mo){const x=ALL.find(y=>y.k===mo.dataset.more);if(x)pop(x);return}const fb=e.target.closest("[data-f]"),ar=e.target.closest(".dar"),ok=e.target.closest("[data-ok]");
   if(fb){f=fb.dataset.f;L0=f==="all"?ALL:ALL.filter(x=>x.cat.includes(f));i=0;box.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===fb));draw();return}
   if(ar){go(+ar.dataset.d);return}
   if(dragd)return;{const oc=e.target.closest(".dc:not(.cur)");if(oc){let o=+oc.style.getPropertyValue("--o");if(o)go(o);return}}
