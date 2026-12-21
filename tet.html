@@ -277,18 +277,18 @@ textarea{min-height:96px;resize:vertical}
 @media(prefers-reduced-motion:reduce){.amb,.halo{display:none}.tilt{animation:none}.st{animation:none}#maker .hero h1 em{animation:none;clip-path:none}#maker .lead,.hl{animation:none;opacity:1}}
 
 /* the recipient's choice: a deck of story cards */
-.dfl{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:14px -16px 6px;padding:2px 16px}.dfl::-webkit-scrollbar{display:none}
+.dfl{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 6px}.dfl::-webkit-scrollbar{display:none}
 .dfl button{flex:none;font:500 13.5px var(--sans,"Be Vietnam Pro"),sans-serif;padding:7px 14px;border-radius:30px;border:1px solid #a8201a33;background:#fffaf2;color:#5e4a3e;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
 .dfl button i{font-style:normal;font-size:11.5px;opacity:.6}.dfl button[aria-pressed=true]{background:#a8201a;color:#fff4dc;border-color:#a8201a}
-.deck{position:relative;height:600px;margin:6px -16px 4px;overflow:hidden;touch-action:pan-y;outline:none;--dx:0px;--cw:min(330px,82vw)}
+.deck{position:relative;height:600px;margin:6px calc(50% - 50vw) 4px;overflow:hidden;touch-action:pan-y;outline:none;--dx:0px;--cw:min(330px,82vw);--gap:14px}
+@media (min-width:700px){.deck{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}}
+html{overflow-x:clip}
 .dcs{position:absolute;inset:0}
-.dc{position:absolute;top:8px;left:calc(50% - var(--cw)/2);width:var(--cw);height:570px;background:#fffdf8;color:#1d1714;border:1px solid #e9dcc6;border-radius:16px;overflow:hidden;box-shadow:0 26px 40px -22px #7a3a2099;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.8,.3,1);user-select:none;-webkit-user-select:none}
-.dc.cur{z-index:3;transform:translateX(var(--dx)) rotate(calc(var(--dx)/40*1deg))}
-.dc.nxt{z-index:2;transform:translateX(calc(100% + 14px + var(--dx))) rotate(4deg) scale(.93);filter:brightness(.95);cursor:pointer}
-.dc.prv{z-index:1;transform:translateX(calc(-100% - 14px + var(--dx))) rotate(-4deg) scale(.93);filter:brightness(.95);cursor:pointer}
+.dc{position:absolute;top:8px;left:calc(50% - var(--cw)/2);width:var(--cw);height:570px;background:#fffdf8;color:#1d1714;border:1px solid #e9dcc6;border-radius:16px;overflow:hidden;box-shadow:0 26px 40px -22px #7a3a2099;display:flex;flex-direction:column;user-select:none;-webkit-user-select:none;cursor:pointer;
+ transform:translateX(calc(var(--o,0)*(var(--cw) + var(--gap)) + var(--dx))) rotate(calc(var(--o,0)*3deg + var(--dr,0deg))) scale(calc(1 - var(--a,0)*.06));
+ filter:brightness(calc(1 - var(--a,0)*.04));opacity:1;transition:transform .55s cubic-bezier(.22,.9,.28,1),filter .55s,opacity .4s}
+.dc.cur{cursor:default}.dc.far{opacity:0;pointer-events:none}
 .deck.drag .dc{transition:none}
-.dc.inr{animation:dinr .4s cubic-bezier(.2,.8,.3,1)}.dc.inl{animation:dinl .4s cubic-bezier(.2,.8,.3,1)}
-@keyframes dinr{from{transform:translateX(60%) rotate(4deg) scale(.93);opacity:.6}}@keyframes dinl{from{transform:translateX(-60%) rotate(-4deg) scale(.93);opacity:.6}}
 .dph{position:relative;height:240px;flex:none;background:#efe6d6}.dph img{display:block;width:100%;height:100%;object-fit:cover;pointer-events:none}
 .dph::after{content:"";position:absolute;inset:auto 0 0;height:80px;background:linear-gradient(transparent,#0000005c);pointer-events:none}
 .dtag{position:absolute;left:12px;top:12px;font:700 10.5px "Be Vietnam Pro",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px;border-radius:20px;background:#fbe9e2;color:#a8201a;box-shadow:0 2px 6px #0002}
@@ -301,17 +301,17 @@ textarea{min-height:96px;resize:vertical}
 .din p{font-size:13.5px;line-height:1.55;color:#5e4a3e;margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .dmore{font:600 13px "Be Vietnam Pro",sans-serif;color:#a8201a;margin:8px 0 0;text-decoration:none}
 .dgo{margin-top:auto;display:grid;gap:6px}.dgo .btn{width:100%;justify-content:center;padding:13px;font-size:15px}.dgo small{text-align:center;font-size:11.5px;color:#8a6a4a}
-.dar{position:absolute;top:220px;z-index:5;width:42px;height:42px;border-radius:50%;background:#fffdf8;border:1px solid #e9dcc6;box-shadow:0 6px 14px -6px #0005;color:#a8201a;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.dar{position:absolute;top:220px;z-index:20;width:42px;height:42px;border-radius:50%;background:#fffdf8;border:1px solid #e9dcc6;box-shadow:0 6px 14px -6px #0005;color:#a8201a;font-size:22px;line-height:1;cursor:pointer;display:grid;place-items:center}
 .dar.l{left:max(6px,calc(50% - var(--cw)/2 - 21px))}.dar.r{right:max(6px,calc(50% - var(--cw)/2 - 21px))}
 .dar:hover{background:#a8201a;color:#fff}
-.dhint{position:absolute;left:50%;top:120px;z-index:6;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;transition:opacity .5s}
+.dhint{position:absolute;left:50%;top:120px;z-index:21;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;pointer-events:none;transition:opacity .5s}
 .dhint span{background:#1d1714d9;color:#fff;font:500 13px "Be Vietnam Pro",sans-serif;padding:8px 14px;border-radius:30px;white-space:nowrap}
 .dhint svg{width:50px;height:50px;filter:drop-shadow(0 4px 6px #0006);animation:dsw 1.6s ease-in-out infinite}
 .dhint.bye{opacity:0}
 @keyframes dsw{0%,100%{transform:translateX(-26px) rotate(-8deg)}50%{transform:translateX(26px) rotate(8deg)}}
 .dnav{display:flex;align-items:center;justify-content:center;gap:12px;margin:2px 0 8px;font:600 13px "Be Vietnam Pro",sans-serif;color:#5e4a3e}
 .dnav #dcl{font-weight:500;color:#8a6a4a}.dbar{width:140px;height:4px;border-radius:2px;background:#a8201a22;overflow:hidden}.dbar i{display:block;height:100%;background:#a8201a;border-radius:2px;transition:width .3s}
-@media (prefers-reduced-motion:reduce){.dc,.dc.inr,.dc.inl{animation:none;transition:none}.dhint svg{animation:none}}
+@media (prefers-reduced-motion:reduce){.dc{transition:opacity .2s}.dhint svg{animation:none}}
 </style>
 <style>.imgov{position:fixed;inset:0;z-index:99;background:#000c;display:grid;place-items:center;padding:16px}.imgov>div{max-width:420px;width:100%;text-align:center;color:#fff}.imgov img{width:100%;max-height:72vh;object-fit:contain;border-radius:8px;-webkit-touch-callout:default}.imgov p{margin:10px 0;font-size:15px}.imgov .btn{color:#fff;border-color:#fff}</style><style id="lxcss">
 .stage canvas.lxhide{opacity:0}
@@ -1430,24 +1430,29 @@ const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localSt
   return{...x,cat,nm,pl,img:d.photo&&d.photo.u||"",ill:d.ph?`img/${d.ph}.svg`:"",by:d.photo&&d.photo.by||""}});
  const cats=["all",...Object.keys(CAT).filter(c=>ALL.some(x=>x.cat.includes(c)))];
  let f="all",i=0,L0=ALL;const W=n=>(n%L0.length+L0.length)%L0.length;
- const card=(x,cl)=>`<article class="dc ${cl}" data-k="${esc(x.k)}"${cl==="cur"?"":' aria-hidden="true"'}><div class="dph">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" loading="lazy" onerror="this.parentNode.querySelector('.dsrc')?.remove();${x.ill?`this.onerror=null;this.src='${esc(x.ill)}'`:"this.remove()"}">`:x.ill?`<img src="${esc(x.ill)}" alt="">`:""}<span class="dtag dt-${CAT[x.cat[0]][2]}">${esc(CAT[x.cat[0]][en])}</span>${x.by&&x.img?`<span class="dsrc">${esc((en?"Photo: ":"Ảnh: ")+x.by)}</span>`:""}${x.pl?`<span class="dpl">📍 ${esc(x.pl)}</span>`:""}</div>
-<div class="din"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3><p>${esc(x.x[en])}</p><a class="dmore" href="./#s=${encodeURIComponent(x.id)}" target="_blank" rel="noopener">${esc(en?"Read the whole story":"Đọc cả câu chuyện")} ↗</a>
+ const card=(x,j)=>`<article class="dc" data-j="${j}" data-k="${esc(x.k)}"><div class="dph">${x.img?`<img src="${esc(x.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.querySelector('.dsrc')?.remove();${x.ill?`this.onerror=null;this.src='${esc(x.ill)}'`:"this.remove()"}">`:x.ill?`<img src="${esc(x.ill)}" alt="">`:""}<span class="dtag dt-${CAT[x.cat[0]][2]}">${esc(CAT[x.cat[0]][en])}</span>${x.by&&x.img?`<span class="dsrc">${esc((en?"Photo: ":"Ảnh: ")+x.by)}</span>`:""}${x.pl?`<span class="dpl">📍 ${esc(x.pl)}</span>`:""}</div>
+<div class="din"><div class="dnm">${esc(x.nm)}</div><h3>${esc(x.t[en])}</h3><p>${esc(x.x[en])}</p><a class="dmore" href="./#s=${encodeURIComponent(x.id)}">${esc(en?"Read the whole story":"Đọc cả câu chuyện")} →</a>
 <div class="dgo"><button type="button" class="btn red" data-ok="${esc(x.k)}">❤ ${esc(en?"Send my lì xì here":"Chọn lì xì về đây")}</button><small>${esc(en?`${fr0} will send it straight to their official account`:`${fr0} sẽ chuyển thẳng vào tài khoản chính thức`)}</small></div></div></article>`;
  let hint=1;try{hint=!localStorage.getItem("tv-swiped")}catch(e){}
  box.innerHTML=`<h2>${esc(z.pickh)}</h2><p class="meta">${esc(z.pickd)}</p><div class="dfl" role="group" aria-label="${en?"Filter":"Lọc"}">${cats.map(c=>`<button type="button" data-f="${c}" aria-pressed="${c===f}">${esc(c==="all"?(en?"All":"Tất cả"):CAT[c][en])}<i>${c==="all"?ALL.length:ALL.filter(x=>x.cat.includes(c)).length}</i></button>`).join("")}</div>
 <div class="deck" id="deck" tabindex="0" aria-roledescription="carousel"><div class="dcs" id="dcs"></div><button type="button" class="dar l" data-d="-1" aria-label="${en?"Previous person":"Người trước"}">‹</button><button type="button" class="dar r" data-d="1" aria-label="${en?"Next person":"Người tiếp theo"}">›</button>${hint?`<div class="dhint" id="dhint" aria-hidden="true"><span>‹ ${esc(en?"Swipe to see others":"Vuốt để xem người khác")} ›</span><svg viewBox="0 0 64 64"><path d="M26 58c-6-6-12-13-14-18-1-3 2-5 5-3l5 5V14a4 4 0 0 1 8 0v16a4 4 0 0 1 8 0v2a4 4 0 0 1 8 0v2a4 4 0 0 1 8 0v12c0 7-4 12-8 12z" fill="#fff" stroke="#1d1714" stroke-width="2.5" stroke-linejoin="round"/></svg></div>`:""}</div>
 <div class="dnav"><span id="dcn"></span><span class="dbar"><i id="dbi"></i></span><span id="dcl"></span></div>`;
  const dcs=$("dcs"),deck=$("deck");
- const draw=dir=>{if(!L0.length){dcs.innerHTML="";return}const n=L0.length;
-  dcs.innerHTML=(n>2?card(L0[W(i-1)],"prv"):"")+(n>1?card(L0[W(i+1)],"nxt"):"")+card(L0[W(i)],"cur"+(dir?` in${dir>0?"r":"l"}`:""));
-  $("dcn").textContent=`${W(i)+1} / ${n}`;$("dbi").style.width=(100*(W(i)+1)/n).toFixed(1)+"%";$("dcl").textContent=f==="all"?(en?"Everyone":"Tất cả"):CAT[f][en];
+ let cs=[];
+ const build=()=>{dcs.innerHTML=L0.map((x,j)=>card(x,j)).join("");cs=[...dcs.children];place()};
+ /* every card sits at its offset from the current one; moving only changes the offsets, so CSS animates it smoothly */
+ const place=()=>{const n=L0.length;cs.forEach((el,j)=>{let o=j-W(i);if(o>n/2)o-=n;if(o<-n/2)o+=n;if(n===2&&o===-1&&W(i)===0)o=1;const a=Math.abs(o);
+   el.style.setProperty("--o",o);el.style.setProperty("--a",Math.min(a,3));el.style.zIndex=String(10-a);el.classList.toggle("cur",o===0);el.classList.toggle("far",a>2);
+   if(o===0)el.removeAttribute("aria-hidden");else el.setAttribute("aria-hidden","true");el.inert=o!==0});
+  if(!n)return;$("dcn").textContent=`${W(i)+1} / ${n}`;$("dbi").style.width=(100*(W(i)+1)/n).toFixed(1)+"%";$("dcl").textContent=f==="all"?(en?"Everyone":"Tất cả"):CAT[f][en];
   deck.querySelectorAll(".dar").forEach(b=>b.hidden=n<2)};
- const go=d=>{i+=d;draw(d);const h=$("dhint");if(h){h.remove();try{localStorage.setItem("tv-swiped","1")}catch(e){}}};
- draw(0);if(hint)setTimeout(()=>$("dhint")?.classList.add("bye"),5200);
+ const draw=()=>build();
+ const go=d=>{i+=d;place();const h=$("dhint");if(h){h.classList.add("bye");setTimeout(()=>h.remove(),500);try{localStorage.setItem("tv-swiped","1")}catch(e){}}};
+ draw();if(hint)setTimeout(()=>$("dhint")?.classList.add("bye"),5200);
  box.onclick=e=>{const fb=e.target.closest("[data-f]"),ar=e.target.closest(".dar"),ok=e.target.closest("[data-ok]");
-  if(fb){f=fb.dataset.f;L0=f==="all"?ALL:ALL.filter(x=>x.cat.includes(f));i=0;box.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===fb));draw(0);return}
+  if(fb){f=fb.dataset.f;L0=f==="all"?ALL:ALL.filter(x=>x.cat.includes(f));i=0;box.querySelectorAll("[data-f]").forEach(b=>b.setAttribute("aria-pressed",b===fb));draw();return}
   if(ar){go(+ar.dataset.d);return}
-  if(e.target.closest(".dc.nxt")){go(1);return}if(e.target.closest(".dc.prv")){go(-1);return}
+  if(dragd)return;{const oc=e.target.closest(".dc:not(.cur)");if(oc){let o=+oc.style.getPropertyValue("--o");if(o)go(o);return}}
   if(ok){const k=ok.dataset.ok;try{localStorage.setItem(chosenKey(p.id),k)}catch(e){}
    if(SBON&&p.id)fetch(SBC.url+"/rest/v1/lixi",{method:"POST",headers:{...sbh,Prefer:"return=minimal,resolution=ignore-duplicates"},body:JSON.stringify({id:p.id,story:k})}).then(r=>{if(r.ok)$("autok")?.removeAttribute("hidden")}).catch(()=>{});
    chosenUI(p,k);box.scrollIntoView({behavior:"smooth",block:"start"})}};
@@ -1455,8 +1460,8 @@ const choose=p=>{const z=x2(),box=$("chz");if(!box)return;let k="";try{k=localSt
  /* swipe: sideways drags move the deck; once a touch is clearly sideways the page does not scroll */
  let sx=null,sy=0,lk=0,dx=0;
  deck.addEventListener("pointerdown",e=>{if(e.button>0||e.target.closest("a,button"))return;sx=e.clientX;sy=e.clientY;lk=0;dx=0});
- deck.addEventListener("pointermove",e=>{if(sx==null)return;const x=e.clientX-sx,y=e.clientY-sy;if(!lk&&(Math.abs(x)>6||Math.abs(y)>6))lk=Math.abs(x)>=Math.abs(y)*.8?1:2;if(lk===2){sx=null;return}if(lk===1){dx=x;deck.classList.add("drag");deck.style.setProperty("--dx",dx+"px")}});
- const end=()=>{if(sx==null)return;sx=null;deck.classList.remove("drag");deck.style.setProperty("--dx","0px");if(lk===1&&Math.abs(dx)>50)go(dx<0?1:-1);lk=0};
+ deck.addEventListener("pointermove",e=>{if(sx==null)return;const x=e.clientX-sx,y=e.clientY-sy;if(!lk&&(Math.abs(x)>6||Math.abs(y)>6))lk=Math.abs(x)>=Math.abs(y)*.8?1:2;if(lk===2){sx=null;return}if(lk===1){dx=x;deck.classList.add("drag");deck.style.setProperty("--dx",dx+"px");deck.style.setProperty("--dr",(dx/60).toFixed(2)+"deg")}});
+ let dragd=0;const end=()=>{if(sx==null)return;sx=null;dragd=lk===1&&Math.abs(dx)>6;setTimeout(()=>dragd=0,50);deck.classList.remove("drag");deck.style.setProperty("--dx","0px");deck.style.setProperty("--dr","0deg");if(lk===1&&Math.abs(dx)>50)go(dx<0?1:-1);lk=0};
  deck.addEventListener("pointerup",end);deck.addEventListener("pointercancel",end);deck.addEventListener("pointerleave",end);
  let tx=null,ty=0,tl=0;deck.addEventListener("touchstart",e=>{tx=e.touches[0].clientX;ty=e.touches[0].clientY;tl=0},{passive:true});
  deck.addEventListener("touchmove",e=>{if(tx==null)return;const t=e.touches[0],x=t.clientX-tx,y=t.clientY-ty;if(!tl&&(Math.abs(x)>5||Math.abs(y)>5))tl=Math.abs(x)>=Math.abs(y)*.8?1:2;if(tl===1&&e.cancelable)e.preventDefault()},{passive:false});
