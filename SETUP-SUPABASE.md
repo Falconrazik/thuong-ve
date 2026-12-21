@@ -67,3 +67,29 @@ once Brevo has it.
     in the Brevo list. If not, check Edge Functions → newsletter → Logs.
 19. To send the letter: Brevo → **Campaigns → Create an email campaign**, pick the list.
     Brevo adds the unsubscribe link for you.
+
+## D. Send the weekly letter every Saturday (about 10 minutes)
+Every Saturday at 7:00 Vietnam time, Supabase builds the letter from the newest
+episode in `data/stories.js` (its three families) and sends it to the Brevo list as a
+campaign. Each episode is sent once. If no new episode was added that week, nothing
+is sent, so add the new stories to the site before Saturday morning.
+
+20. Supabase → **Edge Functions → Deploy a new function → Via editor**. Name it
+    `weekly-letter`, paste `supabase/functions/weekly-letter/index.ts`,
+    **turn off "Verify JWT"**, Deploy. It uses the secrets you already have.
+21. Send yourself a test. In a terminal:
+    ```
+    curl -X POST "https://<your-project>.supabase.co/functions/v1/weekly-letter?test=you@email.com" \
+      -H "x-webhook-secret: <WEBHOOK_SECRET>"
+    ```
+    Use `?preview=1` instead to get the letter as a web page, and add `&lang=en` for English.
+22. Supabase → **SQL Editor**: open `supabase/weekly-letter-cron.sql`, put your
+    `WEBHOOK_SECRET` where it says `PASTE_WEBHOOK_SECRET`, run it. That creates the
+    log table and the Saturday schedule.
+23. To see past runs: `select * from cron.job_run_details order by start_time desc limit 5;`
+    Sent letters also show in Brevo → Campaigns.
+
+New illustrations need an email copy (email apps do not show SVG). After adding stories,
+run `python3 tools/build_mail_art.py` and commit `img/mail/`. Stories without one use the
+YouTube thumbnail.
+
