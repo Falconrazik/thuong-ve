@@ -595,7 +595,7 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 </div>
 
 </div>
-</section><div class="lx-route" aria-hidden="true"><div class="lx-fly"><i class="lx-mail"><svg viewBox="0 0 74 50"><path d="M5 5 L37 28 L69 5"/><rect x="52" y="30" width="14" height="14"/></svg></i><span data-vi="thương đang trên đường về…" data-en="love is on its way home…">thương đang trên đường về…</span></div></div><style id="lxcss">
+</section><div class="lx-route" aria-hidden="true"><div class="lx-fly"><i class="lx-mail"><svg viewBox="0 0 74 50"><path d="M5 5 L37 28 L69 5"/><rect x="52" y="30" width="14" height="14"/></svg></i><svg class="lx-bird" viewBox="0 0 48 48" aria-hidden="true"><path d="M25 27 C21.5 19.5 17 14.5 9.5 11.5 C13.5 17.5 16.5 22.5 19 28 Z" fill="#7d2414"/><path d="M2.5 34L16.5 28.2 C19 26.6 21 25.8 23 25.6 C26.5 17.5 31.5 11.5 42 7 C37 14.5 34 19.5 32.3 24.4 C35.4 23.3 38.2 23.4 40.6 25 C38.4 26.8 35.8 28.2 32.6 29.4 C28.6 31.2 24.3 32 20.2 32 L5 41 L15.4 30.8 Z" fill="#b8391f"/></svg><span data-vi="thương đang trên đường về…" data-en="love is on its way home…">thương đang trên đường về…</span></div></div><style id="lxcss">
 .lxs{--fg:#2a1512;--soft:#5e4a3e;--mut:#7a6455;--gold:#a8201a;--g1:#c8321f;--g2:#a8201a;--g3:#b8862e;--line:#a8201a33;--sh:#7a3a2055;--chip:#a8201a;--chipt:#fff4dc;--btn:#a8201a;--btnt:#fff4dc;--paper:#fffaf2;--ring:#f7efe2;
  position:relative;overflow:hidden;color:var(--fg);padding:clamp(48px,6vw,80px) max(20px,calc((100vw - 1200px)/2)) clamp(60px,9vw,130px);
  background:radial-gradient(ellipse 70% 45% at 50% 18%,#fffaf0 0,#fffaf000 100%),linear-gradient(#f6ecdc 0,#f1e4cf 55%,#f4f1ea 100%)}
@@ -700,6 +700,9 @@ h1{font-size:clamp(36px,5.6vw,64px);line-height:1.08;font-weight:700;max-width:1
 .lx-mail{display:block;width:74px;height:50px;border-radius:3px;transform:rotate(-12deg);box-shadow:0 10px 20px -6px #0006;background:repeating-linear-gradient(135deg,#c8321f 0 7px,#fffaf0 7px 14px,#2f5f8f 14px 21px,#fffaf0 21px 28px);position:relative;animation:lxfly 4s ease-in-out infinite}
 .lx-mail::before{content:"";position:absolute;inset:5px;background:#fffaf0}
 .lx-mail svg{position:absolute;inset:0;width:100%;height:100%}.lx-mail path{fill:none;stroke:#c8321f;stroke-width:1.2}.lx-mail rect{fill:#c8321f}
+.lx-bird{width:92px;height:92px;margin:-34px 0 0 -46px;transform:scaleX(-1) rotate(-8deg);filter:drop-shadow(0 8px 10px #7a2a1a33);animation:lxfly 4s ease-in-out infinite;position:relative;z-index:1}
+:root[data-theme=dark] .lx-bird path:last-child{fill:#e0553a}
+@media (max-width:900px){.lx-bird{width:54px;height:54px;margin:-20px 0 0 -28px}}
 .lx-fly span{font:400 clamp(22px,2.2vw,28px) "Water Brush",cursive;color:var(--rc);transform:rotate(-5deg)}
 @keyframes lxfly{0%,100%{translate:0 0}50%{translate:4px -6px}}
 @media (prefers-reduced-motion:reduce){.lx-mail{animation:none}}
@@ -1449,7 +1452,9 @@ const draw=()=>{const li=[...document.querySelectorAll(".lx-steps li")],sp=docum
  const v=li.map(x=>R(x.querySelector(".lx-v"))),m=R(sp),W=document.documentElement.clientWidth,y=v[0].y,e=v[3];
  let d=`M${v[0].l-Math.min(160,v[0].l-10)} ${y+30}`;v.forEach((p,i)=>{d+=` S${p.x-(p.r-p.l)*.35} ${y+(i%2?-34:34)} ${p.x} ${y}`});
  const yb=m.y+34,ry=(yb-y)/2,rx=Math.min(ry*.9,150),cx=Math.min(W-24-rx,e.r+150);
- d+=` C${e.x+(cx-e.x)*.45} ${y} ${cx-30} ${y} ${cx} ${y} A${rx} ${ry} 0 0 1 ${cx} ${yb} C${cx-260} ${yb} ${m.r+160} ${m.y+8} ${m.r+22} ${m.y+8}`;
+ d+=` C${e.x+(cx-e.x)*.45} ${y} ${cx-30} ${y} ${cx} ${y} A${rx} ${ry} 0 0 1 ${cx} ${yb}`;
+ {const x0=m.r+22,y0=m.y+8,xs=[...v].reverse().map(p=>p.x).filter(x=>x<cx-60&&x>x0+80),P=[[cx,yb]];xs.forEach((x,k)=>P.push([x,yb-(k+1)*(yb-y0)/(xs.length+1)+(k%2?-22:22)]));P.push([x0,y0]);
+  for(let k=0;k<P.length-1;k++){const a=P[k],b=P[k+1],pa=P[k-1],nb=P[k+2]||b,t=.5,c1=pa?[a[0]+(b[0]-pa[0])*t/3*1.0,a[1]+(b[1]-pa[1])*t/3]:[a[0]-(a[0]-b[0])*.45,a[1]],c2=[b[0]-(nb[0]-a[0])*t/3,b[1]-(nb[1]-a[1])*t/3];d+=` C${c1[0]} ${c1[1]} ${c2[0]} ${c2[1]} ${b[0]} ${b[1]}`}}
  sv.setAttribute("height",Math.ceil(yb+40));sv.innerHTML=`<path d="${d}"/>`};
 let q=0;const later=()=>{cancelAnimationFrame(q);q=requestAnimationFrame(draw)};
 addEventListener("load",later);addEventListener("resize",later);document.fonts&&document.fonts.ready.then(later);
