@@ -864,7 +864,7 @@ dialog .pic img{aspect-ratio:16/9}dialog figcaption{padding:0 clamp(18px,5vw,48p
 #count{color:var(--soft);min-height:44px;display:flex;align-items:center;gap:8px}#count button{border:0;background:none;color:var(--brick);text-decoration:underline;min-height:44px}
 #list{columns:3 320px;column-gap:24px}
 article{break-inside:avoid;margin-bottom:24px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}article .pic{margin:-24px -24px 0}article .pic img{border-radius:7px 7px 0 0}article figcaption{padding:0 24px}
-article .pic.art{aspect-ratio:400/220;overflow:hidden;background:#f3d89a}article .pic.art svg{display:block;width:100%;height:100%;border-radius:7px 7px 0 0}article .helpd{width:100%;min-width:0}
+article .helpd{width:100%;min-width:0}
 article small{font-size:14px;color:var(--soft)}article h3{font-size:21px;line-height:1.3}
 .hl{border-left:3px solid var(--sun);padding-left:16px;font-size:15px;line-height:1.55}.hl a{font-size:14px}
 .warn{font-size:15px;border-top:1px solid var(--line);padding-top:10px}
@@ -1117,7 +1117,7 @@ const list=()=>{
  $("chips").querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===S.c));
  const hit=L.filter(x=>(!S.k||x.k===S.k)&&(!S.c||x.c.includes(S.c))&&w.every(z=>norm([...x.n,...x.p,...x.d,...(x.h||[]),...x.c.flatMap(c=>[T.vi[c],T.en[c]])].join(" ")).includes(z)));
  $("count").innerHTML=(hit.length?t.cnt(hit.length):t.none)+(S.k||S.c||S.q?` <button type="button" id="clear">${t.clear}</button>`:"");
- $("list").innerHTML=hit.map(x=>`<article>${(x.ph&&pic(x.ph))||(ART[x.art]?`<figure class="pic art">${ART[x.art]}</figure>`:"")}<small>${esc(t["k_"+x.k])} · ${esc(x.p[i])}</small><h3>${esc(x.n[i])}</h3><p>${esc(x.d[i])}</p>${x.h?`<div class="hl"><p>${esc(x.h[i])}</p>${x.hu?out(x.hu,x.hs?x.hs[i]:t.src,"lnk"):""}</div>`:""}${x.w?`<p class="warn">${esc(x.w[i])}</p>`:""}${x.t?`<div class="tel"><a href="tel:+84${x.t.replace(/\D/g,"").slice(1)}">${esc(x.t)}</a><button type="button" data-tel="${esc(x.t)}">${t.copy}</button></div>`:""}${x.g?out(gm(x.g),t.map,"lnk"):""}<p class="st ${x.s}">${t[x.s==="call"&&!x.t?"readc":x.s]}</p><div class="acts">${out(x.u,t.visit,"btn")}</div><button type="button" class="helpd" data-help="${pk(x)}"><i class="hh" aria-hidden="true">♡</i><span>${t.did}</span></button></article>`).join("");
+ $("list").innerHTML=hit.map(x=>`<article>${x.ph?pic(x.ph):""}<small>${esc(t["k_"+x.k])} · ${esc(x.p[i])}</small><h3>${esc(x.n[i])}</h3><p>${esc(x.d[i])}</p>${x.h?`<div class="hl"><p>${esc(x.h[i])}</p>${x.hu?out(x.hu,x.hs?x.hs[i]:t.src,"lnk"):""}</div>`:""}${x.w?`<p class="warn">${esc(x.w[i])}</p>`:""}${x.t?`<div class="tel"><a href="tel:+84${x.t.replace(/\D/g,"").slice(1)}">${esc(x.t)}</a><button type="button" data-tel="${esc(x.t)}">${t.copy}</button></div>`:""}${x.g?out(gm(x.g),t.map,"lnk"):""}<p class="st ${x.s}">${t[x.s==="call"&&!x.t?"readc":x.s]}</p><div class="acts">${out(x.u,t.visit,"btn")}</div><button type="button" class="helpd" data-help="${pk(x)}"><i class="hh" aria-hidden="true">♡</i><span>${t.did}</span></button></article>`).join("");
 };
 const stories=()=>{
  const t=T[S.lang],i=I(),num=x=>x.toLocaleString(i?"en-US":"vi-VN"),fam=E.flatMap(e=>e.f.map(x=>({...x,e})));
