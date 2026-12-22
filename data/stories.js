@@ -2341,6 +2341,69 @@ window.TV_DATA={
    "ph": "il-te-te-tay-ninh"
   },
   {
+   "key": "s-snnc-tet-2027",
+   "type": "story",
+   "id": "snnc-tet-2027",
+   "cat": [
+    "animal"
+   ],
+   "art": "pets",
+   "n": "Tết no đủ cho hơn 1.400 chó mèo",
+   "m": [
+    "Hà Nội · Sân Nhà Nhiều Chó gửi Thương Về, 22/12/2026",
+    "Hà Nội · Sent to Thương Về by Sân Nhà Nhiều Chó, December 22, 2026"
+   ],
+   "u": "https://sannhanhieucho.com/",
+   "go": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san",
+   "vi": [
+    "Để hơn 1.400 bé ở Sân không đói trong những ngày Tết",
+    "Sân Nhà Nhiều Chó ở Hà Nội đang chăm hơn 1.400 chó mèo, phần đông là chó. Các bé từng bị bỏ rơi, bị thương hoặc được cứu khỏi lò mổ.\nNhững ngày Tết, hàng quán nghỉ bán, xe cộ ngừng chạy, nhiều người cũng về quê. Sân cần chuẩn bị đủ gạo, hạt và pate từ trước, để các bé vẫn có bữa ăn đều đặn khi mọi thứ tạm dừng.\nSân cũng đang cần trả chi phí thú y: thuốc và dụng cụ để chữa cho các bé bị bệnh, cùng tiền dịch vụ của các phòng khám thú y đã đồng hành cứu hộ, điều trị cho các bé.\nNgoài chuyển khoản, bạn có thể đặt mua thức ăn và gửi thẳng đến Sân, đến làm tình nguyện cùng mọi người, hoặc nhận nuôi một bé. Sân nhận mọi hình thức giúp đỡ.",
+    "Thức ăn cho những ngày Tết (gạo, hạt, pate) và chi phí thú y: thuốc, dụng cụ và tiền phòng khám."
+   ],
+   "en": [
+    "So 1,400+ dogs and cats don't go hungry over Tết",
+    "Sân Nhà Nhiều Chó in Hà Nội cares for more than 1,400 dogs and cats, most of them dogs. They were abandoned, injured or saved from slaughter.\nOver Tết, shops close, deliveries stop and many people head home to their families. The center needs rice, kibble and wet food stocked in advance so the animals keep eating regularly while everything pauses.\nIt also has vet bills to pay: medicine and equipment to treat sick animals, and fees owed to the partner clinics that helped rescue and treat them.\nBesides a bank transfer, you can order food and have it delivered straight to the center, volunteer there in person, or adopt. The center welcomes every kind of help.",
+    "Food for the Tết holiday (rice, kibble, wet food) and vet costs: medicine, equipment and clinic fees."
+   ],
+   "w": [
+    "Muốn gửi đồ, làm tình nguyện hay nhận nuôi, xem hướng dẫn trên trang của Sân hoặc gọi hotline 0988 015 445.",
+    "To send supplies, volunteer or adopt, see the center's website or call its hotline, 0988 015 445."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
+    "r": [
+     "trung tâm cứu hộ đang chăm các bé",
+     "the rescue center caring for the animals"
+    ],
+    "n": "1060402678",
+    "b": "Vietcombank",
+    "memo": [
+     "CUUHOCHOMEO",
+     "CUUHOCHOMEO"
+    ],
+    "src": [
+     "Sân Nhà Nhiều Chó gửi trực tiếp cho Thương Về ngày 22/12/2026, trùng với trang quyên góp chính thức của Sân.",
+     "Sent directly to Thương Về by Sân Nhà Nhiều Chó on December 22, 2026; matches the center's official donate page."
+    ],
+    "u": "https://sannhanhieucho.com/minh-muon-quyen-gop-tien-va-vat-pham-duy-tri-hoat-dong-cuu-tro-cua-san"
+   },
+   "tet": {
+    "sl": "s-snnc-tet-2027",
+    "w": [
+     "hơn 1.400 chó mèo ở Sân Nhà Nhiều Chó",
+     "1,400+ dogs and cats at Sân Nhà Nhiều Chó"
+    ]
+   },
+   "date": "2026-12-22",
+   "checked": "2026-12-22",
+   "photo": {
+    "u": "https://thuongve.org/img/snnc/tet-bua-an.jpg",
+    "by": "Sân Nhà Nhiều Chó (ảnh Sân gửi Thương Về)",
+    "from": "https://sannhanhieucho.com/"
+   }
+  },
+  {
    "key": "s-snnc-mai-am-tam-thoi",
    "type": "story",
    "id": "snnc-mai-am-tam-thoi",
