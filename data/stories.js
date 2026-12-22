@@ -1781,48 +1781,6 @@ window.TV_DATA={
    }
   },
   {
-   "key": "s-luong-thi-ngoc-bich",
-   "type": "story",
-   "id": "luong-thi-ngoc-bich",
-   "cat": [
-    "vendor",
-    "elder"
-   ],
-   "art": "pole",
-   "n": "Bà cháu Ngọc Bích",
-   "m": [
-    "Sầm Sơn, Thanh Hóa · VnExpress, 5/8/2026",
-    "Sầm Sơn, Thanh Hóa · VnExpress, August 5, 2026"
-   ],
-   "u": "https://vnexpress.net/mon-qua-cua-nhung-nguoi-dung-cho-co-be-mo-coi-ban-rau-5105158.html",
-   "vi": [
-    "Cô bé bán rau cùng bà đã được giúp",
-    "Lường Thị Ngọc Bích 14 tuổi mồ côi, cùng bà ngoại Cao Thị Nguyệt 74 tuổi bán trứng và măng ở Sầm Sơn, Thanh Hóa.\nSau khi câu chuyện được đăng, nhiều người đã gửi giúp khoảng 40 triệu đồng, kèm một chiếc xe đạp và bàn học cho Bích. Thương Về giữ câu chuyện ở đây như một lời cảm ơn những người đã cho đi.\nBà cháu vẫn bán hàng ở chợ như trước, nhưng giờ Bích có xe đạp đi học và một góc học tập của riêng mình. Đó là món quà của những người không quen biết.",
-    "Đã được giúp, không cần gửi thêm."
-   ],
-   "en": [
-    "The girl who sells vegetables with her grandmother has been helped",
-    "Lường Thị Ngọc Bích, 14 and orphaned, sells eggs and bamboo shoots with her grandmother Cao Thị Nguyệt, 74, in Sầm Sơn, Thanh Hóa.\nAfter the story ran, readers sent about 40 million đồng, plus a bicycle and a study desk. Thương Về keeps it here as a thank-you to those who gave.\nThey still sell at the market, but Bích now has a bicycle for school and a desk of her own, gifts from strangers.",
-    "Already helped; no need to send more."
-   ],
-   "ph": "il-luong-thi-ngoc-bich",
-   "province": "Thanh Hóa",
-   "account": {
-    "no": [
-     "Câu chuyện đã khép lại: Bích đã nhận được giúp đỡ. Đọc bài gốc: ",
-     "This story is complete: Bích has been helped. Read the original: "
-    ]
-   },
-   "done": 1,
-   "date": "2026-08-05",
-   "checked": "2026-12-19",
-   "photo": {
-    "u": "https://vcdn1-giadinh.vnecdn.net/2026/08/04/5e43cf0d92157-1785834654-1798-1785851902.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rmC8F0ASG563Tjcm-k5keA",
-    "by": "báo VnExpress",
-    "from": "https://vnexpress.net/mon-qua-cua-nhung-nguoi-dung-cho-co-be-mo-coi-ban-rau-5105158.html"
-   }
-  },
-  {
    "key": "s-vu-thi-loan",
    "type": "story",
    "id": "vu-thi-loan",
