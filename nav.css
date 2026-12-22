@@ -52,3 +52,26 @@ html.theming,html.theming *{transition:background-color .45s ease,color .45s eas
  .tvn-logo svg,#theme,#theme svg{transition:none}
  html.theming,html.theming *{transition:none!important}
 }
+
+/* "Cách giúp" dropdown: Nơi ủng hộ + Dự án cộng đồng */
+.tvn-dd{position:relative}
+.tvn-dt{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0;border:0;background:none;color:inherit;font:500 15px "Be Vietnam Pro",system-ui,sans-serif;letter-spacing:.04em;text-transform:uppercase;white-space:nowrap;cursor:pointer}
+.tvn-dt svg{transition:transform .25s}
+.tvn-dd.on .tvn-dt svg{transform:rotate(180deg)}
+.tvn-dt:hover span{text-decoration:underline;text-underline-offset:6px}
+.tvn-dm{position:absolute;top:100%;left:-16px;z-index:40;display:none;min-width:340px;padding:8px;background:var(--bg);border:1.5px solid var(--ink);box-shadow:6px 6px 0 color-mix(in srgb,var(--ink) 12%,transparent)}
+.tvn-dd.on .tvn-dm{display:block}
+.tvn-dm a{display:block;padding:10px 12px;color:inherit;text-decoration:none;border-radius:4px}
+.tvn-dm a:hover,.tvn-dm a:focus-visible{background:color-mix(in srgb,var(--tvn-acc) 9%,transparent)}
+.tvn-dm b{display:block;font-size:15px;font-weight:600}
+.tvn-dm small{display:block;font-size:13px;line-height:1.45;opacity:.72}
+@media (min-width:861px) and (max-width:1760px){.tvn-dt{font-size:13.5px;letter-spacing:.03em}}
+@media (hover:hover) and (min-width:861px){.tvn-dd:hover .tvn-dm{display:block}.tvn-dd:hover .tvn-dt svg{transform:rotate(180deg)}}
+@media (max-width:860px){
+ .tvn-dd{display:none}
+ .tvn-in.open>.tvn-dd{display:block;order:5;width:100%;border-top:1px solid color-mix(in srgb,var(--ink) 15%,transparent)}
+ .tvn-in.open .tvn-dt{width:100%;min-height:44px;cursor:default;opacity:.6;font-size:13px}
+ .tvn-in.open .tvn-dt svg{display:none}
+ .tvn-in.open .tvn-dm{position:static;display:block;min-width:0;padding:0 0 8px;border:0;box-shadow:none;background:none}
+ .tvn-in.open .tvn-dm a{padding:10px 0 10px 16px;border-left:2px solid var(--tvn-acc);margin-bottom:4px;border-radius:0}
+}

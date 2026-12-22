@@ -33,6 +33,15 @@
   addEventListener("keydown", (e) => { if (e.key === "Escape" && nav.classList.contains("open")) { open(false); menu?.focus(); } });
   matchMedia("(min-width:861px)").addEventListener("change", (e) => e.matches && open(false));
 
+  /* "Cách giúp" dropdown: click or keyboard on desktop; on phones the menu shows both links */
+  const dd = nav.querySelector(".tvn-dd"), dt = dd?.querySelector(".tvn-dt");
+  const ddSet = (o) => { dd?.classList.toggle("on", o); dt?.setAttribute("aria-expanded", String(o)); };
+  dt?.addEventListener("click", () => { if (matchMedia("(min-width:861px)").matches) ddSet(!dd.classList.contains("on")); });
+  dd?.addEventListener("click", (e) => { if (e.target.closest(".tvn-dm a")) ddSet(false); });
+  document.addEventListener("click", (e) => { if (dd && !dd.contains(e.target)) ddSet(false); });
+  addEventListener("keydown", (e) => { if (e.key === "Escape" && dd?.classList.contains("on")) { ddSet(false); dt.focus(); } });
+  dd?.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget)) ddSet(false); });
+
   new MutationObserver(label).observe(R, { attributes: true, attributeFilter: ["lang"] });
   label();
 })();
