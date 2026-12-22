@@ -2369,7 +2369,7 @@ window.TV_DATA={
     "Muốn gửi đồ, làm tình nguyện hay nhận nuôi, xem hướng dẫn trên trang của Sân hoặc gọi hotline 0988 015 445.",
     "To send supplies, volunteer or adopt, see the center's website or call its hotline, 0988 015 445."
    ],
-   "ph": "snnc-tet-2027",
+   "ph": "il-snnc-tet-2027",
    "province": "Hà Nội",
    "account": {
     "h": "Trung Tâm Cứu Hộ Chó Mèo Sân Nhà Nhiều Chó",
@@ -3309,6 +3309,13 @@ window.TV_DATA={
   "il-te-te-cuc-phuong-6-2026": [
    "những vòng vảy tê tê cuộn tròn trong sương xanh",
    "pangolin scales curled in green mist",
+   "",
+   "IL",
+   ""
+  ],
+  "il-snnc-tet-2027": [
+   "giờ ăn của các bé ở Sân Nhà Nhiều Chó",
+   "mealtime at Sân Nhà Nhiều Chó",
    "",
    "IL",
    ""
