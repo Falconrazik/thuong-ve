@@ -2,7 +2,7 @@
    Edit this file to add, update or retire a story, then run:  python3 tools/check_stories.py && python3 tools/build_tet.py
    Field guide: see STORIES.md */
 window.TV_DATA={
- "updated": "2026-12-19",
+ "updated": "2026-12-23",
  "episodes": [
   {
    "n": 217,
@@ -152,6 +152,209 @@ window.TV_DATA={
    }
   },
   {
+   "key": "s-nguyen-phuong-linh",
+   "type": "story",
+   "id": "nguyen-phuong-linh",
+   "cat": [
+    "child"
+   ],
+   "art": "ward",
+   "n": "Bé Nguyễn Phương Linh",
+   "m": [
+    "Hà Nội · VTC News, mã hồ sơ 26053, 21/12/2026",
+    "Hà Nội · VTC News, case 26053, December 21, 2026"
+   ],
+   "u": "https://vtcnews.vn/con-gai-mac-u-nao-khong-con-goi-duoc-tieng-me-me-don-than-can-tien-chay-chua-ar1058203.html",
+   "vi": [
+    "Cô bé u não không còn gọi được tiếng mẹ",
+    "Tháng 5/2025, vừa thi xong học kỳ 2, Phương Linh bắt đầu đau đầu dữ dội, buồn nôn và ngủ li bì. Em được mổ cấp cứu ở Bệnh viện Bạch Mai và điều trị tích cực 21 ngày; kết quả sinh thiết ở Bệnh viện K cho thấy em có khối u não ác tính, kèm giãn não thất. Giờ em không còn nói được nữa, và đang bước vào đợt hóa trị kết hợp xạ trị đầu tiên.\nMẹ em, chị Nguyễn Thị Giang sinh năm 1989, ly hôn năm 2016 khi đứa con thứ hai mới ba tháng tuổi; cũng năm ấy mẹ ruột chị qua đời. Chị đưa hai con về sống với người cha già, nay đã 70 tuổi, và nhận may gia công, mỗi tháng được khoảng 7 triệu đồng. Từ ngày con bệnh, chị phải nghỉ làm nhiều ngày để ở viện. Ngoài viện phí còn tiền thuốc ngoài danh mục bảo hiểm, tiền đi lại, ăn ở; số nợ vay người thân, họ hàng, người quen đã gần 200 triệu đồng.\nChị Giang kể có lúc không biết lấy đâu ra tiền cho đợt điều trị tiếp theo. Điều chị mong nhất là con không phải dừng điều trị giữa chừng.",
+    "Chi phí hóa trị, xạ trị và tiền thuốc ngoài bảo hiểm để Linh được chữa tiếp."
+   ],
+   "en": [
+    "A girl with a brain tumour who can no longer say \"Mum\"",
+    "In May 2025, just after her end-of-term exams, Phương Linh began having violent headaches, nausea and long spells of heavy sleep. She had emergency surgery at Bạch Mai Hospital and 21 days of intensive care; a biopsy at K Hospital showed a malignant brain tumour with enlarged ventricles. She can no longer speak, and is starting her first round of combined chemotherapy and radiotherapy.\nHer mother, Nguyễn Thị Giang, born in 1989, divorced in 2016 when her second child was three months old; her own mother died the same year. She took the two children home to live with her father, now 70, and took in piecework sewing for about 7 million đồng a month. Since her daughter fell ill she has missed many days of work to stay at the hospital. Beyond the hospital fees there are medicines insurance does not cover, travel and living costs, and she now owes relatives and friends nearly 200 million đồng.\nShe says there are times she does not know where the money for the next round will come from. What she hopes for most is that her daughter's treatment will not have to stop halfway.",
+    "Chemotherapy, radiotherapy and uninsured medicines so Linh can keep being treated."
+   ],
+   "province": "Hà Nội",
+   "account": {
+    "no": [
+     "Chuyển khoản qua báo VTC News: Vietcombank, chi nhánh Hà Nội, số tài khoản 1053494442, nội dung \"Giúp đỡ 26053\". Bài không ghi tên chủ tài khoản, nên hãy mở bài gốc để đối chiếu trước khi chuyển. Đường dây nóng của báo: ",
+     "Give through VTC News: Vietcombank, Hà Nội branch, account 1053494442, note \"Giúp đỡ 26053\". The article does not name the account holder, so open the original to check before sending. The paper's hotline: "
+    ],
+    "tel": "0855911911"
+   },
+   "tet": {
+    "sl": "s-nguyen-phuong-linh",
+    "w": [
+     "bé Nguyễn Phương Linh ở Hà Nội",
+     "Nguyễn Phương Linh in Hà Nội"
+    ]
+   },
+   "date": "2026-12-21",
+   "checked": "2026-12-21",
+   "ph": "il-nguyen-phuong-linh",
+   "photo": {
+    "u": "https://cdn-i.vtcnews.vn/resize/1200x900/upload/2026/12/17/phuong-linh-u-nao-18193356.jpg",
+    "by": "Báo VTC News",
+    "from": "https://vtcnews.vn/con-gai-mac-u-nao-khong-con-goi-duoc-tieng-me-me-don-than-can-tien-chay-chua-ar1058203.html"
+   }
+  },
+  {
+   "key": "s-tet-nhan-ai-gia-lai-260210",
+   "type": "story",
+   "id": "tet-nhan-ai-gia-lai-260210",
+   "cat": [
+    "child"
+   ],
+   "art": "night",
+   "n": "Hai người mẹ nơi biên giới Gia Lai",
+   "m": [
+    "Gia Lai · Dân trí, Tết Nhân ái 2027, mã số 260210, 17/12/2026",
+    "Gia Lai · Dân trí, Tết Nhân ái 2027, case 260210, December 17, 2026"
+   ],
+   "u": "https://dantri.com.vn/tam-long-nhan-ai/nhung-nguoi-me-thuc-trang-om-con-bao-benh-va-uoc-mo-tet-noi-phen-dau-20261210090646621.htm",
+   "vi": [
+    "Những người mẹ thức trắng bên con bạo bệnh",
+    "Puih Đức 10 tuổi. Đang học lớp 3 thì em sốt cao, co giật; bệnh viện tỉnh chẩn đoán xuất huyết não, lên TP.HCM em được xác định viêm não tự miễn, để lại di chứng liệt toàn thân. Sau ba tuần điều trị, gia đình đưa em về căn nhà nhỏ giữa vườn điều. Mẹ em, chị Puih H'Sing 27 tuổi, cho con ăn cháo, uống sữa bằng xilanh và thức trắng xoa bóp mỗi lần con co cứng, đau đớn. Bố em, anh Rơ Châm Hành, đi làm thuê khắp nơi; nhà không còn tài sản gì đáng giá.\nỞ một gia đình khác, bé Rơ Châm Hữu 4 tuổi mắc lao phổi và hở van tim. Gần một tuổi em đã có dấu hiệu bất thường; bố mẹ gom góp, vay người thân đưa em lên TP.HCM mới biết bệnh. Em còi cọc, sức đề kháng yếu, những đêm trở trời khó thở và quấy khóc, mẹ em, chị Rơ Châm H'lút, lại ôm con thức đến sáng. Bố em, anh Siu Hanh, làm công nhân cạo mủ cao su; chị không lên nương được vì phải ở nhà chăm con.\nHai người mẹ cùng một mong ước: có thêm tiền mua thuốc cho con bớt đau, và Tết này cả nhà được quây quần bên một bữa cơm ấm, các con có quần áo mới.",
+    "Tiền thuốc cho hai bé và quà Tết cho các gia đình nơi biên giới. Báo nhận ủng hộ đến 30/1/2027."
+   ],
+   "en": [
+    "Mothers who stay awake all night beside their very sick children",
+    "Puih Đức is 10. In third grade he had a high fever and seizures; the provincial hospital found bleeding on the brain, and in Ho Chi Minh City doctors diagnosed autoimmune encephalitis, which left him paralysed. After three weeks of treatment the family brought him home to their small house in a cashew orchard. His mother, Puih H'Sing, 27, feeds him porridge and milk by syringe and stays up all night massaging him when his body stiffens in pain. His father, Rơ Châm Hành, takes labouring work wherever he can; the family has nothing of value left.\nIn another family, Rơ Châm Hữu, 4, has pulmonary tuberculosis and a leaking heart valve. He showed signs of illness before he was one; his parents scraped money together and borrowed from relatives to take him to Ho Chi Minh City, where the illnesses were found. He is small and frail, and on nights when the weather turns he struggles to breathe and cries, and his mother, Rơ Châm H'lút, holds him until morning. His father, Siu Hanh, taps rubber; she cannot work the fields because she must stay home with him.\nBoth mothers hope for the same things: enough for medicine to ease their children's pain, and a warm Tết meal together, with new clothes for the children.",
+    "Medicine for the two children and Tết gifts for border families. The paper accepts gifts until January 30, 2027."
+   ],
+   "province": "Gia Lai",
+   "account": {
+    "no": [
+     "Bài báo không công bố số tài khoản. Hỏi cách gửi qua đường dây nóng của báo Dân trí và đọc mã số 260210: ",
+     "The article lists no bank account. Ask Dân trí's hotline how to give, quoting case number 260210: "
+    ],
+    "tel": "0973567567"
+   },
+   "tet": {
+    "sl": "s-tet-nhan-ai-gia-lai-260210",
+    "w": [
+     "hai bé Puih Đức và Rơ Châm Hữu ở Gia Lai",
+     "Puih Đức and Rơ Châm Hữu in Gia Lai"
+    ]
+   },
+   "date": "2026-12-17",
+   "checked": "2026-12-21",
+   "ph": "il-tet-nhan-ai-gia-lai-260210",
+   "photo": {
+    "u": "https://cdnphoto.dantri.com.vn/aLC_v0pl_Sq6jKCZyTDLJWVFmiI=/zoom/1200_630/2026/12/10/img2897-cropped-1796866923547.jpg",
+    "by": "Báo Dân trí",
+    "from": "https://dantri.com.vn/tam-long-nhan-ai/nhung-nguoi-me-thuc-trang-om-con-bao-benh-va-uoc-mo-tet-noi-phen-dau-20261210090646621.htm"
+   }
+  },
+  {
+   "key": "s-nguyen-duc-ba",
+   "type": "story",
+   "id": "nguyen-duc-ba",
+   "cat": [
+    "child"
+   ],
+   "art": "ward",
+   "n": "Ông Nguyễn Đức Ba và gia đình",
+   "m": [
+    "56 tuổi, Quảng Trị · Thanh Niên, 15/12/2026",
+    "56, Quảng Trị · Thanh Niên, December 15, 2026"
+   ],
+   "u": "https://thanhnien.vn/xin-giup-do-mot-gia-dinh-lam-canh-ngat-ngheo-vi-benh-tat-185261214190528818.htm",
+   "vi": [
+    "Người cha ung thư giai đoạn cuối và người con nằm liệt từ nhỏ",
+    "Đầu tháng 10, ông Nguyễn Đức Ba, 56 tuổi, đi khám vì đau lưng thì biết mình bị ung thư phổi giai đoạn cuối, đã di căn đến gan, xương và tim. Con trai đầu của ông, anh Nguyễn Đức Rin 31 tuổi, bị di chứng chất độc da cam, nằm liệt từ nhỏ, không tự đi lại hay vệ sinh cá nhân được. Giờ trong nhà có hai người không thể tự đứng dậy.\nTrước đây ông Ba lái xe công nông nhận việc theo yêu cầu và là lao động chính của gia đình. Từ ngày ông đổ bệnh, nguồn thu ấy không còn. Vợ ông, bà Hoàng Thị Hà 53 tuổi, cũng mang bệnh tuyến giáp, thoái hóa đốt sống cổ và men gan cao, nhưng vẫn một mình đỡ chồng, chăm con, lo từng bữa ăn; ruộng đồng gần như bỏ dở. Gia đình đang nợ gần 100 triệu đồng, trong đó có những khoản vay để chữa bệnh cho ông, và khoản chi nào cũng phải chắt chiu từng đồng.\nNgười con trai thứ hai chưa có việc làm, cô con gái út đang học lớp 12. Điều cả nhà mong là ông được tiếp tục điều trị, anh Rin được chăm sóc chu đáo, và em út không phải bỏ dở việc học.",
+    "Tiền chữa bệnh cho ông Ba, chi phí chăm sóc anh Rin và tiền học cho cô con gái út."
+   ],
+   "en": [
+    "A father with late-stage cancer and a son paralysed since childhood",
+    "In early October, Nguyễn Đức Ba, 56, went to a doctor about back pain and learned he had late-stage lung cancer that had spread to his liver, bones and heart. His eldest son, Nguyễn Đức Rin, 31, lives with the effects of Agent Orange and has been bedridden since childhood, unable to move or wash himself. Now there are two people in the house who cannot get up on their own.\nMr. Ba used to drive a small farm truck, taking jobs as they came, and was the family's main earner. Since he fell ill that income is gone. His wife, Hoàng Thị Hà, 53, has thyroid disease, worn neck vertebrae and high liver enzymes, yet she alone lifts her husband, cares for her son and makes every meal; the fields are all but abandoned. The family owes nearly 100 million đồng, including loans for his treatment, and every expense is counted carefully.\nTheir second son has no job yet, and their youngest daughter is in 12th grade. What the family hopes for is that Mr. Ba can keep being treated, Rin can be properly cared for, and the youngest can finish school.",
+    "Treatment for Mr. Ba, care for Rin, and school costs for the youngest daughter."
+   ],
+   "province": "Quảng Trị",
+   "account": {
+    "h": "Báo Thanh Niên",
+    "r": [
+     "tài khoản của báo; báo chuyển lại cho gia đình",
+     "the newspaper's account; it passes gifts on"
+    ],
+    "n": "6868866868",
+    "b": "Vietcombank",
+    "memo": [
+     "Giúp đỡ ông Nguyễn Đức Ba",
+     "Giúp đỡ ông Nguyễn Đức Ba"
+    ],
+    "src": [
+     "Số tài khoản in cuối bài báo Thanh Niên (Vietcombank, chi nhánh Tân Định). Báo còn nhận qua Eximbank và MB, xem bài gốc.",
+     "Copied from the end of the Thanh Niên article (Vietcombank, Tân Định branch). The paper also lists Eximbank and MB accounts; see the original."
+    ],
+    "u": "https://thanhnien.vn/xin-giup-do-mot-gia-dinh-lam-canh-ngat-ngheo-vi-benh-tat-185261214190528818.htm"
+   },
+   "tet": {
+    "sl": "s-nguyen-duc-ba",
+    "w": [
+     "gia đình ông Nguyễn Đức Ba ở Quảng Trị",
+     "Nguyễn Đức Ba's family in Quảng Trị"
+    ]
+   },
+   "date": "2026-12-15",
+   "checked": "2026-12-21",
+   "ph": "il-nguyen-duc-ba",
+   "photo": {
+    "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/12/14/tnw-la-lanh-3-1797249399388408157886-320-0-1920-2560-crop-17972495118911683788806.jpg",
+    "by": "Báo Thanh Niên",
+    "from": "https://thanhnien.vn/xin-giup-do-mot-gia-dinh-lam-canh-ngat-ngheo-vi-benh-tat-185261214190528818.htm"
+   }
+  },
+  {
+   "key": "s-hoang-linh-dan",
+   "type": "story",
+   "id": "hoang-linh-dan",
+   "cat": [
+    "child"
+   ],
+   "art": "meal",
+   "n": "Bé Hoàng Linh Đan và bà nội",
+   "m": [
+    "3 tuổi, Nghệ An · VTC News, mã hồ sơ 26052, 14/12/2026",
+    "3, Nghệ An · VTC News, case 26052, December 14, 2026"
+   ],
+   "u": "https://vtcnews.vn/ba-noi-xin-tung-suat-com-tu-thien-danh-tien-chua-ung-thu-cho-chau-gai-3-tuoi-ar1056584.html",
+   "vi": [
+    "Bà nội xin từng suất cơm từ thiện để dành tiền chữa bệnh cho cháu",
+    "Linh Đan mới lên 3 đã phải chống chọi với khối u não ác tính. Tháng 11/2024, em được chuyển từ Bệnh viện Nhi tỉnh Nghệ An ra Bệnh viện Nhi Trung ương, và tháng 12 năm ấy mổ lần hai để lấy mẫu sinh thiết. Từ đó em đã qua 16 đợt truyền hóa chất ở Bệnh viện Nhi Trung ương và 31 lần xạ trị tại khoa Nhi, Bệnh viện Trung ương Huế. Giờ bệnh lại có dấu hiệu tái phát, mà em còn quá nhỏ để nói được mình đau ở đâu, hay hiểu vì sao cứ phải vào viện mãi.\nNhững ngày ở viện, bà nội Nguyễn Thị Minh gần như không rời cháu: lo từng bữa ăn, giấc ngủ, theo dõi cháu sau mỗi đợt hóa chất. Có những hôm khó quá, bà phải xin từng suất cơm từ thiện để hai bà cháu có cái ăn. Mẹ em, chị Yến, vừa sinh em bé thứ hai nên ít vào viện được; bố em, anh Hoàng Đức Chung, làm lao động tự do, thu nhập bấp bênh, vừa lo sinh hoạt vừa trả nợ.\nHai năm qua, gia đình đã chi khoảng 400 triệu đồng: bán hết khoản tích lũy, vay người thân và bạn bè. Có khoản vay đã đến hạn, nhiều người thân cũng không còn sức giúp thêm. Cả nhà chỉ mong có tiền để Đan được chữa tiếp.",
+    "Chi phí để Đan tiếp tục điều trị khối u não."
+   ],
+   "en": [
+    "A grandmother who asks for charity meals to save money for her granddaughter's treatment",
+    "Linh Đan is only 3 and is fighting a malignant brain tumour. In November 2024 she was moved from Nghệ An Children's Hospital to the National Children's Hospital, and that December she had a second operation for a biopsy. Since then she has been through 16 rounds of chemotherapy at the National Children's Hospital and 31 sessions of radiotherapy in the paediatric ward of Huế Central Hospital. Now there are signs the tumour is back, and she is still too small to say where it hurts, or to understand why she keeps going back to hospital.\nIn hospital her grandmother, Nguyễn Thị Minh, hardly leaves her side, minding every meal and every nap and watching over her after each round of chemotherapy. On the hardest days she asks for charity meals so the two of them can eat. Her mother, Yến, has just had a second baby and can rarely come; her father, Hoàng Đức Chung, does casual work for an unsteady income, covering daily costs and repaying debts.\nIn two years the family has spent about 400 million đồng: all their savings, plus loans from relatives and friends. Some loans are now due, and many relatives cannot help any further. All the family wants is the money for Đan to keep being treated.",
+    "The cost of continuing Đan's brain tumour treatment."
+   ],
+   "province": "Nghệ An",
+   "account": {
+    "no": [
+     "Chuyển khoản qua báo VTC News: Vietcombank, chi nhánh Hà Nội, số tài khoản 1053494442, nội dung \"Giúp đỡ 26052\". Bài không ghi tên chủ tài khoản, nên hãy mở bài gốc để đối chiếu trước khi chuyển. Đường dây nóng của báo: ",
+     "Give through VTC News: Vietcombank, Hà Nội branch, account 1053494442, note \"Giúp đỡ 26052\". The article does not name the account holder, so open the original to check before sending. The paper's hotline: "
+    ],
+    "tel": "0855911911"
+   },
+   "tet": {
+    "sl": "s-hoang-linh-dan",
+    "w": [
+     "bé Hoàng Linh Đan ở Nghệ An",
+     "Hoàng Linh Đan in Nghệ An"
+    ]
+   },
+   "date": "2026-12-14",
+   "checked": "2026-12-21",
+   "ph": "il-hoang-linh-dan",
+   "photo": {
+    "u": "https://cdn-i.vtcnews.vn/resize/1200x900/upload/2026/12/10/linh-dan-2-10184924.jpg",
+    "by": "Báo VTC News",
+    "from": "https://vtcnews.vn/ba-noi-xin-tung-suat-com-tu-thien-danh-tien-chua-ung-thu-cho-chau-gai-3-tuoi-ar1056584.html"
+   }
+  },
+  {
    "key": "s-cao-thi-huyen-trang",
    "type": "story",
    "id": "cao-thi-huyen-trang",
@@ -262,7 +465,7 @@ window.TV_DATA={
     ]
    },
    "date": "2026-12-11",
-   "checked": "2026-12-19",
+   "checked": "2026-12-21",
    "photo": {
     "u": "https://image.sggp.org.vn/1200x630/Uploaded/2026/dureixrxkw/2026_12_11/can-giup-do-6238-598.jpg.webp",
     "by": "Báo Sài Gòn Giải Phóng",
@@ -567,17 +770,13 @@ window.TV_DATA={
    "b": "MB",
    "s": "le-thanh-nam",
    "nm": "Lê Thanh Nam",
-   "ph": "il-le-thanh-nam",
-   "art": "leak",
    "vi": [
-    "Nhặt ve chai, bắt cá để đỡ đần mẹ",
-    "Mỗi khi trời mưa, cả nhà Nam lại mang chậu ra hứng nước dột trong căn nhà tạm dựng trên đất ông bà để lại. Chỗ ngủ của em chỉ là khoảng trống chen bên bàn học. Mẹ em, cô Lê Thị Cúc 58 tuổi, câm điếc bẩm sinh và đang điều trị ung thư vú. Sau phẫu thuật, 8 đợt hóa trị và 25 đợt xạ trị, bệnh vẫn có dấu hiệu lan. Dù có bảo hiểm, có lần tiền thuốc mua ngoài lên tới 3,5 đến 5,4 triệu đồng. Bà ngoại đã 99 tuổi, bị xẹp bốn đốt sống mà nhà không đủ tiền mổ. Dì của em mắc bệnh nhược cơ từ năm 2008, không còn đi làm được.\nNhà là hộ nghèo nhiều năm, sống nhờ trợ cấp và hơn 5 sào ruộng phải thuê người làm, mà trận lũ vừa rồi lại làm hỏng nhiều. Ngoài giờ học, Nam nhặt ve chai, bắt cá, nuôi gà, chặt chuối. Một hai tháng em mới bán ve chai được khoảng 150.000 đồng, và để dành hết mua đồ dùng học tập. Bữa cơm thường là cá rô phi em tự bắt với đậu phụ, thịt hiếm khi có. Em chỉ có vài bộ quần áo cũ thay nhau mặc và không đòi thêm.\nVậy mà em vẫn giữ giấy khen mười năm liền. Chiều nào đi học về, em cũng kể chuyện trường lớp cho mẹ bằng cử chỉ và ánh mắt. Có lúc bị bạn trêu vì không có cha, em chỉ lặng im giữ nỗi buồn cho riêng mình. Em mơ trở thành bộ đội, vừa vì thích, vừa để đỡ chi phí cho gia đình. Điều em mong nhất là mẹ khỏe lại để hai mẹ con còn được ở bên nhau.",
-    "Tiền thuốc cho mẹ, chi phí mổ cho bà, sửa hoặc dựng lại căn nhà, vài quyển vở và một chiếc máy tính học toán lớp 11, vốn nuôi thêm một đàn gà."
+    "",
+    "Nam 16 tuổi, sống ở Thanh Hóa trong căn nhà tạm, mỗi khi mưa cả nhà lại mang chậu ra hứng nước dột. Mẹ em, cô Lê Thị Cúc 58 tuổi, câm điếc bẩm sinh và đang điều trị ung thư vú; bà ngoại 99 tuổi bị xẹp bốn đốt sống mà nhà không đủ tiền mổ. Ngoài giờ học, em nhặt ve chai, bắt cá, nuôi gà, để dành từng đồng mua đồ dùng học tập. Em vẫn giữ giấy khen mười năm liền và chiều nào cũng kể chuyện trường lớp cho mẹ bằng cử chỉ. Điều em mong nhất là mẹ khỏe lại để hai mẹ con còn được ở bên nhau."
    ],
    "en": [
-    "He collects scrap and catches fish to help his mother",
-    "Whenever it rains, Nam's family sets out basins to catch the leaks in their makeshift house, built on land his grandparents left. His bed is a gap squeezed beside his study desk. His mother, Lê Thị Cúc, 58, was born deaf and unable to speak, and is being treated for breast cancer. After surgery, 8 rounds of chemotherapy and 25 of radiotherapy, the cancer shows signs of spreading. Even with insurance, one round of medicines once cost 3.5 to 5.4 million đồng. His grandmother is 99 and has four collapsed vertebrae, but the family cannot afford the operation. His aunt has had myasthenia gravis since 2008 and can no longer work.\nThe family has been officially poor for years. They live on state support and a little over half a hectare of rice they must pay others to farm, and the recent floods ruined much of it. After school Nam collects scrap, fishes, raises chickens and cuts bananas. Selling scrap brings in about 150,000 đồng every month or two, and he saves all of it for school supplies. Meals are usually tilapia he catches himself and tofu; meat is rare. He rotates a few old sets of clothes and never asks for more.\nEven so, he has earned a certificate of merit ten years running. Every afternoon he tells his mother about his day with gestures and looks. When classmates tease him for having no father, he stays quiet and keeps the hurt to himself. He dreams of becoming a soldier, partly because he wants to and partly to ease the family's costs. His deepest wish is for his mother to get well so they can stay together.",
-    "Medicine for his mother, his grandmother's operation, repairing or rebuilding the house, notebooks and a scientific calculator for grade 11 math, and money for a flock of chickens."
+    "",
+    "Nam, 16, lives in Thanh Hóa in a makeshift house where the family sets out basins whenever it rains. His mother, Lê Thị Cúc, 58, was born deaf and unable to speak and is being treated for breast cancer; his 99-year-old grandmother has four collapsed vertebrae the family cannot afford to have operated on. After school he collects scrap, fishes and raises chickens, saving every đồng for school supplies. He has earned a certificate of merit ten years running and tells his mother about his day with gestures every afternoon. His deepest wish is for her to get well so they can stay together."
    ],
    "video": "r4q4FYQTkVE",
    "account": {
@@ -610,17 +809,13 @@ window.TV_DATA={
    "b": "Vietcombank",
    "s": "luu-pham-ha-vy",
    "nm": "Lưu Phạm Hà Vy",
-   "ph": "il-luu-pham-ha-vy",
-   "art": "sew",
    "vi": [
-    "Ngôi trường cha từng mong em vào",
-    "Cha của Hà Vy mất đầu năm 2026 vì ung thư vòm họng, sau một thời gian dài chữa trị. Để lo thuốc cho cha, gia đình đã bán hết bò và gà, nguồn thu thêm duy nhất của nhà. Mẹ em, cô Phạm Thị Quỳnh, chỉ nặng khoảng 36 kg và mang nhiều bệnh: viêm gan B, bệnh tim, nang thận. Gần một tháng nay cô mới đi làm công nhân may, làm được bao nhiêu hưởng bấy nhiêu, và là người duy nhất trong nhà còn đi làm được. Bà nội 62 tuổi bị ung thư tuyến giáp, ở nhà phụ con dâu trông cháu. Em trai Gia Huy 9 tuổi cũng đang phải điều trị, cứ ba tháng lại lên viện tái khám.\nCăn nhà sửa lần cuối năm 2009, nay dột nhiều chỗ. Có hôm cả nhà chỉ ăn lạc với rau luộc. Mẹ và bà nhường phần ngon cho hai đứa nhỏ, còn Vy lại ăn ít đi để mọi người có thêm. Em mắc bệnh tim bẩm sinh, làm việc nặng là mệt, nhưng ngày nào cũng tự đi bộ đến trường.\nEm vẫn nhớ những lần được cha chở đi học. Cha từng mong em đỗ vào ngôi trường cấp ba mà ông chưa bao giờ được học, và em coi đó là mục tiêu của mình. Khi được hỏi muốn quà gì, Vy không xin gì cho bản thân, chỉ mong mẹ khỏe, bớt lo, bà và em trai bình an. Gia Huy thì mơ làm bác sĩ vì tiếc không chữa được cho cha, và rất thích một chiếc diều sáo nhưng không dám xin.",
-    "Vốn để bà mua lại gà và nuôi một con bò, sửa mái nhà dột, chi phí khám chữa bệnh cho mẹ và hai chị em."
+    "",
+    "Cha của Hà Vy mất đầu năm 2026 vì ung thư vòm họng; gia đình đã bán hết bò, gà để lo thuốc cho ông. Mẹ em, cô Phạm Thị Quỳnh, chỉ nặng khoảng 36 kg, mang nhiều bệnh nhưng là người duy nhất trong nhà còn đi làm được, bà nội bị ung thư tuyến giáp, em trai Gia Huy cũng đang phải điều trị. Vy mắc bệnh tim bẩm sinh, nhưng ngày nào cũng tự đi bộ đến trường và ăn ít đi để mọi người có thêm. Em coi ước mơ của cha, đỗ vào ngôi trường cấp ba ông chưa từng được học, là mục tiêu của mình. Khi được hỏi muốn quà gì, em chỉ mong mẹ khỏe, bà và em trai bình an."
    ],
    "en": [
-    "The school her father hoped she would attend",
-    "Hà Vy's father died in early 2026 of nasopharyngeal cancer after a long illness. To pay for his treatment, the family sold all their cows and chickens, their only extra income. Her mother, Phạm Thị Quỳnh, weighs about 36 kg and lives with hepatitis B, heart disease and kidney cysts. Less than a month ago she started work as a garment worker, paid by the piece, and she is the only one in the house still able to work. Her grandmother, 62, has thyroid cancer and stays home to help with the children. Her brother Gia Huy, 9, is also under treatment and returns to hospital every three months.\nThe house was last repaired in 2009 and now leaks in many places. Some days the family eats only peanuts and boiled greens. Her mother and grandmother leave the better food for the children, and Vy eats less so the others have more. She was born with a heart condition and tires with heavy work, yet she walks to school every day.\nShe still remembers her father driving her to school. He hoped she would pass into the high school he never got to attend, and she has made that her goal. Asked what gift she wanted, she asked for nothing for herself, only that her mother be healthy and worry less, and that her grandmother and brother stay safe. Gia Huy dreams of becoming a doctor because he could not save his father, and he longs for a flute kite but won't ask.",
-    "Money for her grandmother to buy chickens and a cow again, repairs to the leaking roof, and medical care for her mother and both children."
+    "",
+    "Hà Vy's father died in early 2026 of nasopharyngeal cancer; the family sold all their cows and chickens to pay for his medicine. Her mother, Phạm Thị Quỳnh, weighs about 36 kg and has several illnesses but is the only one still able to work; her grandmother has thyroid cancer and her brother Gia Huy is also under treatment. Vy was born with a heart condition, yet she walks to school every day and eats less so the others have more. She has made her father's hope, that she would pass into the high school he never attended, her own goal. Asked what gift she wanted, she asked only that her mother be well and her grandmother and brother stay safe."
    ],
    "video": "av1LhmDWiSU",
    "account": {
@@ -653,17 +848,13 @@ window.TV_DATA={
    "b": "Agribank",
    "s": "tran-nguyen-tan-dung",
    "nm": "Trần Nguyễn Tấn Dũng",
-   "ph": "il-tran-nguyen-tan-dung",
-   "art": "meal",
    "vi": [
-    "Em mong bà có bữa cơm đủ chất",
-    "Mẹ của Dũng làm phụ hồ, một mình nuôi con. Năm 2018, bà ngã từ tầng năm trong một tai nạn lao động và mất khi em còn rất nhỏ. Từ đó, bà ngoại Trần Thị Bé, nay 78 tuổi, thay mẹ nuôi em suốt tám năm. Em vẫn nhớ lần sinh nhật bốn tuổi mẹ tổ chức cho mình, và hay mơ thấy mẹ dặn phải ngoan, học giỏi, sau này chăm sóc bà. Nhiều tối em một mình thắp hương trước bàn thờ mẹ.\nBà ngoại bị rối loạn tiền đình, thoái hóa khớp và đau dạ dày mãn tính, không còn đi làm thuê được. Đêm đêm bà khóc một mình, lo không biết ai nuôi cháu nếu bà mất. Hai bà cháu là hộ cận nghèo, sống bằng 500.000 đồng trợ cấp người cao tuổi của bà và 300.000 đồng hỗ trợ học tập của em mỗi tháng, đủ cả tiền ăn, điện, nước và thuốc. Bữa cơm thường chỉ là rau luộc chấm nước mắm hoặc muối, mắm tôm; thỉnh thoảng hàng xóm cho ít tôm, cá khô hay vài quả trứng.\nNgoài giờ học, Dũng tự nấu cơm, quét dọn nhà cửa và cố học thật tốt để bà bớt lo. Khoảng ba tháng nay em hay đau bụng dữ dội và buồn nôn sau khi ăn, nhưng chưa có tiền đi khám. Nỗi sợ lớn nhất của em là một ngày không còn bà. Em mơ làm nghề công nghệ thông tin, có việc làm ổn định để lo cho bà và cho chính mình.",
-    "Khám và chữa bệnh cho Dũng, thức ăn đủ chất để bà có sức khỏe, và tiền sinh hoạt cho hai bà cháu."
+    "",
+    "Mẹ của Dũng mất năm 2018 sau khi ngã từ tầng năm trong một tai nạn lao động, khi em còn rất nhỏ. Từ đó bà ngoại Trần Thị Bé, nay 78 tuổi, thay mẹ nuôi em; hai bà cháu sống bằng 500.000 đồng trợ cấp người cao tuổi của bà và 300.000 đồng hỗ trợ học tập của em mỗi tháng, bữa cơm thường chỉ có rau luộc chấm nước mắm. Bà bị rối loạn tiền đình, thoái hóa khớp và đau dạ dày, không còn đi làm thuê được. Dũng tự nấu cơm, dọn nhà và cố học thật tốt để bà bớt lo, dù mấy tháng nay em hay đau bụng mà chưa có tiền đi khám. Em mơ làm nghề công nghệ thông tin để lo cho bà và cho chính mình."
    ],
    "en": [
-    "He hopes his grandmother can eat well",
-    "Dũng's mother worked as a construction helper and raised him alone. In 2018 she fell from a fifth floor in a workplace accident and died when he was very small. Since then his grandmother, Trần Thị Bé, now 78, has raised him for eight years. He still remembers the fourth birthday party his mother gave him, and often dreams she is telling him to be good, study hard and one day look after his grandmother. Many evenings he lights incense alone at her altar.\nHis grandmother has vertigo, degenerating joints and a chronic stomach illness, and can no longer take hired work. At night she cries alone, afraid of what will become of him if she dies. They are officially near-poor and live on her 500,000-đồng elderly allowance and his 300,000-đồng study support each month, which must cover food, power, water and medicine. Meals are usually boiled greens with fish sauce, or salt and shrimp paste; now and then neighbors bring a few shrimp, some dried fish or eggs.\nAfter school Dũng cooks, cleans and studies hard so his grandmother worries less. For about three months he has had sharp stomach pain and nausea after eating, but there is no money for a checkup. His greatest fear is the day she is gone. He dreams of working in IT, with a steady job to care for her and himself.",
-    "A medical checkup and treatment for Dũng, nourishing food to keep his grandmother strong, and living costs for them both."
+    "",
+    "Dũng's mother died in 2018 after falling from a fifth floor in a workplace accident, when he was very small. Since then his grandmother, Trần Thị Bé, now 78, has raised him; the two live on her 500,000-đồng elderly allowance and his 300,000-đồng study support each month, and meals are usually boiled greens with fish sauce. She has vertigo, worn joints and a stomach illness and can no longer take hired work. Dũng cooks, cleans and studies hard so she worries less, though for months he has had stomach pain and there is no money for a checkup. He dreams of working in IT so he can care for her and himself."
    ],
    "video": "qKemRUmzxWY",
    "account": {
@@ -925,7 +1116,7 @@ window.TV_DATA={
    "type": "fund",
    "art": "bag",
    "ph": "il-bag",
-   "a": 14.3,
+   "a": 14.5,
    "b": 30,
    "u": "https://givenow.vn/du-an/chung-tay-giup-be-bao-quyen-dieu-tri-khop-goi/",
    "nm": "Nguyễn Ngọc Bảo Quyên",
@@ -968,7 +1159,7 @@ window.TV_DATA={
    "type": "fund",
    "ph": "il-forest",
    "art": "forest",
-   "a": 9,
+   "a": 9.4,
    "b": 15,
    "u": "https://givenow.vn/du-an/giup-cau-be-k-lu-quach-phau-thuat-ban-tay/",
    "nm": "K’ Lu Quách",
@@ -1012,7 +1203,7 @@ window.TV_DATA={
    "type": "fund",
    "ph": "il-coffee",
    "art": "coffee",
-   "a": 14.8,
+   "a": 15.1,
    "b": 20,
    "u": "https://givenow.vn/du-an/chung-tay-ho-tro-kinh-phi-phau-thuat-cho-chau-nguyen-anh-hieu/",
    "nm": "Nguyễn Anh Hiếu",
@@ -1565,7 +1756,7 @@ window.TV_DATA={
     ]
    },
    "date": "2026-11-10",
-   "checked": "2026-12-19",
+   "checked": "2026-12-21",
    "photo": {
     "u": "https://images2.thanhnien.vn/zoom/1200_630/528068263637045248/2026/11/9/tnw-la-lanh-1-17942411295871976994301-179424117213515187406-107-0-1707-2560-crop-17942411964161409992948.jpg",
     "by": "Báo Thanh Niên",
@@ -3498,6 +3689,34 @@ window.TV_DATA={
   "il-te-te-tay-ninh": [
    "tê tê cuộn tròn bên trứng kiến",
    "a pangolin curled up beside ant eggs",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-duc-ba": [
+   "hai chiếc giường, người vợ đứng giữa chăm chồng và con",
+   "two beds, and a wife between them caring for husband and son",
+   "",
+   "IL",
+   ""
+  ],
+  "il-hoang-linh-dan": [
+   "bà nội bên cháu nhỏ, cạnh hộp cơm từ thiện còn bốc khói",
+   "a grandmother beside her small granddaughter and a steaming charity meal",
+   "",
+   "IL",
+   ""
+  ],
+  "il-nguyen-phuong-linh": [
+   "người mẹ nắm tay con gái bên cây truyền dịch",
+   "a mother holding her daughter's hand beside a drip stand",
+   "",
+   "IL",
+   ""
+  ],
+  "il-tet-nhan-ai-gia-lai-260210": [
+   "đêm trăng, người mẹ bế con giữa vườn điều",
+   "a moonlit night, a mother carrying her child among cashew trees",
    "",
    "IL",
    ""
